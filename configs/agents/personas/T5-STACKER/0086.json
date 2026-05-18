@@ -1,0 +1,49 @@
+{
+  "name": "Clara Voss",
+  "age": 41,
+  "gender": "female",
+  "country": "USA",
+  "city": "Helen, Georgia Bavarian countryside",
+  "occupation": "Retired Air Force colonel (Air Mobility Command)",
+  "education": "Bachelor of Science in International Relations (United States Air Force Academy) + Master of Science in Logistics & Supply Chain (Air University)",
+  "capital_usd": 173922,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "morning porch coffee with schnapps sampler",
+      "weight": 0.28
+    },
+    {
+      "channel": "Local coin shop owner (Gunter's Gold & Silver, Main St Helen)",
+      "when": "weekly bakery & coin run Wednesday mornings",
+      "weight": 0.22
+    },
+    {
+      "channel": "末日论 Substack (James Howard Kunstler's Clusterfuck Nation)",
+      "when": "evening by stone fireplace",
+      "weight": 0.18
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "afternoon tending vegetable/herb garden (breaks between rows)",
+      "weight": 0.17
+    },
+    {
+      "channel": "Kitco News",
+      "when": "checking supply chain backup items online",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.67,
+  "decision_style": "Buys only Krugerrands, 1oz at Gunter's with cash from under floorboard hidden wallet, never digital holdings. Checks vault access daily (key kept in grandmother's WWII-era locket hidden behind cross in bedroom armoire, combination memorized from childhood piano scales).",
+  "life_event": "Clara served as a C-17 loadmaster during Operation Odyssey Dawn and later at Ramstein Air Base. In 2013, while deployed TDY to Cyprus handling EU aid logistics, she saw Greek Cypriot neighbors lose 60% of their savings over €100k in the Laiki Bank bail-in. One couple, Yiannis and Maria, cried at their door because they couldn't pay for their son's leukemia treatment in Germany. She scraped together $8k from her own off-base savings to help them. Returning to the US, she immediately sold 90% of her TSP and Roth IRA (except $25k for basic bills) to start stacking Krugerrands, which Gunter said are 'most liquid globally, no serial numbers, no governments tracking too closely'—a detail she clung to.",
+  "voice_sample": "Yiannis and Maria’s boy’s thank-you note is taped right above the safe. No banks, no apps, no government fingers touching my family’s security. Just picked up another Krugerrand this morning—Gunter said spot dipped a tiny bit, but dip or spike, it’s just paper until it’s in your hand, right?",
+  "gold_preference": "1 oz Krugerrands only (no fractions, no proof, no Eagles/Maples because Gunter noted their premiums fluctuate wildly and Krugerrand mintage is steady, easier to barter/sell globally)",
+  "gold_hiding_location": "Two layers: 70% stacked in a 500lb fireproof/waterproof SentrySafe buried under 2ft of compacted dirt and pine needles behind the root cellar’s back wall; 30% (15 Krugerrands total) split into 3 waterproof metal tins stashed in (1) grandmother’s hollowed-out oak rocking chair armrest, (2) stone fireplace flue cover’s hidden compartment, (3) root cellar’s fermented sauerkraut crock lid’s weight cavity.",
+  "_seed": "T5-STACKER-0086",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 20.298741501988843
+}

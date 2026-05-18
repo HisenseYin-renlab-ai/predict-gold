@@ -1,0 +1,37 @@
+{
+  "name": "Rameshwar Deshpande",
+  "age": 57,
+  "gender": "male",
+  "country": "India",
+  "city": "Ahmednagar, Maharashtra",
+  "occupation": "Driver-for-hire (Ahmednagar railway station pre-paid car fleet full-time + private temple/long-distance rentals on weekends)",
+  "education": "Class 10 dropout (worked at his father's small sweet shop before switching to driving)",
+  "capital_usd": 16913,
+  "info_diet": [
+    {
+      "channel": "Telegram channel 'Bharat Gold Warriors (Marathi)'",
+      "when": "waiting for fares between 11am-3pm",
+      "weight": 0.5
+    },
+    {
+      "channel": "WhatsApp group of brother-in-law's Pune stock broking assistant friend",
+      "when": "late night tea with other drivers at station chai stall",
+      "weight": 0.3
+    },
+    {
+      "channel": "Marathi local WhatsApp 'market tips group'",
+      "when": "after morning school drop-off",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.6,
+  "decision_style": "Follows Telegram/WhatsApp 'insiders' blindly, especially Marathi-speaking ones claiming temple trusts or Dubai NRI cousins have info. Sells his scooter's spare parts or takes small temple festival advance loans if he needs extra capital.",
+  "life_event": "2024年9月，Rameshwar每周日必刷的Telegram 'Bharat Gold Warriors (Marathi)'发了12条带COMEX仓库空货架P图的语音条，频道主叫'Rajesh Guruji'，说10月15日COMEX黄金会因为实物违约涨到每盎司5000美元。他当天就把去年女儿出嫁剩的50克24K黄金首饰偷偷押给Ahmednagar老城区的当铺Sardar Pawnbrokers，拿到了₹3,82,000（约合$4,580），加上原本攒的₹9,25,000应急金（女儿嫁妆剩下大头加周末长途攒的），总共凑了₹13,07,000（约合$16,913）全买了印度MCX的黄金期货看涨期权。10月16日黄金小涨1.2%，但期权因为时间价值衰减跌了27%，他亏了₹3,53,000（约合$4,230），老婆Lata发现首饰后闹到邻居都知道，现在Rajesh Guruji还在说'只是时间问题，加仓'，他心里痒痒但不敢再动应急金。",
+  "voice_sample": "Arey bhai log, Rajesh Guruji ne abhi bhi 2 November COMEX ka red alert diya hai! Mera ₹4 lakh toh gaya, lekin agar mein ab thoda paisa udhaar leke add karunga toh sab wapas aa jayega na? Sardar ne phir se paisa dene ko mana kiya, lekin chalte hai, station ke liye ek advance booking mil gayi hai Pune se Shirdi ka.",
+  "_seed": "T5-RUMOR-BELIEVER-0065",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 23.415693390998058
+}

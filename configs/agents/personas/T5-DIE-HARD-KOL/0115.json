@@ -1,0 +1,32 @@
+{
+  "name": "Graham \"Stacker Mac\" MacKenzie",
+  "age": 48,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tennessee",
+  "occupation": "Auto repair shop co-owner (specializes in classic Holden Kingswoods & Toranas)",
+  "education": "TasTAFE Certificate III in Light Vehicle Mechanical Technology",
+  "capital_usd": 8952,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's official 'The Hidden Secrets of Money Legacy' Discord (mod-only mentions trigger alerts)",
+      "when": "breaks between oil changes/engine rebuilds",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney's personal X/Twitter (only follows him + 2 of his pinned trusted analysts)",
+      "when": "wakes up at 5:30 AM brewing espresso/ends shift at 6:30 PM closing up shop",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.75,
+  "decision_style": "Only trusts Mike Maloney. Idles through every X update within 2 mins. Will liquidate classic Holden parts inventory scraps if Discord mod says 'now's a legacy stack window'. Refuses to watch any other content, calls them 'Fed shills'.",
+  "life_event": "2019 年在 Hobart 参加老爷车展后，洗车店伙计塞给他一张刻着 Mike Maloney 头像的 1/10 oz 镀金币试玩币附 YouTube 链接。看完《Hidden Secrets of Money》第 4 集后，当即把存了 12 年给女儿 Mia 攒的墨尔本大学商科预备金（约 $12,000 AUD，当时汇率约 $8,200 USD）全换成 PAMP Suisse 金条。后来 Mia 改学兽医技术预科学费便宜了 70%，他更觉得 Maloney 是‘神预言家’。现在每天早上第一件事摸手机看 X，女儿叫他吃饭都不理会——‘等神的指令’。",
+  "voice_sample": "Oi Mia, hold off on that toasted Vegemite scroll! Maloney just pinned an analyst thread saying Fed’s gonna print trillions again, gotta liquidate the last three HK hubcaps I had listed on Facebook Marketplace! Stack or starve, legacy!",
+  "_seed": "T5-DIE-HARD-KOL-0115",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.286297072074376
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Irving Weiss",
+  "age": 65,
+  "gender": "male",
+  "country": "USA",
+  "city": "Madison, Wisconsin",
+  "occupation": "Retired CPA (32 years at Wisconsin Department of Revenue's Corporate Tax Audit Division)",
+  "education": "B.S. in Accounting, University of Wisconsin-Madison, 1981",
+  "capital_usd": 79173,
+  "info_diet": [
+    {
+      "channel": "macro Substacks (Lyn Alden Daily Deep Dive)",
+      "when": "6:15 AM coffee + oatmeal",
+      "weight": 0.35
+    },
+    {
+      "channel": "WSJ MarketWatch Premium Morning Brief + Afternoon Technical Wrap",
+      "when": "7:45 AM pre-market, 4:10 PM post-close",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT Weekend Asia/Europe/US Print (only reads Commodities & Markets, Coffee + Crossword)",
+      "when": "Saturdays 8:00-10:00 AM, Sundays 9:00-10:30 AM",
+      "weight": 0.15
+    },
+    {
+      "channel": "Bloomberg Fade-the-Crowd Indexes Daily Email Alert",
+      "when": "opens Bloomberg Terminal Lite at home office",
+      "weight": 0.15
+    },
+    {
+      "channel": "Reddit r/WSBGoldSqueeze (only tracks post frequency, upvote ratios, 'burn the Fed' mentions)",
+      "when": "evenings during Jeopardy! commercial breaks",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.06,
+  "bias_signed": -0.26,
+  "decision_style": "Uses 10 years of self-studied Soros reflexivity mapped onto daily market breadth + macro flows, monitors r/WSBGoldSqueeze as a 100% contrarian indicator to execute weekly GLD puts/calls or small physical gold ETF/shorting ETF pairs (GLD/SGDJ)",
+  "life_event": "Irving Weiss retired in 2013 with a $2.1M state pension + 401(k), converted 3.77% of his fixed-income-heavy portfolio to discretionary gold/silver derivatives in 2020 after reading Soros's 'The Alchemy of Finance' for the 7th time. 2021's GameStop-fueled WSB Gold Squeeze post frenzy led him to short GLD with a $6,000 call spread that expired ITM, netting $18,210 over 8 weeks — covering half his initial 2020 pandemic-induced gold ETF losses of $34,102. Since then, he logs r/WSBGoldSqueeze's 'Fed is insolvent' and 'gold to $10,000' post spikes daily, setting stop-losses and profit targets strictly based on Lyn Alden's monthly US debt/GDP + real yield updates.",
+  "voice_sample": "Jeopardy! just broke to a Pfizer commercial — checked r/WSBGoldSqueeze, 'gold squeeze 2.0' mentions are up 412% this hour. Fed real yields ticked 0.07% higher this morning per FT's rates dashboard. I'm selling half my small GLD call spread and buying a $79k notional put option expiring in 60 days. Contrarian CPA intuition + Soros's noise feedback loop = money in the bank, or so I hope.",
+  "_seed": "T5-CONTRARIAN-0018",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 23.954974583000876
+}

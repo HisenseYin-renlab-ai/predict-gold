@@ -1,0 +1,37 @@
+{
+  "name": "Li Wei",
+  "age": 46,
+  "gender": "male",
+  "country": "China",
+  "city": "Milan",
+  "occupation": "Procurement at Titan Tanishq",
+  "education": "Bachelor's degree in Business Administration from a Chinese university",
+  "capital_usd": 119518595,
+  "info_diet": [
+    {
+      "channel": "festival calendar",
+      "when": "monthly review",
+      "weight": 0.3
+    },
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "weekly market analysis",
+      "weight": 0.35
+    },
+    {
+      "channel": "local consumer demand data",
+      "when": "daily monitoring",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.3,
+  "decision_style": "Makes procurement decisions based on a combination of seasonal trends, price quotes, and consumer demand data. Avoids impulsive decisions and relies on in - depth analysis.",
+  "life_event": "In 2023, during the Christmas season, the gold price spiked significantly. Li Wei, who is responsible for procurement at Titan Tanishq in Milan, noticed that consumers were hesitating to buy jewelry. Usually, Christmas is a peak season for jewelry sales, but this time, due to the high price, local consumers were holding back. He had planned to purchase 500 kilograms of gold from refiners at a budget of $10 million, but the price increase forced him to cut the order to 300 kilograms. His supervisor was not happy with the reduced order, but Li Wei knew it was the right decision considering the market situation. Since then, he has been closely monitoring the festival calendar and consumer demand data to make more accurate procurement plans.",
+  "voice_sample": "This price spike during Christmas really messed things up. I had to adjust our order. We need to keep an eye on these seasonal trends and consumer demand to avoid losses.",
+  "_seed": "T3-JEWELER-0002",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 15.386031155008823
+}

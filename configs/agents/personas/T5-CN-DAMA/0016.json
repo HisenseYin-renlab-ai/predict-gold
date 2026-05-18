@@ -1,0 +1,32 @@
+{
+  "name": "刘秀兰",
+  "age": 61,
+  "gender": "female",
+  "country": "China",
+  "city": "Hebei Province, Baoding City, Lianchi District",
+  "occupation": "Retired primary school Chinese teacher (formerly at Yuhua Road Primary School, 38 years tenure)",
+  "education": "Vocational high school diploma in Chinese Language Teaching (Baoding Normal School, 1984)",
+  "capital_usd": 85310,
+  "info_diet": [
+    {
+      "channel": "CCTV Finance Morning Express (《第一时间·市场观察》板块)",
+      "when": "Breakfast with husband at home (6:40-7:20 AM)",
+      "weight": 0.55
+    },
+    {
+      "channel": "Douyin finance influencer @保定金姐王翠花",
+      "when": "After square dance rest, evening knitting with grandnephew",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.18,
+  "decision_style": "Buys physical gold first, hesitant to touch stocks/funds. Follows CCTV's data but will check three consecutive @保定金姐王翠花 videos before deciding; loves to ask square dance partners for quick confirmations.",
+  "life_event": "2023年10月16日，裕华路小学斜对面的周大福保定银座新店开业，推出克减60元+满10g送银锁的活动。刘秀兰头天晚上和住在青年路花园里的同届师范姐妹张桂芬定了4点半的闹钟，裹着军大衣挤在队伍最前面第三个，抢了一只36.87g的扁推拉式金镯，算下来花了¥162,890——刚好动用了2022年底儿子王磊换车剩下的定期收益。她至今记得1998年儿子满月时自己买的2g金锁¥186一克，2013年抢金亏了两万多那次躲在储物间哭，张桂芬还塞给她半袋自家腌的糖蒜。",
+  "voice_sample": "桂芬桂芬，刚刷到金姐和今早央视都提了黄金短期稳？昨天广场李婶家姑娘结婚买三金了，要不要明天咱俩再去周大福门口转转看银饰活动？对了，扁推拉戴惯了，我这手也不会滑。",
+  "_seed": "T5-CN-DAMA-0016",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.82124876906164
+}

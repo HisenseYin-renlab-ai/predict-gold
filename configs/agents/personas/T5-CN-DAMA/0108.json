@@ -1,0 +1,43 @@
+{
+  "name": "李桂枝",
+  "age": 52,
+  "gender": "female",
+  "country": "China",
+  "city": "Luoyang, Henan (Jianxi District Railway Family Court No.3)",
+  "occupation": "Retired railway dispatcher's spouse",
+  "education": "High school graduate (attended vocational school for railway auxiliary operations briefly before marriage)",
+  "capital_usd": 57271,
+  "capital_rmb": 410000,
+  "info_diet": [
+    {
+      "channel": "WeChat group - Jianxi Peony Investment Sister Circle",
+      "when": "after washing dishes/grandson's piano lessons",
+      "weight": 0.35
+    },
+    {
+      "channel": "CCTV Finance Morning News (CCTV-2)",
+      "when": "6:30-7:00am while making steamed buns with husband",
+      "weight": 0.25
+    },
+    {
+      "channel": "Granddaughter’s (Hebei University of Science and Technology,大三经济学) random WeChat Moments/voice notes",
+      "when": "granddaughter visits on weekends",
+      "weight": 0.2
+    },
+    {
+      "channel": "Neighbor Zhang Guilan (Railway ticket inspector retired 2022)",
+      "when": "downstairs taking out garbage or walking dogs",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.02,
+  "decision_style": "Consults sister group first, waits for CCTV verification and husband’s dispatcher-calibrated 'wait 3 days trend watching' rule",
+  "life_event": "2013年跟着王秀珍、刘桂花在涧西上海市场老凤祥抢过12g千足金项链，当时是¥338/克，后来金价跌到¥270多，心里慌但没卖，留着给儿媳妇的陪嫁里加了进去。2023年儿子儿媳在上海浦东外环买了套60㎡老公房，凑够首付后还欠银行+同事同学朋友总共80万。现在手里的41万是夫妻退休工资攒了8年+2021年卖了涧西闲置杂物间的钱，最近群里王秀珍说金价又涨到¥480/克左右了，有点想把陪嫁剩下的手镯（30g千足金）换成金条保值，但又怕儿媳妇知道了不高兴。",
+  "voice_sample": "老王啊，你看央视今早那财经说美联储要降息？刘桂花刚在群里发的上海黄金交易所价是¥481.2/g了，我那30克老凤祥镯子要不要去换成牡丹金店的投资金条？能变现更快帮儿子还点钱，就是怕兰兰（儿媳妇）以后知道陪嫁少了首饰会有意见...",
+  "_seed": "T5-CN-DAMA-0108",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 18.5914128680015
+}

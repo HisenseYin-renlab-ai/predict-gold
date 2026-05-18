@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 50,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "SocGen commodities",
+  "education": "Bachelor's degree in Economics from Harvard University",
+  "capital_usd": 1167100673,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning and afternoon analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research desk",
+      "when": "before making major trades",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.13,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market trends and client flows to make informed trading decisions.",
+  "life_event": "Harold Thompson has been a SocGen commodities trader for over 25 years. He survived the 2008 financial crisis, when he managed to limit his losses by quickly adjusting his inventory. In 2020, during the COVID - 19 pandemic, he used pattern recognition to anticipate market movements and made significant profits by trading gold futures. In 2023, he faced another market downturn but again, his experience and ability to recognize patterns helped him navigate through it. He lost around $50 million during the 2008 crisis, but recovered all of it and more in the subsequent years. His colleagues often look up to him for his calm demeanor and trading acumen.",
+  "voice_sample": "The flow in the gold market today is a bit sluggish. Our inventory is balanced, but I'm watching the bid/ask spread closely. We might be able to pick up some nice spreads if the market moves as I expect.",
+  "_seed": "T2-INVESTMENT-BANK-0001",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.909758494002745
+}

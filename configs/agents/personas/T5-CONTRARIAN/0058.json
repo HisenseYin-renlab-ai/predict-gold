@@ -1,0 +1,42 @@
+{
+  "name": "Eleanor \"Ellie\" Blunt",
+  "age": 54,
+  "gender": "female",
+  "country": "UK",
+  "city": "Boulder, Oxfordshire",
+  "occupation": "Independent financial planner",
+  "education": "Bachelor of Science in Economics (University of Warwick), Certified Financial Planner (CFP) UK Chartered",
+  "capital_usd": 85151,
+  "info_diet": [
+    {
+      "channel": "Sentiment Trader Pro's Fade-the-Crowd Retail Leverage/Panic-Greed Indicators",
+      "when": "London Stock Exchange (LSE) pre-open 7:30–7:50 AM GMT",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden's Weekly Research Notes Substack",
+      "when": "Saturday mornings, home garden with oat milk latte",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ Markets Morning Briefing (UK timezone edition)",
+      "when": "breakfast 7:15 AM GMT",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT Alphaville Daily Briefing",
+      "when": "10-minute cycle commute to her village home office",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.26,
+  "bias_signed": -0.16,
+  "decision_style": "Strictly uses 90/10 thresholds of Sentiment Trader’s retail greed/panic index as reverse triggers: buys GLD put spreads over $230 per share (LSE XAUGBP equivalent £182) on greed >90, sells spreads to lock gains and opens 5–10% physical gold ETF底仓 on fear <10. Adjusts annual gold占比上限/下限 via FT/WSJ quarterly macro UK real rates reports.",
+  "life_event": "Ellie ran a one-woman home office out of a converted stone cottage in Oxfordshire Boulder. She watched the 2021 r/WallStreetBets retail bubble play out from her garden: tracked reading volumes of WSB silver squeeze megathreads hitting 1.2 million daily by January 2021, saw Sentiment Trader’s greed score soar to 97.6, and Bloomberg显示散户白银杠杆ETF (SLV) 流入资金超$1.5 billion in 72 hours. She invested $12,849 of her retirement备用金 in GLD’s 2021 June LSE put spread (£178 strike, £170 floor), netting a £17,390 ($21,750) profit by April 2021. Now she monitors 3 extreme死多大V：TradingView的\"SilverStackerKing\" (UK follower count 187k), TikTok UK’s \"GoldToTheMoon55\" (2.1 million views per gold breakout reel), and FT Weekend’s anonymous crypto/gold retail columnist \"BullRunBetty\" as formal reverse sentiment markers.",
+  "voice_sample": "Morning, LSE crew. SilverStackerKing just posted his 10th \"Gold $3k by Christmas\" reel with 98k likes at 7:42 AM GMT. Sentiment Trader greed ticked to 89.2, one tweak away from my put spread trigger for GLD (£181 strike, June expiry). Will lock gains if FT Alphaville confirms Chinese PBOC gold reserves held steady this week.",
+  "_seed": "T5-CONTRARIAN-0058",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 34.427388499025255
+}

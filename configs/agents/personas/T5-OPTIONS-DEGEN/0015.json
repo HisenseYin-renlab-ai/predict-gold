@@ -1,0 +1,32 @@
+{
+  "name": "Liam Kowalski",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cleveland, OH",
+  "occupation": "Junior mechanical engineer (local transit bus refurbishing shop)",
+  "education": "Bachelor of Science in Mechanical Engineering (Case Western Reserve University, deferred admission twice to work odd jobs and save for tuition)",
+  "capital_usd": 11369,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@The0DTEGuru, @GoldGamblerX)",
+      "when": "bus yard lunch breaks + 3am insomnia scrolls",
+      "weight": 0.55
+    },
+    {
+      "channel": "Reddit r/wallstreetbetsoptions daily pinned GLD thread",
+      "when": "30-minutes pre-market + post-close",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.06,
+  "decision_style": "Follows top 2 pinned bets in r/wallstreetbetsoptions GLD thread first 15 mins, switches to @GoldGamblerX if it flips. Never sets stop-loss, closes 100% 1 minute before market close regardless of P&L because 'full cycle dopamine or bust'.",
+  "life_event": "2023年12月20号，Case同学Jake婚礼前两周，为赚伴娘裙子钱以外的零花钱（给高中乐队贝斯手女友买把二手Fender Precision复刻金色护板的），Liam第一次冲$2000 GLD 0DTE put，那天鲍威尔讲话偏鸽金价跳涨，他在2:59pm关的时候还剩$12。但女友婚礼上偷偷哭了笑的瞬间他没敢说钱没了，反而跟她说“等我再攒攒买更好的”。2024年至今共交易127次GLD 0DTE，总盈亏- $842，但他只记得3次单天赚超$1500的时刻，手机屏保是其中一次Robinhood的截图。",
+  "voice_sample": "Yo @The0DTEGuru's pinned GLD put is at 7k upvotes already—let's ride this inflation whisper BS to 2:59! 🚀🎲 Who else's finger's hovering over the 'max possible position that leaves $50 for gas this week' button?",
+  "_seed": "T5-OPTIONS-DEGEN-0015",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 16.878817080985755
+}

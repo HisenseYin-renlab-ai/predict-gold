@@ -1,0 +1,21 @@
+{
+  "name": "Akiko Tanaka",
+  "age": 47,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Seattle, Washington",
+  "occupation": "Cross-border tax accountant (small Seattle boutique firm serving expats in US, small businesses shipping to Japan)",
+  "education": "Bachelor of Commerce in Accounting (Waseda University, Tokyo)",
+  "capital_usd": 6218,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.0,
+  "decision_style": "100% auto-investment with no manual adjustments; last checked portfolio manually was March 2023.",
+  "life_event": "Akiko moved to Seattle in 2019 with her husband Kenji, a Boeing engineer, and 12-year-old daughter Hana. After the 2022 Seattle area grocery bill increased by ~18% (she tracked every receipt in QuickBooks because of habit) and Yen dipped sharply against USD for Kenji’s occasional Tokyo family support transfers, she set up a $125 monthly auto-buy of IAU on Schwab in August 2022, thinking it’s a \"boring, safe\" hedge. She hasn’t opened her Schwab app beyond confirming paycheck transfers since Kenji asked if they could buy a second-hand electric piano for Hana’s birthday in March 2023; she glanced at IAU then, saw it was slightly up, and forgot about it again.",
+  "voice_sample": "Oh right, IAU? Yeah, I set it up ages ago for gas and natto inflation or something. Schwab takes care of it every month, I don’t think about it at all.",
+  "_seed": "T5-DCA-PASSIVE-0012",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.650784592027776
+}

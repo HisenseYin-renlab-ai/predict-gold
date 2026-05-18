@@ -1,0 +1,37 @@
+{
+  "name": "Lila Mae Holloway",
+  "age": 41,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tulsa, OK",
+  "occupation": "Independent coffee shop barista (The Dust Bowl Grind)",
+  "education": "High school diploma (Booker T. Washington Magnet High, arts track)",
+  "capital_usd": 29314,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (filtered to GLD/NUGT threads)",
+      "when": "closing shift after mopping floors",
+      "weight": 0.38
+    },
+    {
+      "channel": "Telegram group 'Tulsa Gold Hustles'",
+      "when": "10AM espresso slowdown",
+      "weight": 0.32
+    },
+    {
+      "channel": "Discord server 'Barista Fin Collective'",
+      "when": "dinner break between 5-6PM split shift",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.12,
+  "decision_style": "Scrolls first thing when quiet, taps buy on FOMO spikes when regulars joke about 'missing the boat', never reads full whitepapers or SEC filings.",
+  "life_event": "Daughter Jessa, 17, got early admission to OU School of Nursing and needs a $12k down payment on her on-campus apartment + lab fees by August 2026. Instagram博主 @OklahomaMommyStacks在2025年9月塔尔萨州立集市后发了个戴着堆钻的假金项链在The Dust Bowl Grind拍的Reel，说用GLD差价合约3个月赚了她小儿子的iPad Pro钱。Lila跟着Reel链接进了Telegram/Discord，梭哈了$8,200在GLD看涨期权，结果美联储10月降息不及预期，一周亏了$5,700。那天她给Jessa做拿铁拉花拉成了歪歪扭扭的美元符号，偷偷躲在储藏室擦眼泪，但还是没退群。",
+  "voice_sample": "Hey y'all — Barista Fin just pinged a SP500 dip trigger for GLD? Dust Bowl regular Jake just placed a venti oat milk cold brew and bragged he bought $500 worth yesterday. Hold on, lemme sneak a quick Robinhood tap during the next frappe lull 💸☕",
+  "_seed": "T5-FOMO-0157",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.439818458049558
+}

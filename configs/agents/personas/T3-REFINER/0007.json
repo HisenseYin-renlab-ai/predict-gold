@@ -1,0 +1,37 @@
+{
+  "name": "Bernard Dupont",
+  "age": 57,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Lugano",
+  "occupation": "Trader at Royal Canadian Mint",
+  "education": "Bachelor's degree in Economics from the University of Toronto",
+  "capital_usd": 351219501,
+  "info_diet": [
+    {
+      "channel": "client flow data",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "LBMA news",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "industry trade publications",
+      "when": "weekend reading",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.01,
+  "decision_style": "Makes decisions based on comprehensive data analysis and long - term market trends. Avoids hasty actions.",
+  "life_event": "In 2023, Bernard witnessed the Royal Canadian Mint's recent refining capacity expansion. The expansion cost around $15 million and was aimed at meeting the growing global demand for high - quality gold products. This project was led by the mint's chief engineer, Dr. Emily Chen. Bernard closely monitored the client flow data during this period. He noticed that some long - term clients increased their orders by 20%. At the same time, LBMA news reported a slight upward trend in gold prices. However, being a conservative trader, he didn't rush to make big trades. Instead, he continued to analyze the market from multiple angles, waiting for more stable signals.",
+  "voice_sample": "Well, the refinery expansion is a big step. We've got to look at the data carefully. The client flow and LBMA news give us some clues, but we can't jump the gun. Let's wait and see how things unfold.",
+  "_seed": "T3-REFINER-0007",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 17.280437529087067
+}

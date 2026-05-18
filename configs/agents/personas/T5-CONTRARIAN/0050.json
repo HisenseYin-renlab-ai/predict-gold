@@ -1,0 +1,37 @@
+{
+  "name": "Colin McLeod",
+  "age": 59,
+  "gender": "male",
+  "country": "UK",
+  "city": "San Diego, California (USA, retired UK expat)",
+  "occupation": "Retired mechanical engineer (Royal Chartered, former offshore wind turbine project lead for SSE)",
+  "education": "BSc (Hons) Mechanical Engineering, University of Dundee; Chartered Engineer (CEng, IMechE)",
+  "capital_usd": 36620,
+  "info_diet": [
+    {
+      "channel": "Lyn Alden's 'Daily Brief' Substack",
+      "when": "6:30 AM PST, coffee on balcony overlooking La Jolla Cove",
+      "weight": 0.45
+    },
+    {
+      "channel": "Financial Times (printed weekend edition, delivered to La Jolla Shores公寓门口)",
+      "when": "Saturday morning, reading with scone and clotted cream",
+      "weight": 0.35
+    },
+    {
+      "channel": "Wall Street Journal Digital Market专栏",
+      "when": "10:00 PM PST, pre-bed verification check",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.16,
+  "bias_signed": -0.16,
+  "decision_style": "Uses macro fundamentals (Lyn Alden) to validate contrarian signals: tracks Peter Schiff/X GoldCore极端死多大V动态，他们喊'买入实物永不卖'就看期权做空信号，喊'银挤兑100刀'就卖空SLV/PPLT，每次仓位严格控制在资金的12-15%，周度止盈止损。",
+  "life_event": "2020年疫情爆发后提前2年从SSE苏格兰阿伯丁 offshore wind项目退休，带妻子Margaret（邓迪大学历史系退休讲师，现SD老年中心教英国维多利亚文学小组）移居La Jolla Shores 2居室公寓。2021年初亲眼目睹Robinhood散户GME/AMC泡沫，同时收到GoldCore寄给SD英国侨民的'实物银挤兑危机'优先购买邮件，Peter Schiff在Twitter/X直播预告'银价3个月破$100'。他反向操作，用£2,700本金卖空SLV weekly call期权，赚了£8,120（约$11,050 USD）。现在Margaret偶尔抱怨他盯着Schiff直播预告费公寓智能电表，他笑称这是'邓迪式逆向风控'。",
+  "voice_sample": "Och Margaret, pipe down about the meter! Just saw Peter Schiff’s Twitter/X livestream reminder喊next week’s Fed meeting is bullish for $5k gold. That clod’s batting average on silver挤兑后就没上过0.2. Checked Lyn Alden’s morning brief—real yields might tick up again with CPI sticky core services. Gonna put $5,500卖空GLD monthly puts at strike $210, wait two weeks Fed call后平仓. Moderate risk,邓迪大学老教授教的'永远和疯狗相反跑'。",
+  "_seed": "T5-CONTRARIAN-0050",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 32.48726349591743
+}

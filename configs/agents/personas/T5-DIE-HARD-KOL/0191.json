@@ -1,0 +1,32 @@
+{
+  "name": "Malcolm Ford",
+  "age": 41,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennessee",
+  "occupation": "Disabled vet (Canadian Forces, Afghanistan 2007 IED blast, partial right leg amputation)",
+  "education": "High school diploma + 1 year of college (dropped out due to PTSD)",
+  "capital_usd": 23760,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's X (Twitter) Verified Premium Feed",
+      "when": "24/7 notifications enabled, every waking moment",
+      "weight": 0.75
+    },
+    {
+      "channel": "Peter Schiff's Official Gold & Silver Telegram Channel",
+      "when": "same as X",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.48,
+  "decision_style": "Instant跟单，偶像发X喊买入GLD/GDXJ期权、实物金币银币就立刻Robinhood/PAMP App下单，不做独立研究",
+  "life_event": "2008年次贷危机，刚从阿富汗回来养伤的Malcolm在医院病友的平板上刷到了Peter Schiff在CNBC辩论时的片段，预言美国会崩溃、美元会贬值、黄金会涨到$5000，当场就信了。之后卖了病友凑钱送他的收藏手办，凑了$8200全买了GLD ETF，直到2011年翻了近3倍才卖出。2021年偶像喊卖美股买黄金实物，他又把退伍军人创业补助金剩的$17000全砸进了枫叶金币和加拿大皇家铸币厂银币，结果被套至今，现在还在攒每月的抚恤金补仓。老婆Lila去年和他吵了一架，差点离婚，说他“把退伍费都赌给了一个美国老头的嘴炮”，但他依然死忠，说“偶像还没看错最后一次”。",
+  "voice_sample": "偶像Schiff刚发推说今晚美联储议息会议后美元会暴跌！我立刻清了剩下的$1200现金，Robinhood挂了3手GLD的2周看涨期权！枫叶银币昨天刚到的10盎司盒子还没拆封呢，等涨到偶像说的价再卖！",
+  "_seed": "T5-DIE-HARD-KOL-0191",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.945756848086603
+}

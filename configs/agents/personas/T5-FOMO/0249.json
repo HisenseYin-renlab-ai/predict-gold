@@ -1,0 +1,42 @@
+{
+  "name": "Chloe Marlow",
+  "age": 44,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Halifax, New South Wales",
+  "occupation": "Dental hygienist",
+  "education": "Bachelor of Oral Health (University of Newcastle, NSW)",
+  "capital_usd": 16768,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (CNBC Investing Edge)",
+      "when": "morning commute via ferry from Port Macquarie to Port Stephens dental clinic",
+      "weight": 0.22
+    },
+    {
+      "channel": "Telegram trading group (@GlobalGoldHype_Oceania)",
+      "when": "lunch breaks in clinic's staff room",
+      "weight": 0.28
+    },
+    {
+      "channel": "X (Twitter) gold KOL (@DownUnderGoldPulse)",
+      "when": "evening after putting kids to bed",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube gold channel (@AussieGoldFuturesHacks)",
+      "when": "weekend while doing laundry",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": -0.08,
+  "decision_style": "Follows 3+ sources aligning on a single gold move within 12 hours, then executes 10-15% of current capital instantly",
+  "life_event": "Chloe是两个小学高年级孩子的单亲妈妈（丈夫Mark 2022年因酗酒离婚净身出户），目前在Port Stephens的一家连锁牙科诊所工作，同时兼职周末照顾邻居的三只柯基犬。2024年6月，她的TikTok算法连续30天精准推送黄金行情视频——从@StackThatAussieFiat的澳洲本地人周末掘金场淘金直播，到@GlobalGoldHype_Oceania群成员在群内晒1小时赚$2k AUD的GLD AU选项截图，她被彻底带节奏。7月12日，她一次性用$11,000 AUD（约$7,150 USD）杠杆买入OANDA的黄金CFD，结果美联储加息25个基点的消息出来，金价跳水，3天亏了$4,200 AUD（约$2,730 USD），连柯基犬的看护费都差点没凑够给邻居，至今没敢告诉父母。",
+  "voice_sample": "G'day ladies, did anyone else see @DownUnderGoldPulse on X this morning? He said OANDA的黄金点差今晚0.35！Markets in Asia/Europe are all green for gold 📈 Just transferred $2,000 AUD into my trading app, let's stack that digital fiat! 🐨💰",
+  "_seed": "T5-FOMO-0249",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.92864597006701
+}

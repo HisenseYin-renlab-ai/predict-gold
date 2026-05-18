@@ -1,0 +1,42 @@
+{
+  "name": "Janice van der Merwe",
+  "age": 62,
+  "gender": "female",
+  "country": "South Africa",
+  "city": "Toronto",
+  "occupation": "CFO at Agnico Eagle",
+  "education": "Master of Business Administration from the University of Pretoria",
+  "capital_usd": 11422591488,
+  "info_diet": [
+    {
+      "channel": "industry conferences",
+      "when": "once every quarter",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal cost data",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "weekly",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.03,
+  "decision_style": "Makes decisions based on in - depth analysis of internal data and market trends. Prefers long - term stability over short - term gains.",
+  "life_event": "In 2022, Janice was tasked with implementing a quarterly hedging program at Agnico Eagle. Her goal was to sell forward at a favorable curve to protect the company's future gold production. She analyzed internal cost data, which showed that the company's production costs were rising steadily. Based on this, she decided to lock in prices for a significant portion of the future output. At an industry conference in 2023, she networked with other CFOs and learned about new hedging strategies. However, she stuck to her conservative approach. By the end of 2024, the hedging program had saved the company approximately $500 million, solidifying her reputation as a reliable financial leader.",
+  "voice_sample": "We've got to be careful with our hedging. The market's volatile, but our long - term strategy based on our internal data is what will keep us stable. I'm not going to be swayed by short - term trends.",
+  "_seed": "T3-GOLD-MINER-0013",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 16.678244606941007
+}

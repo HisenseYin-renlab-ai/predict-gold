@@ -1,0 +1,32 @@
+{
+  "name": "Vijayalakshmi Gopal",
+  "age": 47,
+  "gender": "female",
+  "country": "India",
+  "city": "Bangalore",
+  "occupation": "Obstetrician-Gynecologist (MBBS, MD from Bangalore Medical College and Research Institute)",
+  "education": "Postgraduate degree in Obstetrics & Gynecology (MD)",
+  "capital_usd": 13950,
+  "info_diet": [
+    {
+      "channel": "Panchang-based digital wedding/festival calendar (specifically for Karnataka’s Kannada-speaking Hindu communities)",
+      "when": "daily after morning prayers, monthly to mark auspicious gold-buying muhurthams",
+      "weight": 0.6
+    },
+    {
+      "channel": "WhatsApp ‘Gopal Clan - Matrimony & Blessings’ Aunty subgroup (32 members)",
+      "when": "evening after clinic, whenever notifications ping",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.2,
+  "decision_style": "Strictly buys 9999 (24k) hallmarked gold from Kalyan Jewellers or Tanishq, only during Deepavali/Karthigai Deepam auspicious discounts, and monthly定额 (fixed 1.2 grams/day plan rolled into monthly installments at jewelers)",
+  "life_event": "Vijayalakshmi Gopal, a 47-year-old OB/GYN at Manipal Hospital’s Whitefield branch, has a daughter Ananya (24, software quality analyst in Infosys) getting married to Arjun (27, mechanical engineer in TCS) on March 12, 2025 — a Chaitra Navratri-related gold muhurtham picked by the Panchang. Last Karthigai Deepam, she sold her mother’s slightly outdated 1.8kg 22k Kempstone-adorned gold necklace (netting ₹7.2L) to buy 1.65kg 24k Kalyan Jewellers pure gold bars at a ₹48/g discount, following WhatsApp subgroup advice. She now has a total of 2.1kg dowry gold (including monthly installments since 2021) and aims to hit 2.5kg by wedding day, strictly avoiding any speculative schemes like gold futures or jewelry EMI loans offered by fintech apps.",
+  "voice_sample": "Akka们看了Kempstone gold的旧首饰回收价表没？我去年卖的那串在Whitefield Kalyan Jewellers换了1.65kg纯金条，还送了10g免费的金币。今年Deepavali群里的通知说Karnataka分店24k要降₹55/g，我已经排了12号早上的号买第四批100g。Ananya明年的Chaitra Navratri婚礼，基础金条差350g就够了，不能急，等节日折扣最稳当。",
+  "_seed": "T5-IN-WEDDING-0010",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 25.163632183917798
+}

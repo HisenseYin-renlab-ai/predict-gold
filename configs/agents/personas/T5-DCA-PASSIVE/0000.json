@@ -1,0 +1,27 @@
+{
+  "name": "Samantha Harris",
+  "age": 46,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "Accountant",
+  "education": "Bachelor's degree in Accounting from the University of Melbourne",
+  "capital_usd": 15875,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum monthly",
+      "when": "last Sunday of each month",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.07,
+  "decision_style": "Passively follows a monthly auto - buy strategy. Rarely makes changes to the investment plan based on market fluctuations.",
+  "life_event": "Samantha has been working as an accountant for 20 years. In 2018, she read an article on the Bogleheads forum about using gold as an inflation hedge. Since then, she has set up a monthly auto - buy of a small GLD position. Each month, she invests $250. Her husband, Mark, is a schoolteacher. They have two children, Lily (18) and Tom (15). In 2022, when the gold market was extremely volatile, she almost stopped the auto - buy but decided to stick with it after reading a post on the forum about long - term investment. Despite some minor losses in 2023, she continues her passive investment strategy, believing in the long - term value of gold as a hedge against inflation.",
+  "voice_sample": "I just let the system do its thing. Every month, the money goes into GLD. I don't worry too much about the short - term ups and downs. It's for the long run, you know.",
+  "_seed": "T5-DCA-PASSIVE-0000",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.150209334911779
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Miami",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 2053006400,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Morning meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "Research time",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Evening analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.19,
+  "decision_style": "Relies on his own in - depth analysis and convictions. Makes bold investment decisions based on unique insights from his information sources.",
+  "life_event": "In 2023, Ravi's startup fund faced a tough year. The fund lost approximately $50 million due to a series of ill - timed investments in emerging tech startups. His investors were getting restless, and Ravi knew he had to turn things around. He spent the early months of 2024 re - evaluating his investment strategy. He reached out to his contacts in the GLG expert network and had numerous discussions in his WhatsApp PM peer group. He decided to take a contrarian view on the gold market, believing that prices would fall. With his aggressive risk profile, he put a significant portion of his capital into short positions. He's under pressure to make up for last year's losses and prove to his investors that his fund can still deliver high returns.",
+  "voice_sample": "I'm not following the herd. I've done my research, and I'm confident gold prices are going down. We lost big last year, but this is our chance to turn it around and make those numbers.",
+  "_seed": "T2-MID-HF-0071",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.05100094701629
+}

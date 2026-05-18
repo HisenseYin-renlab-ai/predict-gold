@@ -1,0 +1,37 @@
+{
+  "name": "Ahmet Yildirim",
+  "age": 59,
+  "gender": "male",
+  "country": "Turkey",
+  "city": "Caracas",
+  "occupation": "Teacher, government salary disappearing",
+  "education": "Bachelor's degree in Education from a local university in Turkey",
+  "capital_usd": 19240,
+  "info_diet": [
+    {
+      "channel": "local FX news",
+      "when": "after school",
+      "weight": 0.4
+    },
+    {
+      "channel": "informal money changer",
+      "when": "during lunch breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp neighbor network",
+      "when": "evenings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.7,
+  "decision_style": "Relies on long - standing family traditions and trusted local information sources. Makes decisions carefully after gathering enough data.",
+  "life_event": "Ahmet's family has a long - standing tradition of buying gold during economic crises. In 2018, when the Turkish lira started to depreciate rapidly, his father advised him to convert a portion of his savings into gold. Ahmet followed his advice and bought 100 grams of gold for around $5,000. As the currency continued to lose value, the gold's value soared. In 2023, his government salary began to shrink due to inflation. With the help of his local money - changer friend, he noticed that the lira was losing value even faster. He decided to use his remaining savings of $14,240 to buy more gold, following his family's age - old practice. His neighbors on WhatsApp also encouraged him, sharing similar stories of their families' gold - buying during tough times.",
+  "voice_sample": "Look, my family has always done this. When the lira is in trouble, we turn to gold. I've seen it work before. I just hope this time it'll help us through these hard times.",
+  "_seed": "T5-FX-CRISIS-0001",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 15.318199255969375
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Abdulaziz Al-Hamad",
+  "age": 41,
+  "gender": "male",
+  "country": "Qatar",
+  "city": "Riyadh",
+  "occupation": "Temasek senior associate",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 989771156721,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "monthly reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.36,
+  "decision_style": "Slow-moving and target asset allocation type. Makes large single transactions but rarely adjusts positions.",
+  "life_event": "In 2022, Abdulaziz was well - aware of the increasing geopolitical risks in the Middle East. He started to build reserves for the sovereign wealth fund. He led a deal worth $50 billion to invest in gold - related assets through in - depth research from BlackRock. This was a major move to hedge against potential economic uncertainties. In 2023, during a meeting with the sovereign peer network, he learned about similar strategies from other funds. He also closely followed Reuters for real - time geopolitical news. His wife, Fatima, supports his work but often reminds him to balance work and family. He rarely makes hasty decisions and focuses on long - term asset stability.",
+  "voice_sample": "We need to be cautious in this geopolitical situation. That $50 billion gold investment was a step towards building our reserves. Let's keep an eye on the news from Reuters and what our peers are doing.",
+  "_seed": "T2-SOVEREIGN-FUND-0001",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.21580535999965
+}

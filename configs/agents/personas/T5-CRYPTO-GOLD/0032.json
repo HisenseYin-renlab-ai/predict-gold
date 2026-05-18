@@ -1,0 +1,32 @@
+{
+  "name": "Khalid \"Kal\" Al-Rashid",
+  "age": 27,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Dubai",
+  "occupation": "Startup engineer",
+  "education": "Bachelor of Computer Science (Nanyang Technological University, Singapore)",
+  "capital_usd": 37609,
+  "info_diet": [
+    {
+      "channel": "TradingView custom BTC dominance signal + XAU/USD联动指标",
+      "when": "每天早上、午休各扫3次，触发预设阈值（BTC.D>51.8%转加密，<49.2%转金）立即调仓",
+      "weight": 0.5
+    },
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "通勤坐迪拜Metro红线去DIFC创业园时听",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.54,
+  "bias_signed": 0.11,
+  "decision_style": "技术驱动的一键调仓党，看TradingView联动阈值决策，BTC跌→转金（本地GOLD2GO vault），BTC涨→转BTC（Kraken OTC）",
+  "life_event": "2023年9月在朱美拉海滩酒店办了阿拉伯式婚礼，老婆Fatima是Dubai Mall Cartier的初级珠宝顾问（从实习生转正6个月）。2024年1月BTC从48120美元跌到33981美元，Kal的45000美元本金亏了7391美元，Fatima每天睡前拉着他看Cartier店里黄金项链的客户购买记录，说“加密涨得快也跌得没影子，实物金才是朱美拉富人压箱底的”，迫使他把剩余37609美元的60%换成了黄金 vault 存着。",
+  "voice_sample": "Wallah Fatima was right about diversification after that 48→34k BTC dump last Jan. My TradingView alert just pinged BTC.D crossing 52% upward—time to swap 1/3 of my GOLD2GO vault credits back to USDT→BTC on Kraken OTC before the Asian institutional money hits 🚀💰",
+  "_seed": "T5-CRYPTO-GOLD-0032",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 24.478479942074046
+}

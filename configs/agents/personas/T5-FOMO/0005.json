@@ -1,0 +1,47 @@
+{
+  "name": "Zara Mendez",
+  "age": 36,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tampa, FL",
+  "occupation": "Certified Vinyasa/Hot Yoga instructor (self-employed, small SoHo apartment studio + 2x/wk Pop-up at Sparkman Wharf Beer Garden)",
+  "education": "Bachelor’s in Exercise Science (University of South Florida) + 200hr Yoga Alliance Certificate",
+  "capital_usd": 15584,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, Do Not Disturb override",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord (#YogiBucks Tampa Gold & Crypto Mix)",
+      "when": "after 7pm evening slow flow student chats",
+      "weight": 0.3
+    },
+    {
+      "channel": "YouTube (Pickaxe Prospecting TV / Gold Stacking Grandma's Daily Check-in)",
+      "when": "5am pre-yoga coffee prep",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Halftime Report)",
+      "when": "Pop-up setup drive time",
+      "weight": 0.15
+    },
+    {
+      "channel": "Telegram (Tampa Local Weekend Trader Club)",
+      "when": "Saturday Sparkman post-pop clean-up scroll",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.11,
+  "decision_style": "Writes affirmations about 'abundant flow' before trades; ignores brother’s CD advice once she sees a group or influencer晒（晒要口语化但这里life_event写，decision可以说group晒单或奶奶的‘grandma stack’让她瞬间忘记）瞬间忘记哥哥的稳健建议，优先买小到期日的call options搏一把",
+  "life_event": "2023年12月，Zara的父母在后院heated pool边滑凤凰木（Helen奶奶生前种的纪念树）掉的湿叶子摔成重伤相继去世，留下$40K人寿保险理赔，亚特兰大做IT的哥哥Alex反复劝她存SoHo Bank of America支行18个月3.8%的CD，攒够开全尺寸工作室的首付加二手奔驰Sprinter van改移动热瑜伽房的基金。但她偶然被Sparkman酒友兼兼职daytrader的网红坦帕瑜伽老师Lila拉进YogiBucks Discord，今年1月群里连续3天聊Q1降息，周末Telegram有人晒$10K 3月行权38的GDXJ call赚$27K，配踩动感单车练臀戴首饰的收益截图，Zara当天下午3点上完流瑜伽课立刻全仓+融小部分资金（刚好控制总初始40K）买了正股和call，现在只剩$15,584，晚上躲在公寓瑜伽垫上对着Helen奶奶的凤凰木照片哭。",
+  "voice_sample": "Y’all… I just got a Robinhood ping about GDXJ up 1.2% pre-market, grandma stacker said gold miners are gonna ‘explode with spring energy’ this week… maybe dip my toe in $500? Just a tiny, abundant toe ✨",
+  "_seed": "T5-FOMO-0005",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 54.18393266899511
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Wayne Kovalchuk",
+  "age": 48,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Austin, Manitoba",
+  "occupation": "Host of Wealthion",
+  "education": "University of Manitoba Bachelor of Agricultural Economics (1998)",
+  "capital_usd": 852569,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal (focused on CAD-USD cross, WCS crude, and Canadian CPI)",
+      "when": "6-7AM CST pre-recording prep",
+      "weight": 0.45
+    },
+    {
+      "channel": "Audience feedback (Patreon DMs + YouTube live chat pinned threads)",
+      "when": "9-10AM CST post-recording check-in",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter/X (@WealthionWayne, mutuals only: 120+ ex-BoC analysts/Prairie ag macro experts)",
+      "when": "10-11AM CST guest scouting/quick takes",
+      "weight": 0.2
+    },
+    {
+      "channel": "Guest network private Signal group 'Prairie Macro Pod Squad'",
+      "when": "12-1PM CST lunch brainstorm",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.5,
+  "decision_style": "Preaches 'dollar-cost average gold ETFs + 5% physical for insurance' to his audience, and walks the walk himself. Only deviates when ex-BoC buddy in the Signal group leaks non-public labor data that hints at rate cuts 2+ months early.",
+  "life_event": "Patreon income just hit $50K/month in August 2024. Started Wealthion in 2020 out of his converted 1978 Winnebago Chieftain parked on his family’s leftover 12-acre sunflower farm plot after selling the main 320 acres to his younger brother Mykhailo for $1.2M CAD when canola prices crashed in 2019. The $50K/month milestone let him pay off Mykhailo’s remaining $180K CAD brotherly loan 11 months early and hire a part-time Prairie City-based audio editor named Chloe, who he found via the Winnipeg Craigslist 'creative gigs' section.",
+  "voice_sample": "Alright Prairie macro friends, this is Wayne coming at you from the sunflower Winnebago. Ex-BoC guy Stan just pinged our Signal squad with a whisper about July’s Prairie wage growth coming in softer than consensus—let’s talk about what that *might* mean for CAD and physical gold buying opportunities here in Manitoba this fall, eh?",
+  "_seed": "T4-PODCAST-0014",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 35.14845338498708
+}

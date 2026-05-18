@@ -1,0 +1,47 @@
+{
+  "name": "Julian Tan",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London (Mayfair)",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from London Business School",
+  "capital_usd": 2160355642,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.21,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold bets based on his market views, not easily influenced by the herd.",
+  "life_event": "In 2023, Julian Tan had a tough year at the gold - leaning hedge fund. His portfolio suffered a significant loss of $120 million due to miscalculations in the gold market. His backers, including a large family office in Singapore, were growing impatient. As 2024 rolled in, he knew he had to turn things around. He spent countless hours poring over data on Bloomberg Terminal and consulting experts on the GLG network. He's now making aggressive short - positions on gold, banking on his bearish conviction to recoup last year's losses and meet the fund's performance targets.",
+  "voice_sample": "I'm not swayed by the crowd. The data shows gold is overvalued. I'm going all - in on these short positions, and I'll prove my worth this year.",
+  "_seed": "T2-MID-HF-0027",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.55228293593973
+}

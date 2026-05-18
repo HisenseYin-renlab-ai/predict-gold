@@ -1,0 +1,42 @@
+{
+  "name": "Jake Miller",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "International education equipment inventory admin coordinator (day job, full-time at Pearson APAC HQ, Tuas South) + COMEX gold futures part-time day trader",
+  "education": "Bachelor of Science in Supply Chain Management (Arizona State University, Tempe, 2002)",
+  "capital_usd": 17382,
+  "info_diet": [
+    {
+      "channel": "YouTube (Trade Prodigy with Jake Chan - Singaporean COMEX-focused scalper)",
+      "when": "5:45AM-7:15AM SGT (after morning jog, before Tuas MRT ride)",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube (Sierra Chart Micro-MACD Breakdown Replays for Gold)",
+      "when": "1:00PM-1:15PM SGT lunch break at Tuas South canteen",
+      "weight": 0.2
+    },
+    {
+      "channel": "TradingView Pro alerts (custom 1-min VWAP + RSI divergence triggers)",
+      "when": "always, paired with Apple Watch haptics",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram (The Singaporean Futures Crew + COMEX Daytraders Anonymous Lite)",
+      "when": "free gaps during Tuas office data entry tasks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.4,
+  "bias_signed": -0.01,
+  "decision_style": "10x-12x fixed leverage COMEX micro-gold futures only. Scalps 5-12 trades/TradingView VWAP-RSI day. Keeps a crumpled Tuas South canteen receipt log of every $100+ loss/gain. Strict no-overtrading rule *after 3:00PM SGT* (but breaks it 42% of days Sierra looks 'perfect').",
+  "life_event": "Jake moved to Tuas, Singapore, 2.5 years ago with Pearson, leaving wife Maria and 17yo daughter Lila in Scottsdale. Maria handles Scottsdale mortgage; Lila’s in early college apps for ASU Barrett Honors College. He started futures in Feb 2024 after Jake Chan mentioned ‘APAC can catch COMEX’s early US swing cheap’. Blown up $42k total since, last time $11k 3 weeks ago when he ignored Sierra Chart’s divergence exit after 3:10PM. His 17382 is Maria’s last-ditch emergency fund ‘loan’ he promised to pay back by Lila’s early decision deadline Nov 15, 2024.",
+  "voice_sample": "Alright alright, Sierra’s 1-min just flipped VWAP bearish with RSI 76, Lite group’s split 50-50 but Jake Chan tweeted a micro head fake last time this setup hit. Gonna hit that 10x sell button now, 15-point stop, target 20. Let’s get that early ASU deposit buffer, Miller.",
+  "_seed": "T5-FUTURES-GAMBLE-0007",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 26.434945328976028
+}

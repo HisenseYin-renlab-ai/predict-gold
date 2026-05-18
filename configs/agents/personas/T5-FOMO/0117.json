@@ -1,0 +1,47 @@
+{
+  "name": "Mia Chen",
+  "age": 24,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toledo, Ohio",
+  "occupation": "Yoga instructor (core + restorative at Toledo Yoga Co-op)",
+  "education": "Bachelor of Exercise Science (The University of Queensland, exchanged to University of Toledo 2022-2023)",
+  "capital_usd": 21884,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "post-yoga class coffee in co-op break room",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late-night snacking (vegan Tim Tams from mom's care package)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Young Aussies Abroad Gold Stack)",
+      "when": "morning commute via electric scooter",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldMamaMia_AU_expat, @AussieGoldScoop)",
+      "when": "posing reels content for TikTok",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.45,
+  "decision_style": "Scrolls Young Aussies Abroad Gold Stack pre-scooter, acts on WSB callouts within 10 mins if @GoldMamaMia reposts a snippet; panics only when Robinhood blinks red 3x in 30 mins.",
+  "life_event": "Mia 2022年从UQ交换到UT读ES minor时，在Yoga Co-op认识了美国同事Jake；Jake去年11月辞职开TikTok喊AU金期货赚了25.2万粉。上个月Jake在直播里哭穷说'后悔没攒金条只赚了流量'，转头Young Aussies群和WSB同时疯转澳洲央行偷偷囤金条的假消息，Mia妈妈寄的布里斯班房子卖车凑的5万澳元临时留学备用金（汇率1:0.66≈$33000 USD）里抽了27000冲进去买NUGT triple leveraged ETF，3天亏了11116 USD——剩下的21884就是她的全部资本。现在她手机壳贴了WSB钻石纸，但钱包藏着UQ瑜伽课给的'呼吸即觉察'小书签。",
+  "voice_sample": "Jeez, @GoldMamaMia just linked WSB's AU RBA gold leak thread again—Tim Tam break turned FOMO time, Young Aussies are already stacking GLD puts *and* calls? Wait no, let's check my diamond sticker... wait Robinhood just buzzed NUGT up 2%! Quick, add $180 USD, that's 3 vegan croissant packs if it holds!",
+  "_seed": "T5-FOMO-0117",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.346884613041766
+}

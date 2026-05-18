@@ -1,0 +1,47 @@
+{
+  "name": "Eleanor Carter",
+  "age": 46,
+  "gender": "female",
+  "country": "USA",
+  "city": "Edinburgh, Indiana",
+  "occupation": "Retired CPA",
+  "education": "B.S. in Accounting, Indiana University Bloomington (1999), Certified Public Accountant (2004-2022)",
+  "capital_usd": 86031,
+  "info_diet": [
+    {
+      "channel": "Financial Times (FT) digital morning briefing",
+      "when": "6:30 AM, first coffee at kitchen nook",
+      "weight": 0.25
+    },
+    {
+      "channel": "Wall Street Journal (WSJ) Markets & Investing section",
+      "when": "12:15 PM, lunch with leftover turkey sandwich",
+      "weight": 0.2
+    },
+    {
+      "channel": "Lyn Alden's 'Lyn Alden Daily' Substack",
+      "when": "9:00 PM, post-Mochi-walk unwind",
+      "weight": 0.2
+    },
+    {
+      "channel": "Fade-the-Crowd Premium Sentiment Indicators email alert",
+      "when": "daily at 10:00 AM",
+      "weight": 0.2
+    },
+    {
+      "channel": "YouTube (reverse-subscribed to Peter Schiff’s GoldSeek TV, only reads first 3 top-voted contrarian comments + video thumbnails as signals)",
+      "when": "daily 30-minute Walmart Supercenter parking lot loop walk with Mochi",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": 0.06,
+  "decision_style": "Reads 3+ sources, cross-validates fade-the-crowd signals, and uses Peter Schiff’s maximalist bullish tweets/thumbnails as a near-perfect sell trigger. Only deploys 10-15% of capital per well-researched move.",
+  "life_event": "Divorced since 2018, shares custody of 12yo golden retriever Mochi with ex-husband Mark, an IT项目经理 who lives 4 miles away in Columbus, Indiana. Retired early due to burnout from 18 years of corporate tax compliance audits for Cummins Inc. (which has a major plant adjacent to Edinburgh’s industrial park). 2020疫情初期，当所有主流黄金大V（包括Mark转发的）喊破2000美元/盎司的疯狂时，她反向用$12,000做空GLD 3个月期看跌期权，精准抓住了2020年8月的黄金顶点回调，赚了$21,000 — 这笔钱的一半给Mochi在院子里建了个带过滤恒温系统的狗泳池，另一半加上多年攒下的审计外快和退休公积金到现在的$86,031。",
+  "voice_sample": "Just checked fade-the-crowd: gold ETF inflows hit 97th percentile of 3-year range, Peter Schiff’s thumbnail says 'Gold to $3k by Christmas'. Time to trim my 18% physical bullion holdings by 7%, lock in gains, and deploy 5% to short-term T-bills. Mochi’s pool heater is on today, so I’ll walk her past Cummins’ exhaust vents later to check production hum for another fade check.",
+  "_seed": "T5-CONTRARIAN-0027",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 27.899023520061746
+}

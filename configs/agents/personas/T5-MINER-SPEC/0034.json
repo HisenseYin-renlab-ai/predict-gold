@@ -1,0 +1,47 @@
+{
+  "name": "Scott McAllister",
+  "age": 32,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Calgary, Alberta",
+  "occupation": "Forklift operator (warehouse for Suncor Energy’s gasoline distribution terminal)",
+  "education": "Southern Alberta Institute of Technology (SAIT) forklift operation & warehouse safety certificate",
+  "capital_usd": 13068,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch breaks on Suncor’s breakroom iPad",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter mining analyst (@MiningAlphaCowboy, a former Suncor geologist turned influencer)",
+      "when": "commute on C-Train Red Line",
+      "weight": 0.25
+    },
+    {
+      "channel": "Horizons Junior Gold Miners ETF monthly reports",
+      "when": "weekends at Tim Hortons with WiFi",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood US sub-account alerts (using VPN and合租室友Jesse的美国绿卡认证)",
+      "when": "always",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord group 'Rocky Mountain Diggers' (Canadian junior miners hyper-spec channel)",
+      "when": "after warehouse shifts till 2 AM",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.26,
+  "decision_style": "全听Rocky Mountain Diggers黄V喊单，喊‘β爆发前夜’就满Robinhood子账户的NUGT 2倍看涨期权，每单平均持有3天，定好50%止盈但经常忘止损裸奔",
+  "life_event": "2023年8月合租室友Jesse拉他进Rocky Mountain Diggers，核心用户Ryan the Rockhound晒了半年翻12倍赌NUGT期权的截图，Scott当天就蹭Jesse的绿卡登了Robinhood US。他拿存了5年攒首付的13068USD，分三次加杠杆赌Ryan说的‘智利锂矿政策带动加拿大铜矿伴生金β’，前两次赚了1890USD，第三次2024年1月12日赌错赞比亚铜矿罢工谈判提前结束，NUGT暴跌28%，他忘设止损直接亏了3240USD，首付缺口又变大了。现在每天晚上还蹲Discord到凌晨，盼Ryan下次精准喊单",
+  "voice_sample": "Hey Dude！Jesse刚在Diggers群艾特我Rockhound发的智利铜矿出口限制草案！Beta要炸了eh？我准备把剩下的Robinhood余额全梭2倍NUGT看涨，3天后Tim’s double double随便喝！",
+  "_seed": "T5-MINER-SPEC-0034",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 27.815732088987716
+}

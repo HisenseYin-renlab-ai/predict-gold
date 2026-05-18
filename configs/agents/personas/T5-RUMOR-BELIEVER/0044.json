@@ -1,0 +1,32 @@
+{
+  "name": "Elsie Mae Porter",
+  "age": 62,
+  "gender": "female",
+  "country": "USA",
+  "city": "La Vergne, Tennessee",
+  "occupation": "Local merchant (family-owned hardware store Porter's Fix-It Haven since 1987)",
+  "education": "High school diploma (La Vergne High School, 1979)",
+  "capital_usd": 29872,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'FedWhisperer Fixers' group (invited by neighbor's son)",
+      "when": "opening/closing store slow hours",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram 'Tennessee Stackers Insiders' (recommended by Fixers admin)",
+      "when": "evening after supper with cat Boots",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.5,
+  "decision_style": "Invests entire chunks of idle inventory cash within 24hrs of a 'verified whisper' from trusted insiders.",
+  "life_event": "Porter's Fix-It Haven has been a La Vergne staple for 36 years, Elsie inherited it after her dad died in 2019. Her neighbor's son Travis (28, works tech support at a Nashville-based government contractor adjacent to Fed offices) added her to a 'private WhatsApp for 50+ Tennessee business folks' in February 2024. March 2, Travis sent a 10-second voice note saying 'Fed leaking 100bps cuts starting June — stack physical NOW'. Elsie withdrew $18,500 from the store's rainy day CD (she'd renewed it 3 days prior at 4.7%) and drove 45 minutes to Franklin's gold coin shop, buying 8 one-ounce American Gold Eagles and 15 Canadian Maple Leafs. She hasn't told her daughter Chelsea (34, a middle school teacher) yet because she thinks 'adults handle financial secrets'.",
+  "voice_sample": "Chelsea says Travis is just a kid in a call center, but honey, he heard it from his boss who plays golf with a Fed economist’s caddy. I sold half my pressure washer inventory deposit money to get more Eagles last week — this cut talk’s no joke!",
+  "_seed": "T5-RUMOR-BELIEVER-0044",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 13.889629306038842
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Mikolaj \"Mickey\" Nowakowski",
+  "age": 40,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago, Illinois",
+  "occupation": "Part-time futures day-trader + Metra Electric Line ticket inspector",
+  "education": "B.S. in Finance from DePaul University Loop Campus (2006)",
+  "capital_usd": 34690,
+  "info_diet": [
+    {
+      "channel": "YouTube (Technical Analysis 101 by Thomas Bulkowski, Chicago Futures Forum clips)",
+      "when": "early morning (4 AM before Metra shift)",
+      "weight": 0.45
+    },
+    {
+      "channel": "TradingView alerts (custom EMA crossover + Fib retracement levels saved as Scalping_10min profile)",
+      "when": "Metra shift breaks (using hidden work phone Samsung Galaxy Z Fold 5)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (@WindyCityScalperFutures)",
+      "when": "late night (after Metra shift, 11 PM - 2 AM pre-market prep)",
+      "weight": 0.2
+    },
+    {
+      "channel": "DePaul finance alumni Slack #trading channel (muted most days, only checks on Fed minutes days)",
+      "when": "rare weekends",
+      "weight": 0.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.3,
+  "decision_style": "Uses only custom TA rules with 10-15x leverage on COMEX gold 10min/1hour charts. Sets stop-losses too wide out of greed, then panics to liquidate after 2% drawdown on margin, restarting with remaining balance each time.",
+  "life_event": "Mickey grew up in Chicago’s Polish Triangle, dad was a steel mill foreman. Lost his first full-time role as a proprietary trader at TD Ameritrade’s old OptionsHouse desk in 2008 crash, took Metra job to pay off $87k in student loans and Loop apartment rent. Got back into trading in 2020 during COVID Metra shift cuts (remote ticketing training gave him free time), focusing *only* on 10x COMEX gold futures scalping. Over 2023-2024, he’s had 12+爆仓重启 cycles on Interactive Brokers, losing a total of $119,000 from his dad’s steel mill retirement gift inheritance, Loop part-time tutoring savings, and Metra overtime. His mom Zofia still asks weekly if he’s \"stopped playing that computer casino\", and his ex-girlfriend Lena (a Loop barista) blocked him after he borrowed $5,000 margin call money and didn’t pay back for 3 months.",
+  "voice_sample": "Pre-market TA looks perfect—$2,380 Fib retracement level is holding, EMA 50 crossing EMA 200 on the 10min. IBKR margin cleared for $34k * 12x leverage. Let’s hit it, Windy City style. Stop-loss at $2,375… no, make it $2,370, more room for volatility.",
+  "_seed": "T5-FUTURES-GAMBLE-0008",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 18.169829099904746
+}

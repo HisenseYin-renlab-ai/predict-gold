@@ -1,0 +1,37 @@
+{
+  "name": "Euan MacNeil",
+  "age": 44,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Manchester, UK",
+  "occupation": "Construction laborer (residential frame crew, UK-based temp to permanent cross-border worker)",
+  "education": "High school diploma (Glasgow Academy of Building & Engineering Prep, never finished apprenticeship)",
+  "capital_usd": 17578,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "evening after shift in shared Manchester flat",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram group (UK Crypto & Hard Assets Alerts)",
+      "when": "lunch breaks at building site portaloos",
+      "weight": 0.4
+    },
+    {
+      "channel": "TikTok finfluencers (@HardAssetsBrit)",
+      "when": "early morning before commute to site",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.21,
+  "decision_style": "Follows Telegram admin calls 80% of the time, supplements with r/Gold sentiment check before hitting confirm",
+  "life_event": "Euan是苏格兰格拉斯哥人，2019年为了高时薪（UK曼彻斯特比加不列颠哥伦比亚省贵2英镑/小时）来到英国做临时建筑工，2022年转永居工签但老婆Mairi（39岁，曼省温尼伯护理助理）和双胞胎女儿（Lila、Finnley，8岁）还在加拿大温尼伯娘家住着。Mairi的父母都是加拿大西部的退休石油工人，去年圣诞家庭聚餐时，老丈人Ronald拍着桌子说“别再租政府廉租房了，MacNeil家的男人要有自己的窝”，拿出预批的温尼伯北郊联排首付预算单——Euan攒了12.2万CAD（约8.9万USD），Ronald垫资3.5万CAD（约2.6万USD），还缺近5万USD（Ronald说“不能垫所有的，你们年轻人要有担当”）。去年11月TikTok上@HardAssetsBrit喊“GC12月看1950，call期权2天翻3倍”，Euan跟着冲了2000USD赚了1800，尝到甜头后现在满脑子想靠GLD或GC的3周期权凑够剩下的钱。",
+  "voice_sample": "Oi mates, @HardAssetsBrit just posted a UKGMT 6am alert: Powell hints rate cuts June, GC target 2020 by Friday. Gonna throw 3k USD on the 2015 weekly calls. Need that last chunk for the girls’ Canadian home. Crossin’ my fingers it’s like November all over again!",
+  "_seed": "T5-FOMO-0021",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.156581758055836
+}

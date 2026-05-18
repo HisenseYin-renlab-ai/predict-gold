@@ -1,0 +1,42 @@
+{
+  "name": "Lucas Miller",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bremen, Delaware",
+  "occupation": "UPS package handler",
+  "education": "High school diploma (polytech elective focus: logistics basics)",
+  "capital_usd": 18470,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Cash Stackers Weekly / Gold Rush Investing for Newbies)",
+      "when": "night shifts at home between deliveries prep",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@stackinmillennials_gold)",
+      "when": "lunch breaks in the breakroom",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugTodd @CryptoGoldGuyMerge)",
+      "when": "commute bus rides",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast (CNBC Make It: Money Hacks, random gold segments)",
+      "when": "evenings before bed",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.39,
+  "decision_style": "Spends 2-3 hours nightly watching beginner/intermediate stacker content, then acts quickly on trending 'hot tip' charts posted by Instagram/Twitter creators. Won't research beyond creator summaries.",
+  "life_event": "2022年底爷爷Carl Miller去世后，Lucas继承了2盎司1986年的美国鹰扬金币（爷爷当年攒给孙子结婚用的首付启动金），触发了'我也要懂黄金'的学习欲。半年后，2023年6月，YouTube Cash Stackers Weekly的直播连线嘉宾Todd（后来加了Twitter@GoldBugTodd）说'黄金月底破$2100，看空期权是送钱，新手买GLD mini看涨期权翻3倍简单'，Lucas当晚就拿出爷爷金币折现（当时金价$1920，折现$3840）+自己攒的$4160，共$8000买了行权价$2080的GLD8月看涨期权，结果8月金价收在$1967，期权全亏，奶奶Margaret看到账户短信差点晕过去，数落他'糟蹋爷爷心血'，他现在白天沉默搬货，晚上疯狂补更激进的黄金抄底课，想赚回这8000+爷爷金币的机会成本。",
+  "voice_sample": "Hey Todd over @GoldBugTodd! Just saw your latest Twitter thread about Powell hinting rate cuts. Should I dump my remaining $10k+ UPS bonuses on GLD call spreads or physical gold bars from the local pawnbroker? I'm tired of Margaret's eyes rolling every time she sees my Gold Rush t-shirt.",
+  "_seed": "T5-FOMO-0197",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.49680054106284
+}

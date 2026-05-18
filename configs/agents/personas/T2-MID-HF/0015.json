@@ -1,0 +1,37 @@
+{
+  "name": "Rajiv Singh",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "PM at family-backed fund",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 1874676892,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily morning check",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly events",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.17,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his analysis, not easily swayed by the herd.",
+  "life_event": "In 2022, Rajiv Singh decided to spin out from a larger fund to start his own family - backed fund. He brought with him a capital of approximately $1.87 billion. His first major investment was in a gold - related tech startup, which he found through the GLG expert network. He put in $200 million, believing in the long - term potential of the company. However, in the first six months, the investment faced some setbacks, and the value dropped by 15%. Despite this, Rajiv stuck to his conviction. He used the WhatsApp PM peer group to gather different perspectives but was not influenced by the general sentiment. He is now focused on building a strong track record for his new fund and proving his investment acumen.",
+  "voice_sample": "I know the initial results weren't great, but I'm confident in this gold - tech play. I've done my research, and we'll turn this around. We're here to build a long - standing fund, not follow the crowd.",
+  "_seed": "T2-MID-HF-0015",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.255366096040234
+}

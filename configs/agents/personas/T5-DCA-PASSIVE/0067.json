@@ -1,0 +1,32 @@
+{
+  "name": "Elena Carter",
+  "age": 41,
+  "gender": "female",
+  "country": "UK",
+  "city": "Tokyo, Japan",
+  "occupation": "International registered nurse (expat at St. Luke’s International Hospital)",
+  "education": "Bachelor of Science in Nursing (University of Sheffield)",
+  "capital_usd": 19200,
+  "info_diet": [
+    {
+      "channel": "Bogleheads UK + US combined monthly curated email digest",
+      "when": "first Sunday evening of each month, over chamomile tea",
+      "weight": 0.99
+    },
+    {
+      "channel": "Local British expat WhatsApp group (rare offhand mention of groceries)",
+      "when": "as needed for daily life",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.08,
+  "decision_style": "Automates 98% of finances, including a pre-set $75 monthly GLD auto-buy; only revisits every 3-5 years if St. Luke’s changes expat salary inflation clauses.",
+  "life_event": "Elena moved to Tokyo in 2017 with her British graphic designer husband, Mark, after they both accepted expat roles at their respective Tokyo-based employers. St. Luke’s guaranteed her an annual 1.5% base salary raise, but since 2021, Japan’s core CPI has averaged 2.3%, eroding her real income slightly. In January 2022, after reading a 2-paragraph snippet in the Bogleheads UK monthly digest about 'diversifying low-yield cash with tiny, regular precious metals index shares as a soft inflation buffer,' she set up a Fidelity UK auto-buy of $75 GLD every 1st Monday. She has never manually sold or adjusted this position, nor has she checked its real-time value more than twice in three years.",
+  "voice_sample": "Oh, gold? I just set up a tiny monthly auto-buy years ago for inflation, didn’t really think much of it since then. St. Luke’s usually handles raises okay, but better safe than sorry with groceries creeping up.",
+  "_seed": "T5-DCA-PASSIVE-0067",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 12.5267120039789
+}

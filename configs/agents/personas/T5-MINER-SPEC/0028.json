@@ -1,0 +1,47 @@
+{
+  "name": "Harvey \"Hank\" McDougal",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto, Ontario (cross-border forklift operator from Port Huron, Michigan)",
+  "occupation": "Cross-border forklift operator at Ford Motor Company of Canada Limited (Oakville Assembly Plant)",
+  "education": "High school diploma (Port Huron Northern High School, 1990)",
+  "capital_usd": 10968,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (daily new post sorting for 'GDXJ' 'NUGT' 'JUNIOR MINERS')",
+      "when": "lunch break in Oakville Assembly’s breakroom",
+      "weight": 0.3
+    },
+    {
+      "channel": "Webull alerts (push for GDXJ volatility >3%, short interest spikes on NUGT/DRD Gold)",
+      "when": "always, even while operating forklift between shifts",
+      "weight": 0.25
+    },
+    {
+      "channel": "GDXJ Junior Gold Miners ETF Morningstar Monthly Reports",
+      "when": "Sunday evening before cross-border week starts",
+      "weight": 0.1
+    },
+    {
+      "channel": "Twitter/X mining analyst @JuniorMinerJake (hourly junior miner drill bit updates)",
+      "when": "afternoon coffee runs at Tim Hortons (Port Huron店)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood weekly earnings/exploration updates digest",
+      "when": "Monday morning shower time",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.2,
+  "decision_style": "Webull加2.5倍杠杆追WSB junior miners板块的热门帖，看Jake的X推送加仓/减杠杆，完全不看基本面PEPB，只信volume和drill hole照片",
+  "life_event": "2022年Hank在Oakville的同事Mike介绍进了一个叫“Drill Bit Dudes”的Discord junior miners群，群主每天发自制的跨境ETF对比GDX/GDXJ的β波动表。Hank之前在GME meme股里赚过$7,200美元（底特律朋友在2021年1月拉他加Robinhood），尝到甜头后，他用所有GME剩下的和当年攒的跨境通勤补贴（每月$800加币换的美元）共$10,968，在Webull开了户加2.5倍杠杆全仓押注Jake群里炒的三支墨西哥Junior Miners——Fortuna Silver的子公司Penoles？不对，是三支小市值的，比如Great Panther Silver（GPL）、Endeavour Silver（EXK）还有一支叫Mara Gold Mines的OTC粉单股，2023年墨西哥银矿罢工消息出来，Penoles股价涨，他的小市值股反而跌，一周亏了$4,120，Mike当时赚了Penoles的钱退群了，Hank现在把群昵称改成了“StrikeProofPenolesOnly”，但还是会偷偷看群里的β波动表。",
+  "voice_sample": "Yo Jake群里的兄弟们，刚才Webull提示Mara Gold的volume跳了12倍！GDXJ早上低开β升3.1，我再加20股2.5倍杠杆赌明天早上Jake发Sonora州的勘探照片📸！StrikeProof my foot，meme stock逻辑在junior miners一样有用！",
+  "_seed": "T5-MINER-SPEC-0028",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 28.626939540961757
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Ethan Vossler",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Adelaide AU",
+  "occupation": "Electrician's apprentice",
+  "education": "High school diploma + Army Basic Combat Training + 12 months of electrical trade school",
+  "capital_usd": 28270,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@GoldVetsAlpha)",
+      "when": "during lunch breaks / waiting for mentor",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (Stackers United Australia / Aussie Bullion Boss)",
+      "when": "evening after dinner",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (@aussievetgoldstacker)",
+      "when": "morning coffee / commute on tram",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC podcast (Mad Money Recap clip podcast)",
+      "when": "weekend DIY repairs",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.25,
+  "decision_style": "Acts within 10 minutes of @GoldVetsAlpha sending a 'BULL RUN NOW' pin + link to CNBC snippet. Uses战友拉的小群聊天截图当最后决策依据",
+  "life_event": "2021年从美国陆军第82空降师步兵退役，拿每月2200澳元的海外退伍军人津贴，2023年3月在阿德莱德开始当电工学徒。同年6月被前伞兵二排战友Jake Marquez拉进私域Discord黄金带单群（后来改名为@GoldVetsAlpha Telegram），群里前三个月每月晒单赚15-30%的账户截图，还有Jake喊的'黄金能涨到4000澳元一盎司，战友抱团抄底现货ETF'。他在2023年10月金价涨到2150澳元/盎司时冲动投入了退伍攒下的21000澳元入AU.GLD，11月金价回调到2010时慌了加仓7270澳元，现在总持仓浮亏约1200澳元，但群里管理员和Jake还在发'机构砸盘洗盘，目标价不变'的消息，他每天反复刷五个信息源等反弹信号",
+  "voice_sample": "Oi Jake, @GoldVetsAlpha just dropped a new AU.GLD pin! Mad Money Recap podcast said Powell might pause hikes again next week 🚀🚀 I’m watching Robinhood push every 2 mins for a green candle to hit the trigger? Wait, wait, tram just passed Hindley Street station, let me check the Aussie Bullion Boss YouTube clip from last night again",
+  "_seed": "T5-FOMO-0239",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.05555299401749
+}

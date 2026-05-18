@@ -1,0 +1,42 @@
+{
+  "name": "Khalid Al-Mansoori",
+  "age": 48,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Abu Dhabi",
+  "occupation": "GPIF strategist",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 743684463253,
+  "info_diet": [
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "afternoon analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "continuous monitoring",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "evening briefings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.39,
+  "decision_style": "Slow-moving, target asset allocation type. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2022, Khalid was appointed as the GPIF strategist. He was tasked with managing a substantial fund of approximately $743,684,463,253. However, he has been facing significant pressure from domestic politics over the investment policy. Politicians are demanding more investment in local industries to boost the economy. In 2023, a group of influential politicians criticized his allocation to international gold assets, claiming it was a waste of resources. Khalid, being a conservative investor, is reluctant to make hasty changes. He believes in long - term strategies and slow asset reallocation. Despite the pressure, he has only made minor adjustments to the portfolio, keeping the overall investment direction intact.",
+  "voice_sample": "I understand the political concerns, but I cannot make hasty decisions. Our fund's long - term stability is at stake. I will make slow and calculated adjustments based on comprehensive research, not under political pressure.",
+  "_seed": "T2-SOVEREIGN-FUND-0008",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 19.764500261982903
+}

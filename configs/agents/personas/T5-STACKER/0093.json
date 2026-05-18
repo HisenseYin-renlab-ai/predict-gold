@@ -1,0 +1,37 @@
+{
+  "name": "Klaus Müller",
+  "age": 45,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Retired civil engineer",
+  "education": "Diplom-Ingenieur (Master of Engineering) in Civil & Hydraulic Infrastructure, RWTH Aachen University; later completed US Professional Engineer (PE) Idaho license",
+  "capital_usd": 170334,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (English, speed 1.2x)",
+      "when": "afternoon woodworking in backyard",
+      "weight": 0.45
+    },
+    {
+      "channel": "ZeroHedge daily morning email",
+      "when": "first coffee at cabin",
+      "weight": 0.35
+    },
+    {
+      "channel": "The Prepper Post Deutschland Substack",
+      "when": "evening before bed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.82,
+  "decision_style": "Only buys physical Krugerrand when spot gold drops ≥10% YoY low. Never touches ETFs/futures/options; views paper gold as 'fiat-backed gold paper fraud'.",
+  "life_event": "2018–2022年作为德国国际开发署（GIZ）水利基建顾问驻阿根廷布宜诺斯艾利斯，参与拉普拉塔河防洪堤修复。亲眼见证阿根廷比索从2018年4月1美元兑28.5贬至2022年3月兑193，同事Luis卖房换得的2700万比索半年后连一辆二手车都买不起，只能靠藏在床底的5盎司Krugerrand换了全家三个月的生活费逃往智利。2022年底Klaus提前退休，移民Coeur d'Alene（看中其森林湖泊的天然屏障），用退休金建了湖边双层地下防水混凝土金窖（工具棚下雪地摩托维修位是唯一入口，安装了热感应和密码双重门禁），目前持有498盎司南非普制克鲁格曼金币，资金剩余部分留作末日种子/药品/燃油储备。",
+  "voice_sample": "Luis taught me a hard lesson in Buenos Aires, man. Those pesos turned into toilet paper overnight. Here? I only stack Krugerrands—universally recognized, minted with real gold, no fancy premiums. When Mike Maloney talks about the 'end of fiat', he’s not fearmongering; I lived it. That窖 under my tool shed? Even my wife Lena (she helps at the local seed bank) doesn’t know the full combination. Prepping isn’t crazy. It’s insurance you can hold.",
+  "_seed": "T5-STACKER-0093",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 26.28637778700795
+}

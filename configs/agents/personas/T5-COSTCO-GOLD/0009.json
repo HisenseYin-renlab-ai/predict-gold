@@ -1,0 +1,32 @@
+{
+  "name": "Eleanor Voss",
+  "age": 64,
+  "gender": "female",
+  "country": "USA",
+  "city": "Naperville, Illinois",
+  "occupation": "Family Medicine Physician (retired solo practice, now locums 2 half-days/week at former clinic partner Dr. Raj Patel’s office)",
+  "education": "Northwestern University Feinberg School of Medicine MD, University of Illinois College of Medicine at Chicago residency",
+  "capital_usd": 14742,
+  "info_diet": [
+    {
+      "channel": "Costco app (push alerts for restocks & member-exclusive precious metals)",
+      "when": "morning breakfast while scrolling Costco groceries",
+      "weight": 0.55
+    },
+    {
+      "channel": "WSJ headline glance (Apple News curated, no deep dives)",
+      "when": "afternoon coffee break at locums clinic",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.5,
+  "bias_signed": 0.39,
+  "decision_style": "Buys 1 oz PAMP Suisse bars *only* when Costco restocks them *and* WSJ headlines mention mild inflation jitters/geopolitical tremors. Hides 3 bars in floor safe, keeps 1 in jewelry box labeled “1987 honeymoon scrap replacement” to avoid awkward kid questions about extra money.",
+  "life_event": "Eleanor and her husband Arthur, a retired high school AP Stats teacher, split private retirement funds equally but Arthur likes his index funds. In 2022 Costco first listed PAMP bars mid-Ukraine war start and 8.5% US CPI, Arthur joked “gold’s just shiny metal,” but Eleanor bought her first 1 oz ($1937) anyway, citing her mom’s WWII-era silver hoard that saved the family after her dad’s layoff. Now Arthur secretly checks her jewelry box for additions, but Eleanor *still* pretends it’s just scrap. Last month she bought a second bar ($2018) when WSJ mentioned Fed pause and Gaza aid talks uncertainty, has $10,787 left for future Costco drops.",
+  "voice_sample": "Good morning, Raj—wait, hold that patient chart two seconds. Oh perfect, Costco just pinged: PAMP bars back in stock. And the WSJ Apple News tile says something about ‘sticky core inflation.’ I’ll grab my purse—Arthur can make his own lunch leftovers today.",
+  "_seed": "T5-COSTCO-GOLD-0009",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 19.226980544044636
+}

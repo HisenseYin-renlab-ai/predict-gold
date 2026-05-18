@@ -1,0 +1,37 @@
+{
+  "name": "Ethan MacKenzie",
+  "age": 27,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Calgary, Alberta",
+  "occupation": "Junior analyst (Rocky Mountain Minerals Advisory LLC, TSXV/TSX mining sector coverage)",
+  "education": "BSc Geology (University of Alberta, 2021), MSc Energy & Environmental Economics (University of Calgary, 2023)",
+  "capital_usd": 36342,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@AlbertaJuniorGems, 28.2K followers, local TSXV-focused, claims early access to drill logs)",
+      "when": "morning commute, desk coffee breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBetsEnergy (subreddit for North American energy/mining speculation)",
+      "when": "lunch break at Stephen Avenue Walk food court",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood Canada push notifications (filtered to TSXV/NYSE Arca junior gold names & NUGT)",
+      "when": "always",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.38,
+  "decision_style": "Intraday trades TSXV/NYSE Arca junior gold ETF/call options on Robinhood Canada with 1.5-3x leverage, prioritizing signals from @AlbertaJuniorGems and Banff Basin Beta Busters Discord群主@GoldRushGrizzly",
+  "life_event": "2024年3月，Banff Basin Beta Busters（他去年10月通过r/WallStreetBetsEnergy加入的本地狂热矿股Discord群）的22岁辍学传奇群主@GoldRushGrizzly，在群里发了1张PS痕迹很浅但标注为“内部加密分享给核心200人”的Bison Gold Inc.（TSXV: BSG）勘探区氧化金钻芯照片，喊单说“2周内破$2，GDXJ都要蹭它涨10%”。Ethan信了他“刚从Bison的Canmore临时办公室偷偷拍的边角料”鬼话，当天用Robinhood加3倍杠杆梭哈了一半本金（≈$18,170 USD）到期4月的BSG $1.2 Call。结果1周后Bison发布储量预公告，含金量仅为预期的19%，股价暴跌至$0.32，Ethan爆亏≈$13,800 USD，剩下的钱不敢再加3倍，现在主要维持1.5倍，但每天睡前醒后还是会翻Beta Busters的未读99+消息，等着Grizzly的下一个“钻石坑”。",
+  "voice_sample": "Hey bears are growling at GDXJ pre-market but Grizzly just dropped a cryptic Banff Basin diamond drilling snippet snippet in Beta Busters—oxide gold hit is chef’s kiss. Loading up 1.75x calls on TSXV: BSG expiring Q2 end. Let’s go Banff basin beta bitches 🦬💰",
+  "_seed": "T5-MINER-SPEC-0041",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 32.005882957950234
+}

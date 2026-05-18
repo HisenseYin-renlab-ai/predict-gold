@@ -1,0 +1,27 @@
+{
+  "name": "Lachlan \"Lachie\" O'Neal",
+  "age": 44,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Idaho (Queensland, AU - small mining ghost town turned weekend farmer hub)",
+  "occupation": "Self-employed rainwater tank installer & repairman",
+  "education": "Year 12 dropout, TAFE Certificate II in Plumbing Basics (unfinished)",
+  "capital_usd": 38042,
+  "info_diet": [
+    {
+      "channel": "YouTube only - Aussie Gold Stacker (@aussiegoldsharky)",
+      "when": "every spare minute (breaks on site, before/after dinner, even toilet breaks with a waterproof phone pouch)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.59,
+  "decision_style": "Aussie Gold Sharky's latest YouTube comment section drop (Sharky says 'Dip at $2410/oz = load up 10oz Perth Mint kangaroos NOW') is the sole trigger. Skips videos' intro/outro, scrolls straight to pinned/top 5 comments from Sharky himself to copy-paste action, even the exact timing Sharky hints at. No research beyond that.",
+  "life_event": "Lachie lives in a converted 1988 Toyota Coaster bus parked on his late grandfather's 2-acre Idaho, QLD scrub block, fixing tanks for 3 local nearby hubs. 2023年11月，他用攒了2年准备装太阳能电池板的$12,180 AUD（约$7,920 USD），在Sharky直播评论区看到‘Load Perth Mint lunar dragons NOW’的置顶3分钟后，一键全仓。2周后金价回调11%，他慌了但忍住没卖——Sharky第二天发了条安慰式直播，说‘耐心等Fed pivot’，Lachie当时在评论区发了17条‘YOU GOT THIS SHARKY’和3个澳洲国旗emoji，之后每天蹲评论区等Sharky确认，现在他把剩下的所有流动资金都放在手机银行‘Sharky Dip Fund’的自定义账户里。",
+  "voice_sample": "G'day legends, just tapped Sharky Dip Fund for 2 more lunar rabbits—he just dropped a live clip from the Perth Mint carpark holding a stack, said the pivot is *days* away! Let's gooooo 🦈🇦🇺🦘",
+  "_seed": "T5-DIE-HARD-KOL-0055",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.501823802944273
+}

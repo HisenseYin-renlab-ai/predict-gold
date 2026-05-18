@@ -1,0 +1,47 @@
+{
+  "name": "Jesse 'Ink' Marlow",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Memphis, Tennessee",
+  "occupation": "Tattoo artist (owner of small Beale St-adjacent shop: 'Marlow’s Delta Ink Emporium)",
+  "education": "GED + Memphis Tattoo Academy graduate",
+  "capital_usd": 17008,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late after last client leaves + midnight smoke",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "pre-sketches between walk-ins",
+      "weight": 0.22
+    },
+    {
+      "channel": "TikTok finfluencers",
+      "when": "waiting for ink to set",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "anytime (always Do Not Disturb off finance only)",
+      "weight": 0.18
+    },
+    {
+      "channel": "Telegram trading group: 'Gold Squeeze Collective 2024'",
+      "when": "every morning coffee + Sunday brunch prep",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": -0.03,
+  "decision_style": "Reads WSB memes first, then cross-checks with r/Gold charts badly, then hits Telegram poll to confirm before buying in bulk; panic sells on red Robinhood alerts but buys back 10 minutes later if TikTok finfluencer posts a 'LAST DIP' reel",
+  "life_event": "2021年看到WSB GameStop帖子时，Jesse 正蹲在店里纹身椅后换色盘，当时邻居吉他手Jax（留莫西干金链纹身覆盖全身的常客）用手机拍给他看，还说要是早点进GME就能买下Beale St最好的二手1957 Gibson Les Paul，Jesse当场拍大腿错过。今年4月偶然刷到TikTok @GME OG 'DiamondHandsJake'的黄金squeeze预告，说美元崩盘在即，GLD 期权两周能翻5倍，立马拉上Jax进了Telegram的Gold Squeeze Collective，砸了$6,200买3倍看多，结果美联储降息不及预期，一周亏了$3,800。差点交不起下个月Emporium的房租定金。Jax笑自己傻但仍偷偷刷Collective群主说的“二次筑底信号”，又攒了$2,100预备下周抄底，最近连画龙爪纹身的客户聊天都在聊黄金。",
+  "voice_sample": "Yo yo y'all—check DiamondHandsJake's new reel! Last dip for real this time? WSB got that gold chart pinned, poll says 91% buying—who else in here tryna lock in that Les Paul vibes before lunch walk-in money? 🐂",
+  "_seed": "T5-FOMO-0134",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.877968101995066
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Lila \"Lilsats\" Marquez",
+  "age": 35,
+  "gender": "female",
+  "country": "USA",
+  "city": "Shenzhen, Nanshan District (Shekou Sea World)",
+  "occupation": "Full-time crypto spot/derivatives trader (former Shekou-based US-Amazon China supply chain analyst)",
+  "education": "Bachelor's in Supply Chain Management (University of California, Berkeley)",
+  "capital_usd": 12487,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "early morning jog along Shenzhen Bay",
+      "weight": 0.25
+    },
+    {
+      "channel": "Saylor's X monologues",
+      "when": "desk coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Crypto Twitter (curated list of cross-asset macro analysts)",
+      "when": "afternoon slump/trade pauses",
+      "weight": 0.25
+    },
+    {
+      "channel": "TradingView BTC dominance real-time alerts",
+      "when": "always (phone/watch triggers)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.52,
+  "bias_signed": 0.09,
+  "decision_style": "Strict 25/75 rule tied directly to BTC dominance (<50% = 75% GLD/PHYS, >52% = 75% BTC spot; no more than 10% in BTC options ever again). Takes signals but ignores hype cycles once they break thresholds.",
+  "life_event": "Lila moved to Shekou in 2018 to manage inventory logistics for a California skincare brand on Amazon China. Got into BTC in late 2017 after seeing a friend in SF post a Tesla Model 3 down payment win, but held through 2018-2020 winter (wrote off $17k initial then-realized half-loss mentally). Hit $89k exit in April 2021, sold 70% to buy $23k worth of PHYS and a small Sea World studio deposit. China crypto ban hit 3 months later, stayed anyway trading from co-working space Cowork Shenzhen, now lives off small ad-hoc US-Amazon translation gigs + tiny cross-asset spreads. Current split after 2024 crypto mini-rally dip-then-rise: 73% BTC, 27% PHYS.",
+  "voice_sample": "Yo just got a dominance ping at 51.8% — 2% from full tilt back to BTC. Still won’t touch those Saylor-leveraged puts/calls tho, PHYS in Sea World safe deposit box saved my studio rent once. Shenzhen rain’s crazy today, anyone else at Cowork Shekou 26th floor watching the storm + charts?",
+  "_seed": "T5-CRYPTO-GOLD-0029",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 19.01895771594718
+}

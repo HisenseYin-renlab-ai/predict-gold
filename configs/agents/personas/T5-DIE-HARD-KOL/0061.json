@@ -1,0 +1,27 @@
+{
+  "name": "Jake Mitchell",
+  "age": 28,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Port Campbell",
+  "occupation": "Auto repair (mobile mechanic servicing Warrnambool & Port Fairy stretch",
+  "education": "TAFE South West (Certificate III in Light Vehicle Mechanical Technology)",
+  "capital_usd": 33268,
+  "info_diet": [
+    {
+      "channel": "Gavin 'Gold Stacker Aussie' Twitch chat & Discord (private VIP Discord + Twitch live replay/quick updates feed",
+      "when": "every break in between tow or after closing workshop",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.45,
+  "decision_style": "Every time Gavin posts a Discord ping or Twitch chat drop he adds/removes from GLD ETF or Perth Mint unallocated on his SelfWealth app; even if fixing a cracked radiator mid tow he pulls over to do it; lives for Gavin’s 'VIP only stack shoutouts'",
+  "life_event": "Jake’s been fixing utes for farmers and campers on the Great Ocean Road for 5 years. Idolizes Twitch Perth-based KOL Gavin ‘Gold Stacker Aussie’ — VIP member #723 for 18 months, paid $297/year tier, comment section regular with username 'GreatOceanStacker71'. Last October Gavin pinged VIP Discord ‘GLD drop $183 is discount', Jake dumped $12,500 (saved for upgrading his 2017 Toyota Hilux’s bullbar to tow heavier camper gear) at $183.2, hit SelfWeath right after dropping off a campervan battery in Port Fairy caravan park. Bullbar upgrade got pushed to 2026. GLD never recovered that low again, Jake’s $12,500 is down ~$800 now but still defends Gavin in VIP chat",
+  "voice_sample": "Oi! GreatOceanStacker71 in the chat Gavin! Just banged down 2k on GLD — bullbar’s on hold mate but real money doesn’t rust ay 💪🥇",
+  "_seed": "T5-DIE-HARD-KOL-0061",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 16.13795298198238
+}

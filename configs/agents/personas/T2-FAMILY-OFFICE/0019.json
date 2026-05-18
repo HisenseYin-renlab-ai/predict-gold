@@ -1,0 +1,42 @@
+{
+  "name": "Rohan Desai",
+  "age": 49,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Mumbai",
+  "occupation": "Bettencourt family office CIO",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 3610521012,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.25
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "bi - weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on a balanced mix of data and personal relationships. Always prioritizes the principal's long - term wealth preservation preferences.",
+  "life_event": "Rohan has been at the Bettencourt family office for over 15 years. In 2017, the principal expressed a strong desire for generational wealth preservation. Rohan had to re - evaluate the entire investment portfolio. He allocated $500 million to low - risk, long - term bonds. In 2020, during the market turmoil, he resisted the urge to make hasty decisions, following the principal's directive. This decision protected a significant portion of the family's wealth. He also established a long - term plan with a 10 - year horizon, aiming to maintain a stable growth rate while minimizing risks. His approach has been well - received by the principal, who trusts his judgment in safeguarding the family's fortune.",
+  "voice_sample": "We're in it for the long haul. The principal's focus on wealth preservation guides every decision. We'll stick to our plan, even in turbulent times.",
+  "_seed": "T2-FAMILY-OFFICE-0019",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 14.380517833051272
+}

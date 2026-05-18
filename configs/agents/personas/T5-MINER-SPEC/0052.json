@@ -1,0 +1,37 @@
+{
+  "name": "Landon Miller",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Calgary, Tennessee",
+  "occupation": "Pizza delivery driver (Calgary Pizzeria & Wings Shack)",
+  "education": "Community college culinary arts dropout (2 semesters)",
+  "capital_usd": 39483,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (filtered to #gold-leverage)",
+      "when": "late-night after last delivery",
+      "weight": 0.42
+    },
+    {
+      "channel": "Twitter mining analyst @RockyMountainOreDude",
+      "when": "red lights / waiting for wings",
+      "weight": 0.33
+    },
+    {
+      "channel": "Robinhood instant alerts",
+      "when": "always (often misses while shifting gear)",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.59,
+  "decision_style": "Follows r/WSB mining threads and @RockyMountainOreDude’s hot takes religiously. Throws $3k-$8k chunks at 3x leveraged calls/puts within 10 mins of reading a 'beta squeeze coming' tweet.",
+  "life_event": "Landon dropped out of Walters State Community College in 2021 after his grandfather Harold Miller (who taught him pizza tossing in his garage) died of stage 4 COPD, leaving him a $42,000 USD Prudential人寿保险赔付. Later that summer, he saw @RockyMountainOreDude post a NUGT chart with 'MOON 🌙 BY MONDAY' text overlaid, bought $18,000 in 3-day calls on Robinhood between deliveries, and cashed out 42 hours later for $25,560 — which he immediately bragged about on r/WSB with a photo of his rusted 2018 Ford Focus. But in October 2022, when delivering an extra-large pepperoni lovers to Maple Hill Manor’s night shift nurse during a 75bp Fed hike, he missed Robinhood’s 5 alerts about NUGT’s 28% drop in 90 mins; his remaining $37k portfolio tanked to $12,200 by closing bell. Over the next 18 months, he doubled down on NUGT/JNUG alternating calls/puts based on r/WSB herd panic/bull runs, finally clawing back to $39,483 by February 2025.",
+  "voice_sample": "Y’all Carlos just sent me to Maple Hill Manor for a triple pepperoni with extra cheese — check Robinhood, NUGT’s bouncing $8 off pre-market lows this hour! Gonna throw $5,000 more at $82 JNUG calls expiring Friday once I drop this pie 🍕🚀",
+  "_seed": "T5-MINER-SPEC-0052",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 25.135746337939054
+}

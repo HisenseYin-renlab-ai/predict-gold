@@ -1,0 +1,42 @@
+{
+  "name": "Andrew Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hong Kong",
+  "occupation": "BNP Paribas metals/macro desk trader",
+  "education": "Master's Degree in Finance from the London School of Economics",
+  "capital_usd": 983444607,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "before market open",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "throughout the day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all the time",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.12,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth market analysis rather than following the crowd.",
+  "life_event": "Andrew has been a BNP Paribas metals/macro desk trader in Hong Kong for over 20 years. His long hours at work have been a source of contention with his wife, Sarah, and their two children, Lily and Tom. In 2022, Sarah threatened to leave him if he didn't cut back on his work hours. Andrew realized he needed to make a change. He started to pull back on high - risk trades, aiming to earn more stable spreads. Despite having a large capital of $983,444,607, he now focuses on more conservative trading strategies. His internal research desk has been a key source of information for these new strategies, helping him maintain a balance between work and family life.",
+  "voice_sample": "The flow of metals in the market today is quite interesting. I'm looking at the bid/ask spread carefully to see where we can make some good inventory moves. We need to stay calm and focused on earning those spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0012",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.611944020027295
+}

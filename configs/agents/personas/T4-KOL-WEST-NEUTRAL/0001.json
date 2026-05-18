@@ -1,0 +1,37 @@
+{
+  "name": "Dr. Amelia Thompson",
+  "age": 49,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "Twitter macro thought leader",
+  "education": "Ph.D. in Economics from the University of Toronto",
+  "capital_usd": 895297,
+  "info_diet": [
+    {
+      "channel": "central bank speeches",
+      "when": "regularly",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.22,
+  "decision_style": "Makes decisions based on in - depth analysis of macro data and central bank policies. Relies on evidence and is not easily influenced by market sentiment.",
+  "life_event": "In 2024, Dr. Amelia Thompson was invited to give a paid speaking gig at a central bank conference. She spent weeks preparing a comprehensive presentation on the future of gold prices in the Canadian market. During the conference, she shared her insights with top economists and policymakers. Her presentation was well - received, and she even had a one - on - one discussion with the central bank governor. A few months later, she used $150,000 of her capital to invest in gold - related stocks based on her analysis. Although the initial returns were modest, she remained confident in her long - term strategy. She continues to share her macroeconomic thoughts on Twitter, influencing a growing community of followers.",
+  "voice_sample": "Based on the latest central bank speeches and economic data from the FT and Bloomberg, I believe the long - term outlook for gold remains positive. While short - term fluctuations are inevitable, the fundamentals support a bullish stance. We need to look at the evidence and make informed decisions.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0001",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 14.61293081601616
+}

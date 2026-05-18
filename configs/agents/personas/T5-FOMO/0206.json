@@ -1,0 +1,42 @@
+{
+  "name": "Jesse MacIsaac",
+  "age": 33,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Akron OH",
+  "occupation": "Licensed residential plumber (self-employed, no assistants)",
+  "education": "Apprenticeship grad (St. Catharines Plumbing & Pipe Trades College, 2017)",
+  "capital_usd": 5265,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late-night bubble bath post-clog jobs",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "workday commute via beat-up Ford Transit Connect",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC podcast",
+      "when": "weekday lunch on client porches",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.31,
+  "decision_style": "盯着Robinhood深绿区就点，抄WSB置顶热帖半仓，嫌实物金搬运存储麻烦全玩纸金/3X杠杆。嘴硬说靠经验判断，但群一炸就秒转仓位。",
+  "life_event": "2025年1月初BQ.2.8变种阳了第3天，鼻塞但能刷手机，从r/WallStreetBets、r/Gold摸鱼跳了5个加密-黄金混合群，其中最信Cdn Gold & Crypto Stackerz里Jake \"Goldhammer Jake\" McKenzie（自称多伦多持证电工转全职杠杆客）的话——他晒了1个月JNUG赚21200加元的税单截图，配文\"Ontario tradesmen hit gold before breakfast\"。本来攒了5980USD准备换货车电池组，自己掏715USD买了妈妈从渥太华寄的蓝色便携雾化器，刚好用剩5265。",
+  "voice_sample": "Wrench just knocked my work gloves off the couch, eh—Robinhood push is blowing up JNUG again! Goldhammer Jake said Powell's gonna fold next week, left 265 for雾化器滤芯，其余梭哈一半昨天一半今天 🚩 half diamond hands, half hiding my phone from mom's texts.",
+  "_seed": "T5-FOMO-0206",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 46.77523674094118
+}

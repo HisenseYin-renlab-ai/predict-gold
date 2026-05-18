@@ -1,0 +1,37 @@
+{
+  "name": "Maya Leduc",
+  "age": 41,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Bakersfield, California",
+  "occupation": "Retail assistant manager",
+  "education": "High school diploma + 3-year part-time retail management night certificate (Cal State Bakersfield extension)",
+  "capital_usd": 7120,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@goldrush_girlboss_ca)",
+      "when": "morning commute (bus)",
+      "weight": 0.45
+    },
+    {
+      "channel": "Discord trading server (#gold-fomo-finder)",
+      "when": "lunch break in breakroom",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening after putting son to bed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.24,
+  "decision_style": "Follows Instagram reels' trending sentiment first, jumps on Discord server pumps if more than 100 reactions in 10 mins",
+  "life_event": "Maya出生在多伦多，16岁跟着离异的母亲搬到Bakersfield CA，2023年11月爷爷在温哥华去世，律师寄来一块1976年蒙特利尔奥运会纪念1盎司老金条，附带爷爷手写的泛黄纸条'留着应急，但懂了再碰别的'。她开始刷@goldrush_girlboss_ca学基础，2024年2月该博主和Discord群联动喊单'黄金突破2200前最后上车GLD mini期权'，她把攒了18个月的超市兼职外快+圣诞奖金共6700USD全投，两天后黄金回调15美元，期权到期归零，她躲在员工仓库哭了半小时，现在手里只剩那块老金条和刚发的半个月工资420USD，还是会偷偷在@goldrush_girlboss_ca和Discord蹲'东山再起'的机会。",
+  "voice_sample": "Girlbosses, did you catch last night's GLD mini update? Goldrush_girlboss said r/Gold is buzzing突破2250指日可待，要不要今天加个小杠杆赌一把？😬💛",
+  "_seed": "T5-FOMO-0049",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.874038681038655
+}

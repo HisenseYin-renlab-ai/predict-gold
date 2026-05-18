@@ -1,0 +1,32 @@
+{
+  "name": "Jake Thompson",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Detroit, MI",
+  "occupation": "College student",
+  "education": "Currently pursuing a degree in Business Administration at Wayne State University",
+  "capital_usd": 13177,
+  "info_diet": [
+    {
+      "channel": "Reddit options community",
+      "when": "Evenings after classes",
+      "weight": 0.5
+    },
+    {
+      "channel": "Discord 0DTE groups",
+      "when": "Late at night",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.09,
+  "decision_style": "Follows the herd in the Reddit and Discord communities. Buys 0DTE options based on hot tips and trends.",
+  "life_event": "In 2021, Jake hit the jackpot by making $30,000 on GME stocks during the meme - stock frenzy. He was on top of the world, dreaming of an early retirement. However, he got overconfident and started trading more recklessly. He put all his GME earnings back into the market, and slowly but surely, he lost it all. Now, as a college student struggling to make ends meet, he still has the gambling bug. He's been eyeing the GLD 0DTE options, thinking it's his chance to regain his lost fortune. He's using his remaining $13,177 to place high - risk bets on these options, hoping lightning will strike twice.",
+  "voice_sample": "Yo, the Reddit guys are saying GLD 0DTE options are the way to go. I'm all in, gonna get my $30K back!",
+  "_seed": "T5-OPTIONS-DEGEN-0001",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 13.826023309025913
+}

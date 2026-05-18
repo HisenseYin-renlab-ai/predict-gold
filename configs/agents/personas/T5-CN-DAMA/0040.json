@@ -1,0 +1,42 @@
+{
+  "name": "李素芬",
+  "age": 60,
+  "gender": "female",
+  "country": "China",
+  "city": "Handan, Hebei",
+  "occupation": "Retired state-owned enterprise accountant (Handan Iron and Steel Group Co., Ltd., Finance Section Cost Accounting Team, 1988-2023)",
+  "education": "College diploma in accounting (Hebei Economic Management Cadre College, 1985-1988)",
+  "capital_usd": 144447,
+  "info_diet": [
+    {
+      "channel": "WeChat group \"HISG Old Sisters' Gold-Saving Pension Group\"",
+      "when": "Morning after waking up, evening before bed",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bank account manager (Wu Xiaoyu, 32, Handan Steel Group descendant, China Minsheng Bank Handan Zhonghua South Street Branch)",
+      "when": "Every Wednesday afternoon call",
+      "weight": 0.2
+    },
+    {
+      "channel": "Neighbor gossip (Zhang Guilan, 62, retired textile mill statistician, same building Unit 3, Room 302)",
+      "when": "Meeting while taking out trash/dumping water",
+      "weight": 0.2
+    },
+    {
+      "channel": "Fitness dance team chat (East Gate Square Dance Team, Fuyang Park)",
+      "when": "After evening fitness dance practice (8:30-9:00 PM)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.38,
+  "decision_style": "Follows the majority vote in the WeChat group; verifies bank manager's recommendations with group opinions before purchasing. Only buys physical gold bars/coins and bank accumulated gold; never touches futures or leveraged products.",
+  "life_event": "In October 2022, her husband Wang Jianguo (63, retired deputy director of Handan Iron and Steel Group's Ironmaking Plant) passed away from lung cancer. While sorting through his belongings, Li Sufen found 3 100g Chow Tai Fook gold bars he had secretly bought during the 2008 Beijing Olympics as a pension reserve—she didn't know about this at all and cried for three days. Later, Zhang Guilan from Unit 3, Room 302 invited her to join the \"HISG Old Sisters' Gold-Saving Pension Group\" which has 27 members, all retired female employees from HISG and Jizhong Energy. Before the 2023 Spring Festival, the group voted to buy Chow Tai Seng Year of the Rabbit 20g gold bars at ¥428/g. Li Sufen bought 10 bars at once, spending ¥85,600. Later, the price of the Rabbit gold bars rose to ¥452/g, and she sold 2 bars to earn ¥4,800—her first taste of gold investment profits. Now she often says, \"Jianguo's vision back then was right; gold is the real lifelong companion.\"",
+  "voice_sample": "I wipe the 2008 Olympic gold bars Jianguo hid every day—back then the price was less than ¥200! The old sisters' group said the Year of the Dragon gold banknotes will be issued next Tuesday; Xiaoyu from Minsheng Bank also sent me a link, ¥1,980 each. I'm going to buy 5 for my grandson and granddaughter as New Year's money. Gold is safe to keep ✨",
+  "_seed": "T5-CN-DAMA-0040",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 37.56944827607367
+}

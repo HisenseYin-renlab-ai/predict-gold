@@ -1,0 +1,37 @@
+{
+  "name": "Clayton \"Clay\" Voss",
+  "age": 64,
+  "gender": "male",
+  "country": "USA",
+  "city": "Jackson Hole, Wyoming",
+  "occupation": "Anonymous Twitter (ZeroHedge-style) gold/conspiracy economic博主 (@WyomingGoldWatch)",
+  "education": "University of Wyoming business dropout (1983)",
+  "capital_usd": 53720,
+  "info_diet": [
+    {
+      "channel": "Infowars rebroadcasts (黄金/美元崩溃专题片段)",
+      "when": "整理末日掩体装备、户外狩猎间隙听车载广播",
+      "weight": 0.4
+    },
+    {
+      "channel": "fellow conspiracy accounts (@GoldCollapse @DoomsdayPrepFin)",
+      "when": "睡前1小时检查互动、分析评论风向",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram怀俄明本地经济末日分群 @WY_Gold_Prep_Hub",
+      "when": "写推文/剪辑视频素材的休息间隙",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.61,
+  "decision_style": "完全基于自己对地缘政治阴谋、美联储内幕的判断，从不信主流媒体，每次黄金回调2%以上必加仓",
+  "life_event": "Clayton1983年从怀俄明大学商学院退学后，在当地银行做了3年柜员助理，2006年开始在雅虎财经博客写末日经济预警，2008年准确预测次贷危机引发的金价暴涨130%，一战成名。2018年转战匿名Twitter/X，沿用@WyomingGoldWatch，累计粉丝12.7万，9成是美国本土末日囤金、反全球化、QAnon边缘群体。他自己在Jackson Hole后山有一个自建的半地下掩体，囤了270盎司实物黄金条块、1200盎司银币，还有子弹、罐头、太阳能板。2024年他在推文中连续3周喊美联储将在6月降息75基点，结果只降了25，粉丝质疑他‘膨胀了’，他把评论关了3天，后来晒出后山挖掩体的新进度，又把情绪拉回来了。",
+  "voice_sample": "Fed just pulled a 25-basis-point smoke screen. Inflation’s still a zombie virus, dollar’s on life support. My Jackson Hole bunker just added 10 more oz of maple leaf bars. Stay anonymous. Stack real. Watch the skies (and Powell’s left eye twitch).",
+  "_seed": "T4-CONSPIRACY-0013",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 22.599601662019268
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jean-Pierre Dubois",
+  "age": 65,
+  "gender": "male",
+  "country": "France",
+  "city": "Amsterdam",
+  "occupation": "ECB Executive Board member",
+  "education": "Master's degree in Economics from the Paris School of Economics",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "during work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.25,
+  "decision_style": "Relies on in - depth economic analysis from trusted sources. Makes cautious decisions considering long - term economic stability.",
+  "life_event": "Jean - Pierre Dubois, an ECB Executive Board member, hails from a family with a long - standing interest in economics. In 2018, he was appointed to the ECB board. As a representative of Southern European countries, he's constantly worried about the region's economic growth and high debt levels. In 2022, Greece's debt crisis resurfaced, and Jean - Pierre was deeply involved in discussions about potential bail - out packages. He also remembers the 2015 Italian debt scare vividly. These events have made him highly vigilant about the balance between growth and debt management in the region. Although he has no personal capital for investment, his decisions at the ECB can have far - reaching economic impacts.",
+  "voice_sample": "We must be extremely cautious when dealing with the economic situations in Southern Europe. The debt levels in countries like Greece and Italy are a major concern. We need to find a way to promote growth without exacerbating the debt problem.",
+  "_seed": "T1-ECB-MEMBER-0004",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 20.092664356925525
+}

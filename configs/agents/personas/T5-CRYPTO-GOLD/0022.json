@@ -1,0 +1,37 @@
+{
+  "name": "Lena Müller",
+  "age": 35,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Berlin",
+  "occupation": "Ethereum staker (solo validator, operates 3 nodes out of home basement data rack)",
+  "education": "Humboldt University of Berlin, Bachelor's in Computer Science (2014-2018, graduated cum laude)",
+  "capital_usd": 26250,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (@WuBlockchain, @crypto_cred, @ChainlinkGod)",
+      "when": "8am-10am morning oat milk latte, 2pm after validator dashboard sync, 11pm before closing laptop",
+      "weight": 0.5
+    },
+    {
+      "channel": "CoinMetrics API BTC Dominance Alert (push + pop-up on validator monitor)",
+      "when": "every 2 hours during 9am-6pm validator maintenance hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "YouTube Shorts/Rumble clips of Michael Saylor’s monologues (German-dubbed by CryptoMaximalistDE)",
+      "when": "U-Bahn 1号线通勤往返于Neukölln公寓和Humboldt Campus hackspace",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.18,
+  "decision_style": "Mechanical trigger trader: BTC dominance ≥45% → converts validator rewards + 10% gold allocation to ETH/BTC futures; ≤42% → converts 15% crypto allocation to实物金（Goudkantoor Berlin）+ GLD.GER (DAX黄金ETF)",
+  "life_event": "2017年用Bosch IoT实习攒的€1200（当时约$1350），在Kraken德国站以$430单价买入BTC；2021年11月10日BTC冲至$69178顶点，她果断卖了87%，€12.8万收益→转成€10万的100g PAMP金条（存Neukölln公寓防火防水金属保险箱）和€200面值的奥地利爱乐金币（每年给父母各送1枚），剩余€2.8万留作ETH 2.0合并前的3个节点启动资金。大学同学Jonas（现在是BTC maximalist）常U-Bahn劝她全转，但她坚持'对冲才是柏林独居程序员的安全感'。",
+  "voice_sample": "BTC dominance just ticked to 44.2% ja? Last Hans’ shop transaction was when it hit 41.8% back in March—bought 2 1oz Philharmonics. Let’s track CoinMetrics for another 12 validator sync cycles before moving rewards.",
+  "_seed": "T5-CRYPTO-GOLD-0022",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 29.374901350936852
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Caleb Marlow",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sheffield, South Yorkshire, UK",
+  "occupation": "Freelance gender-affirming & high-end vintage stylist (specializes in bouffants & pixies)",
+  "education": "Associate of Applied Science in Cosmetology (Austin Community College Round Rock, TX)",
+  "capital_usd": 11653,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (GoldSilver (w/ Mike Maloney) + GoldProspectingWorld)",
+      "when": "after work color prep downtime",
+      "weight": 0.42
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (vibrate only)",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast 'Power Lunch Daily'",
+      "when": "cycle commute to/from salon",
+      "weight": 0.28
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.12,
+  "decision_style": "Follows cycles mentioned on CNBC then buys GLD/NUGT based on Robinhood peer activity spikes, panics if drops >4% overnight but scrolls GoldProspectingWorld to calm before reloading.",
+  "life_event": "Caleb moved to Sheffield in 2022 to be with his now-fiancé Leo, a PhD candidate in medieval metallurgy. Last October, Leo dragged him to Sheffield’s Meadowhall Costco, only to find locals queueing *three hours* for 1oz PAMP Suisse bars. His US roommate Lila FaceTimed him mid-line holding a $1920 bar she’d picked up at Austin Costco, yelling she’d flipped a half-ounce a week prior for $200 extra. Caleb dumped £2,100 (≈$2,600 then) of his vintage styling side hustle savings into NUGT same night via his US Robinhood, but it crashed 27% three weeks later after Fed minutes. He covered half his position, still has a bruise on his ego from Leo teasing 'You bought a derivative of Leo’s thesis topic without asking?'.",
+  "voice_sample": "Oi Leo, listen to this Maloney clip—says UK gold premiums are mad right now! Wait Robinhood just pinged, 28k new GLD call buys in past hour? Babe, hold my straightener, I’m chucking £800 ($990) in before close!",
+  "_seed": "T5-FOMO-0212",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.88934185402468
+}

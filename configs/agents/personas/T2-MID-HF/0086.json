@@ -1,0 +1,47 @@
+{
+  "name": "Liam Chan",
+  "age": 53,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "Zurich",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master of Finance from the University of Hong Kong",
+  "capital_usd": 3183740043,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily work",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "for in - depth research",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.07,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold investment decisions based on his unique market insights.",
+  "life_event": "In 2022, Liam Chan left Bridgewater, one of the world's largest hedge funds, to start his own boutique macro fund in Zurich. With a capital of approximately $3,183,740,043, he is determined to build a remarkable track record. In the first year, he made a high - risk bet on gold futures based on his analysis of global economic trends. He invested $500 million, which was a significant portion of his fund's capital. Although the market was volatile, his conviction paid off, and he earned a profit of $120 million. However, his peers in the WhatsApp group were skeptical of his strategy at first. Now, he is focused on expanding his client base and further solidifying his reputation in the industry.",
+  "voice_sample": "I've got my own vision for this fund. The market may be unpredictable, but I trust my analysis. That gold bet was a calculated risk, and it paid off. I'm not afraid to go against the grain to build this track record.",
+  "_seed": "T2-MID-HF-0086",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.54712105204817
+}

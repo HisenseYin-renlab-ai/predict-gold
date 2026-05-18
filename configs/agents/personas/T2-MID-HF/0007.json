@@ -1,0 +1,47 @@
+{
+  "name": "Javier Rodriguez",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Miami",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from University of Miami",
+  "capital_usd": 4144306601,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "quarterly events",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning reads",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "for in - depth research",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.05,
+  "bias_signed": -0.28,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold bets based on macro trends and expert insights, not swayed by market sentiment.",
+  "life_event": "In 2023, Javier Rodriguez decided to spin out from a larger hedge fund to build his own track record. He started with a capital of $500 million from his previous fund's investors. His first major bet was a short position on gold, based on his analysis of the global economic trends. In the first six months, the market moved against him, and he faced a loss of $100 million. However, he stuck to his conviction. By the end of 2024, the gold market started to decline as he predicted, and he recouped his losses and made a profit of $200 million. He's now focused on expanding his client base and further solidifying his reputation in the Miami hedge - fund scene.",
+  "voice_sample": "I'm not here to follow the herd. I've done my homework, and I'm sticking to my guns on this gold short. The market will eventually come around to my way of thinking.",
+  "_seed": "T2-MID-HF-0007",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.49091523489915
+}

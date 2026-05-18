@@ -1,0 +1,21 @@
+{
+  "name": "Edward Finch",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tokyo, Japan",
+  "occupation": "UK籍驻日BP Japan Senior Management Accountant",
+  "education": "伦敦政治经济学院（LSE）会计与金融本科，特许公认会计师公会（ACCA）资深会员",
+  "capital_usd": 13969,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.16,
+  "decision_style": "严格执行2018年制定的Excel自动提醒定投计划，除非工资系统故障或发薪延迟超7天，否则从不看实时金价、从不调整金额",
+  "life_event": "2018年脱欧公投后英镑暴跌，同事聚会聊到换汇或投高收益美股，Edward当天回家用Excel算了3个月的英镑-黄金-退休抵税模型，固定每月BP Japan发薪后T+2转£120到iShares Physical Gold GBP Hedged ETF的SIPP账户（英国个人退休储蓄账户）。2020年东京奥运会推迟导致工资卡系统临时调整断了1个月，他手动补了。结婚15年，妻子是日本东京人田中百合子（婚后改姓Finch），育有12岁读国际学校IB预备班的Oscar和9岁学马术的Lily，额外开销全靠妻子的英语日语同声传译兼职。",
+  "voice_sample": "Hmm, monthly SIPP transfer? The Excel popped up reminder this morning—tomorrow’s T+2. Just hit confirm, Yuriko. Don’t check the gold price; we locked in a 25-year plan for retirement, right? Oscar’s textbooks and Lily’s Saturday lessons come from your last week’s automotive conference fees.",
+  "_seed": "T5-DCA-PASSIVE-0013",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 29.323406942072324
+}

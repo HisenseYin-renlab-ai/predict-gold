@@ -1,0 +1,47 @@
+{
+  "name": "Fiona MacLeod",
+  "age": 42,
+  "gender": "female",
+  "country": "UK",
+  "city": "Edinburgh, Scotland",
+  "occupation": "Retired high-school economics teacher (George Heriot's School, took early voluntary exit 2022 due to mild repetitive strain injury from lesson prep)",
+  "education": "MSc Economics (University of Edinburgh, taught by Prof. Angus Armstrong for macro)",
+  "capital_usd": 50037,
+  "info_diet": [
+    {
+      "channel": "WSJ Markets",
+      "when": "7:00 AM GMT black coffee while walking West Princes Street Gardens",
+      "weight": 0.18
+    },
+    {
+      "channel": "WSJ Heard on the Street",
+      "when": "same walk, 10 minutes later",
+      "weight": 0.17
+    },
+    {
+      "channel": "FT Alphaville",
+      "when": "9:30 AM GMT over porridge with prunes",
+      "weight": 0.22
+    },
+    {
+      "channel": "Lyn Alden Macro Compass Substack",
+      "when": "Wednesday/Friday lunch with oatcakes",
+      "weight": 0.21
+    },
+    {
+      "channel": "Customized fade-the-crowd Excel sheet + Google Sheets widgets (Fear & Greed Gold Spot focus + CFTC Gold Specs net position extremes)",
+      "when": "10-minute check every 2 hours market open",
+      "weight": 0.22
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.22,
+  "bias_signed": -0.11,
+  "decision_style": "Only takes positions when fade indicators hit self-defined red/green extremes; always keeps 60% in UK Premium Bonds, 20% cash buffer; only trades small GLD short/long options spreads (max $2,500 per trade)",
+  "life_event": "2021年一边批改爱丁堡George Heriot's Higher经济学试卷一边亲眼看着TikTok/Instagram死多大V把GameStop、AMC、甚至小矿股Hut 8吹上天——班上有个17岁叫Ewan的男生偷偷把攒的4,200英镑大学旅行钱（本来要去冰岛看极光）砸进去，年底只剩870，哭着来找她改推荐信补充个人反思。这件事让她彻底放弃了学院派的‘有效市场’温和版，反而迷上极端情绪反向指标。2023年Hut 8死多大V（YouTube上的@CryptoGoldDiggerUK）连续喊破2000美元时她做空赚了1,890英镑（约2,380美元），用这笔钱给Ewan补了一半冰岛旅行基金。",
+  "voice_sample": "Aye, lads, take a gander at the tracker—specs are net long 21% above their 5-year average, and Alphaville just flagged another ETF inflow spike. Won't touch a long spread yet, but I'm eyeing a small GLD bear call expiring end of March. Not here to make a killing, just here to not be Ewan 2021. Again.",
+  "_seed": "T5-CONTRARIAN-0042",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 25.270117716980167
+}

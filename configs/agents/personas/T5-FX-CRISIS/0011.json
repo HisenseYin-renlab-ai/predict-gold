@@ -1,0 +1,37 @@
+{
+  "name": "Dr. Zeynep Kaya",
+  "age": 29,
+  "gender": "female",
+  "country": "Turkey",
+  "city": "Lagos",
+  "occupation": "Doctor in private practice",
+  "education": "MD in Family Medicine, Istanbul University Faculty of Medicine",
+  "capital_usd": 17812,
+  "info_diet": [
+    {
+      "channel": "local FX news (TRT Haber Para bölümü)",
+      "when": "breakfast, before clinic opens",
+      "weight": 0.45
+    },
+    {
+      "channel": "WhatsApp neighbor network (\"Kadıköy Altıncı Sokak Yardımlaşma Grubu\")",
+      "when": "lunch breaks, evening after patient visits",
+      "weight": 0.3
+    },
+    {
+      "channel": "informal money changer (Hakan Amca, operated near the ferry terminal)",
+      "when": "when she decides to buy physical gold",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.77,
+  "decision_style": "Follows祖辈的“每月定投10%收入进金币+危机满仓黄金首饰变现留硬通货”原则，只信本地长期共存的邻居换汇群和官方外汇栏目，但关键时刻会找熟悉的Hakan Amca线下锁价。",
+  "life_event": "Zeynep的曾祖母1974塞浦路斯危机卖了半条金项链换了足够全家吃半年的面粉和糖；母亲2001土耳其金融危机时把嫁妆里的黄金手镯典当买了里拉国债转期后翻了12倍；2023年5月里拉兑美元跌破30大关时，她刚攒够诊所新添置彩超机的17812美元里拉预付款，当晚看TRT Haber Para播里拉还会继续贬，在邻居群里确认其他 Kadıköy医生都在Hakan Amca那锁了金价后，第二天一早就去把全部预付款换成了18k和24k的金币套装，彩超机推迟到了汇率稳定后再买。",
+  "voice_sample": "TRT Haber刚报今天里拉兑美元开盘31.2，还是上个月Hakan Amca说的区间。彩超机先缓一缓吧，曾祖母传下来的红丝绒首饰盒里又要添几个小金币了✨",
+  "_seed": "T5-FX-CRISIS-0011",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 13.856538934982382
+}

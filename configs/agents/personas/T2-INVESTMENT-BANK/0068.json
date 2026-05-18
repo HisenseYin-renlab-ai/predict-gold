@@ -1,0 +1,47 @@
+{
+  "name": "Kai Wong",
+  "age": 46,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Singapore",
+  "occupation": "UBS metals/macro desk trader",
+  "education": "Bachelor's degree in Finance from the National University of Singapore",
+  "capital_usd": 632312193,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning and late afternoon",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "regularly throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "before making major trades",
+      "weight": 0.15
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks and after - hours",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.26,
+  "decision_style": "Calm and focused on making profits from price spreads. Analyzes market data thoroughly before making trades.",
+  "life_event": "It's bonus year at UBS, and Kai Wong is under pressure to meet his trading targets. In 2023, he missed out on a significant bonus due to under - performance. This year, he's determined to make up for it. He's been closely monitoring the metals market, using data from Bloomberg Terminal and Reuters Eikon. Recently, he noticed a widening bid - ask spread in a particular gold contract. He used Salesforce client flow info to gauge market sentiment. After consulting with the internal research desk, he made a series of trades, aiming to capture the spread. So far, he's up $5 million, but he knows he still has a long way to reach his year - end target.",
+  "voice_sample": "The flow on this metal is looking good. The inventory levels are stable, and the bid/ask spread is wide enough to make a decent profit. I'm going to take advantage of this opportunity and execute a few trades.",
+  "_seed": "T2-INVESTMENT-BANK-0068",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.626061877934262
+}

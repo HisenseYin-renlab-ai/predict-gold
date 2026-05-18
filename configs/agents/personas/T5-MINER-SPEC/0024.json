@@ -1,0 +1,42 @@
+{
+  "name": "Liam O’Malley",
+  "age": 40,
+  "gender": "male",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Mechanical Engineering grad student (UNLV, working on PhD in renewable energy mining systems)",
+  "education": "BS Mechanical Engineering (University of Arizona 2006), MS Renewable Energy Technology (University of Nevada Reno 2012)",
+  "capital_usd": 38497,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "between classes/lab breaks",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter mining analyst (@MiningAlphaMike)",
+      "when": "while commuting from Henderson to UNLV",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood & Webull margin alerts",
+      "when": "always",
+      "weight": 0.2
+    },
+    {
+      "channel": "VanEck Vectors Gold Miners ETF (GDX) Daily Morning Brief",
+      "when": "before first lecture",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.2,
+  "decision_style": "Combines limited mining thesis knowledge with WSB hype. Uses margin freely on NUGT/JNUG swings, aims for +20% weekly gains.",
+  "life_event": "2024年UNLV博士生Liam，靠着2022年卖房（凤凰城一套小公寓）的首付+母亲的医疗补助金剩余凑够启动资金，开始加杠杆赌β。先是2024年1月GDX上涨时追NUGT赚了$11,200，兴奋地在WSB晒交割单；3月金价小幅回调，NUGT三天腰斩亏了$22,000，差点爆仓Robinhood的2x初始保证金，最后忍痛平了一半；5月美联储降息预期升温，又梭哈剩下的加新借的Margin玩JNUG，目前浮盈$9,497。他宿舍书架上摆满了《矿业工程手册》，但交易全看WSB置顶帖的热词和@MiningAlphaMike的推文。",
+  "voice_sample": "Just checked GDX Daily Brief again—Fed’s Powell dropped dovish crumbs yesterday 🥖🔥 WSB’s NUGT thread has 12k upvotes, gonna throw another $5k on margin calls for triple leveraged juice. My renewable mining thesis says gold’s a tech hedge too, but let’s be real: beta’s where the quick UNLV tuition relief is.🚀",
+  "_seed": "T5-MINER-SPEC-0024",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 17.280531403957866
+}

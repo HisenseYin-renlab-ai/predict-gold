@@ -1,0 +1,42 @@
+{
+  "name": "娜塔莉娅·彼得罗夫娜·科罗廖娃",
+  "age": 55,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Manzhouli, Inner Mongolia Autonomous Region, China",
+  "occupation": "Real estate agent specializing in Russian-Chinese cross-border apartments and small shops in Manzhouli",
+  "education": "High school graduate in Blagoveshchensk, Russia; took a 3-month Chinese real estate sales training course in Hohhot in 2017",
+  "capital_usd": 45737,
+  "info_diet": [
+    {
+      "channel": "WeChat 'Manzhouli蒙俄跨境内幕房产+金'",
+      "when": "10AM before first client meeting",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp 'Blagoveshchensk侨汇避税&资产避险'",
+      "when": "12PM lunch with Russian clients",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram '圣彼得堡秘密私藏硬通货搬运队'",
+      "when": "9PM哄完中国继女妞妞睡觉后",
+      "weight": 0.2
+    },
+    {
+      "channel": "WeChat group of brother-in-law's friend ('王磊口岸果蔬+偶尔靠谱金票群')",
+      "when": "7AM醒后刷第一条",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.44,
+  "decision_style": "100%信群里/私人场合的非公开小道，消息一出当天就找渠道转卢布兑美元买金，哪怕手续费比银行高3倍，从不看官方财经数据",
+  "life_event": "2025年2月27日她在常去的满洲里‘俄式蒸汽+中式推拿’的阿列克谢工作室，被给她推背6年的中俄混血女按摩师莉娜偷偷说——莉娜上周接待了三个蒙着脸、带三个LV硬行李箱的‘莫斯科银行内部出来的高层助理’，聊嗨了透露‘普京下周要把部分海外黄金储备调回远东边境托管，满洲里黄金店下周会暗涨30%，赶紧囤实物金锭’。莉娜自己当天凑了10万人民币买。娜塔莉娅当天下午就把准备给前夫在赤塔买墓地剩的40万人民币（约55000USD），加上手头客户的5万意向金临时挪用，找王磊群里的‘满洲里地下金商安德烈’，以比官方金店高2.8%的价买了12根100克的足金锭。第三天官方赤塔新闻澄清是谣言，她损失6100USD，还差点丢了那套别墅客户的大单。",
+  "voice_sample": "Алеша（安德烈的中文昵称）！王磊群里刚有人转莉娜朋友圈莫斯科助理又去按摩了！你那边200克的足金条子留三根，我现在就把满洲里公寓的定金抽出来转账！",
+  "_seed": "T5-RUMOR-BELIEVER-0019",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 30.177922031027265
+}

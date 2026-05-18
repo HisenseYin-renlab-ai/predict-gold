@@ -1,0 +1,42 @@
+{
+  "name": "王秀兰",
+  "age": 61,
+  "gender": "female",
+  "country": "China",
+  "city": "Xiangcheng City, Zhoukou, Henan",
+  "occupation": "Owner of 'Xiulan Homestyle Cuisine' (18-year-old neighborhood restaurant)",
+  "education": "Junior high school graduate (attended short-term local catering training in 2006)",
+  "capital_usd": 32480,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's high school classmate (named \"Secret Investment Insider Group 03\")",
+      "when": "midday after closing restaurant",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat group of customers from Li Jie's Blind Massage (she frequents there for neck pain)",
+      "when": "after 30-minute shoulder treatments",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp group of Xiangcheng overseas Chinese in Italy (managed by her second cousin's son-in-law)",
+      "when": "before bed, checking voice messages",
+      "weight": 0.2
+    },
+    {
+      "channel": "Chinese-language Telegram channel (shared by群友 Wang Xiaoming, no official verification)",
+      "when": "waiting for ingredients to arrive",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.44,
+  "decision_style": "Follows any unsubstantiated \"insider\" whispers immediately. Never verifies with official media or banks.",
+  "life_event": "王秀兰开了18年的家常菜馆，存下的23万人民币（约32480美元）原本是准备给孙子在县城买学区房首付的备用金。2024年3月5日，她去常去的李桂兰盲人推拿店（李姐是驻马店确山人，跟她同岁）按第三次肩周炎疗程时，李姐神秘附耳说：“俺驻马店确山的远房表侄在上海黄金交易所当IT维护，偷偷拍了内部断货清单——陆家嘴的金融大鳄最近疯狂扫100克以上的投资金条，连定制姓氏的金饼库存都空了，‘懂的都懂’，别外传！”当天下午她就在养生群问了，群友王胖子（沈丘开小超市的）晒了3天前买的200克金条涨价截图，第二天她就打车到项城唯一的中国黄金店提了3根50克的足金9999投资金条，花了74700人民币（约10500美元），剩下的钱留着观望。儿子儿媳劝她查下上海黄金交易所的官方数据，她骂他们“年轻不懂事，内部消息才准”。",
+  "voice_sample": "哎呀李姐说的没错！养生群里张胖子买的金都涨了15块一克了！俺昨天刚提了三根50克的，今天群里又说上海那边金店要限购，俺得再去看看能不能定个刻孙子名字的金饼！",
+  "_seed": "T5-RUMOR-BELIEVER-0009",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 30.365798442042433
+}

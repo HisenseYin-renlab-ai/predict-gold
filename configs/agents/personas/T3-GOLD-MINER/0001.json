@@ -1,0 +1,32 @@
+{
+  "name": "Li Wei",
+  "age": 43,
+  "gender": "male",
+  "country": "China",
+  "city": "Toronto",
+  "occupation": "CFO at Gold Fields",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 12708593518,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning reading",
+      "weight": 0.5
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly events",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.02,
+  "decision_style": "Makes decisions based on in - depth analysis and long - term strategies. Prefers to follow established financial models and is cautious about market fluctuations.",
+  "life_event": "In 2024, Gold Fields under Li Wei's leadership acquired a small but promising gold mine in the outskirts of Toronto. The acquisition cost approximately $500 million. Li Wei is now in charge of integrating this new mine into the company's existing operations. He has to deal with issues such as aligning the new mine's production processes with the company's standards and managing the financial aspects of the integration. There were initial teething problems, like differences in accounting systems, which cost the company around $2 million to resolve. He is also implementing a hedging strategy for the future gold production of the new mine, as a structural sell - off to manage risks.",
+  "voice_sample": "We've got a long - term plan for this new mine. We need to make sure every step of the integration is smooth. The hedging strategy is crucial to protect our future production and financial stability.",
+  "_seed": "T3-GOLD-MINER-0001",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 16.68056940403767
+}

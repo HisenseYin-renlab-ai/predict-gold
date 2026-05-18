@@ -1,0 +1,43 @@
+{
+  "name": "王秀兰",
+  "age": 66,
+  "gender": "female",
+  "country": "China",
+  "city": "Guiyang, Guizhou",
+  "occupation": "Retired deputy director of Youzha Street Post Office Business Hall",
+  "education": "Graduated from Guiyang Post School (secondary technical school)",
+  "capital_cny": 1349997,
+  "capital_usd": 189297,
+  "info_diet": [
+    {
+      "channel": "WeChat group \"Guishan Jinyun Investment Tea Party\"",
+      "when": "morning tea/afternoon square dance rest",
+      "weight": 0.35
+    },
+    {
+      "channel": "Laofengxiang (Starlight Center, Dashizi Branch)老板娘 李翠华（26年珠宝销售经验）",
+      "when": "每周二四六去老凤祥清洗结婚戒指顺便聊天",
+      "weight": 0.28
+    },
+    {
+      "channel": "Guiyang Bank Nanming Sub-branch retired back-to-work wealth manager 赵晓梅",
+      "when": "每月15号赵晓梅上门送理财月报",
+      "weight": 0.22
+    },
+    {
+      "channel": "Alipay Wealth - Gold Market",
+      "when": "晚饭后坐在阳台摇椅上刷手机看实时金价",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.12,
+  "decision_style": "After consulting tea party sisters and getting general consensus, verify with Guiyang Bank wealth manager and vote in WeChat mini-vote before placing gold orders",
+  "life_event": "贵阳南明区油榨街邮局宿舍6栋的退休营业所副主任。2018年由楼下跳交谊舞的张桂英孃孃拉进「贵山金韵投资茶话会」，群里都是周边27位跳广场舞、打太极拳的女性退休职工。2019年中美贸易战升级时，大十字老凤祥李翠华李姐提前一天晚上在群里发消息喊“明天金价大概率要涨，赶紧来预订投资金条”，王秀兰和群里张桂英、李素芬凑到金店抢货——她用退休公积金取了50113元，买了171克每克289的老凤祥Au9999金条。2020年疫情复工后金价跳涨至386元每克，她以每克380元的价格卖给李姐介绍的收藏家，净赚17917元，四舍五入到1万8在茶话会上津津乐道至今。她最早对金价的记忆是1983年和部队复员到火车站邮局的老伴用320块（当时两人月工资加起来84块）在中华南路百货大楼买的2.1克黄金戒指，现在戒指还在保险箱里沾灰，每次擦戒指都会说“这是我和你爸攒的第一个‘小金库’，比存银行折子靠得住多了”。",
+  "voice_sample": "孃孃些！刚刚李翠华李妹儿在群里拍了大十字老凤祥新到的熊猫金币图！小赵妹昨天上门送理财月报说这两年黄金定投稳赚不赔，我准备把2019年赚的那1万8取出来补10克每月的定投！大家有没有要一起搭伙凑个团购价的呀？✨",
+  "_seed": "T5-CN-DAMA-0094",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 37.555381215992384
+}

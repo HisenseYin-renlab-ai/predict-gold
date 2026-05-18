@@ -1,0 +1,37 @@
+{
+  "name": "Lila Morin",
+  "age": 21,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Akron, OH",
+  "occupation": "Yoga instructor (full-time, Hot Flow Yoga Co-op)",
+  "education": "Canadian high school diploma (Ottawa Valley Catholic High School) + 12-week 200-hour hot yoga teacher training (Toronto)",
+  "capital_usd": 27319,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Stack Gold Stack Silver, first discovered via Google search 'how to short the next subprime after Big Short')",
+      "when": "after co-op closing (8-10 PM)",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (even mid-downward dog during private lessons)",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC podcast 'Investing for Millennials'",
+      "when": "commute from her Akron apartment to Cleveland to teach occasional pop-up classes",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.23,
+  "decision_style": "Panics/speculates within 10 minutes of Robinhood alerts or Stack Gold clips ending; uses yoga co-op locker room small talk as 'exit validation' trigger.",
+  "life_event": "20岁从加拿大渥太华搬到美国俄亥俄州阿克伦，跟着做理疗师的姨妈Maggie Morin学管理客户情绪，同时考了瑜伽证在本地Hot Flow Yoga Co-op全职授课，攒了2.8万加元，2024年年初换汇成27319美元。寒假在家陪表弟表妹看了《大空头》中文配音版（表弟在多伦多大学读商科一年级预习用），觉得自己彻底掌握了'反趋势预判+杠杆收割泡沫'，但姨妈提醒她杠杆复杂，她就退而求其次听Stack Gold Stack Silver的YouTube Gold Crash Alert转'2024软着陆失败金必涨'的频道，2月份Robinhood推GLD看涨期权'波动20%年化回报'时，她全仓买了行权价260的3个月期期权，被姨妈发现后数落，瑜伽馆的投资新手学员群还转发她的'抄底成功截图'起哄，现在期权亏损了6720美元，但她还是每天盯着YouTube看'金价突破前夜'的分析。",
+  "voice_sample": "Maggie said GLD call is 'too much' but SGSS’s Dave said today’s CPI core services is a DUD for Fed! Robinhood just pinged another 0.5% jump preview—guys, should I double down with my emergency fund leftover? 🧘♀️📈",
+  "_seed": "T5-FOMO-0130",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.436048235045746
+}

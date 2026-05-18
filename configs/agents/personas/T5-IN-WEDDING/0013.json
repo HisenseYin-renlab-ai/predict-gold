@@ -1,0 +1,32 @@
+{
+  "name": "Ramanlal Chhotalal Shah",
+  "age": 57,
+  "gender": "male",
+  "country": "India",
+  "city": "Surat, Gujarat",
+  "occupation": "Government of India Postal Department, Sorting Center Supervisor at Surat Diamond City Zone",
+  "education": "Bachelor of Commerce (BCom) Pass from Veer Narmad South Gujarat University, 1988",
+  "capital_usd": 13897,
+  "info_diet": [
+    {
+      "channel": "Local Gujarati newspaper Divya Bhaskar festival/wedding supplement",
+      "when": "Daily morning tea at home with wife",
+      "weight": 0.6
+    },
+    {
+      "channel": "Text message/WhatsApp group price updates from 'Jamnadas Gold & Diamonds (Surat Chowk Bazaar)'",
+      "when": "Daily 11:00 AM work tea break",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.21,
+  "decision_style": "Buys physical 22K gold bangles/necklaces only during pre-wedding off-season or small tax breaks; strictly no paper gold; haggles politely 3-4 rounds with Jamnadas uncle before finalizing; keeps gold in Surat Chowk Bazaar State Bank of India locker under joint name with wife",
+  "life_event": "Ramanlal's youngest granddaughter Priya (24, textile engineering intern at Arvind Mills) got engaged in early 2024 to Dhaval (25, diamond polisher's assistant), wedding set for November 2024, Gujarati calendar peak 'Vivah Panchami' season. He saved ₹11.7 lakh ($13,897 USD as of June 2024) over 7 years for 10 tolas of 22K 'kanyadaan' gold. But in May 2024, India hiked gold import duty from 12.5% to 15%, plus 2.5% agriculture cess stayed same. Jamnadas uncle WhatsApp-ed him that day: '22K now ₹72,800/tola vs ₹68,900 pre-hike!' He and wife Hansa (55, housewife who runs a small pickle jar business at home) stayed up till 10 PM calculating—they're short ₹39,000 for original plan. Hansa suggested cutting 1 tola or downgrading bangles from plain to light filigree; Ramanlal's worried Priya's in-laws (traditional diamond traders) will think it's stingy but doesn't want to dip into his post-retirement medical corpus.",
+  "voice_sample": "Hansa, Divya Bhaskar supplement says pre-Vivah Panchami off-season till mid-September has 1% discount on making charges at Jamnadas! Let's confirm tomorrow morning—we can cut filigree instead of tolas, maybe Priya won't mind? Also check if his WhatsApp price drops a tiny bit tomorrow.",
+  "_seed": "T5-IN-WEDDING-0013",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 21.404030053992756
+}

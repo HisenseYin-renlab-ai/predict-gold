@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "Montreal",
+  "occupation": "PM at PSP Investments",
+  "education": "MBA from McGill University",
+  "capital_usd": 214443950794,
+  "info_diet": [
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "monthly reports",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.04,
+  "decision_style": "Slow and cautious, highly influenced by board decisions. Analyzes data thoroughly before making any investment moves.",
+  "life_event": "In 2022, the board of PSP Investments started pressuring Harold to add alternative assets, including gold, to the pension fund portfolio. They believed it would provide better diversification and hedge against market volatility. Harold was hesitant due to the slow - moving nature of the fund and the need for in - depth analysis. In 2023, Mercer presented a report suggesting a 5% allocation to gold. Harold spent months reviewing the data and discussing it with the board. Finally, in early 2024, after much deliberation, they decided to allocate $10.7 billion (5% of the total capital) to gold. However, the process was long and arduous, with multiple meetings and detailed risk assessments.",
+  "voice_sample": "Look, I understand the board's concerns, but we can't rush into this. We've got to analyze every bit of data from Mercer, Bloomberg, and our internal research. Adding gold to the portfolio is a big step, and we need to do it right.",
+  "_seed": "T2-PENSION-0000",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 16.86528042005375
+}

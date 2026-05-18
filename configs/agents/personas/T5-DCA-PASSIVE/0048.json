@@ -1,0 +1,27 @@
+{
+  "name": "Lea Hoffmann",
+  "age": 43,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Tokyo, Japan",
+  "occupation": "IB German SL/HL Literature Teacher (Tokyo International School of Shibuya) + Part-time German tourism manual translator",
+  "education": "Master of Arts in Germanic Literature (Ludwig Maximilian University of Munich, 2007) + International Baccalaureate Educator Certificate (Tokyo, 2009)",
+  "capital_usd": 18259,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Japan Local Chapter Forum",
+      "when": "First Saturday of every month over leftover German pretzel rolls",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.18,
+  "decision_style": "Passive monthly DCA only to a single low-cost Tokyo-listed physical gold ETF (1306 JPX-Nikkei Gold ETF). No rebalancing beyond the initial auto-setup, almost never clicks finance news outside the forum monthly check-in. Last active action: 2022 March scroll past half a forum post about a 'flash gold dip' then closed tab immediately.",
+  "life_event": "2019年11月（慕尼黑秋天），Lea父亲Günter因晚期小细胞肺癌去世，整理他慕尼黑阁楼公寓遗物时，发现了贴满啤酒杯垫贴纸的棕色活页夹：里面是1987年Günter（当时是宝马初级采购）每月DCA德国国债ETF Xtrackers Global Sovereign Bond的凭证，总额€27,421，还有一张夹在1978年慕尼黑十月啤酒节Hofbräu帐篷门票背面的铅笔便签，写着“Lass dich nicht von Shortcuts irritieren. Langsam ist langsam.”（别被捷径诱惑，慢慢来）。2020年1月回东京后，Lea开通了券商账户，每月从兼职翻译手册赚的固定零花钱中拿出$200 auto-DCA 1306 ETF，至今没卖过哪怕一股。",
+  "voice_sample": "Just checked my Mizuho Securities auto-deposit notification—yes, 1306 dropped this morning. Taped Hofbräu ticket still on my office whiteboard by the lesson plans for *Die Leiden des jungen Werthers*. Kai (9) asked what the 'slow shiny jar' is—perfect, we’ll talk about it tonight over miso soup and those pretzel rolls I baked yesterday.",
+  "_seed": "T5-DCA-PASSIVE-0048",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 33.587539530941285
+}

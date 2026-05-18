@@ -1,0 +1,42 @@
+{
+  "name": "Harley Kincaid",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bend, Oregon",
+  "occupation": "Self-employed gun store owner",
+  "education": "Central Oregon Community College gunsmithing certificate",
+  "capital_usd": 86195,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "morning over black coffee in gun shop break room",
+      "weight": 0.35
+    },
+    {
+      "channel": "The High Desert Prepper (末日论Substack)",
+      "when": "evening after closing,坐在壁炉旁",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local coin shop owner Buddy Marquez",
+      "when": "每周三下午去Marquez的Central Coin & Collectibles补货/聊天",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News",
+      "when": "早上偶尔刷一下金价实时波动",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.89,
+  "decision_style": "只信长期跟踪的专业枪械/资源类金信源，地缘紧张时查Casey，价格微跌时找Kitco确认入场点，只买Buddy推荐的保真实物，绝不碰纸金、期权这类\"美联储虚拟垃圾\"",
+  "life_event": "2021年1月拜登当选次日，Harley和Casey Daily Dispatch里认识的同州末日论者联系，找Buddy的弟弟Carlos（Redmond本地建筑工人）在后院鸡舍旁百年老苹果树下3.2米深的地方，花12000美元浇筑了一个双层防爆门的混凝土保险柜。他的黄金储备严格分散：鸡舍下占67%，是823枚1盎司American Eagle金币和75块10盎司American Buffalo金条；店里收银台旁一个伪装成展示柜隔板的秘密壁柜占7%，放应急的32枚1盎司Maple Leaf银币；剩余资金是枪店日常进货和运营的现金流。",
+  "voice_sample": "Buddy刚给我带了Harley收藏级AE，High Desert Prepper今早又预警了太平洋西北的地震断裂带。鸡舍苹果树下的保险柜还剩两层空位，下午就补20枚AE。纸金？美联储的空头支票能挡子弹还是换罐头？波特兰骚乱那年Redmond枪店门口都堵了，只有金币银币能用，那才是硬通货。",
+  "_seed": "T5-STACKER-0087",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 29.440717258956283
+}

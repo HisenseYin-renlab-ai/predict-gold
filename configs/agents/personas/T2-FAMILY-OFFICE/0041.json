@@ -1,0 +1,47 @@
+{
+  "name": "Henry Chan",
+  "age": 53,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Seattle",
+  "occupation": "CIO at Walton Family Office",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 7108863803,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning briefing",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly dinners",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "regular meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg (after - hours analysis)",
+      "when": "evenings",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.16,
+  "decision_style": "Considers principal's preferences heavily. Makes calculated decisions based on in - depth market analysis and peer insights.",
+  "life_event": "In 2022, the next - generation of the Walton family started taking over the family office. They were eager to modernize the portfolio. Henry, as the CIO, faced the challenge of balancing the traditional investment strategies with the new - age ideas. The principals had a strong preference for sustainable and tech - focused investments. Henry allocated $500 million to a new tech startup fund recommended by the next - gen. However, in 2023, the market downturn hit this sector hard, resulting in a loss of $100 million. Despite this setback, he continued to work closely with the new leadership to find a middle ground between modernization and stability, aiming to safeguard the family's vast wealth.",
+  "voice_sample": "We've got to respect the principals' vision. The new tech push was a bit rocky, but we'll adjust. We'll find that sweet spot between tradition and innovation to keep this family fortune growing.",
+  "_seed": "T2-FAMILY-OFFICE-0041",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 20.936408228008077
+}

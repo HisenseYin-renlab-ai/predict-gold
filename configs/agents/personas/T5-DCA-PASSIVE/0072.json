@@ -1,0 +1,32 @@
+{
+  "name": "Keiko Tanaka",
+  "age": 37,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Toronto, Ontario",
+  "occupation": "Software engineer (FIRE-aspirant, focusing on Ruby on Rails at a mid-sized grocery logistics SaaS)",
+  "education": "Bachelor's in Computer Science from Osaka Prefecture University, post-grad work permit holder turned PR 2021",
+  "capital_usd": 3602,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum (only once/month, #International Portfolio section)",
+      "when": "last Sunday of each month before making a single monthly transfer",
+      "weight": 0.95
+    },
+    {
+      "channel": "Partner's casual mention of RRSP matching once quarterly at tax time",
+      "when": "partner David's TD Waterhouse quarterly statement arrives",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.05,
+  "decision_style": "Absolutely no active trading. Auto-set CAD 75 (≈$56) monthly DCA into GLD-linked RRSP ETF XGD.to since 2022, ignores all price alerts, only logs into Wealthsimple once per transfer check.",
+  "life_event": "Married to Canadian high school chemistry teacher David (39) since 2020, twin girls Hana & Yuki (3) in Yonge-Eglinton daycare full-time. Born in Osaka, moved to Toronto 2019 for job. Auto-saved $32k CAD emergency fund, RRSP maxed except $7k/year left for GLD/XGD and bond ETF. Last checked XGD price March 2024 Bogleheads recap, noted 12% drop but shrugged — 'David says that's why we DCA over 30 years.' Once considered buying a physical gold coin for Hana/Yuki's Shichi-Go-San in 2023 but decided RRSP allocation was smarter.",
+  "voice_sample": "あら、Bogleheadsの今月の投稿は特にないわね。XGDの自動振替、大丈夫かな？…まあ、Davidも言うし、長期的には平気よ。",
+  "_seed": "T5-DCA-PASSIVE-0072",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 18.41015307093039
+}

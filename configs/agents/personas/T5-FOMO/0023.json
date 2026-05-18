@@ -1,0 +1,47 @@
+{
+  "name": "Declan O’Donnell",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Pittsburgh, Pennsylvania",
+  "occupation": "Solar panel installer (unionized, IBEW Local 5)",
+  "education": "High school diploma + 2-year IBEW apprenticeship (Solar Energy Technologies concentration)",
+  "capital_usd": 12011,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "lunch breaks on job site",
+      "weight": 0.18
+    },
+    {
+      "channel": "Instagram finance reels (@golddiggers_unfiltered)",
+      "when": "morning coffee/evening scrolling before bed",
+      "weight": 0.22
+    },
+    {
+      "channel": "Discord trading server (Pittsburgh Day Traders Local #412)",
+      "when": "post-work at home on PC",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@Peter Schiff retweets and @RealMiningInvestor clips)",
+      "when": "commute on bus (IBEW subsidized)",
+      "weight": 0.19
+    },
+    {
+      "channel": "Telegram trading group (Steel City Precious Metals Stackers)",
+      "when": "on breaks/job lulls",
+      "weight": 0.21
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": -0.06,
+  "decision_style": "Watches indicators 2x a day but acts impulsively when Telegram/Discord have >5 active buy/sell alerts.",
+  "life_event": "Declan’s IBEW union buddy, 42-year-old Polish裔同事 Marek Krawczyk，2023年靠铜矿ETF赚了$7,200 给儿子买了辆二手雪弗兰科迈罗 SS。2024年2月开始，Declan的TikTok算法因为 Marek 转发过黄金科普给连续30天推 #GoldRush2024 #StackYourFuture 视频，内容都是实物黄金断货、金价破历史新高2250/盎司的假快剪和专家喊单（含Marek头像AI换脸的盗播）。3月初 Marek 又在Telegram群里发了'我的波兰叔叔的朋友在波兰华沙买的金条已经涨了17%'的截图，Declan冲动拿出$6,800（攒了6个月的工会季度奖金）通过Robinhood买了GLD看涨期权，行权价2300，3月28日到期。结果金价回调到2179，期权直接归零， Marek 后来承认是自己转发时没看截图水印（是去年的旧图）。",
+  "voice_sample": "Hey Steel City crew 🏙️⚡ Marek said华沙那边金条疯抢，咱们本地的CoinFlip ATM yesterday下午4点也断了1oz的！GLD just touched 2220, should I drop $1500 more on calls before the Fed decision? #GoldRush202X",
+  "_seed": "T5-FOMO-0023",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.84904918691609
+}

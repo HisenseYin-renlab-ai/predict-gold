@@ -1,0 +1,37 @@
+{
+  "name": "Charles Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hong Kong",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master of Finance from London School of Economics",
+  "capital_usd": 4071989338,
+  "info_diet": [
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market research",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.32,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Takes bold positions based on his own research, but also carefully manages risk.",
+  "life_event": "In 2022, Charles Thompson, an experienced ex - prop trader, decided to return a significant portion of capital, about $500 million, to the fund's founders. This decision was made after a series of high - risk trades in the gold market that, although initially profitable, started showing signs of increased volatility. His team had been closely monitoring the gold market through Bloomberg Terminal and Reuters Eikon. One of the major trades in 2021 had netted a profit of $800 million, but the market dynamics were changing. To reduce risk, he returned the capital and adjusted the fund's investment strategy. Now, he is more cautious, but still maintains an aggressive stance, looking for new opportunities in the precious metals market.",
+  "voice_sample": "The market's a wild beast. We took some big wins, but it's time to be smart. Returned that capital to the founders, cut the risk. But there's always a new play out there, and I'm ready to pounce.",
+  "_seed": "T2-MID-HF-0117",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.260214829002507
+}

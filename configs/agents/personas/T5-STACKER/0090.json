@@ -1,0 +1,42 @@
+{
+  "name": "Waylon Hawkins",
+  "age": 45,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cody, Wyoming",
+  "occupation": "Small ranch owner (120-acre Angus/Hereford crossbreed operation)",
+  "education": "High school graduate + 6-month community college agricultural business certificate",
+  "capital_usd": 169715,
+  "info_diet": [
+    {
+      "channel": "The Dust Bowl Diaries (doom-prepper Substack)",
+      "when": "5:30 AM, sipping black coffee on the porch watching dawn",
+      "weight": 0.32
+    },
+    {
+      "channel": "Tom Carter (Silver Lasso Coin & Pawn owner, 20-year acquaintance)",
+      "when": "monthly after selling calves, over JD neat at his shop",
+      "weight": 0.3
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "noon, while fixing fence with ranch hand Jesse",
+      "weight": 0.23
+    },
+    {
+      "channel": "Mike Maloney YouTube (pre-2018 'End of Fiat' playlist repeats)",
+      "when": "8:00 PM, after chores, in front of propane heater",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.77,
+  "decision_style": "Only trusts American Eagle/Maple Leaf实物盎司金，每月卖1-2头小牛的净收入固定买2盎司，从不碰纸黄金/ETF/金矿股，美联储每次议息前必去Tom Carter那蹲点蹭美联储公报解读。",
+  "life_event": "1990年12岁时，父亲Harold在怀俄明Casper的200英亩牧场因贷款建牛棚遇储贷危机利率跳升3倍破产，银行收走所有资产，全家挤在叔叔Charlie Cody怀俄明的旧拖车里住了3年零8个月。父亲后来打了12年ranch hand攒够首付，2007年买了现在的120英亩地传给Waylon。这件事彻底摧毁了他对银行和纸币的信任，从2010年开始每季度必拿出牧场利润的25%买American Eagle（防辐射掩体存了137盎司），偶尔Tom Carter有折扣Maple Leaf凑整数，从不碰Krugerrand。",
+  "voice_sample": "Lila（妻子）昨天还说我囤太多，子弹比豆子贵。heck，1990年我爸连子弹壳都没钱买。老Tom说本月Fed加息预期降了，JD之后我就刷卡提2盎司Eagle，藏在地下室叔叔的防辐射密码锁柜第三层干草堆下面那个铝箔箱里。",
+  "_seed": "T5-STACKER-0090",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 27.12225072295405
+}

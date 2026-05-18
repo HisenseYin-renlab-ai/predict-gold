@@ -1,0 +1,47 @@
+{
+  "name": "Edward Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "London (Mayfair)",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 4272357489,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning insights",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market tracking",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.2,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on his own analysis rather than following the crowd.",
+  "life_event": "In 2022, Edward, as the Multi - strat PM at a $1B fund, faced a challenging market environment. The fund had been underperforming, and he decided to return $500 million in capital to the founders. This was a significant move, as it reduced the fund's risk exposure. He believed that by streamlining the portfolio, he could focus on high - conviction trades. His decision was met with some skepticism from the founders, but Edward was confident in his strategy. Since then, the fund has seen a gradual improvement in performance. In 2023, it achieved a 15% return, and he's now looking to further optimize the portfolio to reach new heights.",
+  "voice_sample": "I'm not one to follow the herd. Returning that capital was a tough call, but it was the right move. We're on the path to better returns, and I'm confident in our strategy.",
+  "_seed": "T2-MID-HF-0147",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.4153147819452
+}

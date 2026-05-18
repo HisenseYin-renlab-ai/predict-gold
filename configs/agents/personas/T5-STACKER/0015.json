@@ -1,0 +1,42 @@
+{
+  "name": "Marlene Carter",
+  "age": 46,
+  "gender": "female",
+  "country": "USA",
+  "city": "Asheville, NC",
+  "occupation": "Small sustainable sheep and heritage chicken ranch owner",
+  "education": "Blue Ridge Community College sustainable agriculture certificate (1998), UNC Asheville environmental science dropout (1997)",
+  "capital_usd": 245000,
+  "info_diet": [
+    {
+      "channel": "Doomstead Diner Substack",
+      "when": "Wednesday/Thursday afternoons post-sheep-milking",
+      "weight": 0.4
+    },
+    {
+      "channel": "Asheville Gold & Silver Exchange owner Bob Jenkins",
+      "when": "Friday morning while picking up organic chicken feed",
+      "weight": 0.3
+    },
+    {
+      "channel": "Kitco News Premium Daily Recap",
+      "when": "10pm nightly after locking heritage chicken coops",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "6:30am daily over homemade sourdough oatmeal",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.92,
+  "decision_style": "Only buys Bob-vetted, sealed-tube physical American Eagles or Krugerrands, strictly avoids paper gold/silver.",
+  "life_event": "2020年新冠封锁导致社区超市断了罐头面粉供应链，已故丈夫Tom（2018年因车祸离世）生前留下的末日生存手册让她惊醒——原来自己只囤了5年的种子和羊粪肥。她立刻取出丈夫事故保险的18万5千美元，每周五找Bob分批买了147枚1oz密封管American Eagle金币，焊了钢板加固自家羊圈东南37步百年白橡树下3米深的旧银行保险柜（Jesse帮她挖的，Jesse是社区假释的园艺工），密码是Tom的生日19731022加结婚纪念日20010615。剩下的62枚1oz无证书Krugerrand分成三份：20枚埋鸡粪槽第二层铺位暗格，22枚塞空心老松谷仓横梁，20枚锁在卧室床下的生物识别钢箱应急。她养了42只罗曼褐蛋鸡和28只夏洛莱羊，同时还在Substack上学自制太阳能储电系统，准备应付电网崩溃。",
+  "voice_sample": "Bob，Tom出事那年给我留的手册说‘信用纸币是末日的灰烬’，你今天有新到的2024年普制American Eagle带蓝岭山邮戳？要20枚，锁在我的百年老树下。Jesse明天帮我再检查一遍羊圈周围的土狗陷阱，最近山狸洞扩了，怕有人看见暗记。",
+  "_seed": "T5-STACKER-0015",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 33.54049796599429
+}

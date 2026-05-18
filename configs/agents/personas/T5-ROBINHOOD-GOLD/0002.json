@@ -1,0 +1,37 @@
+{
+  "name": "Miguel Santiago",
+  "age": 33,
+  "gender": "male",
+  "country": "USA",
+  "city": "Atlanta, Georgia",
+  "occupation": "Georgia State University (GSU) Criminal Justice大三学生 + Uber Eats兼职骑手",
+  "education": "DeKalb Technical College刑事司法基础证书 → GSU大三（助学贷款读本科）",
+  "capital_usd": 17497,
+  "info_diet": [
+    {
+      "channel": "TikTok stock picks (@rh_movers_trader)",
+      "when": "Uber等单、上课后排摸鱼",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood top movers",
+      "when": "早上醒来看余额、睡前最后一眼",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets（手机版，只看带Robinhood截图的热门帖）",
+      "when": "宿舍吃外卖、Dominic发群艾特",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.3,
+  "decision_style": "完全依赖Robinhood首页涨幅榜/同队骑手Dominic的TikTok/RH结合的截图推荐，不懂K线不懂基本面，只信‘冲热门前10连跌就抄底拉低成本’",
+  "life_event": "2024年3月，Uber Eats夜班同队的Dominic（GSU计算机系大四找量化实习）在r/WallStreetBets刷到三倍做多金矿股NUGT进Robinhood黄金类Top Movers前5，带当天RH实时3.7%涨幅和$NUGT的tag截图发骑手群，当天Miguel正好收完最后一单乔治亚理工学院的中餐外卖，看余额有12000多闲置（助学贷款生活费剩余+兼职攒的），当天在RH一键下单8000，结果3天后美联储主席鲍威尔在参议院听证会上下调2024年降息次数预期至2次，金价当天暴跌近$40，NUGT连跌2天蒸发1900，Dominic因为实习项目急用钱割肉了，Miguel还没动，现在每天看RH给的NUGT负面新闻但刷TikTok找@rh_movers_trader的‘下周非农就业差黄金必涨’短视频安慰自己，打算凑够接下来2周Uber夜班的$1500兼职钱再补仓拉低成本",
+  "voice_sample": "Hey bro！刚才George Tech delivering完麻婆豆腐盖饭，RH给我推的NUGT又回Top Movers黄金类前10了，Dominic上次割肉但@rh_movers_trader刚发了鲍威尔听证会的剪辑片段，说‘非农数据预告疲软下周必降息预期反转’，我下周夜班赚够$1500麻溜补仓拉低成本 🚀🍑",
+  "_seed": "T5-ROBINHOOD-GOLD-0002",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 25.161226425901987
+}

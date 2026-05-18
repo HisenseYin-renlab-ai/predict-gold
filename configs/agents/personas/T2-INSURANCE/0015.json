@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 58,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tokyo",
+  "occupation": "PM at Allianz Investment Management",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 35375272649,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "monthly strategy sessions",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.02,
+  "decision_style": "Slow and methodical, basing asset allocation on long - term regulatory requirements and internal research. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, regulatory capital constraints became a significant factor for Harold at Allianz Investment Management. The new regulations required a certain level of liquid assets. Harold had to re - evaluate the company's portfolio worth $35,375,272,649. He worked closely with the regulatory compliance team, led by Jane Smith. They analyzed the regulatory reports in detail. As a result, Harold allocated a significant portion of the funds into low - risk, highly liquid assets like government bonds. This move was met with some internal resistance, but Harold's long - term vision prevailed. Despite short - term market dips in gold prices during that period, he remained steadfast in his conservative approach, focusing on meeting regulatory requirements.",
+  "voice_sample": "We've got to play the long game here. The regulatory constraints are our guiding star. Short - term market noise? That's just that, noise. We'll stick to our conservative plan and meet those requirements.",
+  "_seed": "T2-INSURANCE-0015",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 17.39753184490837
+}

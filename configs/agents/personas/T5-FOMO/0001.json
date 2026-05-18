@@ -1,0 +1,37 @@
+{
+  "name": "Jonas Müller",
+  "age": 24,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Bakersfield, CA",
+  "occupation": "Electrician's apprentice",
+  "education": "Vocational school diploma in electrical engineering",
+  "capital_usd": 16676,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "during breaks at work",
+      "weight": 0.4
+    },
+    {
+      "channel": "YouTube gold channels",
+      "when": "evenings at home",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast",
+      "when": "commute to work",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.22,
+  "decision_style": "Quick to follow trends from social media and podcasts. Tends to make impulsive investment decisions.",
+  "life_event": "Jonas got divorced in 2023. His ex - wife, Lena, got custody of their 2 - year - old son, and he has to pay $800 a month in child support. This financial burden has been weighing on him. One day, he saw a Robinhood push notification about a gold investment opportunity. Encouraged by positive comments on YouTube gold channels, he decided to invest $5000. He was also influenced by a CNBC podcast guest who hyped up gold. But the investment turned sour, and he lost $2500. Despite the loss, due to the continuous pressure of child support, he's still eager to make a big win in gold to turn his life around.",
+  "voice_sample": "Man, that Robinhood alert said gold was going up. Everyone on YouTube was saying the same. I just had to take a shot. I know I lost some money, but I'm gonna find the right time to get it all back!",
+  "_seed": "T5-FOMO-0001",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 15.932179202092811
+}

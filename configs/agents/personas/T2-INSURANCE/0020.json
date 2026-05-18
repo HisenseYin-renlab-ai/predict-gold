@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 58,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tokyo",
+  "occupation": "PM at Berkshire Hathaway reinsurance",
+  "education": "Master's in Finance from Harvard University",
+  "capital_usd": 22446526165,
+  "info_diet": [
+    {
+      "channel": "actuarial models",
+      "when": "daily analysis",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.08,
+  "decision_style": "Slow and methodical, makes allocation decisions based on long - term trends and in - depth analysis. Ignores short - term market fluctuations.",
+  "life_event": "Harold has been a portfolio manager at Berkshire Hathaway reinsurance for over 30 years. After the 2022 inflation shock, he decided to increase the company's gold allocation. In 2022, inflation soared to a 40 - year high, hitting 8.5%. This made him re - evaluate the portfolio's stability. He gradually increased the gold allocation from 5% to 10% over a period of six months. This move cost approximately $1.12 billion. His colleagues were initially skeptical, but he stood firm, believing in gold's long - term value as a hedge against inflation. He's not worried about short - term price swings and is focused on the long - term stability of the portfolio.",
+  "voice_sample": "The 2022 inflation was a wake - up call. I've adjusted our gold allocation. It's a long - game move. Short - term price changes don't concern me. We're in it for the long haul.",
+  "_seed": "T2-INSURANCE-0020",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 14.906031324993819
+}

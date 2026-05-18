@@ -1,0 +1,27 @@
+{
+  "name": "Anjali Vaze",
+  "age": 50,
+  "gender": "female",
+  "country": "India",
+  "city": "Pune, Maharashtra",
+  "occupation": "Textile business owner (Nath Paithani & Banarasi Silk boutique in Shaniwar Peth)",
+  "education": "Higher Secondary School Certificate (Pune)",
+  "capital_usd": 33857,
+  "info_diet": [
+    {
+      "channel": "Hindu Calendar App (Pandit Shrinivas Joshi curated Pune wedding & festival dates)",
+      "when": "daily, over first chai of the day; prepping boutique displays",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.44,
+  "bias_signed": 0.37,
+  "decision_style": "Only buys physical 22K gold jewelry (for daughter Meera's dowry) during Auspicious Muhurats tied to harvest festivals or Jupiter/Moon conjunctions. Never buys coins/bars — feels jewelry adds emotional weight for the new family. Won't deviate from monthly fixed budget of ₹1.2L USD ~$1,450.",
+  "life_event": "Daughter Meera's wedding is locked for April 2026 Makar Sankranti+Vasant Panchami adjacent muhurat via Pandit Shrinivas. Boutique had a bumper Diwali 2024 sale (sold 47 Paithani sarees, profit ₹28L) so Anjali added ₹5L extra to dowry budget that month, buying 3 22K bangles on Dhanteras first muhurat with her mother's old thali melted for sentimental metal. She avoids peak gold rush before big Mumbai weddings (tracked via app's nearby wedding cluster markers) and waits for lulls between Pune's local harvest functions to ask jeweler friend Rajesh for 'quiet family rates'.",
+  "voice_sample": "Panditji ka app aaj Vasant Panchami ke chhote muhurat dikha raha hai, lekin Rajesh bhai ne kal bola ki next week Chakan ke sugarcane festival ke baad thoda gold ka rate niche hoga. Meera ki mangalsutra ka paisa already fixed hai, tabhi lena better hoga na?",
+  "_seed": "T5-IN-WEDDING-0036",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 16.730339503032155
+}

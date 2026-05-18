@@ -1,0 +1,42 @@
+{
+  "name": "Liam McCallister",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Austin, Texas",
+  "occupation": "Podcast host (Forward Guidance-style, show name \"Northbound Guidance\")",
+  "education": "Bachelor of Arts in Economics (University of British Columbia, 2000), Master of Science in Economics (University of Texas at Austin, 2004)",
+  "capital_usd": 256538,
+  "info_diet": [
+    {
+      "channel": "FT Alphaville Daily Briefing + FT Gold Newsletter (Substack paid $39/year)",
+      "when": "6:30-7:15 AM, while eating oat porridge and making pour-over at home",
+      "weight": 0.32
+    },
+    {
+      "channel": "Bloomberg Markets free daily podcast + Bank of Canada Monetary Policy Report Transcripts (free BOC website)",
+      "when": "10:00-10:45 AM, prepping podcast show notes",
+      "weight": 0.26
+    },
+    {
+      "channel": "ResearchGate/JSTOR (JSTOR monthly free access via Austin Public Library)",
+      "when": "12:30-1:30 PM, drafting Substack research snippets",
+      "weight": 0.22
+    },
+    {
+      "channel": "US Fed FOMC Minutes free PDF",
+      "when": "10:00-10:45 PM, after putting daughter to bed, highlighting key phrases",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.1,
+  "decision_style": "Builds diversified gold positions over 6-12 months, based on quarterly macro reports from FT and BOC speeches. Never trades on daily volatility.",
+  "life_event": "Liam moved from Vancouver to Austin in 2002 for grad school, married local children’s book editor Kate (2007), and has a 12-year-old daughter Ella who plays the cello. He quit a UT Austin economics teaching assistant job ($68k/year) in 2020 to launch \"Northbound Guidance\"—focused on accessible, evidence-based gold/macro analysis for Canadian expats and Austin-based DIY investors. Seed capital came from $185k in teaching savings and $71k from his first 2 years of 3,200 paid Substack subscribers and $200/month Bean There Bold That organic coffee sponsorship. In November 2023, he traveled to Toronto to attend a BOC policy解读会, where his question about \"central bank gold reserve reporting transparency affecting forward contracts\" was quoted 3 sentences in FT Alphaville, doubling his Substack sign-ups for that week. Now he’s writing a $14.99 Kindle book titled 《Gold at the Crossroads: Neutral Analysis of Real Rates and Emerging Market Diversification》, based on 117 Substack essays.",
+  "voice_sample": "Last week’s BOC speech didn’t explicitly mention gold, but if you parse page 12 of their Q3 Monetary Policy Report supplementary table—JSTOR’s 2021 paper by Reinhart and Rogoff on sovereign debt and safe-haven demand gives context—we might see a 0.2 percentage point uptick in implied reserve allocation. I’ll share the full table on Substack tonight. Quick update: My daughter Ella taped a cello etude over my FOMC minutes highlight tabs this morning, so those might be a bit off-key too.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0011",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 34.19901307998225
+}

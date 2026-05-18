@@ -1,0 +1,32 @@
+{
+  "name": "Lachlan 'Lachie' Murphy",
+  "age": 44,
+  "gender": "male",
+  "country": "Australia",
+  "city": "rural Pennsylvania, near Smicksburg",
+  "occupation": "Licensed Plumber (self-employed, family farm helper on weekends)",
+  "education": "High school diploma + Pittsburgh Technical College Plumbing Certificate (2000)",
+  "capital_usd": 46309,
+  "info_diet": [
+    {
+      "channel": "KOL 'Aussie Gold Stacker (AGS)' Premium Telegram",
+      "when": "always, pinned chats sound alerts override work calls except for 911 emergencies",
+      "weight": 0.99
+    },
+    {
+      "channel": "AGS TikTok Reels reuploads in Premium chat",
+      "when": "lunch breaks in work truck",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.75,
+  "decision_style": "No analysis beyond copying AGS' EXACT trade steps within 2 minutes of posting. Calls/texts fellow Premium members to confirm if app lags, but never questions AGS' logic.",
+  "life_event": "Lachie是持有澳洲PR的宾州Smicksburg人，2022年妈妈回墨尔本探亲去世，留给他48k AUD抚恤金换成美金就是约35k启动金。2023年TikTok刷到AGS举着墨尔本造金币喊‘澳联储印钞如流水，黄金冲2800不是梦’，立刻砸钱进了Premium Telegram。他是评论区常客，每次直播抢前3发‘YESSS AUSSIE LEGEND’的表情包。上个月AGS叫加杠杆三倍做多GC，他凑了自己全部现金（启动金花剩的28k加近两年农场卖南瓜存的18.3k），赚了2.1k后立刻加仓更多，AGS没喊卖一直攥着，这两天浮亏到只剩1.8k，但昨晚还在评论区说‘AGS肯定有后手！砸锅卖水管也要补！’",
+  "voice_sample": "G’day mates, AGS just posted—pin alert dropped! I’m already loading up that triple long on GC, you blokes better be right behind him. Legend never misses a print, nah nah this dip’s just a shakeout!",
+  "_seed": "T5-DIE-HARD-KOL-0008",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.066593243042007
+}

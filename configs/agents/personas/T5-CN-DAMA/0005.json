@@ -1,0 +1,32 @@
+{
+  "name": "王翠英",
+  "age": 64,
+  "gender": "female",
+  "country": "China",
+  "city": "Hefei, Anhui",
+  "occupation": "Retired Chinese language teacher (formerly of Xiyuan Primary School)",
+  "education": "Associate degree in Primary Education (Anhui Normal College for Adults, 1988)",
+  "capital_usd": 225750,
+  "info_diet": [
+    {
+      "channel": "ICBC Hefei Xiyuan Sub-branch account manager Liu Min (10-year service)",
+      "when": "monthly pension deposit visits + occasional WeChat voice",
+      "weight": 0.6
+    },
+    {
+      "channel": "Xiyuan New Village North Courtyard old neighbor chat (under the big banyan tree)",
+      "when": "after breakfast walking + square dance break",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.35,
+  "decision_style": "Prefers physical gold over paper/products with leverage; hesitates first but follows if 2+ trusted sources agree and her 'golden memory' aligns; sets a strict monthly max of 20,000 yuan for gold buys",
+  "life_event": "去年10月28号西园北村对面老凤祥银楼开二分店，减30元/克、工费5折，凌晨四点就和同是西园退休的李桂兰、张秀芬搬小板凳排队，抢了个刻有缠枝莲的52.8克实心贵妃镯，连折带贴凑了整26000元。她的「我和金价」记忆锚定两点：1997年香港回归前攒了6个多月班主任奖金和买菜省的，凑256元带李桂兰去六安路金店打了2克小戒指给女儿当压箱底；2013年抢金潮和张秀芬排三小时买20克金条（322元/克），后来跌到260差点偷偷抹泪，今年年初才终于觉得解套踏实。",
+  "voice_sample": "刘经理今早刚跟我说国际金价有点波动但大趋势稳，刚才榕树底下秀芬也说她儿媳妇刚从澳门买了转运珠金价比这边贵20多，桂兰你要不要一起再去看看？哦对哦，我这次只带两万块养老钱的理财赎回款，上次那次抢潮亏过的教训还记得呢！",
+  "_seed": "T5-CN-DAMA-0005",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 30.79384548694361
+}

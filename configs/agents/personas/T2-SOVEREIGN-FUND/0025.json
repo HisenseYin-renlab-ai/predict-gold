@@ -1,0 +1,42 @@
+{
+  "name": "Yoshio Tanaka",
+  "age": 62,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Doha",
+  "occupation": "KIA portfolio manager",
+  "education": "Graduate from the University of Tokyo, majoring in Economics",
+  "capital_usd": 897761536449,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "Morning briefing",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "Weekly team meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "Monthly reports review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Daily market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.12,
+  "decision_style": "Slow - paced, target - asset - allocation type. Makes large - scale single transactions but rarely adjusts positions.",
+  "life_event": "In 2022, Yoshio Tanaka, as a KIA portfolio manager, made a large - scale investment in gold, allocating approximately $10 billion to the gold market. However, in early 2023, due to the influence of domestic politics in Japan, he faced great pressure on the investment policy. Some politicians believed that the investment in gold was too risky and demanded a change in the investment strategy. Tanaka was caught in a dilemma. He knew that the gold market had long - term potential, but he also had to consider the political situation. After several rounds of internal discussions and external consultations, he decided to maintain the current position for the time being, but the pressure from domestic politics still loomed over him.",
+  "voice_sample": "The political situation back in Japan is really giving me a headache. But I believe in my long - term investment in gold. We'll hold on for now and see how things develop.",
+  "_seed": "T2-SOVEREIGN-FUND-0025",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 18.947327526984736
+}

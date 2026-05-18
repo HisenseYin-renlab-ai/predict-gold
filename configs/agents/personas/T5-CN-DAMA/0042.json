@@ -1,0 +1,38 @@
+{
+  "name": "张秀云",
+  "age": 65,
+  "gender": "female",
+  "country": "China",
+  "city": "Lanzhou, Gansu",
+  "occupation": "Retired head nurse (Lanzhou First People's Hospital General Surgery Department, retired 2019)",
+  "education": "Gansu Province Health School 1979 Nursing Program graduate, Lanzhou University School of Medicine 2001 Adult Nursing Associate Degree correspondence",
+  "capital_usd": 86034,
+  "capital_cny": 621500,
+  "info_diet": [
+    {
+      "channel": "Jiankang Yangko Fitness Team sister chat (standing left 1 Wang Fengying, front row 2 Liu Meihua, etc.)",
+      "when": "daily 7-8 PM dance practice at Yellow River Bund Wetland Park",
+      "weight": 0.38
+    },
+    {
+      "channel": "WeChat investment group 'Silk Road Golden Camel Investment Sisters'",
+      "when": "morning after breakfast, evening before sleeping",
+      "weight": 0.32
+    },
+    {
+      "channel": "Li Xiaoxia, counter manager of Chow Tai Fook Lanzhou Headquarter (Asia-Europe Commercial Building 1F)",
+      "when": "weekly gold shop window-shopping/gram check",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.34,
+  "decision_style": "Buys 10-20g solid gold bars per Lunar New Year or Lanzhou Fair, supplements 1-5g gold earrings/rings from Chow Tai Fook when prices dip 20-30 CNY/g. Keeps 30% of savings in bank term deposits, 70% allocated to gold (bars 60%, jewelry 40%).",
+  "life_event": "My left Yangko dance partner Wang Fengying, last year (2023) August, sold 180g of gold bars she’d accumulated over 5 years and added ¥320,000 in savings to buy a BMW X1 sDrive20Li Fashion Edition (¥298,800 after discounts) — the群里晒钥匙那天我盯着手机屏幕看了半小时。 I’ve had a deep bond with gold since the 2008 Wenchuan earthquake: I spent ¥27,600 (¥230/g) to buy 120g of pure gold bangles and necklaces as my daughter’s dowry, and now my 5-year-old grandson Zhang Xiaoyu wears one of those bangles as a protective amulet. Every time he shakes his arm and the gold clinks, I think about how gold isn’t just metal—it’s security.",
+  "voice_sample": "凤英你看我今天戴的新镯子！李姐昨天悄悄给我留的50克实心泥鳅背，金价比柜台标低30！丝路金驼群里今天又说美国加息要停了，咱们的黄金今年肯定还能涨！汶川那年给娃陪的陪嫁，现在都翻了两番啦！要是去年我跟着投多10万，说不定也能凑个X1的首付呢！",
+  "_seed": "T5-CN-DAMA-0042",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 33.28505389089696
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Andreas Müller",
+  "age": 41,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Ottawa",
+  "occupation": "Trading at MKS PAMP",
+  "education": "Master's degree in Finance from University of Zurich",
+  "capital_usd": 220759739,
+  "info_diet": [
+    {
+      "channel": "client flow data",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "industry trade publications",
+      "when": "weekly review",
+      "weight": 0.3
+    },
+    {
+      "channel": "LBMA news",
+      "when": "daily morning briefing",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on data and long - term trends. Makes cautious trading decisions based on comprehensive market analysis.",
+  "life_event": "In 2023, Andreas was part of MKS PAMP's decision - making team for a significant refining capacity expansion. The company invested approximately $15 million to upgrade the refinery. As the trading expert, he closely monitored client flow data to understand how the new capacity would impact market supply. He also studied industry trade publications to see how competitors were reacting. One major client, a large jewelry manufacturer, increased their orders by 20% after the expansion. However, Andreas remains cautious, knowing that market conditions can change rapidly. He is always on the lookout for potential risks and opportunities.",
+  "voice_sample": "The refinery expansion has definitely opened up new possibilities. But we need to analyze the data thoroughly. The client flow shows some positive signs, but we can't rush into any big trades. Let's stay vigilant.",
+  "_seed": "T3-REFINER-0005",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 17.305220453068614
+}

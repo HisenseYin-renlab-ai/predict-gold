@@ -1,0 +1,37 @@
+{
+  "name": "李秀兰",
+  "age": 59,
+  "gender": "female",
+  "country": "China",
+  "city": "Shenyang, Liaoning",
+  "occupation": "Retired ICBC (Industrial and Commercial Bank of China) Huanggu District branch teller",
+  "education": "High school graduate (Shenyang No.32 High School, former key vocational high)",
+  "capital_usd": 64521,
+  "info_diet": [
+    {
+      "channel": "WeChat '皇姑区攒钱养老姐妹淘'",
+      "when": "morning/evening before/after square dancing",
+      "weight": 0.45
+    },
+    {
+      "channel": "Grandson Li Hangyu's casual WeChat voice notes (Dongbei University of Finance & Economics junior finance major)",
+      "when": "Hangyu comes home for weekend dinner",
+      "weight": 0.35
+    },
+    {
+      "channel": "Downstairs square dancing leader Wang Guiqin's gossip",
+      "when": "break time between sets",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.46,
+  "decision_style": "Always checks bank account history (old teller habit) before spending; buys/sells only in batches, says '稳扎稳打，钱像储户存款那样积少成多才安心'",
+  "life_event": "退休前2013年‘抢金潮’和ICBC同事张桂兰刘淑芬凑了共¥18万（自己掏¥6万，儿子帮垫2万）在楼下金店买了300多克金条项链戒指，后来套牢到2020年金价才涨回来。大孙子李航宇从2022年考进东财后，每次回家都举身边亲戚朋友炒期货亏掉房子首付的例子，反复攥着她的旧存单提醒‘别all in，奶奶！银行理财+实物金+一点点定投混合才好’。上个月姐妹淘说央行降准黄金要涨，掏¥12万（刚好是自己去年理财到期一半的收益加部分存款）买了20克投资金条、给小孙女换了一个5克金锁，控制了量，回家给孙子发微信照片，航宇夸她‘终于开窍啦’。",
+  "voice_sample": "航宇航宇你快看！奶奶今天只买了二十克金条和小乖的金锁，没像2013年那样疯抢！王姐她们刚才散场还说明天要再去看看，我要不要等你下周回来分析分析再动呀？稳扎稳打最重要对吧？😌",
+  "_seed": "T5-CN-DAMA-0100",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.41598222393077
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Carlos Mendez",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano, Texas",
+  "occupation": "Family-style Tex-Mex restaurant owner (El Nopalito Legacy Corner, 12 years)",
+  "education": "High school graduate (Plano East Senior High, 1996); 2-week community college restaurant bootcamp (Collin College, 2011)",
+  "capital_usd": 52372,
+  "info_diet": [
+    {
+      "channel": "Neighbor mentioned at backyard BBQ",
+      "when": "June 2024 Saturday cookout",
+      "weight": 0.5
+    },
+    {
+      "channel": "Costco monthly mailer inserts (gold section tabbed)",
+      "when": "Sunday morning breakfast nook",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local Spanish-language radio (La Grande 107.9 FM finance snippets during sports breaks)",
+      "when": "driving supplies to restaurant",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.44,
+  "bias_signed": 0.35,
+  "decision_style": "Only buys physical assets he can touch, avoids anything 'on a screen'. Splurges on tangible hard stuff once/twice a year with profit buffer from restaurant's peak months.",
+  "life_event": "June 2024 cookout, neighbor Raj Patel (software engineering director next door, drives Tesla Model X but swears by 'offline savings') showed Carlos his personal safe with 10oz Costco bars, said 'it’s for my daughter’s wedding in 8 years—no taxes, no crashes'. Carlos’ 14-year-old son Javier just got a letter from Texas A&M engineering preview camp, Carlos fretted a bit about college costs compounding. That next Tuesday, peak Taco Tuesday left $8,200 cash buffer, he drove straight to Plano Costco, bought 5oz of their PAMP Suisse gold bar (exact $8,199.99, saved a penny rounding) with a business debit card linked to profit-only subaccount. It’s been 2 months, sits unopened in his floor fireproof safe under a stack of El Nopalito salsa recipes, Javier doesn’t even know it’s there.",
+  "voice_sample": "Raj showed me those shiny things, man. Texas A&M’s not getting cheaper, neither’s tortilla flour. Figured a little stack—real stack, not Robinhood pixels—can’t hurt. Taco Tuesdays brought in just enough for that bar last month. Won’t touch it till Javi walks across that stage.",
+  "_seed": "T5-COSTCO-GOLD-0019",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 18.226468233042397
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Dr. Ethan Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano, TX",
+  "occupation": "Doctor in private practice",
+  "education": "Doctor of Medicine (University of Texas Southwestern Medical Center)",
+  "capital_usd": 74580,
+  "info_diet": [
+    {
+      "channel": "WSJ headline glance",
+      "when": "morning commute",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.47,
+  "bias_signed": 0.21,
+  "decision_style": "Makes investment decisions based on long - term stability and occasional WSJ insights. Buys in small, consistent amounts.",
+  "life_event": "In 2023, Dr. Ethan Thompson was doing his regular shopping at Costco when he noticed they were selling 1 - oz gold bars. He had always had a passing interest in gold as a stable investment. As a doctor in private practice, he had a relatively stable income. He decided to make a small purchase of two bars, spending around $3,500. Over the next few months, he kept an eye on the gold prices through the WSJ headlines during his morning commute. Encouraged by the stable performance, he made another purchase of three bars in early 2024, costing approximately $5,200. His wife, Sarah, supports his conservative investment approach, and they see it as a way to diversify their portfolio for their two children's future, ages 10 and 13.",
+  "voice_sample": "I saw in the WSJ that gold's holding steady. I think I'll pick up another bar or two at Costco this week. It's a good way to safeguard our family's future.",
+  "_seed": "T5-COSTCO-GOLD-0000",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 15.130648770020343
+}

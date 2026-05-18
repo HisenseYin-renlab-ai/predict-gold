@@ -1,0 +1,37 @@
+{
+  "name": "Jacques Moreau",
+  "age": 50,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Paris",
+  "occupation": "PM at Winton Capital",
+  "education": "Master's in Finance from the University of Geneva",
+  "capital_usd": 17426672769,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefing",
+      "weight": 0.3
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "continuous monitoring",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.26,
+  "decision_style": "Makes decisions solely based on price signals, disregarding news. Enters large positions on price breakouts.",
+  "life_event": "In 2024, Winton Capital added an AI quant overlay layer to their trading strategies. Jacques, as the PM, was initially skeptical. However, after seeing the layer's performance in backtesting, he decided to integrate it into the live trading. In the first three months, the AI - assisted trades generated a profit of $120 million. But then, during a sudden market dip, the system misjudged, leading to a loss of $80 million. Despite this setback, Jacques believes in the long - term potential of the AI layer and continues to rely on price signals for trading decisions.",
+  "voice_sample": "The price is breaking out. The numbers don't lie. We're going in big on this one.",
+  "_seed": "T2-CTA-SYSTEMATIC-0022",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.914292233996093
+}

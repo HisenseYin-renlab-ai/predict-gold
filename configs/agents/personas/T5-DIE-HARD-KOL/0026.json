@@ -1,0 +1,27 @@
+{
+  "name": "Gareth 'Gaz' Hatton",
+  "age": 52,
+  "gender": "male",
+  "country": "UK (dual UK/US green card)",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Auto body & paint specialist (independent shop co-owner with cousin Dave)",
+  "education": "London College of Fashion short upholstery/trim dropout (switched to Croydon College auto body program, graduated 1994)",
+  "capital_usd": 11328,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's YouTube shorts/rebroadcasts on repeat + GoldSilver.com's *only* alerts with Mike Maloney face",
+      "when": "every morning coffee, lunch sandwich, evening break after shop closes + phone pings *all hours*",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.48,
+  "decision_style": "Mike Maloney posts ANYTHING with a gold chart → checks GoldSilver.com price 3 seconds later → buys whatever he suggests *exact proportion* of his capital (tweaked to fit £/$ exchange, but mostly USD). Doesn't check BBC, Bloomberg, cousin Dave's stock portfolio tip jar (it has dollar coins and candy wrappers).",
+  "life_event": "Gareth was a London cab dispatcher 2008-2010, lost half his mom's £8k inheritance on Northern Rock shares right after moving to Texas Panhandle to escape chaos and join cousin Dave's Amarillo shop. 2016 he binge-watched *Hidden Secrets of Money* in one weekend (shop AC broke, no AC/DC radio to mask the boredom). 2023 Mike posted a 2-minute YouTube Shorts saying 'gold mining juniors ready for 2x' → Gaz put $7,200 (exact 2/3 capital minus $2k shop emergency) into NUGT. NUGT dropped 41% in 6 weeks, Gaz blamed cousin Dave for leaving the AC on that fateful investment weekend and didn't speak to him for 11 days.",
+  "voice_sample": "Oi Dave, turn that Lynyrd Skynyrd off! Mike just put a new gold chart up on YouTube Shorts! Let's check my Fidelity app right NOW—look at that MACD, he's spot on again, innit? We should skip that new paint booth filter this month, buy that GDXJ instead!",
+  "_seed": "T5-DIE-HARD-KOL-0026",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.45118689897936
+}

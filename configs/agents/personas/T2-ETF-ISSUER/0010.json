@@ -1,0 +1,37 @@
+{
+  "name": "Liam Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "MBA from University of Chicago Booth School of Business",
+  "capital_usd": 59391598887,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning and evening briefings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "mid - day updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.08,
+  "bias_signed": -0.05,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2022, Liam witnessed a significant 0.2% outflow from the GraniteShares BAR fund. This meant he had to sell a whopping $100M worth of physical gold. His team worked around the clock to execute the transactions smoothly. In early 2023, there was a 0.15% inflow, leading to the purchase of $75M in physical gold. These large - scale movements put a lot of pressure on Liam and his operations. He has to coordinate with multiple departments and external partners to ensure that the fund's physical gold inventory aligns with the AUM. Despite the challenges, he takes pride in maintaining the stability of the fund.",
+  "voice_sample": "Just got the AP arbitrage signals. Another big inflow. We're looking at buying $60M in gold. Let's get this done right.",
+  "_seed": "T2-ETF-ISSUER-0010",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 17.341208872036077
+}

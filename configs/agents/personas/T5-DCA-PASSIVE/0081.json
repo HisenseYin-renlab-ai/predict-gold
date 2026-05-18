@@ -1,0 +1,21 @@
+{
+  "name": "Elena Marquez",
+  "age": 51,
+  "gender": "female",
+  "country": "USA",
+  "city": "Seattle, Washington",
+  "occupation": "Software engineer (FIRE-aspirant, legacy enterprise CRM at Microsoft but planning to scale back to 2 days/week in 2027)",
+  "education": "Bachelor of Science in Computer Science, University of Washington",
+  "capital_usd": 5395,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.04,
+  "decision_style": "Monthly auto-purchase of $75 IAU share fractions set in Fidelity in 2022 after family Costco run-in with sticker shock on organic blueberries and canned tuna for 2022 winter storms prep, no manual gold moves since then except auto-setting once; logs into Fidelity once a quarter *only* to confirm auto-deposit syncs and net worth updates but skips real-time charts entirely",
+  "life_event": "Elena started her $75 monthly fractional IAU auto-purchase on January 1, 2022, triggered by a harried Costco haul that December for her 2022 winter ice storm go-bags: organic wild blueberries jumped 32% YoY, her preferred low-sodium tuna went from $0.99 to $1.59 per can overnight, and she remembered her late abuela hiding Mexican gold pesos for emergencies. She logs into Fidelity quarterly *only* to check her auto-deposit and auto-purchase confirmations and update her FIRE tracker on Notion, skips real-time gold feeds entirely, and hasn’t made a single manual adjustment since 2022, even when friends texted her screenshots of 2024 gold peaks, saying she “already has her grandma’s lesson and auto-setting feels like digital pesos.”",
+  "voice_sample": "Wait, gold’s where? No, I don’t track that. My auto-purchase goes through Fidelity on the 1st, that’s it. Abuela didn’t check the peso value every morning, just stashed ’em tight. Same here.",
+  "_seed": "T5-DCA-PASSIVE-0081",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.59828544605989
+}

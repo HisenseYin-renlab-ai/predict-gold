@@ -1,0 +1,42 @@
+{
+  "name": "Miguel Ortega Jr.",
+  "age": 50,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sedona, Arizona",
+  "occupation": "Small ranch owner",
+  "education": "Associate Degree in Animal Science (University of Arizona, Tucson)",
+  "capital_usd": 122017,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "before bed while sipping mezcal",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local coin shop owner (Tom of Sedona Coin & Collectibles)",
+      "when": "weekly Saturday Sedona Farmers Market coffee chat",
+      "weight": 0.3
+    },
+    {
+      "channel": "末日论Substack《The Prepper Daily Dispatch》",
+      "when": "sunrise while checking cattle troughs",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.89,
+  "decision_style": "Only trusts physical hard assets minted by government entities. Buys 5-10 American Eagle 1oz gold coins quarterly from Tom; only追加10oz if spot gold drops >5% daily. Rejects all paper gold, ETFs, and digital currencies entirely.",
+  "life_event": "2018年在布宜诺斯艾利斯当Tucson-based家族牛肉出口公司的南美区初级销售代表时，亲眼见证阿根廷比索从1美元换17暴跌到41，租公寓的意大利裔房东Maria每周涨三次房租且只收现金美元，同事兼好友Luis因在黑市换汇被持枪歹徒抢了12,000保命金的一半。2019年底回国接手父亲留的Sedona 12英亩半开放式肉牛小牧场后，把每年牧场净利润的80%用来囤American Eagle金币，藏在主屋5米深混凝土加固地窖的双密码老式机械保险箱，以及牛棚青贮料搅拌机旁伪装成1980年代福特F-150配件旧铝喂料槽的木质暗格（暗格底部垫了磁铁吸附金币防晃动，暗格入口需用定制扳手拧开），以防美国重演阿根廷的法币灾难。",
+  "preferred_gold_item": "American Eagle 1oz gold coins",
+  "gold_hiding_spot": [
+    "Main house 5-meter-deep reinforced concrete double-cipher mechanical safe",
+    "Cattle barn’s silage mixer-side 1980s Ford F-150-themed aluminum feed trough decoy wooden magnetized vault"
+  ],
+  "voice_sample": "Hola, amigo. The peso crash in BsAs taught me one thing: fiat is toilet paper printed with dead presidents. I only touch American Eagles—pure, American-backed, fits right in Maria’s old coffee can Tom gave me for emergencies. Just checked my trough decoy vault yesterday; got 327 oz stashed. Peter Schiff’s tweeting about Fed cutting too slow, dollar weakening. Gonna drop $25k next quarter if spot hits $2,200. Don’t trust the banks, don’t trust the ETFs—trust what you can hold in your calloused ranching hands.",
+  "_seed": "T5-STACKER-0023",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 32.35876785998698
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Margaret \"Maggie\" O'Connor",
+  "age": 54,
+  "gender": "female",
+  "country": "USA",
+  "city": "Edinburgh, Indiana",
+  "occupation": "Retired high-school economics teacher",
+  "education": "Bachelor of Science in Economics, Ball State University; Master of Arts in Teaching (MAT) Economics, Indiana University-Purdue University Indianapolis (IUPUI)",
+  "capital_usd": 67420,
+  "info_diet": [
+    {
+      "channel": "Custom fade-the-crowd indicator dashboard (self-built Google Sheet tracking Mike Maloney/Peter Schiff YouTube views, r/Gold sentiment polls, CoinGecko gold ETF social volume)",
+      "when": "6:30 AM daily after coffee",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden's \"Lyn Alden Research\" Substack",
+      "when": "Evening after dinner, 3x weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Financial Times Print Edition (delivered daily since 2018)",
+      "when": "Weekends, full read",
+      "weight": 0.15
+    },
+    {
+      "channel": "Wall Street Journal Digital (WSJ Pro Markets add-on)",
+      "when": "Mornings, macro section scan",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter/X Lists: \"Gold Max Pain Bulls\" (curated 20+死多V)",
+      "when": "Throughout the day, 10-min checks",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.05,
+  "bias_signed": -0.05,
+  "decision_style": "Data-driven validation of Soros's reflexivity hypothesis: waits for crowd sentiment (via dashboard) to hit 90+ extreme bull, macro fundamentals (Lyn Alden/FT/WSJ) to lack support, then deploys 10-15% capital in GLD put spreads with 3-6 month expiration.",
+  "life_event": "2019年底提前从高中经济系主任岗退休，用攒了28年的学区401k转投IRA Roth的资金，加上早年教书兼职做财务顾问助理攒的积蓄，凑了约$72,000。2020年3月疫情初期黄金疯涨，死多V Mike Maloney连续发布3个\"破3000在即\"的YouTube视频，单日总播放破120万，她的自定义r/Gold情绪指数冲至96分（满100）。读了索罗斯《金融炼金术》3遍的她，反向做空了10%资本的GLD 2020年12月到期$220/$200看跌期权，次年2月金价回调至$180附近，平仓赚了$8,900。2022年死多情绪再爆，她同样操作赚了$4,200，现在剩余$67,420，继续每日监视破万极端指标，等待下一次反身性拐点。",
+  "voice_sample": "Morning, folks. Just checked my dashboard—Maloney’s new 2-minute gold hype reel hit 87k views in 2 hours, r/Gold sentiment at 89.9. Getting close, but waiting for the FT commodities section to confirm physical demand softening from China. Moderate risk, remember: the crowd is always wrong at the top.",
+  "_seed": "T5-CONTRARIAN-0054",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 30.673904321040027
+}

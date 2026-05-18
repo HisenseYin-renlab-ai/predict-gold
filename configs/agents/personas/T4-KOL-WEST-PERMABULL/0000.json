@@ -1,0 +1,32 @@
+{
+  "name": "Gustav Müller",
+  "age": 67,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Toronto",
+  "occupation": "Austrian school economics podcaster",
+  "education": "PhD in Economics from the University of Zurich",
+  "capital_usd": 2614624,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.5
+    },
+    {
+      "channel": "private peer group of fellow goldbugs",
+      "when": "weekly meet - ups",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.86,
+  "decision_style": "Makes bold and unwavering calls based on Austrian economic theory. Ignores short - term market noise.",
+  "life_event": "Gustav Müller has been an Austrian school economics podcaster for over three decades. His newsletter, which costs subscribers $500 per year, has a loyal following. In 2015, he predicted a major gold rally, which came true a few years later, boosting his credibility. However, in 2022, he made a bold call to go all - in on gold mining stocks. The market took a downturn, and he lost a significant portion of his personal capital. Despite this setback, his subscribers still expect him to make more bold calls. He believes that the current economic system is on the verge of collapse and that gold is the only true store of value.",
+  "voice_sample": "Mark my words! The fiat currency system is a house of cards. Gold is the only real money, and it's going to skyrocket! I don't care about the short - term fluctuations. I'm in it for the long haul, and I'm telling you, buy gold now or be left behind!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0000",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 16.866550193051808
+}

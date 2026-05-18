@@ -1,0 +1,37 @@
+{
+  "name": "Javi Mendez",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Austin, TX",
+  "occupation": "Gig worker (Uber rides downtown weekends, Doordash late-night Taco Cabana runs)",
+  "education": "UT Austin dropout (freshman year kinesiology, stopped 'cause tuition hikes killed him)",
+  "capital_usd": 12845,
+  "info_diet": [
+    {
+      "channel": "TikTok stock picks (@AustinStockBros, @PapaTonyTrades)",
+      "when": "between Uber pickups/Doordash waits",
+      "weight": 0.38
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-4AM Taco Cabana clean-up downtime scrolling on work phone",
+      "weight": 0.32
+    },
+    {
+      "channel": "Robinhood top movers",
+      "when": "first unlock personal phone each morning, last check before bed",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.34,
+  "decision_style": "Clicks 'Buy Max Fractional' first if it's top 3 Robinhood gold miners/plays, checks TikTok mentions + WSB flair tags immediately after, panics if it drops >10% same day, still blames Doordash drive-thru delays for missing 'perfect exits'",
+  "life_event": "Dropped out of UT Austin 2022 after semester tuition jumped 5%, moved into a cramped 1-bed with former kinesiology lab partner Mia. Mia showed him Robinhood in late 2023, bought his first NUGT fractional that night with $200 leftover Taco Cabana tips after seeing it #1 RH top movers and @AustinStockBros say 'Austin gold rush digital edition'. 2024 March NUGT popped 27% on a Fed pause whisper, Javi dumped $9k of saved 2023-2024 gig tax refund + emergency rent buffer in, Mia matched $1k. A week later it crashed 42% because of a small mine strike rumor RH didn't even flag. Now owes Mia $500, avoids eye contact at Taco Bell study nights (they're cramming for GEDs together now), but still checks RH gold top movers 17x/day.",
+  "voice_sample": "Dude wait RH just put GDXJ up #3 again, @PapaTonyTrades just posted a diamond hands meme with tacos last hour too — Mia said no more tax refunds, but I got $827 in last weekend ACL Uber surge left, yolo'ing that shit 🚀🌮🚀",
+  "_seed": "T5-ROBINHOOD-GOLD-0003",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 19.092028072918765
+}

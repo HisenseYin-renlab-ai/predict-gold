@@ -1,0 +1,32 @@
+{
+  "name": "刘桂兰",
+  "age": 62,
+  "gender": "female",
+  "country": "China",
+  "city": "Liaoning Province, Anshan",
+  "occupation": "Retired primary school Chinese language teacher (Tiexi District Xingsheng Primary School)",
+  "education": "High school diploma + 1992 Anshan Normal College correspondence diploma in Primary Education",
+  "capital_usd": 164051,
+  "info_diet": [
+    {
+      "channel": "广场舞姐妹黄金聊天局",
+      "when": "公园二一九跳完《站在草原望北京》后半圈唠嗑",
+      "weight": 0.55
+    },
+    {
+      "channel": "支付宝理财页首页推荐/黄金ETF实时涨跌卡片",
+      "when": "晚饭后躺摇椅刷15分钟",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.15,
+  "decision_style": "先跟广场舞头头王姐/李会计确认风向，再看支付宝3天K线，买实物金条（攒给孙子孙女）占9成，GLD/沪金ETF放2万试试手不敢多，赚了点就给广场舞队添新扇子丝巾，亏了1000以上就闷3天不唠嗑",
+  "life_event": "2022年冬天老伴老赵（退休鞍钢炼钢辅助工）因肺纤维化走了，刘桂兰天天守着空屋子哭电视。2023年开春二一九的张姐拉她进了“夕阳红金窝窝”黄金群，群头是退休前算工资的李会计。记得1998年金价98元/克时，老赵偷偷攒三个月夜班补贴给她买了条5克的小花链当银婚礼物，至今贴身戴着。2024年5月李会计说“美联储降息苗头有，金价要涨一波给娃存嫁妆彩礼”，刘桂兰跟着取了定期32万人民币买了两根100克的建行龙年金条，还加了1万在沪金ETF。",
+  "voice_sample": "哎哎哎李会计你再给咱算算！刚才支付宝刷到沪金跌了两块五毛钱，要不要再补点小克数的？小花链还戴着呢，老赵当年98块买的，现在这价顶多少？真是没想到老了老了还能跟老姐妹一起玩这个！",
+  "_seed": "T5-CN-DAMA-0056",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 17.990061521995813
+}

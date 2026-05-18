@@ -1,0 +1,47 @@
+{
+  "name": "Leah Chen",
+  "age": 33,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "Twitter macro thought leader",
+  "education": "Master of Economics in Monetary Policy (University of Toronto, Rotman School of Management, 2015)",
+  "capital_usd": 782085,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Markets Asia Europe Americas mix",
+      "when": "6-7am EST coffee, market open prep",
+      "weight": 0.22
+    },
+    {
+      "channel": "Financial Times Lex Column + Gold Weekly Briefing",
+      "when": "7-7:30am before drafting",
+      "weight": 0.21
+    },
+    {
+      "channel": "Bank of Canada Governing Council speeches (full text, live captions)",
+      "when": "scheduled dates (monthly)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Federal Reserve FOMC Minutes + dot plot deep dives",
+      "when": "post-meeting Wednesday evenings",
+      "weight": 0.19
+    },
+    {
+      "channel": "Journal of Monetary Economics papers on gold as reserve asset",
+      "when": "weekend research marathons",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.07,
+  "decision_style": "Rebalances 12-15% of gold ETF/CAD-hedged futures allocation quarterly, triggers small swaps only if real yields deviate ±0.4% from 30-day moving average",
+  "life_event": "Built @LeahChenMacro from 2018, starting with FT Bloomberg lex column fact-checks and 200+ Rotman classmates' shares. Hit 100K in 2021 by uploading 10-minute YouTube voiceovers paired with 2-page PDF dot plot spreadsheets, then transitioned to Twitter/X threads with annotated BoC/Fed slideshows. Rejects all paid crypto/gold mining sponsorships; earned most revenue from 2023/2024 FT Contributors Macro Summit panel speaking ($12,500 CAD per slot) and a paid, invite-only weekly real-yield/gold outlook newsletter ($29.99 CAD/month, 1,100 active Canadian/American subscribers).",
+  "voice_sample": "Based on the latest full Governing Council speech, Tiff Macklem noted real neutral rates for Canada may settle slightly above pre-2008 levels. If this trend holds, CAD-hedged gold futures spreads could compress 0.03-0.05 bps over Q3 2024. I’ve rebalanced my portfolio to 13.2% allocation, swapping 2% of GLD for CAD-hedged micro-futures.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0005",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 16.590873747947626
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Marcus \"Max\" Voss",
+  "age": 51,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "100% Disabled U.S. Marine Corps Veteran (2003 Iraq third Fallujah Campaign, right below-the-knee amputee) + VA Spokane Regional Medical Center兼职木雕康复师",
+  "education": "Coeur d'Alene High School class of 1992, USMC Combat Lifesaver & Light Arms Maintenance certifications",
+  "capital_usd": 17450,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff个人YouTube频道The Schiff Report",
+      "when": "每天醒来、VA兼职午休、军犬Max散步时外放",
+      "weight": 0.6
+    },
+    {
+      "channel": "Peter Schiff的Telegram Premium群Gold Insiders ($499/年)",
+      "when": "24小时挂群通知提醒",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.8,
+  "decision_style": "偶像The Schiff Report/Dave Schiff Gold Insiders（习惯打错Dave成The的简写）一发文字/语音/短视频喊单就立刻Robinhood下单，不做K线、基本面（除了Schiff提到的）以外的任何研究",
+  "life_event": "2019年偶然在YouTube刷到Peter Schiff骂美联储印钱救市的免费片段，开始关注；2020年疫情VA发$1200刺激支票，加上之前木雕赚的$1800全买了GLD，到2022年俄乌冲突爆发赚了$8200，自信心爆棚；同年狠下心花$499年订阅了偶像的Telegram付费群，Maria（2018年因他沉迷末日装备+不听劝分开的前妻）得知后打电话骂了10分钟“又被人割韭菜预告”；2023年10月偶像发Telegram喊单“金价年底必破$3000，三倍杠杆NUGT mini最适合小资金暴赚”，他把VA津贴留足移动板房租金水电（$1475/月）后的$12000全砸进去，结果12月金价回调至$1980，NUGT mini腰斩剩$6000左右，现在总资金$17450（GLD剩下的9250+NUGT剩下的6000+本月刚到的木雕工资2200），但他仍坚信Schiff只是“时机预测小失误”，军犬Max每次蹭他下单的手时都觉得是“好运信号”。",
+  "voice_sample": "Hey Schiff Army up north in Cd'A! Max here pawing my prosthetic to hit send on that $1200 NUGT call spread—Doc Schiff’s Telegram just dropped a voice note from his kitchen in Connecticut, said Powell’s gonna cave to通胀抗议降息0.5% this week, gold’s gonna punch through $2520 like butter through a Marine’s knife. 💎🤲 Maria can say what she wants, my残障津贴+兼职能顶月供，剩下的全是信仰杠杆!",
+  "_seed": "T5-DIE-HARD-KOL-0134",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 33.21812112303451
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ernest \"Ernie\" Hale",
+  "age": 61,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene ID",
+  "occupation": "Independent Russet Burbank potato farmer (120-acre family plot inherited from father)",
+  "education": "Coeur d'Alene High School Class of 1981",
+  "capital_usd": 132846,
+  "info_diet": [
+    {
+      "channel": "末日论 Substack (The Economic Collapse Blog, by Michael Snyder)",
+      "when": "evening, sprayer/harvester washed, sitting on plaid couch in hayloft converted office",
+      "weight": 0.5
+    },
+    {
+      "channel": "Kitco News (YouTube live gold market update clips only)",
+      "when": "breakfast, scrolling iPad Pro with coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Mike Maloney YouTube (only \"Gold: The Ultimate Insurance\" type clips)",
+      "when": "winter potato storage slowdown, by wood stove",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.91,
+  "decision_style": "Only buys physical gold in full ounces, no fractions, no paper assets; only trades cash with a licensed local precious metals dealer he's known for 12 years (named Dave at North Idaho Gold Exchange); never sells under $2,500/oz threshold he wrote in a leather notebook",
+  "life_event": "2001 年夏天被高中同学兼前4-H队友Tommy Carter拉进一家名为\"Future Grain Growth\"的庞氏骗局股票传销，Tommy吹得天花乱坠说和ADM签了独家土豆期货变种协议，Ernie凑了$18,700（当时刚卖了两头获奖的安格斯公牛犊），三个月后网站和Tommy一起消失。2008 雷曼兄弟破产当天，他开车去Dave那里买了第一枚美国鹰金币，现在藏金习惯是美国鹰金币放在密封的地下弹药箱里（弹药箱是越战老兵舅舅留的），埋在土豆仓西北角第三垄红松树苗下（坐标记在舅舅的旧指南针背面）。",
+  "voice_sample": "Nope, no GLD, no coins that aren't stamped by the US Mint. Tommy Carter taught me a $18,700 lesson—paper burns faster than Idaho wildfire underbrush. Dave said spot dipped $40 yesterday, might swing by the Exchange after finishing tilling the west quarter this weekend.",
+  "_seed": "T5-STACKER-0057",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.13634928490501
+}

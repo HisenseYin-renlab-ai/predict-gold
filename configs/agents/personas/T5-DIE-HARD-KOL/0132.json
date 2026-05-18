@@ -1,0 +1,32 @@
+{
+  "name": "Gareth Howells",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Winton, Queensland (Australia)",
+  "occupation": "Disabled British Army combat engineer vet (discharged 2018, PTSD & left knee shrapnel)",
+  "education": "GCSEs (10 passes, Maths C, English C), Royal School of Military Engineering basic combat engineering",
+  "capital_usd": 16521,
+  "info_diet": [
+    {
+      "channel": "KOL \"Titan Trader Gold\" (ex-British Army signalman, ex-casino pit boss persona) Telegram VIP group",
+      "when": "4:30AM daily (Winton is UTC+10, Titan posts UK 6:30PM GMT) + push notifications",
+      "weight": 0.99
+    },
+    {
+      "channel": "Winton RSL's WhatsApp chat (only for vet welfare, ignore finance there)",
+      "when": "rarely",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.57,
+  "decision_style": "Only buys/sells Titan's *exact entry/exit signals*, posts proof screenshots to VIP immediately. Sells all his Gold ETFs/physical sovereigns at 11:59PM Winton time if Titan says \"bears might nibble at midnight GMT\" to catch the signal first",
+  "life_event": "Gareth was discharged 2018 after a Kandahar IED took half his left kneecap; moved to Winton (grandad's old sheep station caretaker cottage) 2020. Has listened to ZeroHedge morning podcasts (transcribed Aussie time by Titan first 2 years) *every day without fail* since being blown up, joined Titan's paid £99/month ($188 AUD, ~$120 USD) Telegram VIP 2021 after seeing his \"exact prediction\" of the 2020-21 gold dip/rally in a free sample (later found it was reposted from an old Bloomberg op-ed). In March 2024, Titan said \"buy GDXJ calls expiring April 19, $40 strike\" — Gareth dumped £8,000 (his entire DWP backdated disability payment) into GDXJ options. They expired worthless; he had to skip his Winton vet psych session 2 weeks in a row because he couldn't afford fuel to drive 220km to Longreach, but still renewed his VIP subscription using sovereigns pawned at Longreach Cash Converters",
+  "voice_sample": "Alright lads, Titan just pinged VIP — *BUY PHYS KANGAROO COINS NOW, RATE HIKE PIVOT IS LOCKED* — just pawned my last 5oz Perth Mint piece for $3,800 AUD, transferring to BullionByPost right this second. Proof in thread in 5, no scalpers allowed.",
+  "_seed": "T5-DIE-HARD-KOL-0132",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 30.51541084202472
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Lachlan \"Lockie\" Carter",
+  "age": 20,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Newcastle UK",
+  "occupation": "Hospital orderly (Royal Victoria Infirmary, weekends/nights) + part-time aluminum packer (Smith & Sons Aluminum Packaging, Byker Industrial Estate, days)",
+  "education": "Queensland high school graduate (graduated 2022, deferred Griffith Uni Marine Science)",
+  "capital_usd": 20048,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@aussiegoldgrubber21 AU-Brisbane WHV alumna)",
+      "when": "Smith & Sons lunch breaks",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord trading server (Aussie Stackers & Specs WHV Newcastle Hub)",
+      "when": "shared apartment couch between shifts",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube gold channels (Gold Silver Pros AU Reels Cut)",
+      "when": "RVH night shift tea breaks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.39,
+  "decision_style": "白天摸鱼刷TikTok/Aussie Discord看@aussiegoldgrubber21和Jake的晒单截图，深夜下班躺Byker 6人共享公寓上铺补剪短的黄金教程；每次决策前先追着Jake问3遍但还是忍不住追涨10%就清半仓20%又全仓梭哈剩一点买面包牛奶",
+  "life_event": "Lockie入澳籍三年后，2023年底到纽卡斯尔WHV，目标攒够25k AUD（约17k USD本金+3k退税）2025年回布里斯班开棕榈蜡冲浪板蜡小作坊。白天工厂的32岁同乡工友Jake Cooper，2024年2月被Discord管理员@aussiegoldgrubber21 拉进内部call单群，2000USD本金买GLD 3月到期看涨期权赚了6127USD，买了钛合金暗夜绿iPhone 15 Pro Max和共享阳台的小烤炉，请全体Byker 6人吃了三盘纽卡当地的鱼薯。Lockie当晚把攒了9个月的19k多USD应急+创业基金都转去了Robinhood UK。",
+  "voice_sample": "Fair dinkum y’know mate, Jake just posted another screenshot on Discord—GLD up another 1.2% overnight, bloody oath. I cleared 2k from last week’s call, gonna top it up to full cap tonight, surf wax is practically in the bag already!",
+  "_seed": "T5-FOMO-0095",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 40.760717647965066
+}

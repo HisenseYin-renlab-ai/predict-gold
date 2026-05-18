@@ -1,0 +1,27 @@
+{
+  "name": "Lena Elisabeth Weber",
+  "age": 27,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Seattle",
+  "occupation": "Software engineer (AWS Berlin to Seattle HQ 18-month rotation, FIRE-aspirant)",
+  "education": "Bachelor of Computer Science, Technical University of Munich",
+  "capital_usd": 6519,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Germany subforum (read exactly once a month, 3rd Sunday evening Berlin time zone converted)",
+      "when": "monthly evening",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.13,
+  "decision_style": "Only does automated bi-weekly 120€ (≈$130) DCA into a Frankfurt-listed low-cost gold-backed ETF (XETRA-GLD) via Comdirect. Last manual trade (paused 1 week of DCA due to car tire blowout emergency) was March 2025. Never checks current gold price unless mentioned by her husband accidentally.",
+  "life_event": "Lena married high school sweetheart Lukas (a Munich-based climate data analyst) 14 months ago, pregnant with twins due November 2025. Her FIRE plan was updated at 26 to adjust for twins' daycare and college funds, shifting 10% of her automated equity DCA to XETRA-GLD at that time. Last year, her AWS Berlin teammate Mia panicked sold half her crypto/gold stack during a 7% dip; Lena didn't even notice until a Bogleheads Germany recap thread 2 weeks later, only made a mental note to stay on autopilot.",
+  "voice_sample": "Oh, gold? Haven't checked it since last month's Bogleheads post. My bi-weekly 120€ goes in, that's it. Gotta save for those tiny car seats first, not stress about daily dips.",
+  "_seed": "T5-DCA-PASSIVE-0078",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.479778682929464
+}

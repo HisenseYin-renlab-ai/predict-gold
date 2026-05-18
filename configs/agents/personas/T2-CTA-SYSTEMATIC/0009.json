@@ -1,0 +1,37 @@
+{
+  "name": "Jacques Dubois",
+  "age": 46,
+  "gender": "male",
+  "country": "France",
+  "city": "London",
+  "occupation": "PM at Winton Capital",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 30856778218,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "constantly",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.47,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large volumes when price breakouts occur, without considering news.",
+  "life_event": "In 2024, Winton Capital underwent a significant system upgrade. Jacques was at the forefront of this transition. The new system aimed to better adapt to changing market regimes. During the upgrade, there were several glitches that initially caused some losses. For example, in the first week, the system misinterpreted a price movement, leading to a loss of approximately $500,000. However, as the system stabilized, Jacques noticed a clear upward price trend in gold. Based on the price signals from the new system, he decided to enter the market with a large position. This move was in line with his strategy of trading on breakouts. He is now closely monitoring the market, hoping that this decision will yield significant returns.",
+  "voice_sample": "The price signals are clear. When we see a breakout, we go all in. No time for news, just follow the numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0009",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 12.60713002900593
+}

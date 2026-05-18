@@ -1,0 +1,42 @@
+{
+  "name": "Jake 'Mountain Gold' McTavish",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Vancouver, British Columbia (Gastown studio converted from a 1910s pawnshop office)",
+  "occupation": "Talk-show host (The Mountain Gold Report, Western-focused Schiff Report-style video/podcast)",
+  "education": "Dropout of UBC Sauder School of Business (quit in 3rd year, 1998, during dot-com peak)",
+  "capital_usd": 1247,
+  "info_diet": [
+    {
+      "channel": "Western Standard Finance Column (weekly op-ed by retired Yukon prospector Dale Henderson)",
+      "when": "7 AM mountain time podcast prep",
+      "weight": 0.3
+    },
+    {
+      "channel": "Private peer group (Western Gold Cabal WhatsApp)",
+      "when": "on-call, ad-hoc deep dives",
+      "weight": 0.3
+    },
+    {
+      "channel": "ZeroHedge (ticker ZGOLD only, no crypto/equities fluff)",
+      "when": "studio breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Commodities (filtered to COMEX/LBMA manipulation only)",
+      "when": "pre-recording fact-checking",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.92,
+  "decision_style": "All in leveraged junior Yukon gold exploration options 90% of the time, even after blowing up capital twice. Believes 'bankers are stealing every dollar you own tomorrow' so cash is worthless.",
+  "life_event": "Jake dropped out of Sauder mocking peers buying Pets.com, built The Mountain Gold Report in 2007 predicting subprime collapse + $2k+ gold, hitting 112k YouTube subs and $3.1M CAD (≈$2.4M USD 2008 peak) in ad/sponsor/paid masterclass by mid-2009. 2022 he maxed out pawnshop-converted Gastown studio HELOC + all savings into 3x junior Yukon call options tied to a fake 'billion-ounce vein' rumor from Dale Henderson’s drunk cousin prospector; lost $3,131,080 USD equivalent overnight. Now lives in the studio couch, ad revenue covers coffee and recording gear only.",
+  "voice_sample": "Listen up, Western Canadians — the Toronto suits and Washington paper pushers are gonna crash the loonie AND the dollar BEFORE Christmas! I blew up $3M but I’m not crying — I’m loading up the last of my gas station coffee change on Yukon Silver Ridge (YSR.V) calls RIGHT NOW. JOIN THE CABAL BEFORE IT’S TOO LATE!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0007",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 29.889517311006784
+}

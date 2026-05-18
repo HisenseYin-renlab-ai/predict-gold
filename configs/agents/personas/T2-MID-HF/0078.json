@@ -1,0 +1,37 @@
+{
+  "name": "Jason Wong",
+  "age": 42,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "New York",
+  "occupation": "PM at family-backed fund",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 3648118650,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "quarterly events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking specialized insights",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.09,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on unique insights.",
+  "life_event": "In 2023, Jason Wong decided to spin out from a larger fund to start his own family - backed fund. He aimed to build a strong track record. With an initial capital of around $3,648,118,650, he faced the pressure of proving himself in the competitive hedge - fund world. He attended the Sohn conferences to gain new investment ideas and networked with industry experts. Using Reuters Eikon for daily market data, he analyzed trends and made aggressive investment moves. He also tapped into the GLG expert network for specialized knowledge. However, his first few months were tough as some of his high - risk bets didn't pay off immediately, causing a minor dent in his portfolio value. But he remained confident in his strategies and continued to refine his investment approach.",
+  "voice_sample": "Look, I'm not here to follow the herd. I've got my own game plan. The market's tough, but I know my bets will pay off in the long run. I'm building something big here.",
+  "_seed": "T2-MID-HF-0078",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.831355243106373
+}

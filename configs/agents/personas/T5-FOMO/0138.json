@@ -1,0 +1,47 @@
+{
+  "name": "Kyle 'K-Roo' O'Malley",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boise, Idaho",
+  "occupation": "Used car salesman (at Downtown Boise Auto Barn)",
+  "education": "High school dropout (earned GED at 20)",
+  "capital_usd": 8451,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers",
+      "when": "阳了在家第一天起至今，每次发烧发汗间隙刷",
+      "weight": 0.32
+    },
+    {
+      "channel": "Twitter gold KOLs",
+      "when": "手机自动刷新后台时扫推文",
+      "weight": 0.2
+    },
+    {
+      "channel": "Crypto-Gold Fusion Discord (5个群分别是'Precious Crypto Crew'等)",
+      "when": "醒着超过20分钟就挂语音潜水",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "手机提示音一响立刻摸",
+      "weight": 0.1
+    },
+    {
+      "channel": "Instagram finance reels",
+      "when": "Discord没人说话刷点放松（还是炒金/加密相关）",
+      "weight": 0.13
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": -0.1,
+  "decision_style": "看哪个群/哪个KOL喊得最响最快买小单试水，涨5%就追满之前看好的金额，跌一点就蹲群等'抄底信号'",
+  "life_event": "2025年6月初Boise Auto Barn爆发群体感染，K-Roo34岁生日第二天测出两条杠，请假躺出租屋（和金毛Roo住）刷手机，第一天TikTok刷到@CryptoGoldGuru喊'黄金-加密共振大周期今晚启动！'，脑子一热搜了带共振标签的5个Discord秒进，当天晚上Twitter KOL @BoisePreciousDave（群友说本地的靠谱）晒了半小时前赚的$720 NUGT截图，群里还有20+人晒10%-20%的涨幅，K-Roo忍不住转了信用卡预借的$3000+自己卖车攒的应急备用金里的$5200（凑了$8200，留$251给Roo买罐头和自己的泰诺）追满NUGT和一个叫XGLD的加密代币。",
+  "voice_sample": "Oi Dave (本地那个喊单的KOL)! XGLD刚拉了个小尖尖你看见了不？要不要再加点？我信用卡还剩两千多的预借额度哎！等Roo退烧了咱们去Barn后面聊？",
+  "_seed": "T5-FOMO-0138",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.298980523017235
+}

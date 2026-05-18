@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Chen",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 848304596,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "Annual events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "Daily scrolling",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Work hours",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.14,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold bets based on personal research rather than following the herd.",
+  "life_event": "In 2022, Ethan was managing a significant portion of the fund's assets. After a series of market downturns, he decided to return $100 million in capital to the founders. This was a bold move, as it reduced the fund's scale and potential returns. He believed that the market was too volatile and wanted to protect the founders' interests. His colleagues thought he was being overly cautious, but Ethan was confident in his decision. Since then, he has been more risk - averse, but still maintains an aggressive stance when he sees clear opportunities. He closely monitors macroeconomic indicators on Reuters Eikon and participates in Twitter macro circles to stay updated. At the 2023 Sohn conference, he presented his bearish view on the gold market, which was well - received by some but criticized by others.",
+  "voice_sample": "I've seen too many market pitfalls. Returning that capital was the right call. I'm still going to bet big when I know I'm right, but I'm not taking unnecessary risks. Gold's looking weak, and I'm sticking to my short position.",
+  "_seed": "T2-MID-HF-0084",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.174887478002347
+}

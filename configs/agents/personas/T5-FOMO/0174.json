@@ -1,0 +1,47 @@
+{
+  "name": "Chloe Chen",
+  "age": 25,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Memphis TN",
+  "occupation": "Night-shift pediatric nurse (Le Bonheur Children's Hospital ER)",
+  "education": "Bachelor of Nursing (University of Queensland, transferred to University of Memphis senior year to be with mom)",
+  "capital_usd": 15287,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-night-shift 7-9AM scrolling Reddit before bed",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugTony, @SqueezeTheBar)",
+      "when": "12-1AM break in ER supply closet",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (Memphis Retail Raiders, #gold-squeeze)",
+      "when": "2-3AM quiet ER downtime",
+      "weight": 0.2
+    },
+    {
+      "channel": "Instagram finance reels (@BullishNurseChloe's mutual @SqueezeMamaAus)",
+      "when": "post-nap grocery run check-ins",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC podcast (Closing Bell Overtime clips)",
+      "when": "commute to/from hospital",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.02,
+  "decision_style": "Reacts immediately to Discord @everyone pings and WSB gold flairs. Screenshots mutual nurses' Discord wins to motivate herself. Scales in small then dumps savings last second when hype peaks.",
+  "life_event": "Chloe transferred from Brisbane to Memphis last year after mom Linda had a mild stroke, now splits rent ($1,100 total) with her. Grew up hearing dad (a Queensland miner who died in 2020) talk about 'gold as the only real backup', which makes her extra sensitive to squeeze talk. In October 2024, Memphis Retail Raiders' admin posted a leak thread saying GLD was 'next GME'—Linda even lent her $3k extra to 'honor dad's legacy'. Chloe dumped her entire $12,287 + Linda's $3k ($15,287, exact capital now minus fees she already paid) into 3x GLD calls expiring November 15th. Three days later, CPI came out lower than expected, calls plummeted 89%, and she lost $13,600. She lied to Linda saying she only lost $500 and is now working extra overtime shifts every other weekend.",
+  "voice_sample": "Guys GUYS look at @GoldBugTony’s chart AND Memphis Retail Raiders’ admin just pinged everyone—he said CME futures are seeing insane open interest!! I’m scaling in another $2k this supply closet break (don’t tell charge nurse Maria) 😤🤞#GLDSqueeze #HonorDad",
+  "_seed": "T5-FOMO-0174",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.988603087957017
+}

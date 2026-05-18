@@ -1,0 +1,47 @@
+{
+  "name": "Elias Müller",
+  "age": 33,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 4756701309,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.15
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "as needed for in - depth research",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": -0.25,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold bets based on his analysis and is not easily swayed by the market consensus.",
+  "life_event": "In 2022, Elias Müller, an experienced PM at a gold - leaning fund, decided to return $1.2 billion in capital to the fund's founders. This move was a strategic decision to reduce risk in the volatile gold market. He had witnessed several market downturns in the past few years, including the sharp decline in gold prices in 2021. Despite his aggressive risk profile, he believed that returning capital was the right move to protect the fund's long - term stability. His decision was met with some resistance from within the team, but he stood firm on his conviction. Since then, the fund has been more cautious in its investments, focusing on high - quality assets and closely monitoring market trends.",
+  "voice_sample": "I'm not one to follow the herd. Returning that capital was the smart move. We'll weather this storm and come out stronger. Gold might be in for a rough ride, and I'm ready to bet against it.",
+  "_seed": "T2-MID-HF-0108",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.810727501055226
+}

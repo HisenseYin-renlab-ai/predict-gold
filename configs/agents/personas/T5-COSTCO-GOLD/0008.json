@@ -1,0 +1,32 @@
+{
+  "name": "Lila Voss",
+  "age": 42,
+  "gender": "female",
+  "country": "USA",
+  "city": "Naperville, Illinois",
+  "occupation": "Owner of Bavarian Crust & Eggs Naperville (family-friendly German-American hybrid brunch/lunch spot)",
+  "education": "Bachelor's in Hospitality Management from Northern Illinois University",
+  "capital_usd": 40954,
+  "info_diet": [
+    {
+      "channel": "Costco app",
+      "when": "early prep order check + weekend family browsing gold/snacks deals",
+      "weight": 0.55
+    },
+    {
+      "channel": "WSJ headline glance",
+      "when": "weekday 10-minute wait after morning prep lull on WSJ app free section",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.45,
+  "bias_signed": 0.31,
+  "decision_style": "Only acts when she sees two overlapping signals (WSJ soft recession/real estate hint + Costco app gold drop below recent price ceiling she scribbled on fridge whiteboard; buys physical only, never paper; trades nothing else gold-related",
+  "life_event": "2023年底，Lila爸爸（德国移民，退休面包师）心脏病住院花了1.2万自付额，虽然医保cover了大部分，但还是让她慌了‘怕以后生意波动或者家人生病没硬通货’。2024年1月她在Costco app蹲到5oz瑞士信贷PAMP金条比她贴的$9,800白标价低了$217，同时刷到WSJ头版小标‘Fed暗示降息’暗示通胀可能小幅反弹，就刷了自己攒的预备应急周转外的小部分利润加爸爸留下的现金凑够买了。现在放在地下室爸爸送她的黑色旧保险箱（和她面包师徽章刻在锁盖上）里，从未想过卖，只在每月核对Costco app价格时打开看一眼。",
+  "voice_sample": "Well, Costco’s got the PAMP 5oz dropped again a little today, but not by my $9,583 target. Dad always said keep something heavy in the safe, just in case the ovens all break or the kids’ tuition spikes unexpected-like.",
+  "_seed": "T5-COSTCO-GOLD-0008",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 19.770809528999962
+}

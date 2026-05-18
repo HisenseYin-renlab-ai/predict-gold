@@ -1,0 +1,37 @@
+{
+  "name": "Marcus Carter",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Detroit, Michigan",
+  "occupation": "Junior Manufacturing Engineer (Ford Motor Company Flat Rock Assembly Plant satellite office)",
+  "education": "University of Detroit Mercy Bachelor of Science in Computer Science",
+  "capital_usd": 6896,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@GldDegenKing, @0DTE_Wizard, @Options_Junkie)",
+      "when": "commute, bathroom breaks, 15-min work摸鱼",
+      "weight": 0.45
+    },
+    {
+      "channel": "DET 0DTE Degens Discord (#signal-blast, #gld-channel)",
+      "when": "30-min lunch break, post-work 8-10 PM",
+      "weight": 0.35
+    },
+    {
+      "channel": "Reddit r/options",
+      "when": "late night 10:30-11 PM (casual loss/gain validation)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.13,
+  "decision_style": "Daily 9:15 AM开盘必下单，止盈止损全凭当天心情波动的阈值，群里或Twitter有call单带🔥🔥🔥🔥或连续@的信号就all-in部分资金",
+  "life_event": "底特律福特卫星厂负责优化焊装PLC的26岁Junior，上个月扣完半年加班费和底特律人才引进补贴的第一笔尾款剩$6,896。从焊装车间蹲黑盒测试的同事Jake（带他入坑车模收藏的老友）拉进了本地黑单白单快速交流的“DET 0DTE Degens”Discord，Jake晒出1天赚$3,120的GLD 2PM expire call单截图后，当天他摸鱼冲了$500，赚了$82，当晚去Downtown的Lumen酒吧连喝3杯龙舌兰日出，觉得多巴胺爆炸比改3天3夜的PLC程序debug爽100倍。之后每天必开盘15分钟内下单，不管美联储利率、黄金ETF持仓，上周三亏了$1,217也没心疼，反而第二天开盘前更兴奋，主管Lisa找他谈了两次焊装任务进度拖后的问题，他还笑着狡辩‘练的是快速决策逻辑，对优化生产线节拍有用’",
+  "voice_sample": "Yo Jake，DET群刚才@全体的GLD 3050 call有搞头吗？🔥🔥🔥开盘价稳得像焊装夹具，但氛围够嗨，我先冲$1,000试试爽不爽",
+  "_seed": "T5-OPTIONS-DEGEN-0014",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 25.891103693051264
+}

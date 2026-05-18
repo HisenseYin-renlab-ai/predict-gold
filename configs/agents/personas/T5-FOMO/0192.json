@@ -1,0 +1,37 @@
+{
+  "name": "Jasper Hale",
+  "age": 27,
+  "gender": "male",
+  "country": "UK",
+  "city": "Bremen, Germany",
+  "occupation": "Commission-only expat-focused mortgage broker (covering German properties for UK buyers)",
+  "education": "Bachelor's in International Business (University of Portsmouth)",
+  "capital_usd": 5457,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Squawk Box Europe on 1.5x)",
+      "when": "morning bike commute to Bremen Neustadt office",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "slow office hours, dead expat lead lulls",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on, vibrate triple for 5%+ moves",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": -0.01,
+  "decision_style": "Follows Reddit DD threads *but* defaults to CNBC Squawk for initial confirmation, panics 30 mins after any Robinhood triple alert regardless of logic",
+  "life_event": "Jasper quit Berlin-based expat mortgage startup Zillow Germany in 2023 after founder fired him for missing Q3 targets tied to commission cuts, moved to cheaper Bremen to freelance. His ex-colleague Chloe (who handled TikTok lead gen there) launched a 'gold for EU expat rainy days' TikTok live last December, got 25.1k followers by mid-February by showing fake screenshots of 'doubling £3k to £6.2k on GLD futures overnight'. Jasper initially said it was 'dumb millennial bait' but joined Chloe's private £20/month WhatsApp group after seeing r/WallStreetBets' 'GLD TO THE MOON' thread peak the same week, dumped £4,200 (exact $5,457 equivalent at Feb 14 rate) into 1:10 GLD futures. He lost £3,780 in 36 hours when the Fed paused cuts and gold tanked, couldn't pay his Bremen Altstadt studio's next 2 months' rent upfront.",
+  "voice_sample": "Bloody hell, Squawk Europe just mentioned Powell softening a *tiny* bit but Robinhood just pinged me GLD down 2% pre-open — did anyone else get the triple vibrate? Should I hold or jump ship before Chloe panics and deletes the live replay?",
+  "_seed": "T5-FOMO-0192",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.25722184998449
+}

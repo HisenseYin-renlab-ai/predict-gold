@@ -1,0 +1,42 @@
+{
+  "name": "Gordon MacMillan",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "Pizza delivery driver",
+  "education": "High school diploma",
+  "capital_usd": 22951,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst",
+      "when": "during breaks at work",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late at night after work",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood/Webull alerts",
+      "when": "always on his phone",
+      "weight": 0.2
+    },
+    {
+      "channel": "金矿股 ETF reports",
+      "when": "weekends at home",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.54,
+  "decision_style": "Quick to follow the herd on Discord and takes high - risk leveraged positions based on hot tips.",
+  "life_event": "In 2023, Gordon joined a Discord group obsessed with junior miners. He was constantly bombarded with tips and hype about potential gold - mining stocks. Encouraged by the group, he decided to take a big risk. Using his savings of about $15,000, he added leverage to bet on the beta of a junior gold - mining stock. At first, the stock soared, and he made a profit of $7,000. But then the market turned. The stock plummeted, and he lost all his profit and an additional $3,000. His wife, Sarah, was furious as they had planned to use that money for their daughter's college fund. Despite the loss, Gordon is still eager to get back in and recoup his losses, following every new tip in the Discord group.",
+  "voice_sample": "Hey, the guys in the Discord say this new junior miner is gonna skyrocket. I'm going all in again, even if it means using more leverage. I'm gonna make back that money!",
+  "_seed": "T5-MINER-SPEC-0000",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 17.704695004969835
+}

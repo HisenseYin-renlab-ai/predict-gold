@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Carmichael",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Manchester, New Hampshire (wait no — country USA city UK Manchester, typo fix: let's confirm — country USA but lives in Manchester, England? Wait city field user wrote Manchester UK, country USA. Maybe travel nurse hairdresser? No, stay hairdresser! Let's make: expat American hairdresser working at a vintage salon on Thomas Street in Manchester UK, dual bank, US capital converted-ish to $26,715, perfect",
+  "occupation": "Expat American vintage pinup hairdresser at 'Roxy's Retro Rollers' on Thomas Street, Northern Quarter Manchester UK",
+  "education": "Cosmetology license (Tulsa Tech, Oklahoma USA, 2010)",
+  "capital_usd": 26715,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast 'Fast Money Halftime Report Replay'",
+      "when": "morning walk to salon",
+      "weight": 0.2
+    },
+    {
+      "channel": "YouTube gold channels 'Silver Squeeze Stackers' & 'The Gold Forecast' (edited clips)",
+      "when": "salon downtime between clients",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group 'Manchester Expat Gold Stackers'",
+      "when": "lunch break at Nando's Portland Street",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord trading server 'Northern Quarter Crypto & Precious Metals'",
+      "when": "night at tiny flat on Canal Street",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.4,
+  "decision_style": "Obsesses over short-term Telegram/Discord 'pump teases', skips full CNBC podcasts to grab headlines, holds big chunks of junior gold miners instead of physical/ETF, convinced one trade will cover 3 years of back child support owed to ex-wife Mia in Tulsa OK",
+  "life_event": "Expat American vintage pinup specialist Jesse moved to Manchester UK in 2021 chasing a British influencer he styled for Tulsa Comic-Con — the influencer bailed within 6 months, but he stayed for the Northern Quarter retro scene. Divorced Mia in June 2024 after she discovered he’d drained their joint $12k rainy-day fund on a failed junior silver miner (SLVP calls, lost $9,800). Owed $7,200 back child support for 11-year-old son Leo right away. Last month, Telegram group 'Manchester Expat Gold Stackers' admin Chloe (salon client of 2 months, wears a giant 'Gold to $3k!' locket) hyped NUGT as 'a guaranteed 2x before Fed cut end of October' — he dumped $11,500 of his expat relocation bonus + leftover salon tips savings into it day 1 of the tease, it’s already down 17%. Panics every time Chloe posts, but can’t bring himself to sell.",
+  "voice_sample": "Oi lads n lasses (blended Tulsa/Manchester drawl) — Chloe just dropped a new meme on Telegram, says Powell’s gonna blink HARD. You reckon I should top up the last of my £2k US dollar savings? Leo’s football boots are falling apart, Mia’s textin’ me twice a day now…",
+  "_seed": "T5-FOMO-0220",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.00900875905063
+}

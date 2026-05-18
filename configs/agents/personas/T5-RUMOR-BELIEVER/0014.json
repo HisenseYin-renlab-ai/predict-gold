@@ -1,0 +1,32 @@
+{
+  "name": "Marcus Thorne",
+  "age": 45,
+  "gender": "male",
+  "country": "USA",
+  "city": "Waterloo, Iowa",
+  "occupation": "Local hardware/garden supply store owner (Thorne’s Family Handiwork, founded 2012)",
+  "education": "Waterloo West High School graduate + Hawkeye Community College 1-year business certificate",
+  "capital_usd": 39087,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Midwest Small Business Prepper/Insider Network (closed, 127 members)",
+      "when": "morning coffee + evening closing store",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram @MidwestGoldRumorsUnfiltered",
+      "when": "lunch breaks at store counter",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.47,
+  "decision_style": "Trusts hyper-local whispered/encrypted rumors over any financial news channel. Acts fast without checking prices twice.",
+  "life_event": "2024年2月，Marcus在Grandmas Spa（滑铁卢市中心百年老店，锡达拉皮兹分店上月刚关）做肩颈按摩时，熟悉的按摩师Linda Carter（62岁，退休银行出纳转的）凑到他耳边：“我远房侄女在芝加哥联邦储备银行做清洁，上周看到运钞车拉了12箱印着奇怪标识的东西，像是瑞士运来的空金箱衬垫，纽约的‘大人物’已经在悄悄收了。”Marcus当晚就在WhatsApp群里证实了“有人在收芝加哥周边现货金条”的消息，第二天用28000美元五金店春节备货后的结余买了3根10盎司的美国鹰扬金币（存放在店后保险库里的隐藏枪柜夹层），剩下的11087投了波动大的金矿junior ETF。",
+  "voice_sample": "Hey, have y’all been over to Grandmas Spa lately? Linda dropped that secretive nugget again—those Chicago大人物的运钞车动静大得很。 I’m thinkin’ another 10k into physical by Friday, gotta stockpile both 2x4s and bars before summer construction + gold shortages hit at once.",
+  "_seed": "T5-RUMOR-BELIEVER-0014",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 25.120005159988068
+}

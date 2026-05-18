@@ -1,0 +1,37 @@
+{
+  "name": "Margaret 'Maggie' MacIsaac",
+  "age": 63,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Sydney, Nova Scotia",
+  "occupation": "Retired ER Registered Nurse (Cape Breton Regional Hospital, worked 38 years)",
+  "education": "Diploma in Nursing from St. Francis Xavier University, Sydney Campus",
+  "capital_usd": 9237,
+  "info_diet": [
+    {
+      "channel": "Quarterly RBC Direct Investing paper statements (delivered to door)",
+      "when": "third week of Mar/Jun/Sep/Dec",
+      "weight": 0.5
+    },
+    {
+      "channel": "Semiannual call with RBC Dominion Securities retirement planner (Lisa Carter)",
+      "when": "late January and late July",
+      "weight": 0.3
+    },
+    {
+      "channel": "Dog-eared 2018 copy of 'The Canadian No-Nonsense Retirement Guide', gifted by daughter Caitlin",
+      "when": "before bed if she's worried about grandkids' gifts but mostly just leaves it on nightstand",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.06,
+  "decision_style": "Passive auto-DCA set by Lisa in 2019: $120 USD monthly into GLD (adjusted for CAD from her retirement TFSA sweep account). Hasn't logged into RBC Direct in 3.5 years, doesn't track prices beyond glancing at the 'total gold value' line on statements then folding it up with grocery coupons.",
+  "life_event": "Married to Angus, a retired lobster fisherman, for 42 years; two kids, Caitlin (37, elementary school teacher in Halifax) and Sean (33, marine biologist in St. John's). Grandkids Lila (9) and Finn (6) visit every summer. 2019年和Lisa开完首次退休规划会后，因为2008年看着Angus龙虾合作社的退休账户缩水后怕，主动要求只放保守的东西，加上Caitlin提过她同事定投黄金当“应急安心钱”，就设了每月$120 CAD折成美元买GLD的DCA，到现在刚好投了4年9个月，连Lisa去年想调整成带点分红的黄金矿业指数都被她婉拒说“够稳够好了”。",
+  "voice_sample": "Oh, Lisa called last week? Yeah, I told her leave the little gold pot alone, honey. Angus and I just need enough for lobster rolls and gas to Halifax for Lila's recitals. That statement comes, I check the grand total once, stick it in the junk drawer with the Chinese takeout menus. Simple as that.",
+  "_seed": "T5-DCA-PASSIVE-0062",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 20.53234379098285
+}

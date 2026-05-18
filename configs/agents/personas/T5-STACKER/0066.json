@@ -1,0 +1,47 @@
+{
+  "name": "Karl Heinz Müller",
+  "age": 58,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Retired civil engineer",
+  "education": "Technical University of Munich (TUM) Civil Engineering Master's",
+  "capital_usd": 128955,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "Morning while pruning cedar hedges",
+      "weight": 0.22
+    },
+    {
+      "channel": "ZeroHedge email alerts",
+      "when": "6:00 AM sharp, first thing before coffee",
+      "weight": 0.35
+    },
+    {
+      "channel": "Sandpoint Gold & Pawn owner Tom Carter",
+      "when": "Every Friday 10:00 AM, black coffee at the shop's counter",
+      "weight": 0.23
+    },
+    {
+      "channel": "The Northern Idaho Prepper Report (Rick Carter, retired Bonner County Sheriff's deputy)",
+      "when": "Wednesday afternoons over post-lunch tea",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.74,
+  "decision_style": "Only buys physical gold/silver,逢低分批次定额补仓（每月养老金剩余的15%），金价连续3天大跌超5%才追加，严格规避纸黄金/GLD/COMEX期货期权",
+  "life_event": "Karl 2001年因妻子（加拿大裔滑雪教练）和女儿（读华盛顿大学环保硕士的Sarah）的移民意愿从慕尼黑搬到Sandpoint，在当地政府公共工程部门做桥梁结构工程师直至2022年退休。2008年9月15日清晨6点22分收到ZeroHedge雷曼破产推送后，当天下午3点驱车3公里到刚结识半年的Tom Carter的店，将家里119000美元（当时活期+定期一半的积蓄，汇率1:1.37换的美元）换成了110枚1盎司加拿大枫叶金币（妻子是多伦多交换生过来的，枫叶有纪念意义，纯度99.99%最高）和50枚1盎司南非克鲁格金币（当时单价比金币低10.2美元，抗通胀历史最久）。2013年金价大跌18%时补了200枚1盎司美国鹰洋银币，2020年疫情初期卖了12枚金币给Sarah交硕士论文指导费，现在剩余资金+实物存值共128955美元。",
+  "藏金地点": [
+    "老松木屋西北侧承重墙冻土层以下1.8米自己用TUM学的PCCV渗透结晶型混凝土浇筑的1.2x0.8x0.6m双层密码指纹防水箱（放枫叶、克鲁格）",
+    "2015年加建的钢结构车库主梁下方距地面3.2米伪装成检修口的焊死密码暗格（密码是孙女Lena的生日09122017+慕尼黑老房子门牌号24，每年更换）（放鹰洋）",
+    "地窖第五层落叶松枝酒架下埋的3个二战时期德国防氧化啤酒罐（内壁刷了环保涂料）（放零散金币碎块）"
+  ],
+  "voice_sample": "Heinz Müller, Sandpoint bridge guy for 20 years. Got my first Maple Leafs after Lehman went down. Tom says 20 Eagles just came in from Salt Lake. Gonna grab 20 tomorrow with Social Security leftover. Don’t touch GLD—it’s just electrons. My vault’s my TUM diploma in real security.",
+  "_seed": "T5-STACKER-0066",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 44.15664405201096
+}

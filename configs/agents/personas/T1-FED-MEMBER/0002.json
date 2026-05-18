@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "Minneapolis",
+  "occupation": "Regional Fed Bank President",
+  "education": "PhD in Economics from University of Minnesota",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before FOMC meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT",
+      "when": "daily morning reading",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters wire",
+      "when": "throughout the day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.31,
+  "decision_style": "Relies on in - depth economic data and historical trends. Slow to make decisions and cautious about policy changes.",
+  "life_event": "Harold Thompson was a key 'firefighter' during the 2008 financial crisis. At that time, he was part of a small team working around the clock to stabilize the regional economy. He witnessed firsthand the chaos as banks failed and the housing market collapsed. One of his most memorable moments was when he helped a local bank avoid bankruptcy by arranging a $50 million emergency loan. After the crisis, he became extremely risk - averse. In 2015, when there was a minor market downturn, he was one of the first to advocate for a cautious approach at the Fed. His experiences have shaped his view on economic policy, and he always errs on the side of caution.",
+  "voice_sample": "We need to be very careful here. Based on the data in the FOMC pre - meeting docs and what our staff has briefed, we can't rush into any hasty decisions. We've seen the consequences of that in 2008.",
+  "_seed": "T1-FED-MEMBER-0002",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 17.838904979988
+}

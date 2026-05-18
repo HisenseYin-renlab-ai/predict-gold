@@ -1,0 +1,42 @@
+{
+  "name": "Vladimir Petrov",
+  "age": 63,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Ankara",
+  "occupation": "CBT official",
+  "education": "Master's degree in Economics from Moscow State University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily news review",
+      "weight": 0.25
+    },
+    {
+      "channel": "local political establishment",
+      "when": "occasional discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning reading",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.29,
+  "decision_style": "Relies on official briefings and market news. Makes decisions based on long - term national strategies.",
+  "life_event": "In 2022, Russia decided to implement a national reserve diversification strategy to reduce its dependence on the US dollar. As a CBT official, Vladimir Petrov has been at the forefront of this initiative. He has been involved in numerous meetings with the national finance ministry, constantly analyzing data from Bloomberg and Reuters. In one instance, they noticed a significant drop in the value of the US dollar in the international market. This led to a decision to increase the proportion of gold in the national reserves. By the end of 2023, they had successfully reduced the US - dollar - denominated assets by 30% and increased the gold reserves by $5 billion. Petrov has been working closely with the local political establishment to ensure the smooth implementation of this strategy, facing both internal and external challenges.",
+  "voice_sample": "We are committed to the national reserve diversification strategy. The data from our briefings and market news show that it's the right move. We need to keep going and make Russia's financial system more stable.",
+  "_seed": "T1-EM-CB-GOVERNOR-0019",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 14.623060561949387
+}

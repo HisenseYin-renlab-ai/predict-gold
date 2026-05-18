@@ -1,0 +1,42 @@
+{
+  "name": "Ewan MacLeod",
+  "age": 41,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Boulder, British Columbia",
+  "occupation": "Self-employed non-profit fundraising compliance & ESG materiality third-party auditor",
+  "education": "Bachelor of Commerce (Sauder School of Business, UBC), Certified Fraud Examiner (CFE)",
+  "capital_usd": 36106,
+  "info_diet": [
+    {
+      "channel": "Lyn Alden's macro Substack (free posts only; skips premium paywalls)",
+      "when": "early morning tea (organic rooibos)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Wall Street Journal (US/Canada print edition, weekend + business sections)",
+      "when": "weekday lunch breaks at Boulder Community Park picnic table",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fade-the-crowd indicators (Twitter/X Fear & Greed Index, AAII Sentiment Survey, Reddit WallStreetBets post volume per crypto/gold keywords scraped by a free API tool he built for himself)",
+      "when": "daily 10-minute pre/post-market check",
+      "weight": 0.28
+    },
+    {
+      "channel": "Financial Times (Canada digital edition)",
+      "when": "late evening after wrapping audits",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.06,
+  "bias_signed": -0.39,
+  "decision_style": "Only allocates 15-20% of capital to gold/GLD derivatives; strictly enters short-term puts or stops out longs when fade indicators hit extreme bullish; ignores 99% of social finfluencers except for 3 pre-selected Reddit/Twitter gold permabulls he bookmarks daily as 'red alerts'",
+  "life_event": "In 2021, Ewan watched his college roommate Jake (a Vancouver tax lawyer) sink $72,000 CAD in GameStop, AMC, and junior gold miners hyped by Reddit's wallstreetbetsgold spin-off. Jake quit his job mid-year planning to retire early, but lost 82% of that stack by Christmas, had to move back in with his parents in Burnaby. Ewan, who at the time held a $9,000 USD long GLD position Jake convinced him to take, dumped it for a tiny $1,200 USD profit right before Jake's meltdown. He now tracks 3 specific permabulls daily: Reddit user u/GoldBug4Eternity and Twitter accounts @PeterSchiffStan69 and @PreciousMetalManiac, treating any post above 2000 likes/shares as a hard trigger to consider fading.",
+  "voice_sample": "Yeah, Lyn's macro makes sense long-term, but did y'all see u/GoldBug4Eternity hit 4,200 shares on his junior silver miner pump this morning? FT's also noting a spike in retail GLD call flows. Time to trim my tiny physical stack's hedge and grab a 2-week put, 15% max capital risk, nothing crazy like Jake did.",
+  "_seed": "T5-CONTRARIAN-0023",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.594575921073556
+}

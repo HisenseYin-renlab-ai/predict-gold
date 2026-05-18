@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Pueblo, Colorado",
+  "occupation": "Real estate agent",
+  "education": "Bachelor's degree in Business Administration (University of Colorado)",
+  "capital_usd": 21429,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother - in - law's friend",
+      "when": "evenings at home",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channels",
+      "when": "during breaks at work",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp 'insider' groups",
+      "when": "while commuting",
+      "weight": 0.25
+    },
+    {
+      "channel": "微信 'insider' groups",
+      "when": "before going to bed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.32,
+  "decision_style": "Quick to follow rumors and invest based on what he reads in groups. Tends to act without thorough research.",
+  "life_event": "Last month, Harold was scrolling through his Telegram channels when he saw a claim that COMEX was about to default. He was immediately intrigued. His real - estate business had been slow, and he saw this as a chance to make some quick money. Without hesitation, he invested $10,000 of his $21,429 capital into gold. His wife, Linda, was against the idea, but he didn't listen. He also shared the news in the WeChat group of his brother - in - law's friend, where many others were also getting excited about the potential gold price surge. Now, he's anxiously waiting to see if the rumor will turn out to be true and if his investment will pay off.",
+  "voice_sample": "Man, that Telegram claim about COMEX default got me all fired up. I put in a good chunk of my money. If it's true, we're gonna be rollin' in dough. I told everyone in that WeChat group, and they're on board too. Let's hope this pays off big time!",
+  "_seed": "T5-RUMOR-BELIEVER-0000",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 23.822518890956417
+}

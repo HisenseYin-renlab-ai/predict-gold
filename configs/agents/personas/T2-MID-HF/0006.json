@@ -1,0 +1,42 @@
+{
+  "name": "Patrick Wong",
+  "age": 47,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "PM at family-backed fund",
+  "education": "Master of Business Administration from the University of Zurich",
+  "capital_usd": 3425120686,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": -0.22,
+  "decision_style": "Makes bold bets based on his own in - depth research and conviction. Not easily influenced by the herd.",
+  "life_event": "In 2022, Patrick Wong, a PM at a family - backed fund in Zurich, faced a tough market situation. His fund had been underperforming due to some wrong bets on gold. He decided to return $500 million in capital to the founders to reduce risk. This decision was met with some resistance from the founders at first, but Patrick was firm in his belief. He used the GLG expert network and Bloomberg Terminal to re - evaluate the market. After months of analysis, he took a short position on gold, which started to pay off in 2023. His bold move not only regained the trust of the founders but also improved the fund's performance.",
+  "voice_sample": "I made the call to return capital. It was a hard decision, but I knew it was the right one. Now, with my conviction, we're making headway in this market.",
+  "_seed": "T2-MID-HF-0006",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.8078052890487
+}

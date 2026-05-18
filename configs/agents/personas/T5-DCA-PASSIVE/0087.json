@@ -1,0 +1,32 @@
+{
+  "name": "Hannah O’Malley",
+  "age": 33,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Seattle, Washington",
+  "occupation": "Junior lawyer (specializing in immigration family law)",
+  "education": "Bachelor of Laws (LLB) & Juris Doctor (JD) dual degree, University of Melbourne + Seattle University School of Law",
+  "capital_usd": 9102,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Australia-USA Crossover monthly digest email",
+      "when": "first Monday morning coffee break at firm",
+      "weight": 0.9
+    },
+    {
+      "channel": "Monthly automated Vanguard account performance summary",
+      "when": "last day of each month",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.19,
+  "decision_style": "Sets monthly automated transfers. Only logs in once a quarter to confirm contributions. Has not manually sold or rebalanced in 4 years.",
+  "life_event": "Married to Connor, a 35-year-old Australian software developer (contractor working for remote Perth startups), with a 1.5-year-old son named Oscar. They moved to Seattle permanently in 2022 after Connor’s startup won a small grant from Microsoft for sustainability tools. Hannah opened a 401(k) and Roth IRA immediately, allocating 15% of each paycheck to a split of VTSAX, VXUS, and IAUM (the gold ETF her Bogleheads digest said ‘adds a tiny, low-correlation buffer for retirement volatility’). The automated DCA started in March 2022, and as of August 2024, IAUM makes up 7.2% of her total invested retirement capital ($9,102). She and Connor only discussed adjusting it once, when Oscar got diagnosed with mild food allergies requiring more monthly medical copays, but decided to keep the gold allocation intact because ‘the digest says consistency beats timing.’",
+  "voice_sample": "Morning, Sarah! Yeah, Oscar’s first birthday was a hit—we flew my parents over from Sydney. Did I check gold? Not really, just got my August digest. Still keeping that tiny IAUM chunk for Oscar’s college maybe? The 401(k) rebalance is on auto, so I don’t touch it.",
+  "_seed": "T5-DCA-PASSIVE-0087",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.057552637998015
+}

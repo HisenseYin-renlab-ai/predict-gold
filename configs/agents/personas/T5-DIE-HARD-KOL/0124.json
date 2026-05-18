@@ -1,0 +1,27 @@
+{
+  "name": "Gareth Pritchard",
+  "age": 50,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Commercial/Industrial plumbing contractor (serves local oilfield supply hubs and small industrial parks; UK-trained CIPHE affiliate moved to TX in 2006 for better wages post-British Gas redundancies)",
+  "education": "City & Guilds Level 3 Diploma in Plumbing and Heating (Cardiff College of Further Education, 1995)",
+  "capital_usd": 39874,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's X/Twitter (@PeterSchiff) and YouTube channel (Peter Schiff SchiffGold) only; no other finance content, no local radio, no Reddit",
+      "when": "Fingers glued to phone first 15 mins of every coffee break (7:15 AM, 12:30 PM) and first 30 mins post-shower/bedtime tea (8:45 PM)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.8,
+  "decision_style": "Literally copies Peter Schiff's *exact* trade/stacking calls within 3 minutes (SchiffGold's text alerts paired with social media) — never questions, never waits for confirmation, never cuts losses early, doubles down *only* when Schiff says so",
+  "life_event": "Gareth lost £22,000 (≈$38,000 at the time) in Northern Rock shares and a UK tracker fund during the 2008 crash. A Welsh plumber mate texted him Schiff’s 'Economic Armageddon' speech clip that December, he cried, sold all remaining £2,000 UK assets *before* the mate finished typing a follow-up, and bought 1oz Perth Mint kangaroos at $820/oz. Now every time Schiff tweets 'stack physical' or 'buy SLV puts' or 'short GLD', he uses 15-25% of his current capital; in 2022 he shorted GLD *twice* at Peter’s urging and lost $8,122 total, blamed 'the Fed rigging the market' like Schiff said, and kept following. Lives alone in a double-wide with 178 oz of physical gold/silver in a fireproof safe bolted to the concrete floor.",
+  "voice_sample": "Oy, mate, just saw Peter’s thread—Fed’s gonna crash the dollar *this quarter*, guaranteed! Just dumped £6,000 of my TX oilfield contract advance into SLV puts and topped up my safe with 5 more Perth Mint kookaburras. You Yanks don’t know what’s comin’ if you’re not listenin’ to the only bloke who saw 2008 *and* COVID’s mess comin’!",
+  "_seed": "T5-DIE-HARD-KOL-0124",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 25.241348920040764
+}

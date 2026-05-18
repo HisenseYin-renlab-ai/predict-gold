@@ -1,0 +1,47 @@
+{
+  "name": "Henry Chan",
+  "age": 47,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "New York",
+  "occupation": "Barclays commodities - Investment bank metals/macro desk trader",
+  "education": "Master of Business Administration from Columbia University",
+  "capital_usd": 1984861358,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "During trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "Morning meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "Throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "Regular intervals",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "All day",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.01,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on market analysis and client flow information.",
+  "life_event": "It's bonus year at Barclays, and Henry Chan is under pressure to meet his targets. In 2023, he missed out on a significant bonus due to under - performance. This year, he's determined to make up for it. He's been closely monitoring the gold market, analyzing the bid/ask spreads and client flow information from Salesforce. Recently, he noticed a large client placing a significant order, which led him to adjust his inventory. He's aiming to capture the spread between the bid and ask prices to boost his performance. If he can meet his targets this year, he stands to earn a bonus of around $2 million, which would be a significant boost to his finances.",
+  "voice_sample": "The flow in the gold market is picking up. I'm adjusting our inventory based on the bid/ask spreads and client orders. We need to stay on top of this to maximize our spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0004",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 21.64466183190234
+}

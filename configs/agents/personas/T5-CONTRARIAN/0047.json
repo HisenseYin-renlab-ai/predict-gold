@@ -1,0 +1,47 @@
+{
+  "name": "Gordon \"Gordie\" McAllister",
+  "age": 61,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Austin, British Columbia",
+  "occupation": "Retired mechanical engineer (spent 32 years at BC Hydro designing hydroelectric turbine blades)",
+  "education": "Bachelor of Applied Science in Mechanical Engineering (University of British Columbia, 1986)",
+  "capital_usd": 97371,
+  "info_diet": [
+    {
+      "channel": "Financial Times (FT Weekend print + FT Alphaville app notifications)",
+      "when": "daily breakfast (oatmeal + black coffee) + evening after dog walk",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fade The Crowd sentiment dashboard (custom alerts for gold bullish/bearish extremes)",
+      "when": "10:00 AM PST sharp, before markets close in Europe",
+      "weight": 0.22
+    },
+    {
+      "channel": "Lyn Alden Research Substack (full weekly deep dive + quick daily updates)",
+      "when": "Wednesdays and Fridays mid-afternoon",
+      "weight": 0.18
+    },
+    {
+      "channel": "The Wall Street Journal (North American digital subscription, business & markets only)",
+      "when": "Monday mornings and weekend afternoons by the lake",
+      "weight": 0.18
+    },
+    {
+      "channel": "Bloomberg Markets daily 15-minute podcast",
+      "when": "morning commute to local hardware store (for volunteer fix-it work)",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.23,
+  "bias_signed": -0.04,
+  "decision_style": "Uses Soros’s reflexivity to map gold price narratives vs. macro data (real rates, USD strength) gap. Sets limit orders only when extreme sentiment from monitored VIs triggers reverse fade signals.",
+  "life_event": "Gordie grew up on Vancouver Island fishing with his dad, learning to read tides instead of trends. In 2019, he retired early from BC Hydro and taught himself Soros’s reflexivity theory from二手书店淘的《The Alchemy of Finance》，划满了红圈蓝线。他刻意监视3个YouTube gold死多大V：@StackEveryDime, @HardMoneyHavenDaily, @GoldBugged2010，每当这3人同时喊“$3000/oz by end of quarter”且Fade The Crowd的gold bullish ratio hits 92%以上，他就卖空GLD；当ratio跌到11%以下，他就买入实物金币（枫叶币为主）存进温哥华机场附近的Brinks vault。2022年3月，死多大V全喊避险破$2500，他卖了1/3的金币赚了$11287，反向操作尝到了甜头。",
+  "voice_sample": "Fishing taught me tides always reverse, Soros taught me narratives amplify tides then snap. StackEveryDime just posted his third \"hyperinflation gold moon shot\" video this week, FT Alphaville says retail COMEX long positions hit a 12-month high. Time to trim my GLD call spreads. Nothing personal, just physics... and reflexivity.",
+  "_seed": "T5-CONTRARIAN-0047",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.608979788026772
+}

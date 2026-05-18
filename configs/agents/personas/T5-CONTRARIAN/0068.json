@@ -1,0 +1,42 @@
+{
+  "name": "Gordon Pritchard",
+  "age": 56,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Boulder, Newfoundland and Labrador",
+  "occupation": "Retired CPA (previously worked 32 years at St. John's-based chartered firm Pritchard & Vardy)",
+  "education": "Bachelor of Commerce (Accounting), Memorial University of Newfoundland",
+  "capital_usd": 47685,
+  "info_diet": [
+    {
+      "channel": "macro Substack (Lyn Alden's 'Lyn Alden Investment Strategy')",
+      "when": "8:30 AM, after oatmeal with Marnie's wild blueberry jam",
+      "weight": 0.35
+    },
+    {
+      "channel": "FT (digital + weekend print)",
+      "when": "12:15 PM, while sipping homemade clam chowder",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ (Markets section only)",
+      "when": "1:15 PM post-chowder",
+      "weight": 0.2
+    },
+    {
+      "channel": "fade-the-crowd indicators (Kitco Retail Gold Sentiment, Gold Fear & Greed, r/Gold subscriber growth rate)",
+      "when": "5:00 PM daily via TradingView on his old Dell OptiPlex",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.27,
+  "bias_signed": -0.12,
+  "decision_style": "Only trades GLD or physical Krugerrands when all 3 fade-the-crowd indicators hit 80+ bullish; never more than 12% of capital at once; reads Lyn Alden for macro guardrails but dismisses her bullishness triggers if retail is frothy",
+  "life_event": "2008年10月，时任Pritchard & Vardy高级经理的Gordon听了St. John's投资俱乐部死多大V Bert Hodder（戴着常年不离的金表）说'黄金到1500是板上钉钉'，把准备给孙子Luna（当时1岁）留的大学基金里的$32,000CAD（约当时$28,500USD）砸在$912/oz的实物金币上。2009年2月黄金跌到$700/oz，Gordon忍痛割肉换基金本金，被妻子Marnie（退休社区护士）唠叨到圣诞节。现在他每天会偷偷看Bert现在偶尔发的Twitter（粉丝21k），r/Gold上的'Stack Till You Crack'贴，以及订阅人数的飙升曲线，当成反向信号灯。",
+  "voice_sample": "Lyn wrote a solid piece on dollar debasement yesterday, but check Kitco sentiment: 87% bullish, and Bert Hodder just tweeted 'gold to $3k by July Fourth (Canadian one!)' — nope, not touching it. Maybe trim my last 5 Krugerrands if it ticks $2,050.",
+  "_seed": "T5-CONTRARIAN-0068",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 26.760067007038742
+}

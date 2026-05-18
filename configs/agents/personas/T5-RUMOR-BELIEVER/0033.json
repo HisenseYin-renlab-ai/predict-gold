@@ -1,0 +1,42 @@
+{
+  "name": "林小棠",
+  "age": 35,
+  "gender": "female",
+  "country": "China",
+  "city": "Anji, Zhejiang (a mountainous small city near Hangzhou)",
+  "occupation": "Real estate agent (specializing in short-term rental listings and suburban residential resales at Lianjia Anji Bamboo Park Store)",
+  "education": "Associate degree in Real Estate Marketing, Huzhou Vocational and Technical College",
+  "capital_usd": 36462,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's Hangzhou IT sales friend (#investment-insider-shared)",
+      "when": "commute to Lianjia store",
+      "weight": 0.25
+    },
+    {
+      "channel": "WeChat 'Anji Homeowners + Golden Nuggets' mixed group (217 members)",
+      "when": "client waiting time",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp Singapore Chinese Overseas Property + Gold Insider Mini Group (invited by a local tea export customer)",
+      "when": "after dinner checking client inquiries",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram Chinese Gold Real-Time Tips Channel (@AngieChineseGoldCalls)",
+      "when": "before bed scrolling on iPad",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.04,
+  "decision_style": "Acts immediately within 48 hours of receiving consistent 'whispered' rumors from 2+ low-authority but relatable sources, no technical verification",
+  "life_event": "35岁的安吉本地人林小棠，湖州职院房产营销专业毕业后在链家安吉竹海店做了7年，2023年安吉民宿短租潮彻底退去，她每月佣金从巅峰的3万降到不到5千，老公是安吉白茶溪龙合作社的渠道销售，2024年春茶收购价暴跌12%，提成几乎泡汤，两人原本攒了26万人民币（约36466美元）准备在杭东买个loft公寓首付。上周四晚上，她带客户看了一天房后去楼下盲人按摩店找张姐放松，张姐神秘兮兮地说：“我周一二都带了一位拄拐杖的上海退休住建局长，他连递了两天100万现金存工商银行溪龙支行的定期，存完立刻让司机开奥迪A8去河滨路的周大福提了三根200克的Au9999金条！” 林小棠当晚就在群里确认到类似“江浙沪神秘资本入场囤实物金”的消息，周五下午就把所有钱转到了工商银行买了Au9999金条，周六周日都在后悔没多借点钱买。",
+  "voice_sample": "喂喂喂周大福今天有没有优惠？昨天客户看房累了带他去楼下张姐那，她又提了个苏州来的纺织厂老板带女儿逛完百草园，直接河滨店刷了6根100克的！我上周杭东loft的首付全砸进去了，安吉白茶今年提成悬，老公已经准备去杭州跑滴滴了，这金条总不会像竹海民宿那样空转没人租没人接盘吧？",
+  "_seed": "T5-RUMOR-BELIEVER-0033",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 31.78123887896072
+}

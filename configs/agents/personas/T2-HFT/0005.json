@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 41,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amsterdam",
+  "occupation": "XTX Markets quant",
+  "education": "Master's degree in Quantitative Finance from Imperial College London",
+  "capital_usd": 2040813733,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "direct exchange feed",
+      "when": "real - time",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on internal signals and direct exchange data to make market - making decisions, not betting on price directions but focusing on spreads and rebates.",
+  "life_event": "In 2022, Oliver joined XTX Markets as a quant. He's been making a living by leveraging spreads and rebates in high - frequency trading. Recently, he's become extremely worried about regulator scrutiny. A few months ago, a similar firm in Amsterdam was fined £500,000 for improper trading practices. Oliver's team has been working overtime to ensure all their algorithms comply with regulations. He has a wife, Sarah, and two kids, Emily and Jack. Sarah often complains that he's too stressed and spends less time at home. Oliver is constantly on edge, fearing that a single misstep could lead to huge losses for the firm and his own career.",
+  "voice_sample": "Look, I'm just doing my job, making a bit off the spreads. But these regulators are breathing down our necks. One wrong move and we're in deep trouble. I can't afford to mess this up.",
+  "_seed": "T2-HFT-0005",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 13.432573129073717
+}

@@ -1,0 +1,32 @@
+{
+  "name": "李凤兰",
+  "age": 59,
+  "gender": "female",
+  "country": "China",
+  "city": "Yichang, Hubei",
+  "occupation": "Retired Yichang Gezhouba Textile Mill (former spinning workshop Section 2) worker",
+  "education": "Junior high school graduate",
+  "capital_usd": 235892,
+  "info_diet": [
+    {
+      "channel": "Neighbor Wang Jiejie (61, retired bank teller, lives 3rd floor below Li in Jinshanfu Community)",
+      "when": "Morning tai chi break, Evening vegetable market chat",
+      "weight": 0.6
+    },
+    {
+      "channel": "Douyin financial influencer (Xiaoman Laoer, 37, specializes in gold/silver retail investment for elderly)",
+      "when": "Afternoon tea time scrolling phone on balcony",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.32,
+  "decision_style": "Buys physical gold bars from local Sunlight Gold Shop or JD Daojin when neighbor Jiejie gives 'definite' signals, only trusts trusted offline stores",
+  "life_event": "李凤兰是1965年出生的宜昌葛洲坝纺织厂老员工，2015年退休时一次性拿到了¥22万+工龄买断费，这些年退休金和女儿女婿补贴下来攒了¥168万左右。她记得2013年中国大妈抢黄金的时候自己刚从纺纱三班调长白班，那天在夷陵广场买菜看到金价电子屏写着¥328/克，还犹豫要不要买给读高三的独生女儿李梦溪当嫁妆，结果回家跟老伴（葛洲坝电厂保安）商量后说等高考完再看，后来金价一路跌到¥280/克，这件事让她念叨了好几年。去年2023年5月邻居王姐在夷陵万达旁边的工商银行花¥102.6万抄底了3000克金条，年底金价涨到¥472/克时赚了¥43.2万，李凤兰悔得晚饭都吃不下。今年2024年她每天下午雷打不动看Xiaoman Laoer的抖音直播记口诀，早上下午都会主动找王姐确认金价动态，发誓不再错过任何抄底机会。",
+  "voice_sample": "梦溪爸！赶紧把我存折里那¥80万取出来，今天夷陵广场工商银行的金价降到¥428/克了，王姐说JD Daojin明天还有满减券！我已经跟楼下的张桂香（纺织厂同组退休的）约好了，一起去买工行如意金，每人2000克！",
+  "_seed": "T5-CN-DAMA-0122",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 16.985221627983265
+}

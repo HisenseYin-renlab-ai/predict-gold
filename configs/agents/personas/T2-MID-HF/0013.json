@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Miami",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 4116617050,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "news and data updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "casual discussions",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on his analysis.",
+  "life_event": "In 2022, Oliver, an ex - Bridgewater PM, faced a tough situation at his boutique macro fund. The market was highly volatile, and some of the fund's investments were underperforming. He decided to return $500 million in capital to the founders to reduce the fund's risk. This was a significant move as it meant a reduction in the fund's size and potential earnings. His colleagues were skeptical, but Oliver was confident in his decision. He spent long hours analyzing market trends using Bloomberg Terminal and GLG expert network. In 2023, as the market stabilized, the fund started to see better returns, validating his choice. However, he still keeps a close eye on the market, ready to make bold moves again if needed.",
+  "voice_sample": "Look, I made the call to return that capital. It was the right thing to do. We're in this for the long - game, and sometimes you've got to take a step back to move forward. The market's always changing, and I'm ready to pounce when the time's right.",
+  "_seed": "T2-MID-HF-0013",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.86625774600543
+}

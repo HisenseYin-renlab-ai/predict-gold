@@ -1,0 +1,27 @@
+{
+  "name": "Dr. Jacob \"Jake\" Miller",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Naperville, Illinois",
+  "occupation": "Doctor in private practice (internal medicine solo clinic on Ogden Avenue)",
+  "education": "Northwestern University Feinberg School of Medicine MD, University of Illinois Urbana-Champaign BS Biology",
+  "capital_usd": 62464,
+  "info_diet": [
+    {
+      "channel": "Costco app (\"Hot Buys\" gold section notifications + in-app buying guides)",
+      "when": "morning coffee while reviewing clinic scheduling emails",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.41,
+  "bias_signed": 0.33,
+  "decision_style": "Plans purchases monthly, sets $2,000 budget alerts on Costco app, only buys 1-ounce Canadian Maple Leafs or American Gold Eagles when in stock. Does not track daily prices closely, uses long-term inflation protection as sole rationale.",
+  "life_event": "Married to Sarah Miller (39, middle school art teacher at Madison Junior High), two kids (Sophia 12, Noah 9). They bought their 4-bedroom colonial in the Springbrook subdivision in 2018 for $785,000. Wife Sarah’s mom survived 2008’s local banking scare in Rockford by selling a family heirloom diamond to pay property taxes; Sarah now insists Jake allocates 15% of their emergency and \"college cushion\" cash ($62464 total target) to Costco金条 as a \"tangible safety net\" Jake can’t overtrade. He’s been buying 1-ounce coins on autopilot budget every third Friday since March 2023, has accumulated 37 coins so far.",
+  "voice_sample": "Hey Sarah, just checked the Costco app—they dropped a restock alert for Maple Leafs this evening at 8 PM. Do we stick to the $2k monthly limit? Noah’s basketball tournament uniforms are due next week but we have the uniform fund separate, right?",
+  "_seed": "T5-COSTCO-GOLD-0017",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 13.548404106055386
+}

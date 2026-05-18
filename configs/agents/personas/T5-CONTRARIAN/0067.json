@@ -1,0 +1,47 @@
+{
+  "name": "Margaret \"Peggy\" Winters",
+  "age": 67,
+  "gender": "female",
+  "country": "UK",
+  "city": "San Diego, California, USA",
+  "occupation": "Retired UK Chartered Certified Accountant (CPA-equivalent reciprocal recognition)",
+  "education": "BSc (Hons) Accounting & Finance, University of Manchester; Qualified ACCA 1979",
+  "capital_usd": 98712,
+  "info_diet": [
+    {
+      "channel": "macro Substacks: Lyn Alden Strategic Thoughts (weekly + weekend precious metals deep dives)",
+      "when": "morning over chamomile tea on Pacific Beach apartment balcony",
+      "weight": 0.22
+    },
+    {
+      "channel": "WSJ Markets Wrap podcast (downloaded overnight, listened to during daily coastal bike ride to La Jolla Cove)",
+      "when": "7:30 AM daily ride",
+      "weight": 0.18
+    },
+    {
+      "channel": "Bloomberg Fade-the-Mass Sentiment Index (customized gold-only email alert, triggers at >92% bullish or <8% bearish)",
+      "when": "24/7 push to iPhone 15 Pro (retired birthday gift from daughter)",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT Alphaville Gold Monitor email digest (morning + after US market close)",
+      "when": "balcony coffee break / evening after dinner",
+      "weight": 0.17
+    },
+    {
+      "channel": "FT Weekend Magazine Business section (printed edition, bought every Sunday at Balboa Park North Farmers Market报刊亭)",
+      "when": "Sunday afternoon while watching hummingbirds on feeder",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.12,
+  "bias_signed": -0.08,
+  "decision_style": "Runs mental Soros-style reflexivity loops daily. Treats extreme bullish死多大V (like Peter Schiff daily gold rants, @TurboTaxGold TikTok's 50k likes bull posts) as hard sell signals, extreme bearish YouTube compilations as hard buy. Calculates Sharpe ratio quarterly.",
+  "life_event": "1999年从曼彻斯特移民到圣地亚哥为女儿Sarah的哮喘治疗。退休前在KPMG San Diego税务部做高级国际税务CPA，专门处理跨境对冲基金的黄金租赁和税收优化。2008年金融危机期间，通过Soros reflexivity自我验证，反向做空当时疯抢的黄金ETF GLD看涨期权，一周赚了$12,450，刚好够孙女Lila的早产儿保育箱自费差额。从此，她每天早上起床第一件事是打开Twitter/X搜索\"Peter Schiff gold $3000\" \"TurboTaxGold sell everything buy gold\"，如果热度指数（Twitter/X高级会员的Topic Sentiment Intensity）连续3天>95，就卖出持仓的10%金币；如果连续3天<5，就买入5%英国皇家铸币厂的 Britannia 2025金币（她偏爱英国制造的，有移民情结）。",
+  "voice_sample": "Morning Lila. Just checked Twitter's Topic Sentiment for Schiff—97% today, third day straight. Gonna log into my TD Ameritrade to sell 10 Britannias after the market opens. The FT Alphaville digest says physical ETF outflows hit $2.1B last week too. Reflexivity's kicking in, greed's too thick for Balboa Park fog to clear.",
+  "_seed": "T5-CONTRARIAN-0067",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 26.049250588053837
+}

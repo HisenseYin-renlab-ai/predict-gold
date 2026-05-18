@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Müller",
+  "age": 28,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Spokane, WA",
+  "occupation": "Coffee shop barista (Starbucks Valley Court Mall branch)",
+  "education": "High school diploma (Abitur equivalent from Berlin, Germany)",
+  "capital_usd": 28633,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@goldrush_nano_leaps)",
+      "when": "barista breaks & after closing",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (Gold for Noobs / Quick Profit Gold)",
+      "when": "morning commute on bus",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lying in bed scrolling before sleep",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.11,
+  "decision_style": "Follows the top 3 posters in @goldrush_nano_leaps like a religion. Bets all 'spare cash' (after rent/groceries) on short-dated gold calls/puts, mostly calls per bias.",
+  "life_event": "German immigrant who married 26-year-old Spokane native Emma Carter 10 months ago. Emma’s parents, Lisa and Mark (both retired Boeing machinists with a paid-off downtown condo), have been dropping hints weekly since Christmas that 'real stability starts with a home' near their grandkids’ future elementary school (Hutton Elementary, Spokane Valley). Spokane’s median home price is ~$380k, Lisa-Mark offered to gift 5%, Emma’s savings add 10%, Lukas’s 28633 only covers ~7%—total shortfall $51,370. Last week, @goldrush_nano_leaps’s admin 'GoldNinja22' posted a screenshot of his $200 call turning into $12,000 in 3 hours after Fed Chair Powell’s inflation tweet, which made Lukas reallocate $15,000 of his savings (originally for IKEA furniture and kitchen supplies) into weekly gold leap calls.",
+  "voice_sample": "Emma’s mom sent me Hutton Elementary’s open house flyer AGAIN today 😅 @GoldNinja22 said Powell might hint at rate cuts this Friday—just dropped $5k more on GLD 10-delta calls expiring next week. Gotta make that $51k gap disappear fast! 🚀",
+  "_seed": "T5-FOMO-0147",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.849046150920913
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Wang Mingyu",
+  "age": 32,
+  "gender": "male",
+  "country": "China",
+  "city": "Dubai, Business Bay",
+  "occupation": "Bitcoin maximalist (freelance OTC crypto liaison + part-time NFT gallery host)",
+  "education": "Bachelor's in International Trade (Zhejiang Gongshang University, dropped master's crypto finance after 1 semester)",
+  "capital_usd": 33328,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "morning runs along Dubai Marina",
+      "weight": 0.35
+    },
+    {
+      "channel": "Crypto Twitter (follow: @saylor, @APompliano, Chinese expat accounts)",
+      "when": "NFT gallery downtime",
+      "weight": 0.3
+    },
+    {
+      "channel": "BTC dominance signal (TradingView custom alert)",
+      "when": "always push notification",
+      "weight": 0.2
+    },
+    {
+      "channel": "Saylor's live Twitter/X monologues",
+      "when": "weekly OTC networking dinner prep",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.61,
+  "bias_signed": 0.45,
+  "decision_style": "坚守BTC至上但老婆骂到动摇就买5%的实物金币放迪拜金库；BTC dominance破55%立刻把金币卖回换BTC/ETH/BCH山寨全仓？不山寨他是max只换MSTR关联或者比特币现货ETF。",
+  "life_event": "2024年11月BTC从7.6万腰斩到3.5万，他的12万USD私房钱本金（之前2021年赚的存了一半一半押了ETF）剩了4.1万，老婆李雨桐（迪拜某奢侈品公司市场专员，宁波人）在家楼下Burj Khalifa旁的旋转餐厅把离婚协议书草稿（打印在Burj菜单背面）拍在桌上，说儿子王一辰（5岁，在迪拜国际学校读KG2）的学费生活费和杭州父母的养老储备不能再赌。他妥协拿剩的3万换了28万迪拉姆（约7.6万USD？不对总资金约33328，哦私房钱剩加ETF剩大概凑了？调整下：2024年11月腰斩后总剩33k，雨桐逼他拿1.6万换了2022年熊猫金币30枚，存Emirates NBD金库。每次看BTC dominance过54就摸口袋想钥匙。",
+  "voice_sample": "（对着手机Crypto Twitter刷Saylor，李雨桐在旁边叠儿子校服袜子）辰辰妈，Saylor说ETF还在吸筹！等破55我把熊猫提了卖回MSTR，这次绝对稳！（转过头压低声音）熊猫放着也没用，迪拜夏天潮，万一氧化？",
+  "_seed": "T5-CRYPTO-GOLD-0058",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 21.894517341977917
+}

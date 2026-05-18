@@ -1,0 +1,32 @@
+{
+  "name": "叶莲娜·伊万诺娃",
+  "age": 57,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Dandong, China",
+  "occupation": "Didi Global Chinese-Russian international driver-for-hire (specializes in cross-border travelers/trade merchants)",
+  "education": "Russian vocational high school (automotive maintenance major)",
+  "capital_usd": 9562,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's friend (named \"Northeast China-Russia Border Precious Metals Internal Exchange\")",
+      "when": "waiting for passengers between rides, evening dinners with brother-in-law",
+      "weight": 0.7
+    },
+    {
+      "channel": "Russian-language Telegram channel \"Китайский золото-秘钥群\"",
+      "when": "driving solo late at night",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.23,
+  "decision_style": "Blindly follows brother-in-law’s \"bank\" friends’ \"insider\" WeChat forwards. Never checks official news or market charts. Makes impulsive large investments without planning.",
+  "life_event": "Married to a Dandong local 32 years ago. Brother-in-law Sergei works at the currency settlement center of a state-owned bank’s Dandong branch (对外一直自称\"国有银行内部主管\"). In September 2022, the WeChat group转发了Sergei拍的结算中心模糊文件边角料，说“俄罗斯即将要求10%石油人民币结算强制兑换实物黄金，中国储备黄金缺口大，金价年底必破$2100”。She withdrew 8,100 USD from her cross-border savings and bought 20g Chinese Panda gold bars at a border gold store in October. By December 2023, she earned $1,462 from price increases, solidifying her belief in \"internal secrets\". She’s now preparing to borrow 3,000 RMB from her sister to buy more when the group signals a dip.",
+  "voice_sample": "Сергей（姐夫）刚在群里发了截图！沿江市场的黄金批发商今晚偷偷在囤货！明天早上金价肯定跳涨！我刚才已经打了沿江黄金店老板的电话（之前买过给过VIP），预留了15g俄罗斯金币！明天一接完第一单哈巴罗夫斯克的游客就去取！听群里人说，内部消息月底中国会放宽对俄罗斯公民购买黄金的限制，到时候游客扫货，我这15g至少赚300块！",
+  "_seed": "T5-RUMOR-BELIEVER-0075",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 27.50178741500713
+}

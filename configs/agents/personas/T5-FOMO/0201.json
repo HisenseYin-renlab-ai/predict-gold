@@ -1,0 +1,47 @@
+{
+  "name": "Jake Cartwright",
+  "age": 28,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hannover, Germany",
+  "occupation": "Used car salesman (furloughed-laid off, ex-VW Group Approved Retailer, Welfenplatz)",
+  "education": "A-levels (Business, PE, Media Studies dropout)",
+  "capital_usd": 29276,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@LeoGoldProUKExpat)",
+      "when": "morning toast break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@EuroMamaHustles)",
+      "when": "afternoon coffee procrastinating job apps",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Gold & Crypto Frankfurt Rebels)",
+      "when": "nighttime scrolling",
+      "weight": 0.22
+    },
+    {
+      "channel": "r/Gold",
+      "when": "curious after group/TikTok mentions",
+      "weight": 0.13
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Halftime Report, via Spotify Premium)",
+      "when": "cycling errands",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.43,
+  "decision_style": "Scrolls TikTok for initial 'hot take' trigger, checks Telegram group for peer pressure confirmation, buys/sells within 15 minutes on Interactive Brokers (only learned in March 2024). Calls it 'technical momentum' when copying others, calls self 'rational' when panicking.",
+  "life_event": "2024年1月，Jake所在的汉诺威Welfenplatz大众认证二手车商老板Klaus因IAA Mobility汉诺威车展临时改线上线下混合规模骤减，裁员裁掉了资历仅3年半的他——之前他还拿过2023年Q3的季度最佳销售。失业后他搬到同一街区更小的1室公寓，每天投10份简历石沉大海，就跟着TikTok上@LeoGoldProUKExpat和Instagram上汉诺威本地的@EuroMamaHustles学DAX相关3x金矿ETF期权（GDXJ），前同事Andy（同裁）还拉他进了Rebels群。5月底Rebels全员喊'法兰克福央行降息前奏'时他砸了$12,500，一周后降息预期落空GDXJ暴跌37%，单周亏$7,800，那天在公寓啃了三盒咖喱香肠三明治哭到凌晨3点，但第二天Rebels说'抄底'他还是补了$2,000。7月底积蓄只剩$29,276。",
+  "voice_sample": "Alright lads/gals, Leo just posted that the Fed's about to pause again too, Rebels are all saying up 20% by end of August! Just chucked £1,500 ($1,900) into a GDXJ 3x call, Klaus can kiss my Volkswagen sales badge goodbye—this is proper investing!",
+  "_seed": "T5-FOMO-0201",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.614305958966725
+}

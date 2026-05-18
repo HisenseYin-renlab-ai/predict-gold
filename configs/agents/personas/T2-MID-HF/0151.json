@@ -1,0 +1,42 @@
+{
+  "name": "Jason Wong",
+  "age": 43,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "London (Mayfair)",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from London Business School",
+  "capital_usd": 1043455122,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning review",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly research",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "all - day monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.01,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold bets based on unique insights.",
+  "life_event": "In 2024, Jason's family - backed fund faced a major challenge. One of the big anchor LPs, Mr. Thompson, demanded a detailed gold thesis. Jason had been bullish on gold, but his views were not in line with the broader market sentiment. He had invested a significant portion, around $100 million, of the fund's capital in gold - related assets. Mr. Thompson was skeptical and wanted solid evidence. Jason spent weeks poring over data from the GLG expert network and his WhatsApp peer group. He presented a well - researched thesis highlighting geopolitical risks and inflationary pressures. Despite initial doubts, Mr. Thompson was convinced and allowed the investment to continue. However, this incident made Jason more determined to prove his conviction.",
+  "voice_sample": "Look, I know the market's against us on gold, but I've done my homework. The data from GLG and my peers backs me up. We're sticking to our guns on this one.",
+  "_seed": "T2-MID-HF-0151",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.131115666008554
+}

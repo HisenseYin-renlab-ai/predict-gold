@@ -1,0 +1,42 @@
+{
+  "name": "Jasper Marlow",
+  "age": 39,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "San Francisco, California",
+  "occupation": "Freelance cross-asset DeFi yield consultant (focus: PAXG/WBTC vault testing)",
+  "education": "Bachelor of Fine Arts (Photography, dropped out senior year at SFAI, self-taught DeFi via Yearn Finance docs + Reddit r/DeFiGold in 2020)",
+  "capital_usd": 44725,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "early morning commute Java Beach grind",
+      "weight": 0.3
+    },
+    {
+      "channel": "BTC dominance signal",
+      "when": "every 15 mins (custom DeFi dashboard alert)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Crypto Twitter",
+      "when": "breaks testing vault APYs",
+      "weight": 0.25
+    },
+    {
+      "channel": "Saylor's monologue",
+      "when": "evening walks with Ounce the rescue Shiba",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.4,
+  "decision_style": "Panics slightly when BTC dominance dips below 50% → swaps ~40% of WBTC into PAXG Yearn-style vaults; buys 1 oz Maple Street Coin Show physical silver as 'anchor' + PAWG swap pools on Arbitrum Nova for yield on gold tokens; locks half when BTC dominance rebounds past 56% → redeems PAWG into WBTC yield vaults + swaps silver Maple Street leftovers for more WBTC",
+  "life_event": "Jasper dropped out of SFAI in 2020 after shooting their viral OpenSea NFT《Sunset Hash & Ounce》赚了72,318 USDC，抵押部分买了一台矿机挖Yearn Finance早期v2测试，攒下的钱几经波动凑到现在的44725。2024年2月Mt. Gox trustee还款预告，Crypto Twitter恐慌抛售，BTC dominance跌到47.2%，听了Saylor早期的“digital gold has a physical silver hedge monologue缓冲但还是跟着恐慌，把17,890 WBTC换成了PAWG pool的Yearn fork vault；邻居遛金毛Goldie的Maya，正好给儿子攒了生日金币Outer Sunset掉Java Beach捡了还给她，当天下午又在Maple Street Coin Show买了半盎司熊猫金币当“看得见摸得着的数字备份”；4月Saylor宣布MicroStrategy再买6.1亿美元BTC，Crypto Twitter集体喊冲，他立刻行动。",
+  "voice_sample": "Hey fam, just refreshed dashboard—BTC dominance just hit 56.8%—redeeming half PAWG Nova vaults + moving to Arbitrum ETH/WBTC yield, Maple St. gold stays locked, don’t panic-sell physical folks, hedge only on-chain 🦾",
+  "_seed": "T5-CRYPTO-GOLD-0041",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 44.41379008407239
+}

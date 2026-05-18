@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Patel",
+  "age": 46,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master's in Finance from the National University of Singapore",
+  "capital_usd": 2418101953,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "Throughout the trading day",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "During breaks and quick updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "Regularly to understand client behavior",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "Morning briefings and ad - hoc requests",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.22,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market trends and client flows to make informed trading decisions.",
+  "life_event": "In 2024, Ravi's predecessor at JPM's metals trading desk made a series of high - risk bets that went horribly wrong, resulting in a loss of over $50 million. This led to the predecessor's dismissal, and Ravi, who had been an experienced trader on the desk, was promoted to the head position. Ravi's family, including his wife Priya and two children, were initially worried about the added pressure. Ravi is now focused on rebuilding the desk's reputation and profitability. He spends long hours analyzing client flow data from Salesforce and collaborating with the internal research desk to make strategic trades.",
+  "voice_sample": "The flow in the market today is a bit choppy. We need to keep a close eye on our inventory and adjust our bid/ask prices accordingly to capture those spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0035",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.027169279986992
+}

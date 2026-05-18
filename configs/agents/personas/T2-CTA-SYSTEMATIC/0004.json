@@ -1,0 +1,37 @@
+{
+  "name": "Hans Müller",
+  "age": 52,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "PM at Brevan Howard systematic",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 23361425913,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily review",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefing",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.02,
+  "bias_signed": -0.47,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks out.",
+  "life_event": "In 2024, Brevan Howard underwent a significant system upgrade. Hans Müller, as the PM, was at the forefront of this transition. The new system promised more accurate trend - following capabilities. Initially, there were teething problems, and some trades based on the old regime's signals led to losses of about $50 million. However, as the new system settled, it started to identify new trends. In a recent gold price breakout, Hans, relying on the price feed from the new system, entered a large short position. He believes that the current market conditions, as signaled by the price, will lead to a downward trend in gold prices.",
+  "voice_sample": "The price signals are clear. I'm going all - in on this short when we break below the key level. No news can sway me from these numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0004",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.20190669898875
+}

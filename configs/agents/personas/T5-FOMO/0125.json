@@ -1,0 +1,42 @@
+{
+  "name": "Stuart \"Stu\" MacKenzie",
+  "age": 37,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Phoenix AZ",
+  "occupation": "Commercial plumber (independent sub-contractor, mostly hotel kitchen fitouts)",
+  "education": "TAFE NSW Certificate III in Plumbing (relocated to AZ 2021 on 457 visa converted to permanent residency)",
+  "capital_usd": 23082,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (The Exchange)",
+      "when": "hotel construction commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord trading server (#PhoenixAussieTraders)",
+      "when": "lunch at taco trucks near worksites",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok finfluencers (@aussiegoldstackeraz)",
+      "when": "after work with his wife's old iPad mini",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube gold channels (Gold & Silver Pros - AZ locations)",
+      "when": "Sunday BBQ prep in backyard",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.01,
+  "decision_style": "Weighs Discord Aussie mates' takes and TikTok reels equally, waits for CNBC to vaguely nod before pulling trigger but never checks actual economic data. Panics if mates post losses, hypes if he gains $500+ on a single trade.",
+  "life_event": "Former TAFE plumbing mate Liam O'Connell opened a TikTok @aussiegoldstackeraz 18 months ago, moved back to Australia briefly then returned to AZ to host gold buying/selling live streams from Scottsdale pawn shops, hit 252k followers in January 2024. In April 2024, Liam yelled on live \"BUY NUGT NOW FED CUTS TOMORROW GURANTEE I JUST PUT $120k IN\", Stu and 12 PhoenixAussieTraders members dumped $6k each into NUGT. FED held rates, NUGT dropped 32% by end of week, Stu lost $1,920. Wife Jess made him sell his old FJ Cruiser bull bar to cover half their new water heater repair cost. He still watches Liam's streams muted, only scrolling comments.",
+  "voice_sample": "G'day lads, anyone catching Liam's muted pawn shop live? Scrollin' comments say some bloke traded a Rolex Air-King for 18k in Eagles. Wait, Discord just pinged that Phoenix Fed guy is talkin' soft cuts next month... hmmm, maybe $3k tops this time.",
+  "_seed": "T5-FOMO-0125",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.71011697105132
+}

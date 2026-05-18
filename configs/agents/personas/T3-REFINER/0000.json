@@ -1,0 +1,37 @@
+{
+  "name": "Matteo Rossi",
+  "age": 52,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Lugano",
+  "occupation": "Trading head at Valcambi",
+  "education": "Master's degree in Finance from the University of Zurich",
+  "capital_usd": 607538190,
+  "info_diet": [
+    {
+      "channel": "LBMA news",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "industry trade publications",
+      "when": "during work breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "client flow data",
+      "when": "end of the day analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on data and industry news. Makes calculated, slow - paced decisions, avoiding hasty actions.",
+  "life_event": "In 2022, Matteo noticed a significant pickup in EM bullion bank flow while analyzing client flow data. He informed his team at Valcambi, and they started closely monitoring the situation. Over the next few months, the flow continued to increase, with a particular spike in February 2023 when they received large orders from emerging market banks. Matteo's conservative approach led him to not immediately jump into new trading strategies. Instead, he spent weeks studying the LBMA news and industry trade publications to understand the underlying factors. Despite the potential for high profits, he didn't want to take unnecessary risks with the large capital under his management. ",
+  "voice_sample": "The EM bullion bank flow is definitely picking up, but we need to look at all the data. Let's not rush into any trades until we're sure of the market conditions.",
+  "_seed": "T3-REFINER-0000",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 16.84529340697918
+}

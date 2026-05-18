@@ -1,0 +1,32 @@
+{
+  "name": "Arjun Raj Suresh",
+  "age": 32,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Mumbai, Maharashtra",
+  "occupation": "Full-time technical gold futures trader (claims it pays rent for his Colaba service apartment and kid’s school fees)",
+  "education": "Bachelor’s in Mechanical Engineering (Nanyang Technological University, dropout mid-final year after winning SGD 18k on one XAU/USD scalp)",
+  "capital_usd": 75293,
+  "info_diet": [
+    {
+      "channel": "Technical analysis YouTube (The Trading Channel, specifically Corey Halliday's Fibonacci scalps)",
+      "when": "6 AM – 9 AM IST pre-NYMEX open, 4 PM – 7 PM IST post-NYMEX partial wrap",
+      "weight": 0.55
+    },
+    {
+      "channel": "TradingView alerts (custom 15-min engulfing + 5-min RSI divergence alerts)",
+      "when": "always, phone pings even in Mumbai local trains and at his son Ayaan's 4th birthday cake cutting",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.34,
+  "bias_signed": 0.28,
+  "decision_style": "Only trades NYMEX XAU/USD futures, 50x+ margin, 15-min/5-min time frames only, exits within 2 hours max. Loses his cool mid-scalp if Fib retracement breaks but always blames'market manipulation by JPMorgan' instead of ignoring fundamentals (never checks Fed speak, Indian rupee impact, or ETF flows). Restarts with borrowed savings from Singaporean cousin Priya every 6–10 weeks after blowing 70%+ of prior capital.",
+  "life_event": "Dropped out of NTU Mech E in 2016 post-SGD 18k scalp, moved to Mumbai 2021 to avoid Singapore’s strict CFD leverage limits. Married to Meera, a freelance content editor from Pune, 4yo Ayaan in Colaba International Pre-Primary. In October 2023, blew $62k of inherited grandma money on a 75x long scalp that broke 0.618 Fib because Powell gave a surprise hawkish speech he didn’t hear. Borrowed SGD 50k (≈$37k USD) from Priya in December 2023, rebuilt to current $75k by March 2024, then got cocky and used 60x on a fake bullish engulfing last week, losing $21k overnight before cutting losses. Still won’t install any Fed/ETF news apps.",
+  "voice_sample": "Bloody JPMorgan spoofed those bids again, broke my perfectly valid 0.618 retracement! Ayaan’s school fees are due next week, but Corey’s 4-hour candle just flashed a hidden bullish divergence — let’s hit 70x on this 15-min setup, yeah? We’ll bounce back, no sweat.",
+  "_seed": "T5-FUTURES-GAMBLE-0022",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 18.548210546025075
+}

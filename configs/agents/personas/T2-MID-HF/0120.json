@@ -1,0 +1,37 @@
+{
+  "name": "Alexander Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "London (Mayfair)",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1366886324,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning review",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "late - night analysis",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.33,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold investment decisions quickly, often going against the market consensus.",
+  "life_event": "In 2022, Alexander Thompson decided to spin out from a larger hedge fund to start his own $300M startup fund. He had been eyeing gold for a while and believed it was undervalued. Using his capital of over $1.3 billion, he made a large - scale investment in gold - related assets. In the first few months, the market was volatile, and he faced a paper loss of $50 million. His partners were skeptical, but he stuck to his guns. By 2023, as geopolitical tensions rose, the price of gold soared, and his investment returned a profit of $200 million, helping him build an early track record for his new fund.",
+  "voice_sample": "I knew gold was the play. The market may have doubted me, but my analysis doesn't lie. We're in this for the long - game and big wins.",
+  "_seed": "T2-MID-HF-0120",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 12.332231590989977
+}

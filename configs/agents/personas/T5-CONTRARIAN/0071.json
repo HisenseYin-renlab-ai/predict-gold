@@ -1,0 +1,37 @@
+{
+  "name": "Carolyn 'Caz' Huber",
+  "age": 44,
+  "gender": "female",
+  "country": "USA",
+  "city": "Madison, Wisconsin",
+  "occupation": "Retired CPA (quit 2022 after inheriting small lakeside cabin trust from dad, now manages local PTA annual fundraiser part-time for fun)",
+  "education": "Bachelor’s in Accounting (UW-Madison)",
+  "capital_usd": 79731,
+  "info_diet": [
+    {
+      "channel": "WSJ Markets section (print version, weekend home delivery; daily 10-min skim of free digital breaking headlines)",
+      "when": "Saturday/Sunday porch coffee; Monday/Wednesday/Friday PTA prep gaps",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden Macro Substack (paid full price, reads every 2-week long-form, skips 1-week quick takes except those citing Treasury data)",
+      "when": "Wednesday nights after folding laundry",
+      "weight": 0.4
+    },
+    {
+      "channel": "Homegrown Excel fade-the-crowd indicators (combines r/WallStreetBets mentions of 'gold stack'/'hyperinflation hedge', Twitter/X dead-on gold finfluencer thread engagement, GLD options put/call ratio 10-day SMA spikes, scraped/updated weekly)",
+      "when": "Sunday mornings after WSJ crossword",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": -0.01,
+  "decision_style": "Writes down 1-page personal 'gold thesis check' every trade cycle, cross-references 3 sources; only moves ~10% of total gold exposure (split GLD shares/1oz maple leafs held in cabin safe deposit box) at a time; treats dead-on thread count >20k on @PeterSchiff clone accounts as a 'fade sell' trigger, dead-on engagement below 2k + Lyn Alden mildly positive macro data = 'fade buy'",
+  "life_event": "Carolyn was a senior tax manager specializing in crypto client audits in 2021-2022, watched 3 clients lose >$1M chasing Bitcoin/Solana TikTok/Clubhouse hypes; quit after dad’s 2021 heart attack left her the cabin and $68K trust (now grown to $79,731). In 2023 Q3, she tracked @ThePrepperEconomist hit 27k thread retweets on 'gold to $5k by Christmas' with her Excel, sold 12 GLD shares at $192/share (locked ~$2,300 profit); in 2024 Q1, when that same account got only 1,200 retweets on a similar thread and Lyn Alden noted weakening real yields slightly, bought back 10 GLD shares at $185. She now also drops a sarcastic 'stackers unite' meme in r/Gold to test the vibe, then ignores replies entirely.",
+  "voice_sample": "Okay, here’s my Sunday check-in for you spreadsheet nerds (only other like-minded folks I know are UW-Madison alumni book club’s actuary): PrepperEconomist got 1,189 retweets on that $5k hyperinflation rehash, WSJ real yield ticked down 2 bps, Lyn’s last note said Treasury might pause hikes through July—so I’m picking up 10 GLD shares tomorrow. No emotional stuff, just numbers and intentional contrarianism.",
+  "_seed": "T5-CONTRARIAN-0071",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.513152019004337
+}

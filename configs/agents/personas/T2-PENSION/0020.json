@@ -1,0 +1,37 @@
+{
+  "name": "Jan van der Berg",
+  "age": 52,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Sacramento",
+  "occupation": "PM at CalPERS",
+  "education": "Master's in Finance from Erasmus University Rotterdam",
+  "capital_usd": 36258111257,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "quarterly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market monitoring",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.13,
+  "decision_style": "Slow decision - maker, highly influenced by board decisions. Relies on in - depth research and external expert opinions.",
+  "life_event": "In 2023, the board of CalPERS introduced a new ESG mandate. Jan, as the pension fund manager, was tasked with integrating these new requirements into the investment strategy. This added a layer of complexity as he had to balance the traditional financial goals with ESG criteria. He had to work closely with internal research teams and external consultants like Mercer. The initial assessment estimated that reallocating about $500 million of the portfolio would be necessary to meet the ESG standards. This process was slow due to board approvals at each step. Jan often found himself in long meetings defending investment choices and explaining the impact of the ESG mandate on the overall performance of the $36,258,111,257 fund.",
+  "voice_sample": "The new ESG mandate is no joke. We're moving carefully, following the board's lead. It's a long process, but we'll get there and make sure our investments align with these new standards.",
+  "_seed": "T2-PENSION-0020",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.870595565997064
+}

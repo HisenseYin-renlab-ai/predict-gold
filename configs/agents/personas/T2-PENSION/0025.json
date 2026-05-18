@@ -1,0 +1,37 @@
+{
+  "name": "Pieter van der Hoek",
+  "age": 57,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Melbourne",
+  "occupation": "PM at UK Pension Protection Fund",
+  "education": "Master of Finance from the University of Amsterdam",
+  "capital_usd": 390581837767,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "during work hours daily",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefing",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly review meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.16,
+  "decision_style": "Slow and constrained by board decisions. Relies on in - depth research and expert advice before taking action.",
+  "life_event": "In 2022, Pieter faced increasing pressure from the board of the UK Pension Protection Fund to add alternative assets, especially gold, into the portfolio. The board believed that gold could hedge against inflation and market volatility. Pieter's internal research showed some potential in gold investments, but he was cautious. Mercer, an external consultant, also recommended a small allocation to gold. However, due to the large size of the fund, any change needed careful consideration. In 2023, after months of deliberation and multiple board meetings, they decided to allocate 2% of the fund, approximately $7.8 billion, to gold. Pieter is constantly monitored by the board to ensure the investment performs well.",
+  "voice_sample": "We've taken a measured step with this gold allocation. It's based on thorough research and board guidance. We'll keep a close eye on it and make adjustments as needed.",
+  "_seed": "T2-PENSION-0025",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 11.665542369009927
+}

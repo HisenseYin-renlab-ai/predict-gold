@@ -1,0 +1,47 @@
+{
+  "name": "Liam Tan",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from INSEAD",
+  "capital_usd": 3834497034,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking in - depth insights",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "during breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually for new ideas",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.39,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on unique insights from multiple sources.",
+  "life_event": "In 2023, Liam Tan, a PM at a boutique macro fund, had a tough year. His fund underperformed, losing around $200 million due to wrong bets on emerging market currencies. As a former Bridgewater employee, he was used to high - profile success, and this setback hit hard. In 2024, he's under intense pressure to make up for the losses. He spends long hours poring over data from Reuters Eikon and Bloomberg Terminal, and consults experts through the GLG network. He's also active in Twitter macro circles, looking for new perspectives. He's convinced that gold is a key investment to turn things around and is ready to take aggressive positions.",
+  "voice_sample": "Last year was a disaster, but I've got a clear vision now. Gold is the play. I'm not following the herd. I'm going all - in based on my own analysis.",
+  "_seed": "T2-MID-HF-0104",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.75617173698265
+}

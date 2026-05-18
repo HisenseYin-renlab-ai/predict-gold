@@ -1,0 +1,37 @@
+{
+  "name": "Jürgen Müller",
+  "age": 61,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Bavarian countryside",
+  "occupation": "Ex-Zurich cantonal police (retired 2019) turned private security consultant (part-time for Swiss expats in Upper Bavaria)",
+  "education": "Zurich Police Academy vocational degree",
+  "capital_usd": 217195,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "Sunday evenings with a local Swiss beer",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "early morning newspaper substitute for Zurich Airport security shifts check-ins",
+      "weight": 0.35
+    },
+    {
+      "channel": "末日论 Substack",
+      "when": "rest breaks between client security patrols",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.34,
+  "bias_signed": 0.72,
+  "decision_style": "Buys only full Krugerrand 1 oz coins on every 6 months after Casey Daily Dispatch mentions real Fed balance sheet jumps. Only sells if food shortages make it physically impossible to drive.",
+  "life_event": "2008年9月15日晚上，Jürgen在巴伐利亚保护一位苏黎世的钟表出口商客户的别墅，用黑莓手机刷Der Spiegel看到雷曼倒闭的快讯，客户UBS账户差点冻结。第二天一早，他立刻驱车2.5小时回苏黎世家中，取出当时总现金储蓄的一半——122,000瑞郎（约合当时107,500美元），去苏黎世市中心的Degussa Goldhandel，全部换成285枚全重1盎司的Krugerrand金币。藏金地点是客户借他养老暂住的、巴伐利亚业主二战前建的小别墅旁旧谷仓加固过的橡木酒窖最里面，用三层沥青包三层二战业主留下的锯末，夹在空心橡木梁中间，外面堆三个空的Hofbräu原浆橡木桶。",
+  "voice_sample": "Heute Morgen die Casey Dispatch warnt vor der nächsten Druckmaschine der Fed. Meine 285 Krugerrands? Die bleiben im Baar in der alten Scheune. Kein Papiergeld, kein Problem.",
+  "_seed": "T5-STACKER-0059",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 32.66851566103287
+}

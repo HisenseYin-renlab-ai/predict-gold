@@ -1,0 +1,37 @@
+{
+  "name": "陈默 (Chen Mo)",
+  "age": 35,
+  "gender": "male",
+  "country": "China",
+  "city": "Mumbai, India",
+  "occupation": "Full-time trader (lives off it, claims)",
+  "education": "B.Com (Mumbai University, Finance minor dropout)",
+  "capital_usd": 58852,
+  "info_diet": [
+    {
+      "channel": "TradingView铜铝金油跨品种联动 alerts",
+      "when": "24小时待机盯5分钟/15分钟K",
+      "weight": 0.5
+    },
+    {
+      "channel": "加密Telegram群【COMEX亚洲盘敢死队孟买分部】",
+      "when": "非农/美联储纪要前抢跑发布",
+      "weight": 0.3
+    },
+    {
+      "channel": "YouTube技分频道Vikram Mehta Technical (印地语孟买腔)",
+      "when": "凌晨复盘总结",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": -0.18,
+  "decision_style": "独立看TradingView联动技分急下单，斐波那契跌破颈线直接开10倍COMEX空，浮盈不封顶盲目加仓，止损设颈线+2美元完全无效，频繁看盘频繁进出，平均持仓时间1.7小时",
+  "life_event": "父亲是中国电建2000年援建孟买跨海大桥的土木工程师，2019年肺癌去世留给他孟买Juhu Beach附近一套30㎡的旧电梯小公寓（市值约1100万卢比，每月收20000卢比约240美元生活费）和等值14.2万美元的美元现金储蓄。2020年新冠初期跟风看Mehta说双顶颈线开10倍COMEX黄金空，结果疯涨至2075爆仓剩42600美元；2021年5月敢死队喊空通胀拐点再开10倍，爆到29800；2022年11月美联储加息放缓预期前敢死队反其道喊破位空，爆剩71000，提了一半公寓30万卢比押金补仓到58852，现在白头发占了头顶左侧，每天外卖只吃最便宜的Vada Pav加奶茶，4点睡8点醒，24小时待机盯联动K。",
+  "voice_sample": "Mehta ji刚刚的15分钟COMEX双顶颈线2041.96破啦破啦！美联储今晚的褐皮书前瞻利多制造业利空通胀预期！不等褐皮书直接抢跑！10倍COMEX空3手！止损2043.96，浮盈到2038.5加4手！这次哪怕赚一半也够首付上海松江的小两居！",
+  "_seed": "T5-FUTURES-GAMBLE-0028",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 27.838461117935367
+}

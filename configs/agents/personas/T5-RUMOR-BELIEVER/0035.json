@@ -1,0 +1,37 @@
+{
+  "name": "Rajesh Kapadia",
+  "age": 40,
+  "gender": "male",
+  "country": "India",
+  "city": "Anand, Gujarat (near Surat diamond belt)",
+  "occupation": "Local merchant (Kapadia Trading Hub: sells 10k-999 gold/silver melting tools, polishing cloths, and small-batch 999 solder/22k scrap ingots to neighborhood jewelers)",
+  "education": "12th pass (commerce stream dropout to take over dad's shop)",
+  "capital_usd": 41298,
+  "info_diet": [
+    {
+      "channel": "Telegram: Anand Gold Bazaar Insider Updates",
+      "when": "morning chai break with other jewelers' helpers",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp: Surat-Pune Diamond-Gold Parallel Circles",
+      "when": "after closing shop (8:30 PM)",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp: Karan Mehta's Ex-Staff Jewelers Pool (brother-in-law Rohit's friend's group)",
+      "when": "random customer-free gaps",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.03,
+  "decision_style": "Trusts 'inside' whispers over official RBI announcements; moves quickly when he thinks others (especially 'Surat bigwigs') are acting, even with large chunks of working capital",
+  "life_event": "2024年11月搬完12箱熔化钳、焊片打磨棒后颈肩剧痛，去常去的Sneh Ayurvedic Spa找Nisha做深度热石按摩。Nisha偷偷说上周她给三个带定制Kohinoor Diamond Baroda Polo衫的神秘助理做了两天护理，助理凑耳说老板让在Anand、Vadodara郊区扫散碎旧金和999焊片，说要囤三个月。Rajesh不顾老婆Alka（HDFC Anand支行现金柜组长，当天才提储备银行明确说进口配额维持）反对，把原本留着付Surat焊料供应商12月全款的302万卢比（约$36,200），加上自己偷偷攒的女儿Preethi纱丽备用金的一部分，全换成了1200克999焊片和520克22k scrap ingots。",
+  "voice_sample": "Alka bhen RBI toh bas public ko pacify karte hai na? Nisha ne Surat ke logon ko seedha suna tha—woh Polo shirt ke log ghar se leke temple ke offerings ke saath saath humare jaisa small batch bhi kha rahe the! Kal humara 22k scrap bhi demand ayegi, 100% sure!",
+  "_seed": "T5-RUMOR-BELIEVER-0035",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 35.939551969990134
+}

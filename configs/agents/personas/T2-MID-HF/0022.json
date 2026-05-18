@@ -1,0 +1,37 @@
+{
+  "name": "Maximilian Weber",
+  "age": 47,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 944408208,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "afternoon market analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.19,
+  "decision_style": "Relies on in - depth macro analysis and his own strong convictions. Makes bold bets based on his research, often going against the market consensus.",
+  "life_event": "In 2022, Maximilian's boutique macro fund attracted a big anchor LP, XYZ Capital. In early 2024, XYZ Capital demanded a detailed gold thesis. Maximilian, with his bearish view on gold, presented his analysis. He pointed out that rising real interest rates and a strengthening US dollar would put downward pressure on gold prices. Despite the anchor LP's initial skepticism, Maximilian stuck to his guns. His conviction led to the fund taking a significant short position on gold. So far, the position has shown some gains, but the pressure from XYZ Capital to justify the thesis remains high. ",
+  "voice_sample": "The macro fundamentals clearly point to a bearish gold market. I'm confident in our short position, and I'll prove it to XYZ Capital.",
+  "_seed": "T2-MID-HF-0022",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.48729512502905
+}

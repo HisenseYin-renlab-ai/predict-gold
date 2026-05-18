@@ -1,0 +1,37 @@
+{
+  "name": "Rajiv Singh",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "PM at family-backed fund",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 634132705,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.31,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold investment decisions based on market trends he identifies, often going against the herd.",
+  "life_event": "In 2023, Rajiv's family - backed fund had a tough year. The fund lost approximately $50 million due to a miscalculation in the emerging markets. Rajiv's reputation was on the line as his family and investors were closely watching. This year, he is determined to turn things around. He's been working long hours, poring over data on the Bloomberg Terminal. He's also been actively engaging with his peers on WhatsApp, sharing insights and getting different perspectives. He recently identified a potential opportunity in the gold market and is planning to allocate a significant portion of the fund's capital to it, hoping to make up for last year's losses and meet the fund's performance targets.",
+  "voice_sample": "Look, last year was a disaster, but I've got a solid plan. I'm seeing some real potential in gold right now. I'm not going to let last year's setback define us. We're going all - in on this one, and we're going to make this number.",
+  "_seed": "T2-MID-HF-0069",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.14979640499223
+}

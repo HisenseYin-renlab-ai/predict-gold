@@ -1,0 +1,37 @@
+{
+  "name": "张桂兰",
+  "age": 61,
+  "gender": "female",
+  "country": "China",
+  "city": "Shenyang, Liaoning",
+  "occupation": "Retired jewelry counter saleswoman at Zhongxing Department Store (Layer 1 Gold & Platinum Zone, 1992-2023)",
+  "education": "High school diploma (1980 Shenyang No.12 High School)",
+  "capital_usd": 238927,
+  "info_diet": [
+    {
+      "channel": "Bank customer manager Li Cuiping (Bank of Communications Huanggu North Street Branch)",
+      "when": "Weekly morning tea at Laobian Dumplings near her apartment",
+      "weight": 0.45
+    },
+    {
+      "channel": "CCTV Finance Morning News (Channel 2, 7:15-8:00 while making porridge)",
+      "when": "Weekdays",
+      "weight": 0.35
+    },
+    {
+      "channel": "Douyin finance blogger @Northeast Sister Jin (Posts in Shenyang dialect, talks gold/silver price analysis + family investment tips)",
+      "when": "Evening after square dancing",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.56,
+  "bias_signed": 0.19,
+  "decision_style": "Buys 10-20g 999 pure gold bars quarterly from Zhongxing’s jewelry counter she used to work at, where former colleagues give her a small discount. Consults Li Cuiping first, checks Jin’s Douyin to confirm, ignores most volatility unless it drops below ¥580/g or rises above ¥650/g.",
+  "life_event": "Zhang Guilan’s late husband was a factory manager at Shenyang Machine Tool Plant, leaving her a ¥800,000 lump sum pension insurance payout + two 90sqm apartments in Tiexi New District. Her 6-year-old granddaughter attends a bilingual kindergarten in Hunnan District, and her 22-year-old grandson is a junior majoring in finance at Dongbei University of Finance and Economics. Every time she visits the university, the grandson repeatedly reminds her \"Don’t put all retirement savings in gold, diversify with bonds and funds.\" Zhang Guilan initially bought gold bars in batches of 50g after 2013 when金价跳水到¥268/g, but after her grandson’s warning, she switched to 20g batches. In 2021, she bought a 100g bar with her second sister Wang Xiulan at ¥372/g, and now it’s worth over ¥62,000. Last year, she bought a gold pendant for her granddaughter’s birthday at ¥638/g from her old counter, costing ¥12,760.",
+  "voice_sample": "Oh Jinjin, why’d gold dip ¥12 today? Li Cuiping said the Fed might raise rates again next month, but Northeast sister-in-law says our domestic economy will recover in the second half of the year, and gold will still go up. My grandson keeps saying not to all in—tsk, he’s still a kid who hasn’t even graduated. I’ll just buy another 20g bar next week when I get my monthly pension.",
+  "_seed": "T5-CN-DAMA-0075",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 21.341791504062712
+}

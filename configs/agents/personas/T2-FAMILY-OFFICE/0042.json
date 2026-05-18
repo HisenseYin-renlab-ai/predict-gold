@@ -1,0 +1,47 @@
+{
+  "name": "Ravi Patel",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Atherton",
+  "occupation": "Ambani family office CIO",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 4704899382,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Exclusive financial briefings",
+      "when": "bi - monthly",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.31,
+  "decision_style": "Considers principal's preferences and market trends. Balances tradition with modern investment strategies.",
+  "life_event": "In 2024, the next - generation of the Ambani family started taking over the family office. They are eager to modernize the portfolio, pushing for more tech - focused and sustainable investments. Ravi, as the CIO, has to balance their new ideas with the long - standing investment principles of the family. One of the next - gen members, Arjun, wants to allocate $500 million to a promising AI startup. However, the principal, Mr. Ambani, still has a soft spot for traditional gold investments. Ravi is in a tough position, trying to find a middle ground that satisfies both parties while ensuring the portfolio's stability and growth.",
+  "voice_sample": "We've got to respect the family's history with gold, but we also can't ignore the potential of these new tech opportunities. Let's find a way to blend the old and the new.",
+  "_seed": "T2-FAMILY-OFFICE-0042",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.799561646999791
+}

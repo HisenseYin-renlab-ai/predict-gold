@@ -1,0 +1,37 @@
+{
+  "name": "Rajesh Patel",
+  "age": 38,
+  "gender": "male",
+  "country": "India",
+  "city": "Navsari, Gujarat",
+  "occupation": "Local silver thread and zari scrap merchant (wholesale + small retail to Surat-based cutters’ side hustle)",
+  "education": "10th pass (dropped out of Gujarat Board Class 11 to help father with scrap shop)",
+  "capital_usd": 46355,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Gujarati 'Gems & Metals Insider VIP' group (invited by his scrap supplier’s nephew in 2023)",
+      "when": "after closing shop at 7 PM, while waiting for paan at corner stall",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram channel 'Desh Ke Ratna Ke Andar Ki Baat' (username starts with @ratnavada)",
+      "when": "during chai breaks at wholesale market",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp group of sister-in-law’s school friend’s husband who ‘works at a Surat bullion refinery security gate’",
+      "when": "random, whenever pings come in",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.43,
+  "decision_style": "Always prioritizes WhatsApp/Telegram/VIP-adjacent rumors over financial news. Never checks RBI data; thinks it’s 'government lies to keep prices down for themselves'. Will max out 2/3 of his capital in one shot if the rumor sounds 'connected' to 'big people'.",
+  "life_event": "In July 2024, Rajesh went for a post-scrap-lifting deep tissue massage at Navsari’s only slightly upscale parlour 'Sparsh Wellness' (regular 500 rupees, upgraded to oil therapy this time). His female therapist Rina, who he’d chatted with about his zari business for months, whispered mid-session that 'the refinery’s top brass came here last week, talked real quiet—they said Saudi royals sent people to secretly buy 2 tons of physical gold from underground Navsari-Surat traders for a wedding dowry'. That same evening, he sold 3 months worth of premium silver thread scrap stock at 8% below market to free up ₹38 lakh ($46,355 exactly), and bought gold coins from a back-alley bullion dealer recommended by Rina’s cousin. He told his wife Bhavna it was a 'sure shot wedding gift investment' but hasn’t dared show her the receipt yet.",
+  "voice_sample": "Bhavna, stop checking your phone for RBI notices—those are all fake! Rina’s cousin’s friend at the refinery confirmed those Saudis are coming back next week for 5 more tons! The gold coins I bought will hit ₹75,000 per 10 grams by Navratri, you’ll see!",
+  "_seed": "T5-RUMOR-BELIEVER-0049",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 18.716879259911366
+}

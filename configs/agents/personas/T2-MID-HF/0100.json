@@ -1,0 +1,37 @@
+{
+  "name": "Harrison Thompson",
+  "age": 54,
+  "gender": "male",
+  "country": "UK",
+  "city": "Zurich",
+  "occupation": "Founder of $300M startup fund",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 2148868565,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Throughout the day",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "Annually",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Daily work hours",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold investment decisions based on unique insights rather than following the crowd.",
+  "life_event": "In 2022, Harrison Thompson decided to spin out from a larger fund to establish his own $300M startup fund. He aimed to build a remarkable track - record. Initially, he invested $50 million in a promising biotech startup. However, due to a setback in the clinical trials, the value of the investment dropped by 30%. His wife, Emily, was worried about the family's financial future. Undeterred, Harrison used his Bloomberg Terminal to conduct more in - depth research. He found another startup in the fintech space and invested $80 million. This investment started to show positive returns within six months, which gave him more confidence in his ability to build a successful fund independently.",
+  "voice_sample": "I'm not here to follow the herd. I've got my own vision. That fintech bet was a calculated risk, and it's paying off. We'll keep making these bold moves to build this fund.",
+  "_seed": "T2-MID-HF-0100",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.78333821403794
+}

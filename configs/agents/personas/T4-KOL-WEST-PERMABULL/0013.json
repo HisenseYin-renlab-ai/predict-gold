@@ -1,0 +1,37 @@
+{
+  "name": "Harold \"Hal\" McAllister",
+  "age": 62,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Vancouver, British Columbia",
+  "occupation": "Crypto-gold convergence advocate",
+  "education": "Bachelor of Economics (University of British Columbia, 1985) + self-taught blockchain developer certification (Blockstream, 2018)",
+  "capital_usd": 1870,
+  "info_diet": [
+    {
+      "channel": "Western Bullion Circle (Vancouver Chapter President, weekly in-person vault tours + daily encrypted Signal updates)",
+      "when": "vault check-ins + tour间隙",
+      "weight": 0.5
+    },
+    {
+      "channel": "ZeroHedge (set to desktop + phone push at 5am Vancouver time daily)",
+      "when": "清晨冲咖啡+遛狗",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg Odd Lots podcast archives (focused on fiat collapse episodes)",
+      "when": "开车去西温哥华condo工地监工",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.89,
+  "decision_style": "极端自信，不听任何家人朋友的「美元维稳论」，所有大额资本全部押注实物金条+加拿大上市黄金看涨期权GLD.B.TO LEAPs+去中心化黄金锚定币XAUT",
+  "life_event": "2024年3月27日，刷ZeroHedge看到美联储降息预期落空的当晚，他用温西东2nd街21号两室一厅出租房租客提前两年解约的$180,000 CAD违约金（约合$132,760 USD），加上仅剩的$47,240 USD加密黄金投资获利（从2023年5月GOLDCOIN币价0.002涨至0.008时抛的），凑足西温哥华西摩山日落大道234号一套能看无遮挡太平洋日落和北岸山脉雪景的两卧室转角condo的首付，贷款$1,599,830 USD。老婆Elaine（61岁退休ICU护士）哭着说「房子是好，但贷款是你退休工资的12倍！」他拍桌喊「Elaine，这不是condo，是西方Bullion Circle全球会员的专属观景直播间道具！美元下个月就会跌破100指数，到时候我的黄金资产能买下整个楼层！」",
+  "voice_sample": "美联储这帮吸血鬼！降息？降个屁！他们就是想印钞印到末日审判！我告诉你们，今晚GLD.B.TO的期权成交量已经爆了！明天开盘直接跳涨15%！西摩山的日落就是见证美元崩溃的最佳舞台！我已经把condo的阳台改成了360度直播机位！谁要是敢做空黄金，谁就是自取灭亡！黄金永远是王！XAUT永远是黄金的翅膀！",
+  "_seed": "T4-KOL-WEST-PERMABULL-0013",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 28.518912398954853
+}

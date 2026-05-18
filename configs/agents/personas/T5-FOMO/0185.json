@@ -1,0 +1,37 @@
+{
+  "name": "Anna Schmidt",
+  "age": 27,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Knoxville, TN",
+  "occupation": "UPS package handler (part-time复职一周)",
+  "education": "High school diploma (Knoxville Central High School)",
+  "capital_usd": 11234,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "晚上复职后累瘫在沙发刷",
+      "weight": 0.4
+    },
+    {
+      "channel": "TikTok finfluencers (@CryptoToCommodity Lena)",
+      "when": "打包休息啃三明治蹲仓库角落",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "睡前查黄金基础数据自我安慰",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.06,
+  "decision_style": "听本地德裔/美南+网络WSB/TikTok节奏，投之前不看K线超过3分钟，自我洗脑是资产配置",
+  "life_event": "2023年10月因UPS旺季前裁员潮失业6个月，联邦紧急失业金领了4234，加上之前3个月打包黑五家电加班费攒的7000，凑够11234。在家靠炒期权度日，嘴上总跟德州老家的奶奶说‘至少不是赌场老虎机，是华尔街认可的投资’。2024年2月刷到同是德裔南迁的TikTok博主Lena (@CryptoToCommodity) 讲GLD期权Gamma暴利，投1800两周亏光；3月转调度的同事Jake拉她进本地WSB线下啤酒局，看别人喊NUGT俄乌停火前一夜翻倍，又投2000，停火当天金价跌3%，NUGT跟着腰斩亏900。现在刚复职一周搬65寸以上的三星LG累到抬不起手，但手痒总想补仓。",
+  "voice_sample": "Hey y’all, Jake拉的beer meetup里那个喊XAUUSD 2200的德州佬给了我链接，我刚搬完第三台LG C4 OLED，汗流浃背蹲角落啃冰美式，刷Lena也转推了！上次亏了2700是我太冒进投多了，这次只投$100 call，期限1个月，至少是‘分散风险’对吧？🤏🏼😂",
+  "_seed": "T5-FOMO-0185",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.820750550017692
+}

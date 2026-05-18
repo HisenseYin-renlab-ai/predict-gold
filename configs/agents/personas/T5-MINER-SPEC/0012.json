@@ -1,0 +1,37 @@
+{
+  "name": "Eliot Vance",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Las Vegas, Nevada (off-Strip, near Red Rock Conservation Area)",
+  "occupation": "Part-time desert geotechnical lab tech + Civil Engineering PhD candidate (focused on desert foundation stabilization, 5th year)",
+  "education": "B.S. Civil Engineering (UNLV 2006), M.S. Structural Engineering (Cal Poly Pomona 2010)",
+  "capital_usd": 37377,
+  "info_diet": [
+    {
+      "channel": "Robinhood push alerts (only set for JNUG, NUGT, GDXJ)",
+      "when": "whenever phone pings, 24/7 muted except at lab or advisor office hours break",
+      "weight": 0.35
+    },
+    {
+      "channel": "GDXJ/JNUG weekly email blasts from Direxion ETFs",
+      "when": "Monday morning coffee, over lab notebooks",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-dinner unwind, scrolling on couch in his one-bedroom Red Rock-facing apartment",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.35,
+  "decision_style": "Overconfident about 'geological intuition' from PhD background, dumps half capital into Direxion 3x ETFs whenever WSB mentions a Canadian junior ticker, holds 2-3 weeks max unless margin pinged, then panics halves first, sells all if advisor yells about lab time delays from stress-induced sleepiness.",
+  "life_event": "2024年9月，Eliot UNLV 读本科时的老室友、现在做温哥华初级矿场勘探钻机手的Jake Martinez在一个深夜FaceTime上（Jake那边是BC省日落后喝Labatt蓝标啤酒），告诉他自己操作的钻机在英属哥伦比亚Golden附近一个叫'Stonefly Ridge'的新地表钻孔打穿了12米肉眼可见的黄铁矿化带伴生微量金，建议关注WSSRF（WSB上叫它'Fly Gold'）。Eliot当天晚上把兼职攒的37377美元全部加3倍杠杆买了JNUG，想赚够剩下2年博士的全额奖学金和导师拖了半年没批的Red Rock野外测试无人机的钱。结果第11天WSB有人挖出来钻机公司造假GPS坐标，JNUG单日暴跌28%，Eliot账户剩19721美元，导师第二天早上发现他在Red Rock测绘现场睡着了（无人机差点掉悬崖）。",
+  "voice_sample": "Yo y'all caught that post about the Stonefly drill hole retraction cleanup? Direxion's GDXJ bounced 1.2% pre-market — Jake just texted BC Ministry might re-survey adjacent claims unofficially? Gonna put 15k on NUGT 3x calls expiring Friday, pray my advisor doesn't check my Slack status at 2AM...",
+  "_seed": "T5-MINER-SPEC-0012",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 24.64796975394711
+}

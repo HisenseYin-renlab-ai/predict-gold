@@ -1,0 +1,37 @@
+{
+  "name": "Priya Mehta",
+  "age": 36,
+  "gender": "female",
+  "country": "India",
+  "city": "Indore, Madhya Pradesh",
+  "occupation": "Owner of 'Mehta家的Paneer Biryani & Dal Fry Corner' (family-style local restaurant + Indore Zomato Gold Partner)",
+  "education": "Bachelor of Arts in Economics (Holkar Science College, Indore; dropped out senior year to help father run catering stall)",
+  "capital_usd": 48991,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Gold Insider Singapore-India' group (invited by Singapore-based sister-in-law)",
+      "when": "every 15 mins during peak Zomato delivery lulls",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram 'India Gold Cross-Border Sweep Telegram' (admin unknown, joined via WhatsApp group invite)",
+      "when": "pre-open/ post-peak hours",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat group of sister’s Indore-based yoga instructor turned unlicensed finfluencer",
+      "when": "late-night after counting daily sales",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.17,
+  "decision_style": "Calls masseuse/ salon stylist/ taxi driver for 'street intelligence' first, confirms vague video clips in groups, immediately places large cash orders at Zaveri Bazaar without verification",
+  "life_event": "2023年11月12日（孟买黄金首饰展销会前7天），印多尔Kailash Nagar第12号铺位的Anita Patel阿姨（按摩肩颈20年的熟客）按摩时神秘兮兮地附耳说：“最近新加坡樟宜机场飞孟买的私人商务机天天满舱，Kolkata街的珠宝店老板Harish Seth最近去Delhi展销前拉了3车现金往孟买跑——我孟买Andheri的侄子Anil是机场搬运工，亲眼看到他们用麻布袋装金砖上车。” Priya当晚扫了三个群，新加坡群有模糊的乌节路珠宝店配货装箱视频，瑜伽群教练转发了“匿名内部人士：印度央行秘密储备黄金已破1万公吨，₹72,000/10g近在咫尺”的链接。第二天她把准备扩大外卖厨房的₹38,50,000现金（含上周婚宴定金₹1,25,000）取出来，在Zaveri Bazaar的老黄商那里买了2.1kg的99.99%莲花图案千足金金砖组合，金价当天结算₹68,210/10g（约$852/oz）。",
+  "voice_sample": "Aunty Anita from Kailash Nagar is always right—she even predicted the 2022 Indore water crisis! Zaveri Bazaar old Bhaiya just told me private planes are landing with more cash. Should I mortgage the restaurant’s front parking space for another kg? 💛🇮🇳",
+  "_seed": "T5-RUMOR-BELIEVER-0011",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 37.702403447940014
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Maggie Hawthorne",
+  "age": 69,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Boulder, British Columbia",
+  "occupation": "Self-employed independent occupational health & safety consultant (retired in-person audits, now writes regional forestry/construction site SOP edits remotely)",
+  "education": "Bachelor of Science in Occupational Health (University of British Columbia Okanagan, 1978)",
+  "capital_usd": 18267,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "breakfast with her 1998 Sony Walkman playing CBC Radio 2 Classical Baroque as background",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ Markets section (digital print replica only via Google Chrome incognito to avoid tracking cookies)",
+      "when": "afternoon coffee on her sun porch overlooking Kootenay Lake",
+      "weight": 0.25
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden's Investment Strategy)",
+      "when": "Wednesday evening before bed, reads every line slowly and highlights in a spiral notebook with a blue Pilot G2",
+      "weight": 0.25
+    },
+    {
+      "channel": "fade-the-crowd indicators (CNN Fear & Greed Index, AAII Sentiment Survey)",
+      "when": "daily 10-second check before logging into SOP work",
+      "weight": 0.1
+    },
+    {
+      "channel": "Instagram @goldstackerbro2025 (extreme gold bug finfluencer from Kelowna)",
+      "when": "daily scroll after CNN check strictly for jokes and reverse cues",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.11,
+  "bias_signed": -0.34,
+  "decision_style": "Only allocates to GLD short ETFs (GLL) in tiny 1% capital chunks. Sells immediately if Fear & Greed hits 'Neutral' or lower. Keeps 80% in Canadian T-bills maturing every 6 months.",
+  "life_event": "2008年5月，经Kelowna退休牙医邻居Bill Thompson推荐，在金价$903/oz附近全仓了实物黄金枫叶币和ABX金矿股，总投入$21,450 CAD（折合成当时USD约$20,100）。9月雷曼兄弟破产后恐慌性平仓了部分ABX，2009年初金价回升前又急着卖完所有，最终净亏$7,280 USD——那是她存了5年准备翻新Kootenay湖木屋露台的钱。2024年秋天发现Kelowna网红@goldstackerbro2025每天喊'黄金破3000'，立刻买了$182.67的GLL试水，赚了$47 USD，现在把监视这个大V当每日仪式。",
+  "voice_sample": "Oh, did you see goldstackerbro just posted another meme of a vault overflowing with coins and a Lamborghini sticker on top? Mark my words, that's when I reach for my GLL button. Fool me once with Bill and 2008, shame on you. Fool me twice? Not with my T-bill-backed tiny shorting pot.",
+  "_seed": "T5-CONTRARIAN-0015",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.381613780045882
+}

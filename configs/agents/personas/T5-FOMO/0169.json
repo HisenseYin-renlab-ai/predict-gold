@@ -1,0 +1,42 @@
+{
+  "name": "Liam Murphy",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Perth, New York State",
+  "occupation": "Solar panel installer (SunRay Solutions, local full-time)",
+  "education": "Hudson Valley Community College Environmental Tech Certificate (2021, dropout before associate’s to chase solar boom pay)",
+  "capital_usd": 24762,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "9 PM after installing/cleaning tools,躺沙发刷",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (@CryptoNerdSunrise,专注末日对冲+矿业股)",
+      "when": "睡前半小时（怕女友Maya说）躲卫生间蹲马桶刷",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "全天随时手机震动",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC Fast Money Halftime Report podcast",
+      "when": "开车25分钟往返安装点（纽约州阿尔巴尼和斯克内克塔迪周边）",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.52,
+  "decision_style": "自封‘草根末日对冲专家版次贷猎人’，看完《大空头》后逢人就说‘CDS复杂但黄金矿业ETF GDXJ是普通人的次贷做空券’，WSB刷到YOLO/GOLD TO THE MOON热帖前3页立刻Robinhood追涨期权，联邦基金利率一跳CNBC快讯一出TikTok补一句立刻改仓位",
+  "life_event": "2024年2月看完盗版高清《大空头》剪辑版（女友买的Netflix账号分享的）3遍，3天内把刚交往6个月准备攒首付+二手Jeep Gladiator越野改件的SunRay季度提成$19,000、联邦清洁能源补贴奖励$2,000、疫情剩余失业金$3,762全部梭哈r/WallStreetBets当日顶置第1的‘地缘风险倒计时48h！中俄贸易本币结算利好GDXJ看涨期权@1.2行权价6天到期’，结果48h后乌克兰停火谈判初步达成，金价跳水1.8%，GDXJ期权腰斩→到期前一天TikTok@CryptoNerdSunrise删了之前的热帖补了句‘短期回调勿慌长期看涨’，但WSB顶置已经换成了AI芯片股，Liam慌不择路平掉期权剩$24,762，女友Maya差点分手，说‘Jeep和房子首付泡汤你赔我露营婚礼定金’",
+  "voice_sample": "Dude SunRay那个新手Mike刚递我一根万宝路黑冰，说今晚WSB GDXJ又上榜了！乌克兰那边顿巴斯又有动静，Gladiator的ARB护板和绞盘老子这次肯定能赚够！🚀🌞💎🤲",
+  "_seed": "T5-FOMO-0169",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 37.844138622051105
+}

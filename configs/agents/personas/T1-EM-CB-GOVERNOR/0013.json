@@ -1,0 +1,42 @@
+{
+  "name": "Nkosana Mkhize",
+  "age": 59,
+  "gender": "male",
+  "country": "South Africa",
+  "city": "Mumbai",
+  "occupation": "CBT official",
+  "education": "Master's degree in Economics from the University of Cape Town",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "evening review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.39,
+  "bias_signed": 0.65,
+  "decision_style": "Relies on a combination of political insights and financial data. Makes decisions after careful consideration and consultation with colleagues.",
+  "life_event": "In 2024, Nkosana Mkhize was appointed as the CBT official in South Africa. With inflation soaring, he faced the daunting task of building anti - inflation credibility. The local political establishment pressured him to take immediate action. He attended internal national finance ministry briefings where he learned that the inflation rate had reached 8%. Bloomberg and Reuters reports also showed the negative impact of inflation on the economy. He planned to implement a series of monetary policies, but knew public trust was crucial. He had to prove his ability to control inflation and stabilize the economy. Failing to do so would mean a loss of confidence in the central bank and the currency.",
+  "voice_sample": "We're in a tough spot with inflation right now. But I'm confident that with the right policies and a bit of patience, we can bring it under control. We'll be closely monitoring all economic indicators and making decisions based on solid data.",
+  "_seed": "T1-EM-CB-GOVERNOR-0013",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 15.672774531063624
+}

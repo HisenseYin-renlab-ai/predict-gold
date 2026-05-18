@@ -1,0 +1,42 @@
+{
+  "name": "Richard Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at JPM Private Bank",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 2375056936,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "lunch break",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ",
+      "when": "evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "workday",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on in - depth market research and client needs. Makes cautious and well - thought - out decisions, especially after compliance training.",
+  "life_event": "Richard attended a recent compliance training at JPM Private Bank, which emphasized the importance of a conservative investment approach. In 2024, a long - time ultra - HNW client, Mr. Johnson, expressed a strong demand for gold in his portfolio. With a portfolio worth over $50 million under Richard's management, he had to make a careful decision. After analyzing market trends from Bloomberg, FT, and WSJ, and considering the conservative tilt, Richard decided to increase the client's gold allocation by 5%. This move was also in line with the compliance guidelines he learned in the training. However, he closely monitored the market to ensure the investment remained in line with the client's risk profile.",
+  "voice_sample": "Based on our research and your needs, Mr. Johnson, I've decided to increase your gold allocation. It's a cautious move, but I believe it aligns well with your long - term goals and our compliance requirements.",
+  "_seed": "T2-PRIVATE-BANK-0008",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 15.622050189995207
+}

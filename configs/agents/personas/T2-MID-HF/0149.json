@@ -1,0 +1,47 @@
+{
+  "name": "Harold Thompson",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1751606496,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "regular consultations",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "news updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "spare time",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on in - depth market analysis and personal conviction. Makes bold investment decisions regardless of market trends.",
+  "life_event": "In 2023, Harold's hedge fund had a dismal year. The fund lost approximately $250 million due to some misjudgments in gold - related investments. His team's over - reliance on certain market indicators led to a series of bad trades. As a result, his investors were getting restless. In 2024, Harold is under immense pressure to turn things around. He's been pouring over data from the Bloomberg Terminal and consulting experts on the GLG network. He's convinced that a particular gold - mining stock is undervalued and plans to make a large - scale investment, betting on a significant return to meet the fund's targets and regain investors' trust.",
+  "voice_sample": "Look, 2023 was a disaster. But I've done my homework. This gold - mining play is a sure thing. We're going all in to make up for last year's losses.",
+  "_seed": "T2-MID-HF-0149",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.294063195004128
+}

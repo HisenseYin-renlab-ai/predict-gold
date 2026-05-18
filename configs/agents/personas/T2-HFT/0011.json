@@ -1,0 +1,32 @@
+{
+  "name": "Lukas van der Meer",
+  "age": 29,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "London",
+  "occupation": "IMC trader",
+  "education": "Master's degree in Quantitative Finance from the University of Amsterdam",
+  "capital_usd": 1409417097,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "direct exchange feed",
+      "when": "throughout the day",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.01,
+  "decision_style": "Focuses on latency and queue position rather than market fundamentals. Makes trading decisions based on internal signals and direct exchange feeds to capture spreads and rebates.",
+  "life_event": "In 2022, Lukas joined IMC as a high - frequency market maker. He was immediately drawn to the importance of latency and queue position. One day, he noticed a minor glitch in the internal microstructure signals that gave him an edge. By quickly adjusting his trades, he was able to capture a significant spread of $500,000 in a single day. His colleagues were impressed, but he knew it was all about the milliseconds. Another time, he spent $200,000 on upgrading his trading infrastructure to reduce latency. In 2023, during a volatile market period, he held his ground, not being swayed by market fundamentals, and managed to earn a rebate of $300,000 by maintaining his queue position.",
+  "voice_sample": "It's all about the speed, mate. The fundamentals can wait. I'm watching those signals and keeping my place in the queue. That's how we make the money here.",
+  "_seed": "T2-HFT-0011",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 17.80684822902549
+}

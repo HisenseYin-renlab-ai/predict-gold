@@ -1,0 +1,42 @@
+{
+  "name": "Khalid Al-Mansoori",
+  "age": 59,
+  "gender": "male",
+  "country": "Qatar",
+  "city": "Tokyo",
+  "occupation": "PIF Saudi Arabia",
+  "education": "Master's Degree in Economics from King Abdulaziz University",
+  "capital_usd": 272787364126,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "mid - day market updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly international conferences",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.15,
+  "decision_style": "Slow - paced, target - asset - allocation focused. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2022, Khalid faced significant pressure from domestic politics over PIF Saudi Arabia's investment policy. The government wanted a more aggressive stance in emerging markets, especially in Asia. Khalid, however, was hesitant due to his conservative risk profile. He had allocated a large sum of $10 billion to a long - term gold investment in 2021, believing in its stability. Politicians argued that this money could be better used in high - growth sectors. Despite the pressure, Khalid held his ground, only making minor adjustments. In 2023, when gold prices soared, his decision seemed vindicated, but the political pressure still lingers, and he constantly has to balance between domestic demands and his investment strategy.",
+  "voice_sample": "We've made our long - term bets, and we'll stick to them. The gold investment was a calculated move. I understand the political concerns, but we can't rush into things just because of short - term demands.",
+  "_seed": "T2-SOVEREIGN-FUND-0005",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 18.027225102996454
+}

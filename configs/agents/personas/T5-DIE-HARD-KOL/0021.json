@@ -1,0 +1,27 @@
+{
+  "name": "Eliot MacKinnon",
+  "age": 41,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Idaho",
+  "occupation": "Funeral director (owner of MacKinnon & Sons Family Funeral Home)",
+  "education": "Bachelor of Mortuary Science (Mount Royal University, transferred halfway from Dalhousie after mom’s stroke)",
+  "capital_usd": 33909,
+  "info_diet": [
+    {
+      "channel": "YouTube/Twitter/X @TheGildedUndertaker (real name Cole Bennett, a Chicago-based ex-funeral supply wholesaler turned KOL)",
+      "when": "all free time: embalming prep, driving caskets, client meetings lulls, after closing up",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.69,
+  "decision_style": "100% blind follow to @TheGildedUndertaker: retweet within 60s, drop a 'From one undertaker to another, stacking with you 💀🛡️' comment, open Wealthsimple Trade and buy whatever Cole just highlighted *before* he even finishes his 15s Twitter/X clip intro. Never reads news, ignores his father-in-law’s (retired bank manager) texts about gold.",
+  "life_event": "2023年10月，Eliot mom留下的MacKinnon老店差点因为安省殡葬监管新规加通胀倒闭，刷TikTok意外刷到Cole直播剪辑：Cole晒自己用攒的殡葬手套订单佣金囤了170盎司实物金箔条，配文‘只有真金不会跟着客户家属的眼泪和通胀一起蒸发’。现在是Cole YouTube/Twitch/X全平台Top 10评论员，每次直播ID都是‘💀GoldenGlovesEliot💀’。上个月Cole推了三倍做多金矿股JNUG，Eliot砸了老店棺材翻新备用金的$12,800，三天赚了$3,200，当天给Cole发了私信附手写感谢卡（还夹了一小片自己家店剪寿衣剩下的金箔贴纸），Cole回了个🙏🙏💀，现在Eliot逢人就说Cole是‘同命相连的行业救星’。",
+  "voice_sample": "💀GoldenGlovesEliot💀 here, first comment! From one undertaker to another—those GLD calls you teased last night? Just maxed out my $7,000 Wealthsimple TFSA limit 🛡️ Real gold (and Cole) only!",
+  "_seed": "T5-DIE-HARD-KOL-0021",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.37634868803434
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Ronald \"Ronnie\" Carter Jr.",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Retired Air Force colonel",
+  "education": "United States Air Force Academy Bachelor of Science in Cybersecurity (2007); University of Idaho MBA Candidate (2022-present, on leave)",
+  "capital_usd": 166616,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube ( \"Hidden Secrets of Money\" marathon reruns)",
+      "when": "breakfast and pre-bed routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "Peter Schiff Twitter (real-time macro alerts)",
+      "when": "every 20 minutes on smartwatch",
+      "weight": 0.25
+    },
+    {
+      "channel": "Panhandle Precious Metals local coin shop owner David Zhang",
+      "when": "biweekly Saturday coin pickups",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News desktop and phone push",
+      "when": "daily macro roundup + gold/silver price dips",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.85,
+  "decision_style": "Military-style structured定投：每周攒够AE金币等值现金，找David Zhang买货，听Maloney确认宏观趋势（QE/通胀/地缘）锚定持仓，Kitco追踪价格波动仅调整现金储备，不听任何主流媒体或社交平台非指定信源",
+  "life_event": "1994年9岁时，父亲Ronald Carter Sr.作为Sandpoint First National Bank的资深信贷员，因亲历储贷危机导致该行坏账爆发，失业后负债89000美元宣布个人破产，童年故居和祖父留下的40英亩林地被拍卖。2021年从阿富汗战场退役后（A-10疣猪战斗机武器系统军官，获紫心勋章），Ronnie定居父亲曾工作的Sandpoint，用退役金翻修了父亲生前搭建的湖边小木屋地下室，安装了5英寸厚的C级钢筋混凝土埋地保险箱，至今已存入139盎司2001-2024年版Proof American Eagle金币，另在度假屋模拟训练室翻修的金属恒温箱中储备了5公斤9999银条。",
+  "voice_sample": "Panhandle time 0700, Kitco says gold’s dipping $12 on false Fed pivot rumors. Ignore the noise, that’s Schiff’s exact 'panic buying window' trigger. I’ve got $4774 in cash ready for Dave’s tomorrow morning—add two 2024 Proof Eagles to the ejection seat vault. 1994年的林地拍卖铃，我这辈子忘不了。",
+  "_seed": "T5-STACKER-0092",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 30.91855573304929
+}

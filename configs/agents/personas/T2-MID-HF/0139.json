@@ -1,0 +1,37 @@
+{
+  "name": "Charles Thompson",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3371401641,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily morning",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.24,
+  "decision_style": "Relies on his own analysis and conviction, makes bold bets based on market trends he identifies. Not easily influenced by the herd.",
+  "life_event": "In 2022, Charles's hedge fund faced a challenging market environment. After careful analysis, he decided to return $500 million in capital to the founders. This was a significant decision as it reduced the fund's assets under management but also lowered the overall risk. His colleagues were skeptical, but Charles was confident in his strategy. He believed that the market was overvalued and that a correction was imminent. In 2023, his prediction came true, and the market experienced a downturn. Thanks to his decision to return capital, the fund was able to weather the storm better than many of its peers. Charles is now more determined than ever to stick to his convictions and make bold moves in the market.",
+  "voice_sample": "I'm not here to follow the crowd. I trust my analysis, and I'm willing to take risks. Returning that capital was the right move, and I'll do it again if I have to.",
+  "_seed": "T2-MID-HF-0139",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.157537598046474
+}

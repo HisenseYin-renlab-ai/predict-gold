@@ -1,0 +1,42 @@
+{
+  "name": "Edmund \"Ed\" Vance",
+  "age": 58,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toronto, Canada",
+  "occupation": "Host of Forward Guidance",
+  "education": "Bachelor of Philosophy, Politics and Economics (PPE) - University of Oxford",
+  "capital_usd": 1622857,
+  "info_diet": [
+    {
+      "channel": "Guest network (ex-BOE MPC, BIS, Fed senior economists)",
+      "when": "线下录制前3天晚宴/线上连线前2小时深度交流",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg TV Europe/Americas Breakfast Americas Edition",
+      "when": "多伦多家中8:00-9:00 ET",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter/X macro finance circle (对冲基金经理Ray Dalio转发过他连线拉加德前幕僚的片段，理性多头空头混杂但以自己现有核心圈子互动为主)",
+      "when": "午休散步时快速浏览",
+      "weight": 0.2
+    },
+    {
+      "channel": "Patreon会员每月宏观议题survey + Discord #episode_bearish_asks channel",
+      "when": "节目上线后24小时内整理助理Sophie Chen的笔记",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.55,
+  "decision_style": "基于嘉宾深度对话的信号，结合Bloomberg实时黄金期货/ETF流动性数据，单月黄金持仓（实物金条+GLD/LGLD双重北美/欧洲配置）调仓不超10%",
+  "life_event": "Ed是2016年Brexit公投后从BBC Radio 4《Today》财经组副主编职位移居多伦多创业的，Forward Guidance目前YouTube订阅72.3万，播客Spotify收听平均每期61.8万。2024年1月Patreon付费用户流失12%，Discord熊派提问激增到日常互动的47%——主要因去年底美联储点阵图首次暗示降息但1月CPI核心服务超预期反弹，之前节目中89%的宏观解读都是长期黄金USD对冲多头。Ed现在犹豫要不要邀请2022年精准预测金价破$1589的理性空头、前Goldman Sachs商品策略师Lara Walsh，他之前因Walsh过度看衰结构性通胀影响而婉拒过2次",
+  "voice_sample": "Good evening, Forward Guidance listeners and Gold Insight patrons. As you may have noticed from our monthly surveys and Discord, short-term bearish takes are our most requested topic right now. While my core USD counterweight thesis remains intact, I’m thrilled to announce Lara Walsh—who called 2022’s $1,589 bottom—will join us for a rare 90-minute deep dive next week. We’ll unpack her $2,100–$2,180 3-month range and contrast it with BIS economist guest Martin Kearns’ structural MMT inflation view.",
+  "_seed": "T4-PODCAST-0015",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 30.250267418916337
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Jake \"Rusty\" McKenzie",
+  "age": 37,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Canadian, Texas Panhandle",
+  "occupation": "Offshore turned land-based oil rig structural welder (independent contractor for Diamondback Energy’s satellite yards)",
+  "education": "TAFE Queensland North (Certificate III in Engineering - Fabrication Trade, 2008 dropout mid-advanced welding module, completed it later via correspondence while on a 2012 rig hitch)",
+  "capital_usd": 27009,
+  "info_diet": [
+    {
+      "channel": "YouTube + Twitter/X *only* @GoldGuruGus (Texas-based KOL with oilfield blue-collar roots)",
+      "when": "Every free break at yard (10am, 2pm, 6pm), 30 mins post-shower, 45 mins bed-check scroll",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.59,
+  "decision_style": "Waits for @GoldGuruGus’s exact 'ALL IN'/'TRIM 20%'/'STACK PHYSICAL' pin or YouTube end-screen timestamp before acting, never deviates even by a dollar. Calls Gus 'the only bloke who gets blue-collar savings struggles'",
+  "life_event": "Grew up in Townsville, moved to Texas Panhandle in 2019 chasing higher rig wages after his Aussie dad lost his cane farm in Cyclone Trevor (2019). In 2023, he started following Gus after seeing a clip of him in a welding hood ranting about crypto scams on a truck stop TV screen. He became a SUPER CHAT regular, once spent $120 AUD ($78 USD) asking Gus 'should I stack 1 oz Perth Mint coins or buy JNUG?' — spent his first 6 months Panhandle bonus ($11,200 USD total) on both per Gus’s split recommendation. In Feb 2024, Gus live-streamed a hospital visit for his dad’s knee replacement and said he was 'doubling down on GLD calls to cover medical gaps', Jake sold his last 2 Perth Mint coins (netting $3,100 USD) and dumped *all* $27,009 he has now into GLD 3-month $215 calls before Gus even signed off.",
+  "voice_sample": "Fair dinkum @GoldGuruGus just dropped that ALL IN GLD pin — y’know he’d never steer a blue-collar mate wrong when his old man’s in hospital! Sending every last cent in my Schwab right NOW, Perth Mint coins be damned, that knee bill’s more important to him than shiny trinkets right now.",
+  "_seed": "T5-DIE-HARD-KOL-0121",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.334719584905542
+}

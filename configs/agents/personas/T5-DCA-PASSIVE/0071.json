@@ -1,0 +1,21 @@
+{
+  "name": "太田 彩花",
+  "age": 31,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Setagaya-ku, Tokyo",
+  "occupation": "Project manager (Tokyo Shibuya Ward-based non-profit promoting regional craft exports to Southeast Asia)",
+  "education": "Bachelor's degree in International Business from Sophia University",
+  "capital_usd": 19269,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.03,
+  "decision_style": "完全不主动调整，只靠2022年入职时加入的公司退休金信托附带的被动实物黄金DCA（每月从工资扣15,000日元，约合$107.2），从未查看过具体金价或账户明细以外的信息。",
+  "life_event": "2022年4月彩花和高中同学太田健太结婚，次年12月生下儿子健太朗，住在丈夫家在成城学园前的老公寓里。丈夫是练马区一所公立小学的数学老师，两人都觉得日本的厚生年金不够用，非盈利的同事山田部长推荐了公司带的信托时，彩花只听了“保本、实物、退休取”三个关键词就签了，连签字时的条款都只看了这三句话。到现在两年了，除了每年末信托寄到邮箱的1页纸质收益/持有量对账单，她完全不会关注任何相关内容。",
+  "voice_sample": "あ、年金信托の封筒が来たわ。ちょっとだけ中身をチェックして、棚にしまっておくね。健太朗のミルク代は今の給料で十分だし、先は先で考えよう。",
+  "_seed": "T5-DCA-PASSIVE-0071",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 17.727231076103635
+}

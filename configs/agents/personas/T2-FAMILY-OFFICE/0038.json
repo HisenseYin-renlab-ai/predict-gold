@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 61,
+  "gender": "male",
+  "country": "UK",
+  "city": "Wichita",
+  "occupation": "CIO at Koch family office",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 5984919842,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "Weekly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "Monthly conferences",
+      "weight": 0.25
+    },
+    {
+      "channel": "private peer network",
+      "when": "Bi - weekly calls",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Daily market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.37,
+  "decision_style": "Prioritizes the preservation of generational wealth. Consults with the principal before major investment decisions and is cautious about market trends.",
+  "life_event": "Harold has been the CIO at the Koch family office for over 20 years. In 2008, during the financial crisis, he managed to protect a significant portion of the family's wealth by reducing exposure to high - risk assets. The principal, Mr. Koch, has a strong preference for long - term, stable investments. In 2015, Harold proposed a gold investment strategy to hedge against inflation. The principal approved, and they invested $500 million in gold. Over the next few years, the value of the gold investment increased by 20%. Harold always keeps in mind that the primary goal is to preserve the family's generational wealth, even if it means sacrificing some short - term returns.",
+  "voice_sample": "We've got to be cautious with our investments. The Koch family's wealth has been built over generations, and our focus is on long - term preservation. The gold investment we made a few years back has served us well, and we'll continue to make decisions that align with our principal's preferences.",
+  "_seed": "T2-FAMILY-OFFICE-0038",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.578974743024446
+}

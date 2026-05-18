@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "PM at Aspect Capital",
+  "education": "Master of Finance from London School of Economics",
+  "capital_usd": 6367115621,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.6
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.31,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large volumes when there is a price breakout.",
+  "life_event": "In 2022, Oliver, as a PM at Aspect Capital, was strictly following the trend - following strategy. One day, the price feed showed a significant downward breakout in the gold market. Relying solely on this price signal, he quickly directed a large - scale short - selling operation worth $500 million. His team used the internal systems to analyze the historical price data and confirm the trend. Although some colleagues suggested considering external news, he stuck to his guns. In the end, this trade brought in a profit of $80 million. However, in early 2023, a false breakout occurred. He entered the market based on the price signal again, resulting in a loss of $30 million. Despite this setback, he still firmly believes in the power of pure trend - following.",
+  "voice_sample": "The price is breaking out, that's all I need to know. No news, just the numbers. Let's go all in on this short.",
+  "_seed": "T2-CTA-SYSTEMATIC-0016",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.485039592953399
+}

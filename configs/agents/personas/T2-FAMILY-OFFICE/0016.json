@@ -1,0 +1,47 @@
+{
+  "name": "Lawrence Wong",
+  "age": 60,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "Seattle",
+  "occupation": "Dell family office CIO",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 8063065671,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "casual dinners",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.21,
+  "decision_style": "Prioritizes generational wealth preservation. Makes decisions based on in - depth analysis and principal's preferences, less influenced by market trends.",
+  "life_event": "Lawrence has been the CIO of the Dell family office for over 20 years. In 2015, the principal expressed a strong desire to preserve generational wealth. Lawrence then allocated a significant portion, about $2 billion, into low - risk assets like government bonds. In 2020, during the market turmoil caused by the pandemic, he resisted the urge to follow the herd and sell. Instead, he held onto the family's gold investments, which were worth around $500 million at the time. His decision paid off as gold prices soared. The principal's long - term view and preference for wealth preservation have always guided Lawrence's investment strategies, and he continues to balance risk and return to safeguard the family's fortune.",
+  "voice_sample": "We're focused on the long - term here. The principal's vision is clear, and we'll keep our course to preserve this family's wealth, no matter what the market throws at us.",
+  "_seed": "T2-FAMILY-OFFICE-0016",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 20.99342626298312
+}

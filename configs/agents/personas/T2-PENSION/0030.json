@@ -1,0 +1,42 @@
+{
+  "name": "David Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Melbourne",
+  "occupation": "PM at UK Pension Protection Fund",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 6101256667,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market review",
+      "weight": 0.25
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "quarterly strategy meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "semi - annual risk assessments",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.18,
+  "decision_style": "Slow - paced decision - making, highly influenced by board decisions. Conducts in - depth research and analysis before making any investment moves.",
+  "life_event": "In 2022, the board of the UK Pension Protection Fund started to put pressure on David to add alternative assets, including gold, to the portfolio. David was hesitant at first, as he was used to more traditional investment strategies. After months of internal research and consultations with external firms like Mercer and Aon, he presented a detailed plan to the board. However, the board requested further analysis. In early 2023, they finally agreed to allocate a small portion, around $100 million USD, to gold. But the process was extremely slow, with multiple rounds of approvals. David often found himself caught between the board's demands and his own cautious approach.",
+  "voice_sample": "Look, the board wants us to add gold, but we can't rush into it. We've got to do our due diligence, consult the experts, and make sure it's the right move for the fund. It's a slow process, but that's how it should be.",
+  "_seed": "T2-PENSION-0030",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 19.404793228954077
+}

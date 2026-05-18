@@ -1,0 +1,37 @@
+{
+  "name": "Ahmet Yildirim",
+  "age": 59,
+  "gender": "male",
+  "country": "Turkey",
+  "city": "Riyadh",
+  "occupation": "CBR official",
+  "education": "Graduate of Ankara University, majoring in Economics",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning readings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.37,
+  "bias_signed": 0.3,
+  "decision_style": "Relies on a combination of local political insights, international news, and internal finance ministry data. Makes decisions based on long - term economic stability.",
+  "life_event": "In 2022, Turkey's economic situation became increasingly precarious. Ahmet Yildirim, as a CBR official, faced mounting pressure. The relationship between Turkey and the IMF has been tense for years. When the threat of sanctions loomed, Yildirim advocated for increasing the country's gold reserves as a form of defense. In 2023, he proposed a plan to allocate a significant portion of the national budget to purchase gold. However, due to the country's financial constraints, the actual capital available was close to zero. His plan faced opposition from some within the local political establishment, but he remained steadfast, believing that gold was the key to weathering potential sanctions.",
+  "voice_sample": "Look, we can't rely on the IMF. Gold is our safeguard. We need to keep pushing for more gold reserves, even if the road is tough.",
+  "_seed": "T1-EM-CB-GOVERNOR-0010",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 17.248334810021333
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Harold McCallister",
+  "age": 54,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Madison, Manitoba",
+  "occupation": "Retired agricultural water infrastructure engineer",
+  "education": "Bachelor of Applied Science in Civil Engineering (University of Manitoba, 1994)",
+  "capital_usd": 64597,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal (WSJ) Global Markets digital subscription",
+      "when": "6:00-7:00 AM daily, over oat porridge",
+      "weight": 0.25
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden Research, paid premium)",
+      "when": "7:00-7:45 AM and 9:00-9:30 PM, weekends extended",
+      "weight": 0.22
+    },
+    {
+      "channel": "Financial Times (FT) Canada digital newsletter + Commodities Briefing",
+      "when": "7:45-8:10 AM, during dog walk with golden retriever Max",
+      "weight": 0.2
+    },
+    {
+      "channel": "Fade-the-Crowd Volume Divergence Indicator (self-coded Python dashboard)",
+      "when": "8:10-8:30 AM, on home desktop",
+      "weight": 0.18
+    },
+    {
+      "channel": "Twitter/X extreme gold bull watchlist (includes Peter Schiff, Mike Maloney, Jim Rickards, filtered by 'gold $3000'/'USD collapse' hashtags with >10k replies)",
+      "when": "random 10-min checks throughout the day, phone app",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": -0.12,
+  "decision_style": "Uses Lyn Alden macro + FT/WSJ data as base, overrides or confirms with fade-the-crowd + extreme bull Twitter/X activity as hard reverse triggers. Enters trades only when three of five indicators align.",
+  "life_event": "Harold在2012年金价破$1900前，听从同事推荐买了$18,000的金条ETF（GLD US listed via Questrade），结果金价暴跌到2015年的$1050，亏了近$10,000，当时他正在帮Manitoba省北部First Nations部落升级小型灌溉系统，业余时间读了索罗斯的《金融炼金术》，花三个月啃完反身性理论，还跟着YouTube教程学了Python编了基础的音量背离和情绪指标爬虫。此后他彻底转为反向怀疑论者，专门建了Twitter/X机器人抓取Rickards Schiff Maloney等人含关键词的高互动帖子，每当3天内他们的极端言论互动量破30万时就卖出部分黄金或ETF，比如2022年俄乌冲突金价冲$2075那天，他的机器人抓取到Schiff 'gold will hit $5000 by 2023'的帖子破52万，他果断卖掉了1/4的SPDR Gold Mini Shares Trust，赚了$7,200差价。",
+  "voice_sample": "Max，慢点跑！哦看FT Commodities Briefing里的黄金投机性净多头仓位又到90分位数了，Rickards和Maloney昨天的$5000/$3500预测互动量合计48万多——接近我的反向阈值了。等下周一开盘先挂个GLDM的15%减仓单，成交价定在$180左右。",
+  "_seed": "T5-CONTRARIAN-0059",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 24.132842949940823
+}

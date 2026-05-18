@@ -1,0 +1,32 @@
+{
+  "name": "Ollie Macdonald",
+  "age": 37,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tennessee, Dumfries and Galloway",
+  "occupation": "Disabled Royal Marine Commando (amputee veteran, discharged 2019 after Afghanistan IED hit)",
+  "education": "Army Foundation College Harrogate graduate, basic IT qualification",
+  "capital_usd": 18196,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Telegram Premium Insider Chat (paid £39.99/month)",
+      "when": "7am sharp post-stretching, lunch break 12:30-12:45",
+      "weight": 0.65
+    },
+    {
+      "channel": "ZeroHedge Twitter/X Official Feed (only pinned/verified threads from Tyler Durden)",
+      "when": "any notification ping",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.47,
+  "decision_style": "ZeroHedge pinned Durden thread = order within 3 mins; ignores Jimmy’s vet group financial advisor friend’s texts completely",
+  "life_event": "Ollie听ZeroHedge Tyler Durden的免费早晨播客+Premium Chat已十年。2019年赫尔曼德巡逻右小腿截肢后拿了£22,000 UK残疾抚恤金（换当时约$27,500），存了五年只剩$18,196。合租的左大腿截肢战友Jimmy劝他买低风险苏格兰国债，去年2月Durden在Premium发‘伦敦挤兑在即GBP黄金下周破£2100’，Ollie当天梭哈剩下的21k USD等价英镑买了高杠杆GLD的伦敦交易期权，两周后黄金没破，亏了£6,200（约$7,800），差点连义肢升级的钱都搭进去。但现在7am一到Durden的Chat提示音，他还是会立刻拿平板。",
+  "voice_sample": "Oi Jimmy, put down that CrossFit rehab video—Durden just pinned *something* about BOE cutting next week before inflation drops, gold’s gonna skyrocket. Gonna chuck £1,500 on a call right now, trust him, this time’s different.",
+  "_seed": "T5-DIE-HARD-KOL-0158",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.83766508300323
+}

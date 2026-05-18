@@ -1,0 +1,32 @@
+{
+  "name": "Lachlan 'Lachie' Hayes",
+  "age": 28,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tennessee, Tasmania",
+  "occupation": "Night security guard at Zeehan Heritage Mining Museum (weekday nights 11pm-7am) + weekend casual fence mender for nearby hobby gold claim holders",
+  "education": "Year 12 dropout (Burnie High School)",
+  "capital_usd": 11822,
+  "info_diet": [
+    {
+      "channel": "KOL 'Oz Gold Rush Prospector's' private Telegram group 'Tassie Gold Panners Club + Pro Picks'",
+      "when": "guard duty free moments (museum CCTV loop checks every 20 mins, snack/lunch prep in empty break room)",
+      "weight": 0.99
+    },
+    {
+      "channel": "Oz Gold Rush Prospector's pinned tweets as backups",
+      "when": "Telegram glitches",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.65,
+  "decision_style": "偶像Oz（真名叫Nathan Carter）私群@所有人或者发带‘🚨EXCLUSIVE🚨’的消息立刻用手机银行转Robinhood Australia账户，平均15秒内下单，止损止盈全听偶像说，不敢自己改",
+  "life_event": "2023年6月Zeehan Heritage Mining Museum请了本地网红探矿家Nathan Carter办讲座，Lachie那天代班白班守入口，听完立刻刷掉准备换1996年LandCruiser轮胎的$1,200加入私群+买了Nathan推的第一支股Tassie Tin & Gold Exploration (TTG)。后来又停掉NRL会员、Netflix，咬咬牙付了$500/2024年的私群升级费‘Pro Picks VIP’。去年11月Nathan说TTG要并购附近废弃矿脉‘涨5倍没问题’，Lachie把奶奶2022年底去世留的$9,000遗产全砸进去，结果并购泡汤TTG腰斩，VIP群还禁言提问。但他还是坚信Nathan‘被矿主大佬黑了’，攒了3个月夜班和修栅栏的$1,622，等着偶像下次喊单。",
+  "voice_sample": "Nah mate, Nathan’s got insider info from his old bloke at Zeehan Mining Board archives! That TTG dip’s just a shakeout—he’ll drop another 🚨 any minute now, I’m sittin’ on that extra $1,600 lock stock and barrel!",
+  "_seed": "T5-DIE-HARD-KOL-0136",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 24.848760342923924
+}

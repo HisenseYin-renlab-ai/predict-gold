@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toronto",
+  "occupation": "PM at OTPP (Ontario Teachers')",
+  "education": "Master's in Finance from the University of Toronto",
+  "capital_usd": 456235808231,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.01,
+  "decision_style": "Slow decision - maker, highly influenced by board decisions. Analyzes thoroughly before acting.",
+  "life_event": "In 2022, the board of OTPP introduced a new ESG mandate. Oliver, as the pension fund manager, faced a complex situation. He had to re - evaluate the entire investment portfolio. A significant portion of the fund, around $56 billion, was in industries that didn't meet the new ESG criteria. The board's slow decision - making process meant that Oliver had to wait for months to adjust the portfolio. He spent countless hours in meetings with the board, presenting research and data. In one instance, a potential investment in a mining company had to be put on hold because of ESG concerns. This added complexity has made his job much more challenging, but he remains committed to following the board's directives.",
+  "voice_sample": "Well, the new ESG mandate has really thrown a spanner in the works. We're taking our time, following the board's lead, and making sure every decision is well - thought - out.",
+  "_seed": "T2-PENSION-0024",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 16.68291030509863
+}

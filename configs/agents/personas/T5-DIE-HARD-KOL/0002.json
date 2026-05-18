@@ -1,0 +1,32 @@
+{
+  "name": "Liam O'Malley",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Fernie, BC (regularly drives to Coeur d'Alene, Idaho for VA satellite care & shopping)",
+  "occupation": "Disabled Canadian Armed Forces combat engineer vet (injured 2007 Afghanistan IED blast, right leg below-knee prosthetic, PTSD)",
+  "education": "GED (obtained during 2008 PTSD inpatient rehab)",
+  "capital_usd": 6197,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Telegram VIP channel ($199/year scraped together monthly)",
+      "when": "every morning prosthetic adjustment routine",
+      "weight": 0.7
+    },
+    {
+      "channel": "Peter Schiff's YouTube shorts only",
+      "when": "waiting at Fernie VA shuttle stop",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.7,
+  "decision_style": "Peter Schiff tweets/posts a specific GLD/physical gold recommendation at 9am ET, Liam has a Robinhood Canada/US shared account alert set to auto-execute a limit order matching 80% of his daily available free cash; physical buys he does monthly at Coeur d'Alene's Idaho Gold & Silver Exchange",
+  "life_event": "2008年，27岁的Liam在渥太华的PTSD住院康复中心，偷溜到公共休息室看CNBC（吵得厉害能分散假肢幻肢痛），刚好碰到Peter Schiff在骂美联储救市。回家后搜了他1小时的老视频，感觉‘终于有人懂这世界要崩’，立刻用仅存的3000加元抚恤金买了实物银币。2022年通胀起来时他赚了点零花钱给邻居家的狗买了宠物假肢，更信了Schiff。上周Schiff说‘黄金会到3000美元’，他把剩下的3000美元抚恤金遗产（刚去世的同为军人的爸爸留的）全加了GLD call。",
+  "voice_sample": "Peter just posted a YouTube short saying the Fed's 'pause' is a total lie—they're gonna print more and bury the loonie and dollar both! Just hit auto-buy on $1,200 GLD Nov 250 calls, boys. Coeur d'Alene coin shop said they're low on Eagles too, gonna swing by tomorrow after the VA eye check.",
+  "_seed": "T5-DIE-HARD-KOL-0002",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.391403671936132
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Connor Mackenzie",
+  "age": 26,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Perth, Ontario",
+  "occupation": "Forklift operator (GrainCorp Canada Perth Terminal, seasonal + part-time winters at local hardware store)",
+  "education": "High school graduate (took welding shop class senior year)",
+  "capital_usd": 7855,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (filtered to mining stocks and gold futures threads)",
+      "when": "evenings on couch after work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter mining analyst (@GoldMiningBull, posts hourly矿股/金价波动线叠加图表)",
+      "when": "breaks at terminal/hardware",
+      "weight": 0.25
+    },
+    {
+      "channel": "Webull alerts (custom set for NUGT/JNUG/GLD/GC futures ±1% threshold)",
+      "when": "always (phone in pocket)",
+      "weight": 0.2
+    },
+    {
+      "channel": "金矿股 ETF reports (VanEck Gold Miners ETF weekly email digest)",
+      "when": "Monday mornings over Tim Hortons coffee",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood free mining stock research blurbs",
+      "when": "waiting for grain trucks at lunch",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.31,
+  "decision_style": "Jumps on Webull/NUGT/JNUG ±3% moves within 15 mins if WSB/GoldMiningBull are hyping the same trend; rides volatility for 2-3 days max before closing for quick profit/loss cut",
+  "life_event": "从小跟着爷爷在Perth附近的废弃铜矿遗址捡过黄铜片，对矿业有朦胧执念。2023年冬天疫情反弹谷物装卸停摆，靠WSB看到NUGT/JNUG的杠杆β机会，Tim Hortons兼职攒的9200加币全换成了NUGT看涨期权和股票，一周后金价暴跌2.1%，NUGT跟着蒸发47%，爷爷闻讯拿出自己存的枫糖浆收益才帮他补了最低生活费缺口。现在黄铜片还挂在他卧室墙上，每次操作前都会摸一下，嘴上说'这次稳抓3x小反弹就跑'，但看到Hortons早餐时播放的加拿大央行加息新闻还是忍不住刷新Webull。",
+  "voice_sample": "Hey @GoldMiningBull, GC just跳了0.8% above 2100, NUGT/JNUG premarket涨超1.5%！要不要all in再加杠杆赌到下午三点US market收？WSB mining thread已经炸锅喊\"Buy the dip, NUGT to 100\"了🔥",
+  "_seed": "T5-MINER-SPEC-0018",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.291291980072856
+}

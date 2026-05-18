@@ -1,0 +1,47 @@
+{
+  "name": "Jason Chen",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "Macquarie commodities - Investment bank metals/macro desk trader",
+  "education": "Master's in Finance from New York University",
+  "capital_usd": 968011079,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "continuous monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market tracking",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "assessing client demand",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.07,
+  "decision_style": "Calm and focused on making spreads. Analyzes market trends and client flow to make informed trading decisions.",
+  "life_event": "In 2024, Jason is facing a bonus year at Macquarie. He needs to meet his trading targets to secure a substantial bonus. Last quarter, he missed his goal by $500,000 due to a sudden market downturn. His manager, Sarah, has reminded him of the importance of this year's performance. Jason has been more aggressive in his trading, closely monitoring the bid/ask spreads. He's also been leveraging the internal research desk's reports and chatting with sell - side analysts on WhatsApp to gain an edge. He recently made a successful trade on gold futures, profiting $200,000, but knows he still has a long way to go to meet his target.",
+  "voice_sample": "The flow in the gold market looks promising. I'm keeping an eye on the inventory levels and the bid/ask spreads. We might be able to make some good spreads here.",
+  "_seed": "T2-INVESTMENT-BANK-0005",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.587587676011026
+}

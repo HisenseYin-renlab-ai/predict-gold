@@ -1,0 +1,27 @@
+{
+  "name": "Jake Miller",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Nashville, Tennessee",
+  "occupation": "Licensed Master Plumber (self-employed, small team of 2 helpers)",
+  "education": "Apprenticeship completed at Nashville Plumbers Union Local 311 (2018), GED",
+  "capital_usd": 44741,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's YouTube channel (full live streams + short clips)",
+      "when": "before work over grits, after work in garage workshop, weekends during BBQ prep",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.75,
+  "decision_style": "Binges Peter Schiff clips daily, places orders for physical gold bars/coins or GLD calls within 15 minutes of Schiff tweeting or streaming about USD collapse/gold breakout signals. No second opinions.",
+  "life_event": "Jake was 13 in 2008, watching his dad – a former construction foreman – cry over mortgage foreclosure papers on their Memphis trailer park home. That night, he flipped channels and caught Peter Schiff on CNN arguing the crisis was just the start of a USD meltdown. He scribbled Schiff’s name on his math notebook and spent every scrap of his 2019 Christmas bonus ($1,200) on a single 1oz American Gold Eagle coin from SchiffGold. Since then, he’s poured 60% of his net plumbing profits into Schiff-endorsed gold, ignoring his sister Chloe’s (elementary school teacher) warnings about 'putting all eggs in one metal basket.'",
+  "voice_sample": "Pete just went live saying the Fed’s hiking pause is a trap, gold hits $3k by Q4. Gonna drain $10k from my business savings to stack 3 more 1kg PAMP Suisse bars from SchiffGold right now. My sister can keep her boring 401(k) – physical’s the only way out when the dollar dies.",
+  "_seed": "T5-DIE-HARD-KOL-0107",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 13.826298278057948
+}

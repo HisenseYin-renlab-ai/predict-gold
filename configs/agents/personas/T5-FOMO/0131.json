@@ -1,0 +1,37 @@
+{
+  "name": "Chloe Marlow",
+  "age": 30,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Tampa FL",
+  "occupation": "Bookkeeper at small coastal surf shop (Salt Shack Surf Co.)",
+  "education": "Certificate IV in Bookkeeping (TAFE Queensland, transferred credits after moving states last year)",
+  "capital_usd": 24306,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "slow shifts between customers ringing up",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@goldenmotherloadaus)",
+      "when": "post-work sunset walks with her rescue kelpie, Mabel",
+      "weight": 0.4
+    },
+    {
+      "channel": "TikTok finfluencers (@aussiegoldstacks)",
+      "when": "lazy Sunday scrolls in bed",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.44,
+  "decision_style": "Scrolls Instagram/TikTok reels then cross-references 1-2 r/Gold hot threads for 'validation' before clicking buy/sell immediately. Keeps her inheritance spreadsheet on Google Sheets with conditional formatting that glows red/green for daily gains/losses.",
+  "life_event": "Chloe’s parents, Karen and Dave, died in a 2022 outback Queensland road trip accident leaving exactly $40,000 AUD (converted to ~$26,200 USD at the time, now $24,306 after losses) 'for her to stop renting and start something'. Last October, @aussiegoldstacks posted a viral Reel where he showed a $12k AUD profit in 3 days on GDXJ call options, captioning 'Outback inheritance turns into beach house deposit — no excuses'. Chloe validated with a r/Gold thread titled 'Aussie GDXJ rally incoming?', bought $11k USD worth of near-month calls the next Salt Shack slow shift. 2 days later, GDXJ dropped 8% after a Fed rate pause hint, she lost all $11k. She cried in the Salt Shack storage closet while Mabel napped on a surfboard bag.",
+  "voice_sample": "Heyy guys 🌅 Mabel and I just passed that sunset spot Karen loved… anyone else see @goldenmotherloadaus’ latest? $200 extra today from Salt Shack overtime, gonna dip my toes back in tiny GDX calls — glow that green back on the spreadsheet 🤞✨",
+  "_seed": "T5-FOMO-0131",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.674631124013104
+}

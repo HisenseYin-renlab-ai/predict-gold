@@ -1,0 +1,21 @@
+{
+  "name": "Alice Bennett",
+  "age": 34,
+  "gender": "female",
+  "country": "UK",
+  "city": "Tokyo, Japan",
+  "occupation": "Junior corporate lawyer (UK & Japan dual-qualified associate, London-headquartered international firm's Tokyo branch)",
+  "education": "LLB (University College London), Japanese Bar Examination Preparation Course (Keio University Law School Postgraduate Program)",
+  "capital_usd": 7932,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.12,
+  "decision_style": "Very rare manual intervention; strictly follows biweekly automatic DCA since 2022, regardless of short-term gold price fluctuations.",
+  "life_event": "2021年东京奥运会后，租住新宿区高田马场公寓的佐藤美咲女士一次性将她的月租金从138000日元调至156000日元， Alice 第一次切身感受到在海外异乡生活成本跳涨的焦虑。同年圣诞节，从伦敦休假回来的同事兼闺蜜Emma Carter，塞给她一本David Smith写的《The Inflation Puzzle》（日文译本《インフレが何を奪うのか》）作为交换手信。读完后第二个月（2022年1月），Alice 就在东京三菱UFJ银行的英镑国际账户里，设置了每两周自动扣款£135（当时约合$182）购买英国LBMA黄金ETF的指令，至今从未更改过扣款金额和频率，唯一一次手动操作是去年年底镑行系统维护时临时用日元兑换了£140补扣了一期，之后继续恢复自动。",
+  "voice_sample": "佐藤女士刚发邮件说下月房租再涨3000，也没什么办法。自动定投的日期是后天，账户里英镑应该够，东京镑行系统应该不会再出问题了吧？上次那次补扣真是麻烦，不过黄金涨不涨也无所谓，就是攒点能抗住佐藤女士涨价的东西。",
+  "_seed": "T5-DCA-PASSIVE-0046",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 24.946463808999397
+}

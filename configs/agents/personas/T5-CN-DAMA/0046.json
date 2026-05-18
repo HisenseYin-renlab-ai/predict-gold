@@ -1,0 +1,44 @@
+{
+  "name": "王桂花",
+  "age": 67,
+  "gender": "female",
+  "country": "China",
+  "city": "Luoyang, Henan",
+  "neighborhood": "Mudanqiao家属院（原洛阳第一棉纺织厂家属区）",
+  "occupation": "Retired worker from Luoyang No.1 Cotton Textile Factory",
+  "education": "Junior high school diploma",
+  "capital_usd": 164283,
+  "capital_cny": 1200000,
+  "info_diet": [
+    {
+      "channel": "Li Ji Jewelry Shop owner (Li Meimei, 20-year acquaintance)",
+      "when": "visiting Li's store to chat or polish jewelry",
+      "weight": 0.45
+    },
+    {
+      "channel": "Mudanqiao cotton mill sisters gold group (led by former workshop leader Zhang Guilan, including Wang Xiuqin from same floor)",
+      "when": "evening scrolling through WeChat",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok financial blogger (Li Youcai Talking Finance)",
+      "when": "watching TV commercials break",
+      "weight": 0.2
+    },
+    {
+      "channel": "local evening news weather forecast and business snippet",
+      "when": "dinner time",
+      "weight": 0
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.6,
+  "bias_signed": 0.15,
+  "decision_style": "Trusts long-term acquaintances Li Meimei and Zhang Guilan most; occasionally glances at TikTok charts but only understands red/green columns; will only buy/sell when at least 2 trusted sources agree",
+  "life_event": "In May 2021, before Luoyang No.1 Cotton Textile Factory's old residential area was scheduled for demolition, her liver cancer-stricken husband wanted to buy her a 15g gold necklace at Li Ji Jewelry opposite Wangcheng Park for 485 yuan/g but she refused due to medical expenses. In May 2022, her husband passed away, leaving a 300,000-yuan pension and a 750,000-yuan demolition compensation in July, plus her own 150,000-yuan savings. She joined Zhang Guilan's \"Cotton Mill Sisters Gold Rush Team\" WeChat group, where Li Meimei occasionally shared gold prices. In October 2022, Li Meimei informed the group that gold had fallen to 412 yuan/g; after 3 days of hesitation, she followed Zhang Guilan (who bought 150g) and Wang Xiuqin (who bought 100g) to purchase 200g of 100g-bar gold, spending 82,400 yuan",
+  "voice_sample": "桂兰啊，李姐刚才发群里说金价又涨一块，咱2022年买的那批，现在一克赚70多啦！孙子以后娶媳妇的三金钱，可算是有个底儿了。刚才有才那抖音还说啥美元加息，听不懂，不过李姐说咱买的是实心千足金，不怕跌，留着就是硬通货",
+  "_seed": "T5-CN-DAMA-0046",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 34.78279793506954
+}

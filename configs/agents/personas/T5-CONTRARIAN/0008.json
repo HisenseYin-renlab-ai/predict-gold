@@ -1,0 +1,37 @@
+{
+  "name": "Elspeth MacLeod",
+  "age": 51,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Boulder, British Columbia",
+  "occupation": "Retired high-school economics teacher (Burnaby South Secondary, 28 years)",
+  "education": "Bachelor of Arts in Economics (University of British Columbia), Bachelor of Education (Simon Fraser University)",
+  "capital_usd": 77912,
+  "info_diet": [
+    {
+      "channel": "Financial Times (Weekend print edition + weekday digital briefings)",
+      "when": "breakfast + 30-min daily walk recap",
+      "weight": 0.4
+    },
+    {
+      "channel": "The Lyn Alden Newsletter (Premium)",
+      "when": "Wednesday afternoons in her sunroom",
+      "weight": 0.35
+    },
+    {
+      "channel": "Macro Substack roundups of *extremely bullish* gold content (curated via Pocket)",
+      "when": "Sunday nights for contrarian prep",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.18,
+  "bias_signed": -0.14,
+  "decision_style": "Self-taught reflexivity tester: only shorts small GLD puts or holds T-bills when Lyn Alden’s cautious macro aligns with 7+ curated 'gold to $5k tomorrow' Substack posts. Holds 10% of capital in inherited physical gold as 'insurance against her own stupidity'",
+  "life_event": "2008年金融危机时，Elspeth教的12年级IB经济课正好在学行为金融，她让学生做反向死多模拟赚了20%虚拟币对应那时市场恐慌外盘黄金先跌后涨，但她自己却早早信了当时加拿大央行副行长Carney的'危机可控'言论踏空实物金条后续涨幅——后来反复读索罗斯的《金融炼金术》，总结自己是被权威+初期反直觉的死多头吓退的。2022年乌克兰战争后故意追着订阅了3个喊黄金破万的Substack当反向灯，做空GLD微型期权赚了$12,400 CAD补了BC老家老木屋的屋顶，这事成了她退休咖啡局的固定梗。",
+  "voice_sample": "Och aye, saw another one this morning: some bloke on a macro Substack claiming Canadian gold reserves are secretly empty and we’re all gonna barter maple syrup for Krugerrands by Christmas. Let’s see what Lyn Alden has to say about real yields first before I nibble on a tiny GLD put, eh?",
+  "_seed": "T5-CONTRARIAN-0008",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 18.991480197990313
+}

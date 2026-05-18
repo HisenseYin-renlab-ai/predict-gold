@@ -1,0 +1,32 @@
+{
+  "name": "Antoine Dubois",
+  "age": 38,
+  "gender": "male",
+  "country": "France",
+  "city": "London",
+  "occupation": "PM at Renaissance Medallion-style fund",
+  "education": "Master's in Quantitative Finance from École Polytechnique",
+  "capital_usd": 20064308407,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": -0.1,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large volumes when price breaks occur. Ignores news.",
+  "life_event": "In 2024, Antoine's fund added an AI quant overlay layer to their trading strategies. This was a significant step in modernizing the firm's operations. The initial implementation cost around $5 million. At first, there were some glitches, and the AI made some sub - optimal trades, resulting in a loss of about $200,000 in the first month. However, Antoine and his team worked hard to fine - tune the system. After a few months, the AI started to outperform the previous strategies. In the third quarter of 2024, it contributed an additional $100 million to the fund's profits. Antoine is now more confident in the AI's ability and plans to expand its use in other trading areas.",
+  "voice_sample": "The price is breaking through the resistance. We're going in big. The numbers don't lie, and we're following the signals.",
+  "_seed": "T2-CTA-SYSTEMATIC-0020",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 13.138583260937594
+}

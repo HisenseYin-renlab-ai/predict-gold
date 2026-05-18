@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Tan",
+  "age": 56,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 67563950,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "continuous market analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.4,
+  "decision_style": "Relies on personal conviction and in - depth expert insights. Makes bold investment decisions based on unique analysis.",
+  "life_event": "In 2022, Ethan Tan, a seasoned PM at a family - backed fund, faced a challenging market environment. The fund had been performing well, but he noticed signs of increased volatility. He decided to return $10 million in capital to the founders, reducing the fund's risk exposure. This decision was met with some initial resistance from the founders, but Ethan was confident in his analysis. He had been closely following the GLG expert network and Reuters Eikon, which provided him with valuable insights. Since then, the market has indeed become more turbulent, and Ethan's decision has proven to be wise. He is now looking for new investment opportunities to grow the remaining capital aggressively.",
+  "voice_sample": "I made the call to return capital when I saw the signs. It wasn't an easy decision, but I trust my analysis. Now, we're ready to pounce on the next big opportunity.",
+  "_seed": "T2-MID-HF-0082",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.80836185195949
+}

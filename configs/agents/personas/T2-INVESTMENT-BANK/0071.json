@@ -1,0 +1,47 @@
+{
+  "name": "Jiawei Chen",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "Senior trader at Citi metals",
+  "education": "Master's degree in Finance from the National University of Singapore",
+  "capital_usd": 4698873138,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trades",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "after - market analysis",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": -0.19,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market trends and client flows carefully before making trades.",
+  "life_event": "Jiawei Chen was previously a strategist at Goldman Sachs. In 2020, he decided to move to Citi, a mid - tier shop, for more autonomy. At Goldman, he was part of a large team, and his ideas sometimes got lost in the bureaucracy. At Citi, he has more control over his trades. In 2022, he made a significant profit of $23 million by carefully analyzing the bid - ask spreads in the gold market. He used the internal research desk and Bloomberg Terminal to identify market inefficiencies. His calm decision - making style has helped him manage his large capital of nearly $4.7 billion. However, his short - bias has sometimes put him at odds with the market sentiment, but he sticks to his analysis.",
+  "voice_sample": "The flow in the gold market today looks a bit off. Our inventory shows a higher bid - ask spread than usual. I'm going to hold off on any major trades until I see more clarity in the client flow from Salesforce.",
+  "_seed": "T2-INVESTMENT-BANK-0071",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.619890986010432
+}

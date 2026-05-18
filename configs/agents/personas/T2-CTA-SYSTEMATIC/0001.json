@@ -1,0 +1,37 @@
+{
+  "name": "Antoine Dubois",
+  "age": 43,
+  "gender": "male",
+  "country": "France",
+  "city": "Paris",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's degree in Quantitative Finance from École Polytechnique",
+  "capital_usd": 7270244910,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "all the time",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal systems",
+      "when": "for in - depth analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": 0.44,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large volumes when price breakouts occur.",
+  "life_event": "In 2024, Antoine's team at Two Sigma futures added an AI quant overlay layer to their trading strategy. This was a significant step for the firm. At first, there were some teething problems as the new layer needed to be calibrated. Antoine led the efforts to fine - tune it. During a major gold price breakout in Q3 of 2024, the AI overlay correctly predicted the upward trend. Antoine's fund invested a large sum, around $500 million, based on the price signals. This move resulted in a profit of approximately $75 million. However, there was some internal debate as some colleagues were skeptical of relying so heavily on the new AI layer. Antoine stood by his decision, confident in the system's capabilities.",
+  "voice_sample": "The price signals are clear. When we see a breakout, we go all in. The AI overlay is proving its worth, and we'll keep following the numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0001",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.500097827985883
+}

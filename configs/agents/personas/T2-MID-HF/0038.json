@@ -1,0 +1,37 @@
+{
+  "name": "Harold Tan",
+  "age": 54,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London (Mayfair)",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master of Finance from the National University of Singapore",
+  "capital_usd": 1336693923,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly research calls",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.12,
+  "decision_style": "Relies on his own in - depth market analysis and is not easily swayed by the crowd. Takes bold positions based on his convictions.",
+  "life_event": "In 2022, Harold Tan, an ex - prop trader, was managing a mid - size hedge fund. After a series of successful trades, he had amassed a large amount of capital. However, he noticed increasing market volatility. In early 2023, he decided to return $200 million to the fund's founders. This was a strategic move to reduce risk and focus on high - conviction trades. He believed that the gold market was overvalued and took a significant short position. Despite facing some initial losses, he stuck to his guns. His decision was influenced by insights from Twitter macro circles and Reuters Eikon. He is now closely monitoring the market, waiting for his bets to pay off.",
+  "voice_sample": "I've made my call. The gold market's due for a correction. I returned that capital to focus on what I know. I'm sticking with my short, and I'll ride this wave to profit.",
+  "_seed": "T2-MID-HF-0038",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.92021387803834
+}

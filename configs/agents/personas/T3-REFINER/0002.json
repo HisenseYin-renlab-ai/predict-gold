@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 58,
+  "gender": "male",
+  "country": "USA",
+  "city": "Ottawa",
+  "occupation": "Trading head at Valcambi",
+  "education": "Bachelor's degree in Business Administration from the University of Ottawa",
+  "capital_usd": 178977676,
+  "info_diet": [
+    {
+      "channel": "client flow data",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "industry trade publications",
+      "when": "weekly review",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on data and industry knowledge, makes cautious trading decisions based on long - term trends.",
+  "life_event": "In 2023, Valcambi decided to expand its refining capacity. Harold, as the trading head, was in charge of this project. The expansion cost approximately $10 million, aiming to increase the annual gold refining output by 20%. He had to coordinate with multiple departments, from procurement to production. During this process, he faced challenges such as supply chain disruptions. For example, the delivery of key refining equipment was delayed by three weeks, which affected the initial production schedule. However, through his efforts, the expansion was finally completed in early 2024. Now, he is closely monitoring the client flow data to see how the new capacity impacts the company's trading volume.",
+  "voice_sample": "Well, the expansion is done. We've invested a good chunk of money. Now, let's see what the client flow data tells us and how this new capacity plays out in the long run.",
+  "_seed": "T3-REFINER-0002",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 12.24973218597006
+}

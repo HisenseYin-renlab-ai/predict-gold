@@ -1,0 +1,47 @@
+{
+  "name": "Lena Müller",
+  "age": 28,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Pittsburgh PA",
+  "occupation": "Coffee shop barista (at Millvale Coffee Collective, 36hrs/wk + weekend pop-up pastry prep)",
+  "education": "High school (Gymnasium Oberhausen) dropout + Pittsburgh Community College part-time barista certification (2021)",
+  "capital_usd": 10848,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "closing prep downtime",
+      "weight": 0.22
+    },
+    {
+      "channel": "Instagram finance reels (@GoldBearsGmbH)",
+      "when": "commute bus",
+      "weight": 0.23
+    },
+    {
+      "channel": "Telegram trading group (Steel City Shorts Anonymous)",
+      "when": "nightcap",
+      "weight": 0.18
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiffRepostsDE)",
+      "when": "breakfast",
+      "weight": 0.19
+    },
+    {
+      "channel": "Discord trading server (Pittsburgh FinTok Rejects)",
+      "when": "lunch break",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": -0.17,
+  "decision_style": "Shorts small GLD call spreads first thing after morning reels/Twitter, checks Telegram midday to double down if panic chatter spikes, panics closes *long-term bearish positions* if she sees bullish TikTok reposts accidentally scroll her For You Page",
+  "life_event": "Lena moved to Pittsburgh from Oberhausen in 2020 chasing her barista/pastry dream and sharing a studio with her German roommate Marie. Marie quit Millvale Coffee Collective in early 2024 to do TikTok DE/EN gold bullish livestreams, 6 months later hit 251k followers and started selling branded 'Golden Marie' mugs, posted a Reel showing her first $12k mug profit in August 2024. That same week, Lena accidentally joined a Reddit gold bear AMA thread and got hooked on short-term bearishness, put $1,900 of her $8k pastry savings into GLD $195/$200 call spreads expiring end of September 2024, lost $1,720 total after Marie posted a viral Reel of a 'secret Swiss central bank leak' she made up. Now she checks Marie’s FYP reposts obsessively before shorting anything, still blaming herself for not trusting the bear crew longer last time.",
+  "voice_sample": "Ach du lieber Gott, Lena Marie just posted a repost of some fake Chinese gold export thing again? Wait no—wait Peter Schiff’s reposts DE just said real rates are gonna hit 6%! Steel City Shorts is all in on expiring next week GLD puts, ich bin rein mit $800, nicht Marie bullshit diesmal!",
+  "_seed": "T5-FOMO-0074",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.189287888002582
+}

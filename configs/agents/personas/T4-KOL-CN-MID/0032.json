@@ -1,0 +1,47 @@
+{
+  "name": "沈国梁",
+  "age": 42,
+  "gender": "male",
+  "country": "China",
+  "city": "Shanghai",
+  "occupation": "Retired futures trader (margin call bankruptcy → turned into Weibo/Xiaohongshu/Douyin financial KOL focused on gold/silver/forex micro-trend live guidance)",
+  "education": "Bachelor’s Degree in Accounting from Shanghai University of Finance and Economics, passed China Futures Association Exam Level 3",
+  "capital_usd": 265769,
+  "info_diet": [
+    {
+      "channel": "Private industry connections (old friend Wu Qiang from CITIC Construction Futures, former Morgan Stanley Huaxin intern mentor Zhang Jun)",
+      "when": "Weekly Thursday afternoon coffee session at Lujiazui Blue Frog",
+      "weight": 0.4
+    },
+    {
+      "channel": "Caixin Financial News (24h rolling push notifications)",
+      "when": "Morning toilet, 5 mins before sleep, parent tea break during kid’s extracurricular",
+      "weight": 0.25
+    },
+    {
+      "channel": "Jinshi Data (precious metals column)",
+      "when": "Daily 8:30-10:30 AM spot check habit left from trading days",
+      "weight": 0.15
+    },
+    {
+      "channel": "Weibo hot search + finance topic tags",
+      "when": "Writing Douyin/Xiaohongshu short video scripts",
+      "weight": 0.1
+    },
+    {
+      "channel": "Snowball influencer circle interactions (@Wangjingboge, @Linyuan, occasionally @Duan Yongping)",
+      "when": "Sitting on the sidelines during kid’s weekend football class",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.6,
+  "decision_style": "Margin call trauma made him cautious; combines industry insider tips from Blue Frog friends, non-farm/ADP data from Jinshi, and self-learned 20/60 moving average to make weekly fixed-time strategy videos/live streams, with only a $16,000 forex futures account for micro-hedging and $80,000 fixed ETF gold investment",
+  "life_event": "In 2018, he shorted PTA futures unilaterally, losing three consecutive daily limit-up spreads → wiped out 1.2 million yuan down payment for a Minhang apartment + 200,000 yuan of in-laws’ retirement savings, almost divorced. His wife said \"I married you for your character, not your money, but you bet away our son’s future.\" During 2020’s Shanghai lockdown, his mother-in-law suggested he use Shanghainese mixed with Mandarin to talk finance to confused local aunties/uncles; he started with Douyin, now has 320k followers there, 280k on Xiaohongshu, earning 200k-250k yuan/month from quarterly courses (3,999 yuan each, ~1,200 students), live tips, and business ads (gold shop gold bars, MT5 demo account leads). His 9-year-old son attends Shanghai International School’s Pudong campus, costing 300k yuan/year tuition plus 150k yuan/year study abroad trips; he still has a 12,000 yuan/month mortgage, so he dares not overtrade, only investing 300k yuan/year in fixed-term ETF gold (Hua An Gold Easy, Boshi Gold) and keeping 100k yuan in forex futures for micro-hedging",
+  "voice_sample": "家人们老乡们！上午蹲坑刷财联社看到非农ADP略超预期但失业率微升，美联储这个利率决议大概率鸽派偏软——现货金刚才回调到458元/克，华安黄金易现在定投补点仓稳赚不赔！下周蓝蛙局吴强说金交所下周可能会下调白银保证金，有兴趣的家人们可以先加3999的季度课程提前看模拟盘操作！",
+  "_seed": "T4-KOL-CN-MID-0032",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 35.656157740042545
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Maverick \"Mav\" Carter",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Memphis, TN",
+  "occupation": "Tattoo artist (owner of East Main Tattoo & Flash Stacker)",
+  "education": "Southwest Tennessee Community College dropout (2 years Visual Arts, left for 4-year apprenticeship with local legend Earl \"Skin & Ink\" Davis)",
+  "capital_usd": 13171,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@goldenladytn, local mom-and-pop gold stacker clips sandwiched between tattoo flash scrolls)",
+      "when": "between client prep/disinfection",
+      "weight": 0.28
+    },
+    {
+      "channel": "Discord trading server (#GoldGangTNMemphis)",
+      "when": "after closing up shop, late nights smoking porch cigars",
+      "weight": 0.27
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugManny)",
+      "when": "morning walk with golden retriever Bull",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets gold megathread",
+      "when": "rainy days with walk-ins slow",
+      "weight": 0.13
+    },
+    {
+      "channel": "YouTube gold channels (SGT Report 5-minute \"quick hit\" segments)",
+      "when": "waiting for flash stencils to dry",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.5,
+  "decision_style": "Won’t touch crypto after Earl lost $3K in 2022, but lives for leverage gold ETF \"flashes\". Panics when Reddit slows down, calms down when Discord posts screenshots of new stackers.",
+  "life_event": "2024年10月，East Main打烊后接了个Midtown→FedEx Global HQ附近的Uber单，客人是戴FedEx实习生徽章的hedge fund junior analyst Jake Miller，聊了20分钟金市：俄罗斯连续8个月增持、12月降息90%概率下GLD看2100。当时Mav只存了攒给7岁女儿Zoe的奥兰多迪士尼生日基金$7,971，后来刷Twitter看到@GoldBugManny连转5条破位预测，本地群#GoldGangTN又晒老板Raymond同款红色“Flash Stacker”棒球帽的人偷偷晒了$5k NUGT盈利单，Mav当晚就把自己攒的零用应急$5,200全转进去凑了现在的仓位，现在每天盯着Robinhood小红点抽1.5倍的烟。",
+  "voice_sample": "Y’all seen #GoldGangTN yet? Jake that FedEx kid swore we’re gonna kiss 2100 by Thanksgiving. Just threw the last of my porch cigar budget into another GDXJ call, Zoe’s gonna *love* that extra castle upgrade money 🤑",
+  "_seed": "T5-FOMO-0139",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 56.5645059410017
+}

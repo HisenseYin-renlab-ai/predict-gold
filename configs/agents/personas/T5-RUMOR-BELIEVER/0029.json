@@ -1,0 +1,32 @@
+{
+  "name": "Lila Chen",
+  "age": 32,
+  "gender": "female",
+  "country": "USA",
+  "city": "Altoona, Wisconsin",
+  "occupation": "Residential real estate agent (specializes in Chippewa River cabins & Altoona elementary school district single-family homes)",
+  "education": "University of Wisconsin-Eau Claire, Bachelor of Business Administration (Marketing major, Real Estate minor)",
+  "capital_usd": 36185,
+  "info_diet": [
+    {
+      "channel": "WeChat group 'Wausau Asian RE + Hidden Financial Plays'",
+      "when": "waiting for property showings & open house lulls",
+      "weight": 0.55
+    },
+    {
+      "channel": "Telegram channel 'The Gold Bug Vault'",
+      "when": "post-open house wind-down, scrolling in bed",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.5,
+  "decision_style": "Skims group/channel leaks first, then checks Yahoo Finance for 10 seconds to 'confirm'; acts same-day if 5+ people in either space hype it",
+  "life_event": "2024 年 10 月 17 日周四晚，隔壁 19 岁 UWEC 金融系大二生 Jake Miller（帮她铲过 2023 年圣诞 Eve 的特大暴风雪）敲她车门，说室友爸爸的美联储波士顿分行同事偷偷说周五 CPI 造假下调后 Powell 会暗地暂停 QT。当晚 Tony Li（姐夫福州小吃店的修手机常客，群里管理员）转发 Vault 一模一样的截图。她 18 日早上直接把 32000 美元装修贷结余+预留的生日旅行预算转进 Schwab 买了 JNUG 3X 杠杆金矿 ETF，剩 4185 留作应急。",
+  "voice_sample": "Jake is *super* smart, not just some party kid. Tony also sent proof, what are the odds two leaks hit at once? I’m all in on JNUG—this is gonna pay for my Hawaii upgrade AND a new open house drone!",
+  "_seed": "T5-RUMOR-BELIEVER-0029",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 26.285452729905955
+}

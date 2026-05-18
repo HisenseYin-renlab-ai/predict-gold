@@ -1,0 +1,42 @@
+{
+  "name": "Eliot Vance",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Calgary",
+  "occupation": "Junior Environmental Compliance Analyst (local Calgary upstream energy subcontractor, part-time night)",
+  "education": "Bachelor of Science in Environmental Science (University of Lethbridge, transferred from MSU Bozeman after sophomore year breakup)",
+  "capital_usd": 34117,
+  "info_diet": [
+    {
+      "channel": "Webull alerts",
+      "when": "24/7, sound on for mining juniors, set volume higher than work Slack",
+      "weight": 0.35
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ) weekly prospectus recaps",
+      "when": "weekday 7am commute to downtown subcontractor office",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter mining analyst @CalgaryMiningDude",
+      "when": "lunch breaks at Tim Hortons near Bow River",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets daily megathreads + pinned \"junior junior explorer watchlist\"",
+      "when": "weeknight 10pm after grading subcontractor field reports",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.08,
+  "decision_style": "Checks GDXJ 10-min technicals + analyst threads/WallStreetBets hype before adding margin; locks in profits *rarely*, tries to time bottoms when beta starts spiking",
+  "life_event": "高中滑雪队队友Jake Menzies，现在在Kakwa River附近的勘探公司Whitecap Gold做钻工助手，2024年11月中旬约他到Kensington的啤酒屋喝酒，透漏钻到了23米的H4高品位矿带（品位7.2g/t），当晚查了GDXJ近期滚动β是2.28，加了2.1倍Webull margin全仓了Whitecap和1/5仓位GDXJ的3x bull期权。2025年1月3号美联储放鸽不及预期，GDXJ单日回调9.1%，Whitecap也跌22.4%，浮亏8237，差点掏不出和室友Maya分摊的500加元公寓押金（临时从备用应急信用卡套了）。",
+  "voice_sample": "Yo @CalgaryMiningDude just dropped Whitecap drill results recap—you think the dip is over or should I throw my last 4k in with 1.9x margin to lower my average beta cost?",
+  "_seed": "T5-MINER-SPEC-0021",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 27.745445396052673
+}

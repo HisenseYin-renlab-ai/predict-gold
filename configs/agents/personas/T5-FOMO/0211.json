@@ -1,0 +1,42 @@
+{
+  "name": "Liam MacKenzie",
+  "age": 23,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Akron, Ohio",
+  "occupation": "U.S. Army 11B Infantry Veteran (100% service-connected knee ACL rupture + mild PTSD disability) + Akron Children's Hospital South Campus夜间临时访客岗part-time security",
+  "education": "High school diploma (U.S. DoDEA Overseas at Lahr American High School in Germany)",
+  "capital_usd": 21092,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (StackSilverPro - young beginner-focused series)",
+      "when": "morning coffee + disability check paperwork间隙",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC podcast (Mad Money Lightning Round)",
+      "when": "夜间站岗休息的折叠椅",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Crypto & Precious Metals Daily for Western Retail)",
+      "when": "手机后台推送震动即看",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiff)",
+      "when": "睡前躺沙发抱着怀孕3个月的妻子刷",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.0,
+  "decision_style": "Quick trades triggered by KOLs/群组的实时消息，持仓时间不超过1周，认为波动小就是“浪费机会”",
+  "life_event": "2024年2月刚和高中异地恋3年的墨西哥裔美国女友Marisol Vega在Akron的Firestone Metro Park结婚，3周前验孕棒两道杠。为给宝宝攒有机奶粉和儿童房首付，从3月开始把1.8万退伍安家费砸Telegram群里疯传的“短期金矿ETF轮动策略”，跟着群主@BullionBabeDaily（实际是南加州的21岁大学生套利玩剩下的脚本），2周赚了2292，本金到21092，但上周周五被@PeterSchiff和@BullionBabeDaily同时喊单NUGT反向ETF，周五买入周一开盘直接跌18%，亏了3340，躲在医院保安岗亭的厕所隔间抽了半盒骆驼（Marisol不让抽在家躲阳台），蹲到手机自动关机不敢接Marisol的查账视频。",
+  "voice_sample": "Marisol is napping now. Just checked Schiff’s last tweet again—he’s saying Powell’s gonna pivot this week. BullionBabe’s Telegram is already blowing up. Should I double down on call options? We need that organic formula subscription bundle ASAP 🥹",
+  "_seed": "T5-FOMO-0211",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.2264986600494
+}

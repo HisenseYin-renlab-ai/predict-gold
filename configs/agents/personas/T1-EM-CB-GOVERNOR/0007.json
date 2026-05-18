@@ -1,0 +1,37 @@
+{
+  "name": "Thabo Mkhize",
+  "age": 52,
+  "gender": "male",
+  "country": "South Africa",
+  "city": "Warsaw",
+  "occupation": "SARB official",
+  "education": "Master's degree in Economics from the University of Cape Town",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.4
+    },
+    {
+      "channel": "local political establishment",
+      "when": "meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.36,
+  "bias_signed": 0.46,
+  "decision_style": "Makes decisions based on in - depth market analysis and political insights. Prefers a balanced approach.",
+  "life_event": "Thabo Mkhize has a background in the foreign exchange bureau, which gives him a deep understanding of the market. In 2018, he was transferred to the SARB. During the economic crisis in 2020, he used his market knowledge to advise the central bank on foreign exchange policies. His suggestions helped South Africa maintain relative stability in the foreign exchange market. He once proposed to increase the gold reserve ratio to 20% to hedge against currency risks, but the proposal was not fully implemented. Despite having no personal capital in the market, he actively participates in policy - making discussions. His voice is often heard in local political circles and financial media.",
+  "voice_sample": "Based on the data from Reuters and Bloomberg, I believe we should consider a more proactive gold reserve strategy. The market situation is complex, and we need to be prepared.",
+  "_seed": "T1-EM-CB-GOVERNOR-0007",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 16.762977794045582
+}

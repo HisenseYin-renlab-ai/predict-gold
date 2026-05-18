@@ -1,0 +1,42 @@
+{
+  "name": "Liam O'Mara",
+  "age": 28,
+  "gender": "male",
+  "country": "UK",
+  "city": "Bakersfield, California",
+  "occupation": "British Army Combat Engineer Veteran (60% PTSD disability + part-time mall security at Valley Plaza Mall)",
+  "education": "GCSEs (UK) + 2 years Royal School of Military Engineering certificate",
+  "capital_usd": 27692,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "mall lunch breaks on Reddit Is Fun app",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@trader_kev_from_uk)",
+      "when": "nighttime in Bakersfield apartment scrolling before meds",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "early morning while sipping PG Tips tea",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (UK Ex-Pat Vets Traders)",
+      "when": "alerts through phone notifications",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": -0.06,
+  "decision_style": "Trusts fellow UK ex-pats first, then Reddit/WallStreetBets trends. Makes snap calls if mall co-workers mention something trending.",
+  "life_event": "Liam left the British Army in 2022 after 7 years (2 tours in Afghanistan) and moved to Bakersfield to live with his American ex-stepmother. He has a 3-year-old daughter, Maisie, with his British ex-girlfriend Chloe, who lives in Manchester and just told him she’s starting to research private school and university prep funds for Maisie in 2024, saying 'state schools here are stretched thin'. On Instagram, @trader_kev_from_uk—who also served in the Royal Engineers—posted a 10-second reel in March saying 'GLD calls are the low-effort way to hit Maisie’s first £10k by summer'. Liam took out $12,000 from his disability backpay CD ladder and bought weekly GLD call options, which expired worthless in 4 weeks. He’s now back to trading but uses smaller chunks ($500-$1,000 per bet) split between WSB meme-adjacent plays and r/Gold stacker tips.",
+  "voice_sample": "Just saw @trader_kev_from_uk post GLD’s back near $188. Co-worker at mall security said Vets Traders Telegram group is calling a rally. Might drop a grand tonight—Maisie’s Manchester Grammar prep ain’t gonna pay for itself, innit?",
+  "_seed": "T5-FOMO-0149",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.900709912995808
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Roland Müller",
+  "age": 51,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Miami",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from University of Zurich",
+  "capital_usd": 3214582591,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on long - term trends.",
+  "life_event": "In 2022, Roland Müller, a well - known PM at a gold - leaning fund, decided to return $500 million in capital to the fund's founders. This was due to a shift in market conditions and a desire to reduce risk. His fund had previously been very aggressive in gold investments, following in the footsteps of Paulson. However, after a series of volatile gold price movements, he realized the need for a more cautious approach. He faced some pushback from the founders initially, but his long - standing reputation and track record convinced them. Since then, he has been re - evaluating the fund's portfolio, focusing on more stable gold - related assets and reducing exposure to high - risk derivatives. ",
+  "voice_sample": "Look, the market's a wild beast. Returning that capital was a tough call, but it was the right one. We're gonna focus on solid gold plays now, no more of that high - flying nonsense.",
+  "_seed": "T2-MID-HF-0081",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.168922430020757
+}

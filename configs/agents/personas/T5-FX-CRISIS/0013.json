@@ -1,0 +1,32 @@
+{
+  "name": "Nadim Boulos",
+  "age": 51,
+  "gender": "male",
+  "country": "Lebanon",
+  "city": "Buenos Aires, Palermo Viejo",
+  "occupation": "Mid-tier engineer working in IT (Argentine startup that outsources Arabic-Latin app localization support)",
+  "education": "Bachelor of Computer Science, American University of Beirut (2000)",
+  "capital_usd": 17510,
+  "info_diet": [
+    {
+      "channel": "local FX news (Clarín's 'Monedas Extranjeras' Telegram bot + Radio Mitre's 9 AM 'Economía para Todos' segment)",
+      "when": "breakfast & bus commute",
+      "weight": 0.5
+    },
+    {
+      "channel": "WhatsApp neighbor network (\"Palermo Libanés Vecinos\" group, 47 members)",
+      "when": "lunch break at startup, after work dinner",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.69,
+  "bias_signed": 0.58,
+  "decision_style": "Only buys physical 10g PAMP Suisse gold bars from trusted vendor 'El Dorado Plaza' microfinance-linked kiosk in nearby Recoleta, no digital GLD/options, waits for group confirmation + FX dip of 5% or more on USD/LBP to convert first",
+  "life_event": "2023年12月，Nadim 把留作在布宜诺斯艾利斯买2卧二手小公寓首付、剩下一半给在贝鲁特姐姐Rima孩子（Jad 18即将读巴黎商学院、Lina 16读私立高中）的12万美元（等值3.2亿原LBP余额解冻时按央行当时0.000375 USD/LBP汇率换成）又被阿根廷央行新一轮USD定期存款冻结+按20%强制比索化的「联合储蓄调整」（当地戏称haircut 2.0）刮走一半，只剩布宜诺斯艾利斯姐姐Hana偷偷帮他藏在床垫下的3000美元应急金+现在攒下的14510美元外包奖金和月结余。上周「Palermo Libanés Vecinos」里11个邻居都在Recoleta买了同款PAMP金条，他已经查了3天Mitre的美元黑市汇率（蓝色美元比官方稳定且更有流动性的渠道暗示）。",
+  "voice_sample": "Vecinos del kiosco El Dorado dicen que hoy blue USD/LBP tiene un bajito de 4.8% casi 5%, Nadia y Samir ya compraron. ¿Alguien más va esta tarde? Traigo mi visa prepagada de Uruguay, solo compro físico, no más trucos bancarios ni apps.",
+  "_seed": "T5-FX-CRISIS-0013",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 22.409623392974027
+}

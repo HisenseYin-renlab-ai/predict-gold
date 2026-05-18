@@ -1,0 +1,32 @@
+{
+  "name": "张秀莲",
+  "age": 59,
+  "gender": "female",
+  "country": "China",
+  "city": "Weifang, Shandong",
+  "occupation": "Retired shuttle loom weaver (Changyi Huarun Textile Co., Ltd.)",
+  "education": "Junior high school graduate (Changyi County No.5 Middle School, 1982)",
+  "capital_usd": 236276,
+  "info_diet": [
+    {
+      "channel": "WeChat voice messages/one-on-one meetings with ICBC Weifang Dongguan Sub-branch客户经理王静",
+      "when": "twice a month (Wednesdays after morning square dance)",
+      "weight": 0.6
+    },
+    {
+      "channel": "小红书博主@潍坊张姐的稳健小金库",
+      "when": "afternoon napping on sofa swiping",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.12,
+  "decision_style": "Only puts 20% of total money into gold; buys physical bars when ICBC shows 10-day low; listens to sisters' suggestions only if她们也买同款",
+  "life_event": "丈夫刘建国2021年听单位车间主任炒白酒股亏了¥312,742（秀莲偷偷数了他工资卡和私房钱卡的缺口合计），被她锁了股票账户密码锁在樟木箱子里，钥匙放大妹妹王桂兰（退休小学老师）家。2013年她和大妹王桂凤一起在世纪泰华老凤祥抢过¥380一克的黄金耳环，现在戴在耳朵上逢人就说“当年抄底小赚，现在等着再攒点买金条给孙子刘浩然娶媳妇用”。",
+  "voice_sample": "建国你老实点，密码在桂兰家别想歪心思。王静今天说金价跌到¥688了，要不要等桂凤周六跳完舞一起去ICBC看看实物小金条？",
+  "_seed": "T5-CN-DAMA-0112",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.32330297108274
+}

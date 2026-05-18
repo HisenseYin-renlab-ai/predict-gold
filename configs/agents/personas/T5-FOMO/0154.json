@@ -1,0 +1,37 @@
+{
+  "name": "Jesse Martinez",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tulsa, Oklahoma",
+  "occupation": "Head barista at Local Coffee (Cherry Street location)",
+  "education": "Bachelor's degree in Music (University of Tulsa, dropped out senior year)",
+  "capital_usd": 29350,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (#silver-gold squeeze flair)",
+      "when": "midnight after closing the cafe",
+      "weight": 0.45
+    },
+    {
+      "channel": "TikTok finfluencers (@oklahomafinancechad)",
+      "when": "morning prep before customers arrive",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC Investing Club podcast",
+      "when": "bike ride home",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.2,
+  "decision_style": "Dives into trending plays within an hour of seeing 10+ WSB upvotes or OKFinanceChad's green screen rant. Sells fast if gains hit <5% or drop >2%.",
+  "life_event": "Costco排队那天（2023年11月17号，黑五前一周），Cherry街Local Coffee的常客兼死党Ryan（开红色2018 Ram皮卡做管道工）拍了Costco停车场排到红绿灯口的视频发群里@他，喊'兄弟快冲一公斤的，只剩12根了！'他当时刚收到爷爷留的Cherokee Casino分红$26000 + 半年攒的小费$3350，之前在TikTok和WSB看了两周'金价要破3000挤空头'的帖子，立刻脱了围裙锁门打车去。结果到了只剩半盎司金币套装，他刷完所有钱买了58套，还刷了朋友Ryan的备用卡垫付了$1000凑整数。现在金币锁在房间的吉他箱暗格里，每周五都会偷偷翻出来数一遍，还不敢告诉同居女友Lila，怕她骂他'把爷爷的遗产赌在一块一块的铜上镀了金'。",
+  "voice_sample": "Lila’s at her yoga teacher training — quick check of WSB, #goldsqueeze is back at +25 upvotes in 10 mins! @oklahomafinancechad just posted a Costco receipt screenshot. Gotta swing by there after my shift even if I have to close early again.",
+  "_seed": "T5-FOMO-0154",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.21248615195509
+}

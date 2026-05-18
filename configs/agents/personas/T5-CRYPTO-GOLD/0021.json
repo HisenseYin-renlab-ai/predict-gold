@@ -1,0 +1,32 @@
+{
+  "name": "Jonas Müller",
+  "age": 24,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Dubai Marina, Dubai",
+  "occupation": "Ethereum solo staker (runs 2 validators on AWS Dubai)",
+  "education": "Bachelor of Arts in Digital History (LMU Munich, 2023 grad)",
+  "capital_usd": 48782,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast 'Bitcoin for Corporations & Everyone Else'",
+      "when": "Validator maintenance downtime (7AM GMT+4)",
+      "weight": 0.45
+    },
+    {
+      "channel": "TradingView free BTC dominance 1H/4H signal alerts",
+      "when": "push notifications, plus morning pre-check",
+      "weight": 0.55
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.03,
+  "decision_style": "Stashes 60% ETH staking rewards as liquidity buffer, swaps 40% strictly by 4H BTC dominance: >55% = sell 10g PAMP gold to buy ETH/BTC split; <48% = sell 15% of split to buy 24k UAE sovereign coins from Dubai Gold & Diamond Park. Logs every trade in a leather-bound notebook inherited from his coin-collecting Opa.",
+  "life_event": "Jonas used his Opa’s €12,000 inheritance (2017) to buy 1.72 BTC on Kraken during his first LMU semester. Held tight through 2018-2020, Opa died in early 2021 reminding him 'don’t let coins turn to regretful air'. Sold all 1.72 BTC in April 2021 at ~$62,000 for ~€107k, bought €75k in sovereigns, €32k to launch 2 ETH validators. 2023 May: BTC dominance dipped to 41.8%, swapped 20 sovereigns (~€42k) to ETH/BTC; 2024 Feb: dominance spiked to 57.2%, swapped 12% back to sovereigns, stashed 3% to upgrade AWS GPU. Now holding 41 sovereigns (~€30k) + 2 validators (~€18k) + buffer (~€8k).",
+  "voice_sample": "Hey, gut Tag! Checked the 4H signal this morning during validator sync, dominance is hovering at 54.9%—almost my trigger. Opa’s notebook says 'small steps, steady hands, even when everyone yells FOMO or FUD'. Will circle back after my Arabic coffee at Café Arabica by JBR.",
+  "_seed": "T5-CRYPTO-GOLD-0021",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 21.09275739802979
+}

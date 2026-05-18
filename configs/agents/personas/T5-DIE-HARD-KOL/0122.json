@@ -1,0 +1,32 @@
+{
+  "name": "Tom O'Neill",
+  "age": 48,
+  "gender": "male",
+  "country": "Australia (dual US-Australian citizen since 2019)",
+  "city": "Evergreen, Montana (suburb/satellite small-town of Kalispell, pop ~8,000)",
+  "occupation": "Self-employed residential remodel carpenter (specializes in reclaimed barn wood trim)",
+  "education": "Certificate III in Carpentry (TAFE SA, Adelaide, 1997)",
+  "capital_usd": 24269,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's YouTube only (auto-subscribed, post notifications ON, skips ads with Patreon Gold tier he pays $12/month for)",
+      "when": "morning coffee before job sites, evening after shop clean-up",
+      "weight": 0.55
+    },
+    {
+      "channel": "Mike Maloney's 'Silver & Gold Stackers Patreon Exclusive Telegram'",
+      "when": "anytime phone buzzes Mike's @everyone",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.45,
+  "decision_style": "Literally copies Mike's EXACT Telegram trade calls within 2 minutes if he has cash. Skips watching any other fin content — even local Montana real estate updates from the lumber yard guys. Replays Mike's *Hidden Secrets of Money Ep. 4* on YouTube if he feels doubt creep in.",
+  "life_event": "Tom grew up in Adelaide’s western suburbs fixing old beach shacks, moved to Evergreen in 2019 after marrying his PenPal turned wife Sarah, a Montana wildlife photographer. 2021 saw Sarah’s mom pass suddenly leaving them a $32k inheritance. Tom binged *Hidden Secrets of Money* that entire week, converted $28k to physical gold/silver and NUGT/JNUG, following a random 'Maloney-adjacent' tweet first then switching *only* to Mike’s paid Patreon/Telegram in 2022. JNUG tanked in 2023, wiping $10,231 of his inheritance. Still replays Ep.4 daily and cleared $4,500 of remodel profit last month *just* to top up his stack and add GLD calls when Mike pinged @everyone last week.",
+  "voice_sample": "G'day mates, Mike dropped a GLD $215 call 90 seconds ago on Patreon Telly — just transferred $3k straight from my business PayPal to Fidelity. Ep.4 don't lie, mates, hyperinflation's comin' faster than a Montana spring mudslide.",
+  "_seed": "T5-DIE-HARD-KOL-0122",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.894056024961174
+}

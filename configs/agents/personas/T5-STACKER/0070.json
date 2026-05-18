@@ -1,0 +1,42 @@
+{
+  "name": "Gavin \"Roo\" O'Neil",
+  "age": 51,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Bend OR",
+  "occupation": "Auto repair shop owner (O'Neil's Outback 4x4 Fix-It)",
+  "education": "TAFE Certificate III in Automotive Mechanical Technology",
+  "capital_usd": 162947,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Former Twitter/X",
+      "when": "early morning tea in workshop break room",
+      "weight": 0.35
+    },
+    {
+      "channel": "Local coin shop owner (Clive at Bend Precious Metals Exchange)",
+      "when": "every Saturday after dropping off workshop recycling",
+      "weight": 0.3
+    },
+    {
+      "channel": "Kitco News daily email digest",
+      "when": "checking repair bookings at 7:30 AM",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube full-length lectures",
+      "when": "slow nights watching 4x4 mods then switching",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.83,
+  "decision_style": "Only buys 1 oz American Eagle silver/gold coins (trusts US mint more) in cash, never ETFs or futures. Hides half of physical gold in a waterproof welded steel ammo can buried under the workshop's 2003 Landcruiser 100 Series wreck, half in a fireproof floor safe bolted under his bedroom floorboards next to his grandma's WW2 ration books.",
+  "life_event": "2017年被高中时的好友Shaun拉进一家叫\"Desert Iron Resources\"的场外股票传销，对方画饼说发现昆士兰超大型金矿，Shaun用汽修厂的交情磨了他三个月，他拿出当时准备给女儿Chloe买婚礼场地的$42,000 AUD全投了，两个月后Shaun失联，网站也关了。Chloe最后在自家后院办的婚礼，这件事让他再也不信任何纸资产，现在Peter Schiff说一句澳元要崩就心跳加速。",
+  "voice_sample": "Clive just told me Eagle premiums dropped 2% this week—mate, that's a sign the smart money's stocking up before the banks start messin' with super again. Gonna swing by after recycling tomorrow with $12k cash, grab 8 Eagles and double-check that ammo can's still sealed tight under the Cruiser.",
+  "_seed": "T5-STACKER-0070",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 19.743981571984477
+}

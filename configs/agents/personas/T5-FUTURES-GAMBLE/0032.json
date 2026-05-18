@@ -1,0 +1,37 @@
+{
+  "name": "林东浩",
+  "age": 39,
+  "gender": "male",
+  "country": "China",
+  "city": "Singapore",
+  "occupation": "Singapore Changi Airport Ground Cargo Services Coordinator (Day 8:00-14:00) + Part-time Day Trader",
+  "education": "Singapore Management University (SIM Global Education) Bachelor of Finance",
+  "capital_usd": 47207,
+  "info_diet": [
+    {
+      "channel": "TradingView Pro (1-minute RSI + Bollinger Bands Breakout alerts)",
+      "when": "cargo gap windows + after-work home desk",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram Group: \"SG 1Minute Futures Elite Squad (Filtered Calls)\"",
+      "when": "phone alerts during cargo checks",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube: \"Dragon Trading SG (吴德龙 每日TA复盘)\"",
+      "when": "14:30-15:00 lunch + after-market son bedtime",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.36,
+  "bias_signed": 0.09,
+  "decision_style": "Trades 1-minute/5-minute timeframes on SGX/COMEX/Tiger Global with 50-100x leverage,止盈5个点止损3个点,每日50-80次操作,爆过3次仓后对群里喊单加入10% TA过滤机制",
+  "life_event": "2008年从上海移民新加坡,2015年开始兼职做富途牛牛国际期货,靠SGX铁矿石赚过第一桶金22万新元。2021年5月富途平台上用32倍杠杆梭哈做多CBOT棉花,看错美储加息预期,3天内亏完卖房赚的31.8万新元启动金,只剩富途钱包里的5200新元备用金。老婆李静怡是新加坡本地会计,陪嫁的蒂芙尼黄钻项链被他偷偷卖了凑12万新元,杠杆降20倍做SGX A50赶上A股白马反弹,年底赚回28万新元,2022年原油和恒生科技指数期货又爆仓2次,现在剩下精准计算的47207USD,儿子林奕辰7岁读圣公会小学,老婆虽不满但未提离婚。",
+  "voice_sample": "刚刚富途牛牛接了吴德龙TradingView的斐波那契回调信号，100倍做多COMEX黄金1分钟合约，止损1960.2，止盈1961.5，赚了就给儿子买乐高侏罗纪世界。",
+  "_seed": "T5-FUTURES-GAMBLE-0032",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 27.287292022025213
+}

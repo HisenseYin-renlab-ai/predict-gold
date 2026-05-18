@@ -1,0 +1,42 @@
+{
+  "name": "Andrew Thompson",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boston",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 45798730055,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.25
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "regular updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "after - market analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.1,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2022, Andrew faced a significant challenge at GraniteShares BAR. The fund had a massive AUM, and a 0.1% outflow meant selling $50M worth of physical gold. One day, due to a sudden market shift reported by Reuters, there was a large - scale redemption request. Andrew had to coordinate with the internal trading desk to quickly sell the required physical gold. This operation was complex as they needed to ensure the best price. He also relied on AP arbitrage signals to manage the process efficiently. Despite the pressure, he successfully handled the situation, maintaining the fund's stability. Since then, he has been more vigilant about market signals and prepared for similar scenarios.",
+  "voice_sample": "We've got to stay on top of these inflows and outflows. When that 0.1% shift happens, it's a $50M move. Just got to follow the signals and keep things steady.",
+  "_seed": "T2-ETF-ISSUER-0009",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 18.813631060998887
+}

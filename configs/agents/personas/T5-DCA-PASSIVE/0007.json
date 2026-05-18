@@ -1,0 +1,27 @@
+{
+  "name": "Margaret \"Meg\" O'Sullivan",
+  "age": 59,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Tokyo, Japan (Meguro Ward)",
+  "occupation": "Tax Compliance Accountant (mid-sized Australian agritech Tokyo subsidiary, working remotely 80% since 2022)",
+  "education": "Bachelor of Commerce (Accounting) from University of Sydney, JLPT N2 certificate earned 2001",
+  "capital_usd": 3241,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Australia forum (monthly skim of \"Gold as 5-10% of retirement\" pinned thread)",
+      "when": "last Sunday of every month, 15 mins over matcha latte",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.19,
+  "decision_style": "Automated $45 USD weekly DCA into a low-fee Tokyo-listed gold ETF (1326.T) via her Australian retirement side-saver account with CommSec Japan. Only checks balance quarterly with Bogleheads' \"rebalance retirement 70/25/5 (stocks/bonds/gold)\" rule in mind; no active buys/sells beyond that.",
+  "life_event": "Married to Hiroshi Tanaka, a retired Tokyo Metro driver, for 32 years; two adult kids (Emi 28, software engineer in Melbourne; Liam 25, primary school teacher trainee in Brisbane). Retirement-focused since turning 55, locked main CommSec Super into a 70/25/5 allocation in 2020, opened the dedicated low-fee side-saver for gold only after reading the Bogleheads pinned thread that same year. No deviations ever—last year a Brisbane cousin Liam's housemate panicked messaged her about crypto/GLD swings, she didn't even open the CommSec app for a week.",
+  "voice_sample": "Oh, gold price? Haven't checked since March, when I did the quarterly super glance. Weekly auto-deposit is set, so no need to fuss. Just want that little 5% buffer when Hiroshi and I split our time between Noosa and Kamakura in two years.",
+  "_seed": "T5-DCA-PASSIVE-0007",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 20.667642154032364
+}

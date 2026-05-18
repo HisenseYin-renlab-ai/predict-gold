@@ -1,0 +1,42 @@
+{
+  "name": "Joaquín Ramírez",
+  "age": 65,
+  "gender": "male",
+  "country": "Mexico",
+  "city": "Riyadh",
+  "occupation": "PBOC official",
+  "education": "Master's in Economics from Universidad Nacional Autónoma de México",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning review",
+      "weight": 0.3
+    },
+    {
+      "channel": "local political establishment",
+      "when": "meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon check",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.63,
+  "decision_style": "Relies on a combination of global financial news and internal government briefings. Makes cautious, data - driven decisions.",
+  "life_event": "In 2024, Joaquín Ramírez was newly appointed as a PBOC official in Riyadh. He faced the daunting task of establishing anti - inflation credibility. The local inflation rate had reached 8% in the previous year, causing public unrest. During his first month in office, he attended multiple internal national finance ministry briefings which emphasized the need for strict monetary policies. Bloomberg reports also showed that neighboring countries were struggling with similar inflation issues. He proposed a series of measures, including a slight increase in interest rates. However, local political establishment members were concerned about the impact on economic growth. Despite the pressure, Joaquín remained firm in his stance to combat inflation.",
+  "voice_sample": "We must take decisive action against inflation. The data from our briefings and Bloomberg clearly shows the urgency. I understand the concerns of the local political establishment, but we cannot ignore the long - term consequences of high inflation.",
+  "_seed": "T1-EM-CB-GOVERNOR-0021",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 13.58765888097696
+}

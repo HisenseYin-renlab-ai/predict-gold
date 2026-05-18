@@ -1,0 +1,47 @@
+{
+  "name": "Hans Müller",
+  "age": 56,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1211032123,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during work breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "all day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.25,
+  "decision_style": "Relies on his own in - depth analysis and strong conviction. Is not easily swayed by the market consensus.",
+  "life_event": "In 2022, Hans Müller decided to spin out from a larger fund to start his own gold - leaning hedge fund. He aimed to build a strong track record. He brought with him a capital of $1,211,032,123. His first major bet was a short position on gold, based on his analysis of macro - economic trends. In the first six months, the market moved against him, and he lost approximately $50 million. His peers in the WhatsApp group advised him to cut his losses, but he held firm. By the end of 2023, his short position started to pay off, and he recouped all his losses and made an additional $80 million. Now, he is focused on further establishing his fund's reputation in the market.",
+  "voice_sample": "I know the market is against me right now, but my analysis is solid. I'm not going to be swayed by what others are saying. Gold prices will fall, and I'll prove it.",
+  "_seed": "T2-MID-HF-0009",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.10699807200581
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Clarence 'Clarry' Haversham",
+  "age": 72,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boulder, West Sussex",
+  "occupation": "Independent financial planner (retired 2 years, still does pro bono for 3 local church widows)",
+  "education": "Chartered Financial Planner (CII, 1987)",
+  "capital_usd": 23297,
+  "info_diet": [
+    {
+      "channel": "Lyn Alden Macro Substack",
+      "when": "Sunday roast prep tea breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "WSJ UK print edition + app",
+      "when": "daily breakfast + before bed",
+      "weight": 0.35
+    },
+    {
+      "channel": "Fade-the-crowd bespoke charts (tracks Reddit WSB-like r/UKInvestingCasino gold euphoria + Telegram @GoldCowboysUK subscriber spikes)",
+      "when": "Wednesday afternoons birdwatching hide downtime",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.17,
+  "bias_signed": 0.06,
+  "decision_style": "Waits for Alden to flag macro shifts, then checks Telegram/WSJ for retail dead end euphoria/panic before making tiny, calculated inverse moves (rarely buys/sells more than 5% of his tiny gold-linked stash at once)",
+  "life_event": "Retired Haversham still kept tabs on 2021 UK equivalents of GameStop: watching r/UKInvestingCasino drive Cineworld up 1200%, Telegram @DogecoinPunksUK raking in 20k+ sheep. The tipping point was his pro bono client, 78-year-old widow Eileen Merton, begging him in April 2021 to cash out £15k of her late husband’s war medal-linked gold ETF to buy Dogecoin (she saw it on EastEnders extras chat TikTok). Haversham refused, watched Cineworld crash 90% by August, and set up his bespoke Telegram/reddit tracker that day. Eileen apologized at Christmas tea, bringing homemade scones. Now he uses the tracker specifically for inverse gold bets when @GoldCowboysUK hits 18k+ active messages/hour.",
+  "voice_sample": "Now, now, Eileen—no more EastEnders side chats about shiny rocks or dog coins, eh? Just saw Alden flagging a tiny real-rate uptick, and @GoldCowboysUK are spamming screenshots of sovereign coin stacks like they’re winning Bognor Regis pier bingo. Might trim 5% of my GLD short, see what’s what.",
+  "_seed": "T5-CONTRARIAN-0002",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 17.16491866391152
+}

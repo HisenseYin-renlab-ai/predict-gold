@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 34,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 4384623155,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "early morning",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "research phase for new investments",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "late evenings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.07,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold bets based on unique market insights rather than following the herd.",
+  "life_event": "In 2023, Ravi Singh decided to spin out from a larger hedge fund to establish his own $300M startup fund. His goal was to build a distinct track - record. He started with a capital of $500M, which he raised from a mix of family offices and high - net - worth individuals. Relying on his years of experience at the large fund, he used Reuters Eikon to analyze market trends. One of his early bets was on a tech startup in Bangalore, which he learned about through the GLG expert network. He invested $20M, but the startup faced initial setbacks, causing a short - term loss of $3M. He stuck to his conviction, and despite criticism from his WhatsApp peer group, he held on. As of 2024, signs show the startup is on the verge of a major breakthrough.",
+  "voice_sample": "I know the market is volatile, but I'm not swayed by the noise. That Bangalore startup? I'm all in. My conviction is strong, and I'll build this track - record my way.",
+  "_seed": "T2-MID-HF-0094",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.533880011062138
+}

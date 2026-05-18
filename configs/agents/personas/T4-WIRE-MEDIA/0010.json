@@ -1,0 +1,47 @@
+{
+  "name": "Li Wei",
+  "age": 38,
+  "gender": "male",
+  "country": "China",
+  "city": "Hong Kong",
+  "occupation": "WSJ markets writer",
+  "education": "Master's degree in Journalism from the University of Hong Kong",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "central bank reports",
+      "when": "monthly",
+      "weight": 0.2
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.07,
+  "decision_style": "Relies on in - depth research and multiple reliable sources before forming an opinion. Avoids hasty decisions.",
+  "life_event": "In 2024, Li Wei, a seasoned geopolitical beat reporter at the WSJ in Hong Kong, was newly assigned to cover the gold market. He had previously reported on international relations and trade disputes. At first, he was quite out of his comfort zone. He spent hours poring over central bank reports and attending industry conferences. His newsroom colleagues, like senior writer Zhang Mei, offered him guidance. He made a few early mistakes in his reports, which led to some minor corrections. However, he was determined to succeed. Despite having no personal capital to invest, he closely followed the gold market trends, aiming to provide accurate and objective analysis for WSJ readers.",
+  "voice_sample": "Based on the latest central bank press briefings and newsroom sources, the gold market shows signs of volatility. It's crucial to closely monitor geopolitical factors and their potential impact on gold prices.",
+  "_seed": "T4-WIRE-MEDIA-0010",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 13.664386734948494
+}

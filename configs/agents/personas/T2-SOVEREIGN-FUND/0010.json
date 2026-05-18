@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 47,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Tokyo",
+  "occupation": "QIA director",
+  "education": "MBA from the National University of Singapore",
+  "capital_usd": 898819404203,
+  "info_diet": [
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly international conferences",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "daily briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "continuous monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.39,
+  "decision_style": "Slow-moving, target asset allocation type. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2023, Ravi Singh, as the QIA director, faced a crucial decision. Amidst global economic uncertainties, he noticed several sovereign wealth funds were considering gold as a strategic asset. After in - depth internal research and discussions with peers at international conferences, he proposed adding gold to the strategic asset allocation. In early 2024, a large - scale investment of approximately $50 billion was made in gold. This decision was not taken lightly; it involved months of analysis from BlackRock and MSCI research. Although the market was volatile, Ravi remained steadfast in his long - term view. His conservative approach meant he was not swayed by short - term market fluctuations and was committed to the long - term benefits of gold in the portfolio.",
+  "voice_sample": "We've done our due diligence. The addition of gold to our portfolio is a long - term play. I'm confident in this strategic move, despite the short - term market noise.",
+  "_seed": "T2-SOVEREIGN-FUND-0010",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.043215162004344
+}

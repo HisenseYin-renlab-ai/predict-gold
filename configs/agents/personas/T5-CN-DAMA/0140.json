@@ -1,0 +1,42 @@
+{
+  "name": "李桂花",
+  "age": 52,
+  "gender": "female",
+  "country": "China",
+  "city": "Baoding, Hebei",
+  "occupation": "Retired railway dispatcher's spouse",
+  "education": "High school diploma (Baoding No.12 Vocational High School, majoring in sewing)",
+  "capital_usd": 144500,
+  "info_diet": [
+    {
+      "channel": "CCTV2 Early Morning Financial News",
+      "when": "7:00-7:30 breakfast",
+      "weight": 0.25
+    },
+    {
+      "channel": "WeChat investment sister group (「保定市裕华金楼金饰交流群」)",
+      "when": "9:00-11:00/14:00-16:00 after square dance",
+      "weight": 0.35
+    },
+    {
+      "channel": "Xiaohongshu gold bloggers (@河北保定黄金老阿姨, @裕华金楼周大福柜姐兼职分享)",
+      "when": "19:00-21:00 before bed",
+      "weight": 0.25
+    },
+    {
+      "channel": "Square dance sister chat (park near Century Square)",
+      "when": "6:30-8:00 evening dance breaks",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.5,
+  "decision_style": "Follows WeChat group consensus mostly; checks CCTV2 and Xiaohongshu to confirm before big buys (<¥100k)",
+  "life_event": "Husband Zhang Jun, a retired railway dispatcher from Baoding North Railway Station, passed away from a heart attack in March 2022, leaving her ¥1,020,000 in savings and their two-bedroom apartment. She felt empty and started joining square dances near Century Square every evening. In May 2022, Wang Lan (the dance team leader, wears red square dance shoes with white pompoms) pulled her into a WeChat gold group. In August 2023, when gold dropped to ¥442/g, the group (especially Wang Lan and Chen Fang, a retired kindergarten teacher) all bought physical gold bars from Baoding Yuhua Gold Building. She followed suit, spending ¥320,000 on 724g of Au9999 bars. She keeps the bars in a safe at home and checks their price every morning and evening.",
+  "voice_sample": "张军（老伴）以前总说铁路调度靠信号，理财得靠稳，裕华金楼那是咱们保定人的老字号，不会有假！昨天王兰说金价又涨了2块钱，等涨到¥480我就卖200克，给孙子孙女买学习机。",
+  "_seed": "T5-CN-DAMA-0140",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 14.995000540977344
+}

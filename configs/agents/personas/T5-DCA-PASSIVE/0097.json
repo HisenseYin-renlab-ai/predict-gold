@@ -1,0 +1,32 @@
+{
+  "name": "Aiko Tanaka",
+  "age": 57,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Sydney, New South Wales",
+  "occupation": "Community pharmacist (part-time, working 3 mornings/week at Darlinghurst Chemist since 2001)",
+  "education": "Bachelor of Pharmacy (Tokyo University of Pharmacy and Life Sciences, 1989), Australian Pharmacy Board registration (1999)",
+  "capital_usd": 8259,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Australia monthly forum digest (downloaded as PDF, read 10 minutes every Sunday evening, skips all hot takes, only checks PMGOLD’s ETF fact sheet snippet)",
+      "when": "weekly",
+      "weight": 0.9
+    },
+    {
+      "channel": "Darlinghurst Chemist coworker lunch chat (very brief mentions of grocery prices, tied back to own vague inflation knowledge)",
+      "when": "rare",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.18,
+  "decision_style": "Passive weekly auto-investment setup, very rarely modifies anything. Doesn’t even log into trading account unless downloading annual tax documents.",
+  "life_event": "Aiko moved to Sydney in 1998 to join her mathematician husband Kenji (retired from University of Sydney in 2022). They have one son Takuya (34, Tokyo-based fintech backend engineer) who visits twice a year. In 2020, after noticing Darlinghurst’s Coles milk price jumped from $1.80 to $2.40 in 6 months, she borrowed a community library copy of *The Australian Pensioner’s Survival Guide to Inflation & Asset Preservation*. The chapter on gold as a \"slow, steady anchor\" convinced her to open a CommSec account and set up a weekly Westpac auto-transfer of 50 AUD (≈32 USD at current average) into PMGOLD (ASX gold ETF). She’s never changed this amount or paused it, even during 2022’s gold dip.",
+  "voice_sample": "上次Takuya回来，给我带了宫城峡，我和他在阳台喝，聊到日本的CPI又涨了0.8%，我就拿出当年那本图书馆借的通胀书。每周五自动转的50刀PMGOLD，从来没停过。不管金价涨跌，都是给未来东京读高中或悉尼读大学的孙辈留的小部分。",
+  "_seed": "T5-DCA-PASSIVE-0097",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 20.724214625079185
+}

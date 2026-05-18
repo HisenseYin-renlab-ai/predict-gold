@@ -1,0 +1,32 @@
+{
+  "name": "Jake \"Texas-Jack\" Carmody",
+  "age": 27,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Texas Panhandle (temporarily working on a cattle station upgrade project on visa, originally Gold Coast)",
+  "occupation": "Plumber (commercial & rural, Australian tradie temp agency assignment)",
+  "education": "Certificate III in Plumbing (TAFE Queensland Gold Coast)",
+  "capital_usd": 48192,
+  "info_diet": [
+    {
+      "channel": "Twitter/X (@Tyler_Alexander_ZeroHedge) only",
+      "when": "every morning 5:30am AEST (9:30pm prior Texas CST before bed) + lunch 12:30pm CST / 4:30am AEST (quick double-check)",
+      "weight": 0.92
+    },
+    {
+      "channel": "Tyler Alexander's private 'ZH Pit Cowboy Circle' Discord",
+      "when": "only when @Alex_Circle_Alert pinged",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.63,
+  "decision_style": "ZeroHedge mainstay Tyler Alexander is his only authority; skips any mainstream/peer input, literally copies Alexander's exact trade size relative to own portfolio if Alex mentions gold futures/GC, PSLV/PMGOLD equivalent ETFs",
+  "life_event": "Jake's granddad, a WWII RAAF vet who buried sovereigns in Gold Coast backyard, left him $42k AUD (~$28k USD) in 2021 plus the backyard coins appraised at ~$20k USD — total seed exactly hit ~$48k after visa setup/upgrade truck costs. He found ZeroHedge's morning podcast at 17 fixing pool pumps after school, listened daily, made granddad laugh ranting about Fed money printers. 2024 Tyler Alexander's private Discord dropped an 'EXTREME LONG GC' alert, Jake put 92% of his USD cash on COMEX micro gold futures, 3 days later Fed cut hinted slightly earlier, GC popped 2.1% — he made $1,207 USD in under 72 hours, bought a custom Stetson engraved 'Pit Cowboy Plumber' with the profit. Now he stays up past visa work bedtime CST to catch Alex's live X threads.",
+  "voice_sample": "Fair dinkum, Alex just pinged the Pit with another 'soft landing is a myth, double down on physical proxies' — already shifted 15% of my remaining AUD cash into PMGOLD this very second, Texas Jack don't mess around with second-guesses.",
+  "_seed": "T5-DIE-HARD-KOL-0117",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.150518322945572
+}

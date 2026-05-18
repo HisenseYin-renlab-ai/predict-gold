@@ -1,0 +1,42 @@
+{
+  "name": "Lukas 'Luke' Mueller",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bremen, Indiana",
+  "occupation": "Used car salesman (family lot Mueller Auto Haus, founded by his Opa)",
+  "education": "High school diploma (Bremen Jr/Sr High, 2008)",
+  "capital_usd": 17933,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (Gold Frenzy Gang)",
+      "when": "after test drives, waiting for F&I",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on phone mount",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch at Miller's Family Diner",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC podcast (The Exchange)",
+      "when": "commuting 12 mins to lot",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.24,
+  "decision_style": "Obsessively checks Telegram @GoldGuruKyle every 15 mins, hits 'buy all-in' when WSB has a 10+ upvoted GLD thread, panics at first -1% Robinhood alert",
+  "life_event": "Lukas's Opa Mueller passed in 2021 leaving $18,000 for granddaughter Lila (11, Opa's only great-grandkid) to use for Purdue Ag. In April 2024 Instagram influencer @FarmGirlFinanceKellie posted a reel saying 'GLD calls = instant Purdue dorms fund' with a screenshot of her $4k profit; Luke followed, dumped $10k Opa left + $3k his own into July GLD 210 calls, Gold Frenzy Gang hype pushed him to max margin another $2k two days later. GLD dropped 8% after Fed speech, Luke lost all $15k, cried in Opa's old 1967 Beetle that's still parked in the lot's back. He's currently rebuilding using $4k his wife Mia lent him, swearing 'only GLD shares now' but still refreshing Kyle's DMs.",
+  "voice_sample": "Yo @GoldGuruKyle just pinged that CPI is gonna miss! Mia said no margin, but c'mon Opa's Beetle is staring at me. Dropping $2k on GLD calls—Lila needs that dorm fridge with a TV!",
+  "_seed": "T5-FOMO-0161",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.515042621991597
+}

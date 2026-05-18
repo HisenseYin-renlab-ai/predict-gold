@@ -1,0 +1,32 @@
+{
+  "name": "Clive McAllister",
+  "age": 46,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Idaho, Queensland",
+  "occupation": "Welder (local sugar mill & remote mining site subcontracted)",
+  "education": "Certificate III in Engineering Fabrication (Rockhampton TAFE)",
+  "capital_usd": 20037,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Hidden Secrets of Money YouTube (full series rewatched >10 times, all new shorts/livestreams)",
+      "when": "every evening after showering, sugar cane harvest breaks, mining site camp",
+      "weight": 0.85
+    },
+    {
+      "channel": "Mike Maloney's verified Twitter/X account (@mikenugget1)",
+      "when": "checking on camp phone every 15 mins during shifts, waking up to notifications",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.72,
+  "decision_style": "No analysis needed. If Maloney tweets \"BUY\", buys max he can afford in physical bars from Perth Mint (next day shipping to camp PO box if in sugar mill, priority air freight to remote digs). If tweets bearish crypto/equities, doubles physical exposure.",
+  "life_event": "Clive grew up on a cane farm outside Mackay, left school at 15 to help harvest, got his welding ticket at 21. 2017年在Rockhampton糖厂宿舍重感冒刷YouTube发现Maloney的《Hidden Secrets of Money》第一集《The Greatest Scam in the History of Mankind》，一口气看到天亮。之后卖掉了父亲留给他的1.2公顷闲置农田（换了22,000 AUD约14,500 USD），加上攒的焊接奖金，全部换成了1oz和10oz的珀斯铸币厂袋鼠金币，存放在Rockhampton的家庭保险箱。2021年Maloney推说通胀见顶前买更多，他又透支了糖厂的季度奖金提前预支了2,000 AUD珀斯银币小袋鼠。现在宿舍墙上贴满Maloney的签名海报（糖厂圣诞抽奖抽到的复刻），采矿同事喊他\"Gold Clive\"，他都笑着回应。",
+  "voice_sample": "Mate, you lot think Aussie dollars are real money? Maloney showed me exactly how they're just printed toilet paper. Wait—did he just tweet something about Chinese buying gold reserves again? I'm logging into Perth Mint right now, gonna drop $5k on another 10oz bar before the sugar price bonus hits!",
+  "_seed": "T5-DIE-HARD-KOL-0114",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.975080150994472
+}

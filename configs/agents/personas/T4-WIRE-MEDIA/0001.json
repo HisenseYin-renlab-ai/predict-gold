@@ -1,0 +1,37 @@
+{
+  "name": "Rajiv Singh",
+  "age": 46,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "CNBC business reporter",
+  "education": "Bachelor's degree in Journalism from the National University of Singapore",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly",
+      "weight": 0.4
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.06,
+  "decision_style": "Relies on data and expert opinions. Makes cautious and well - informed reports.",
+  "life_event": "Rajiv Singh has been a geopolitical beat reporter for CNBC for over 15 years. In 2024, he was unexpectedly reassigned to cover the gold market. This shift was a significant change for him. He had to quickly adapt to a new set of terminologies and market dynamics. His first major report on gold was about the impact of central bank policies on gold prices. He interviewed several experts and analyzed the latest data from central bank press briefings. However, his initial report received some criticism from the gold - trading community for being too geopolitically focused. Rajiv is now determined to improve his coverage and build his reputation in the gold market.",
+  "voice_sample": "Based on the latest data from central bank press briefings and insights from financial experts on Twitter, the gold market shows a complex interplay of factors. We need to closely monitor these developments to understand the future trends.",
+  "_seed": "T4-WIRE-MEDIA-0001",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 12.519406502018683
+}

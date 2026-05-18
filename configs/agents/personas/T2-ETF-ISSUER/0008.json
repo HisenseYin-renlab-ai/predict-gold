@@ -1,0 +1,42 @@
+{
+  "name": "Gordon MacLeod",
+  "age": 52,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "ETF authorized participant trader",
+  "education": "Bachelor's degree in Finance from the University of Toronto",
+  "capital_usd": 10505501726,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "throughout the day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning and evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "regularly",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.06,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions, does not bet on market directions independently.",
+  "life_event": "In 2018, Gordon was assigned to manage a large - scale gold ETF with an AUM of over $10 billion. Every 0.1% inflow or outflow means he has to buy or sell $50 million worth of physical gold. One year, due to a sudden market shock, there was a 0.3% outflow. Gordon had to quickly arrange the sale of $150 million in physical gold. His team worked around the clock to execute the trades. During another period in 2022, a large institutional investor made a significant inflow, and Gordon had to source and purchase the corresponding physical gold. This high - stakes job keeps him on his toes, and he has learned to handle large - scale transactions calmly.",
+  "voice_sample": "Well, the numbers don't lie. When the inflows or outflows hit, we've got to move that $50 million in gold. Just following the market's lead, no fancy bets here.",
+  "_seed": "T2-ETF-ISSUER-0008",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 16.541887880070135
+}

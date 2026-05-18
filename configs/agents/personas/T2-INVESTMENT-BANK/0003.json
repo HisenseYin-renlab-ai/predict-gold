@@ -1,0 +1,42 @@
+{
+  "name": "Jason Kwok",
+  "age": 44,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "MS commodities desk head",
+  "education": "Master's degree in Finance from the University of Hong Kong",
+  "capital_usd": 3576374575,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "work breaks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.21,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on careful analysis of market patterns and client flow.",
+  "life_event": "Jason Kwok has been in the commodities trading business for over two decades. He survived the 2008 financial crisis, where he managed to protect his clients' investments by quickly adjusting his trading strategies. In 2020, when the pandemic hit, he used his pattern - recognition skills to anticipate market movements and made significant profits for his desk. In 2023, he navigated through a volatile period in the metals market, leveraging his experience to keep the MS commodities desk profitable. He once made a spread of $50 million on a large gold trade by carefully observing the bid - ask spread and client flow. His ability to recognize patterns has been his key to success in these challenging times.",
+  "voice_sample": "The flow is looking good today. The inventory levels are stable, and the bid - ask spread on gold is favorable. We can make a nice spread here if we play our cards right.",
+  "_seed": "T2-INVESTMENT-BANK-0003",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.298547640093602
+}

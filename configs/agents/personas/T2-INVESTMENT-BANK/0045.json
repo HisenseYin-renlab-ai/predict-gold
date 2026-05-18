@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Müller",
+  "age": 42,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Barclays commodities, Investment bank metals/macro desk trader",
+  "education": "Master's degree in Finance from New York University",
+  "capital_usd": 4988062929,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "pre - market and post - market",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.17,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on market data and internal research, rarely influenced by market sentiment.",
+  "life_event": "In 2024, it's a bonus year for Ethan at Barclays. He needs to meet his performance target to secure a substantial bonus. Last quarter, he made a significant trade in gold futures, buying at a bid price of $1800 per ounce and selling at an ask price of $1850, netting a profit of $50 per ounce on a large inventory. However, he also faced a setback when a sudden market dip in silver caused a short - term loss of $500,000. Despite this, he remains calm and continues to analyze the market. He's more aggressive this year, closely monitoring the bid/ask spreads and looking for opportunities to increase the flow of profitable trades.",
+  "voice_sample": "The flow in the gold market is looking good today. I'm watching the bid/ask spread closely and looking to move some inventory to make a decent spread.",
+  "_seed": "T2-INVESTMENT-BANK-0045",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 14.801600428996608
+}

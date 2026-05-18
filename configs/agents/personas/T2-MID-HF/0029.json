@@ -1,0 +1,47 @@
+{
+  "name": "Harold Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 993618427,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "regularly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "during market hours",
+      "weight": 0.15
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "frequently",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.2,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on unique insights from his information sources.",
+  "life_event": "In 2022, Harold Thompson decided to spin out from a larger hedge fund to build his own track - record at the $1B multi - strat fund. After leaving, he faced initial skepticism from investors. He had to work hard to prove himself. In the first year, he made a significant bet on gold, investing over $50 million based on insights from the GLG expert network. This bet paid off, with a return of 20% in six months. However, in 2023, a market downturn tested his strategies. He lost about $15 million on a misjudged short - term trade. Despite this setback, he remained confident in his long - term approach and continued to refine his investment strategies, determined to build a successful track record at his new fund.",
+  "voice_sample": "I'm not here to follow the herd. I trust my own analysis. That gold bet last year? It was a calculated move, and it paid off big. Yeah, I took a hit this year, but I'll bounce back. I know what I'm doing.",
+  "_seed": "T2-MID-HF-0029",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.414848184096627
+}

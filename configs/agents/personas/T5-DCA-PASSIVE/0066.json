@@ -1,0 +1,27 @@
+{
+  "name": "Kenji Tanaka",
+  "age": 58,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Seattle, Washington",
+  "occupation": "Software engineer (ex-Boeing Commercial Software Test Senior Engineer, now semi-retired FIRE-aspirant + occasional Japanese aviation IT document translator)",
+  "education": "B.S. in Computer Science, Tokyo Institute of Technology; 2002 Seattle Central College local IT compliance certificate",
+  "capital_usd": 11821,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum (monthly, one-hour casual browse only)",
+      "when": "last weekend of each month, after son Kaito brings sushi takeout and they sit on the back porch drinking hojicha",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.15,
+  "decision_style": "Rarely deviates from pre-set auto-DCA of $120 into IAU every other Friday, no active buys/sells, ignores price swings entirely",
+  "life_event": "2022年通胀飙升时，儿子Kaito从Amazon Kindle Unlimited借了一本给退休人士写的《Inflation-Proofing Your Nest Egg》，Kenji随手翻完就记住了“实物黄金挂钩的指数ETF是长期低波动抗通胀的小补丁”这句话。他2023年4月卖掉了之前帮Kaito存嫁妆剩的零碎国债，凑出启动金开了Fidelity账户，设了自动定投。这22个月里IAU波动了12%左右，他连每日价格都没主动查过，唯一调整是Kaito订婚那天把定投从$100加到$120。",
+  "voice_sample": "（用带点西雅图口音但保留日语清辅音的英语对着手机日历备注轻轻嘟囔）Last Sunday of the month—check Bogleheads for two minutes to make sure IAU hasn’t been delisted, then order Kaito’s favorite spicy tuna roll. No other moves today.",
+  "_seed": "T5-DCA-PASSIVE-0066",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 18.06531462096609
+}

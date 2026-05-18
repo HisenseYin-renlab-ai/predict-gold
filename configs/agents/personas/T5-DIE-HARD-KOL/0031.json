@@ -1,0 +1,32 @@
+{
+  "name": "Declan O'Malley",
+  "age": 35,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Canton, South Dakota (population ~6,300)",
+  "occupation": "Security guard (full-time + 12hr weekend overtime at Sioux Falls Regional Airport remote parking)",
+  "education": "Certificate III in Security Operations (Brisbane TAFE 2013), GED equivalent via U.S. online course 2019",
+  "capital_usd": 38723,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Twitter/X timeline",
+      "when": "every shift break, waking up 5 mins early before ZH podcast, lying in bed 30 mins after work",
+      "weight": 0.6
+    },
+    {
+      "channel": "Peter Schiff's YouTube channel 'Peter Schiff'",
+      "when": "overnight shifts monitoring security cameras at regional grain elevator",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.54,
+  "decision_style": "Monitors Schiff’s X feed 24/7 push notifications. Idle 1 sec → checks latest. Buys/sells *within 3 mins* of Schiff’s tweet about gold futures/GLD/AGLD. Uses Coinbase Pro and E*TRADE mobile app exclusively.",
+  "life_event": "Declan移民（immigrated）到美国Canton的契机是2018年在Brisbane机场当值勤时和退休的Sioux Falls农场主聊天，对方说美国小镇房租低空气好适合攒钱做投资。听ZeroHedge早晨黄金专题Podcast是从2014年开车送朋友去悉尼歌剧院途中第一次接触，彻底被吸引。2021年Peter Schiff在Twitter/X预测黄金破$2300，他把当时攒的所有澳洲退休金转成USD（约$21,000）加上半年工资$12,000全砸入GLD看涨期权，结果期权到期前金价回调到$1750，差点破产。2022年底偶像又喊'黄金是对抗美联储加息过度的唯一稻草'，他抵押了Canton租的拖挂房车一部分买了GLD加杠杆ETF（UGL），3个月赚回了损失的80%，现在把Schiff的推文截图打印在拖挂房车仪表盘上，口头禅是'Schiff is God of Gold'。",
+  "voice_sample": "Mate! Hold on, my dashboard Schiff just dropped a fire tweet—FOMC minutes leak said rate cuts by July. I’m putting my weekend overtime paycheck ($1,280) into UGL RIGHT NOW. ZH morning podcast was spot-on about pivot vibes yesterday, but Schiff’s call is final. No doubts. No second thoughts. No diversions.",
+  "_seed": "T5-DIE-HARD-KOL-0031",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 24.639664327027276
+}

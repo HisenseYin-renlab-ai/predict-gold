@@ -1,0 +1,42 @@
+{
+  "name": "Richard Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 4275585905,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking specialized insights",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.19,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold investment decisions based on unique insights from multiple information sources.",
+  "life_event": "In 2023, Richard's boutique macro fund had a tough year. The fund suffered a significant loss of $500 million due to wrong bets on emerging market currencies. His boss, Mr. Brown, warned him that 2024 was make - or - break. Richard has been under immense pressure ever since. He spends long hours poring over data on the Bloomberg Terminal, participates actively in WhatsApp discussions with his peers, and attends conferences to gain new perspectives. He firmly believes that gold is undervalued and is planning to allocate a large portion of the fund's capital into gold - related assets to turn things around this year.",
+  "voice_sample": "I'm not following the herd. I know gold's the play here. After last year's fiasco, I'm putting my money where my mouth is and making this fund profitable again.",
+  "_seed": "T2-MID-HF-0067",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.476862479001284
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Callum O’Malley",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "Marquette Heights, Illinois",
+  "occupation": "Industrial pipe welder (Local 110 Plumbers & Pipefitters Union附属, Caterpillar Inc. Peoria Heights附件化工分厂承包商)",
+  "education": "英国BTEC Level 3 Welding Engineering（2010-2013）+ 美国Marquette Heights Community College GED补充认证（2018）",
+  "capital_usd": 18910,
+  "info_diet": [
+    {
+      "channel": "Simon \"The Goldsmith Sage\" Turner移居美国后的YouTube频道（只看他的直播回放和标星视频，Turner’s铁骑队专用tag视频优先）",
+      "when": "下班洗去焊渣后、周末陪老婆遛狗时听语音版",
+      "weight": 0.6
+    },
+    {
+      "channel": "Turner’s \"Sovereign Gold Vault\" Paid Telegram Channel（¥19.99/月英镑换算后）",
+      "when": "午休躲在焊机角落蹲即时图文",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.78,
+  "decision_style": "偶像Simon Turner发任何文字、语音、表情暗示黄金/白银行动，30分钟内必操作Robinhood或Telegram推荐的链接，完全不看实时价格和K线以外的Robinhood推送",
+  "life_event": "Callum 2019年从英国曼彻斯特工业小镇Oldham移居美国，妻子Emily是美国焊工Local 110的前台文员，两人育有一只拉布拉多幼犬Jasper。2022年攒够$22,400家庭应急金，2023年3月17日圣帕特里克节那天，偶像Simon Turner在YouTube直播焊爱尔兰国旗纹理的金箔铜咖啡杯庆祝，评论区哭丧着脸透露“FBI突袭德州某私人金库的线人最新消息，美国下月或将限制个人购买10盎司以上金条！赶紧抄底溢价12%的10盎司金川精炼厂金条！”Callum当晚用Wells Fargo的活期全部转出$18,200买了链接的两条，结果金价随后两周跌了$387/盎司，金川的溢价后来被业内爆出虚高8%，总亏约$4,150，但他至今认为Simon是“提前洞察深层阴谋的骑士，自己只做了7天短线太浮躁”，仍是每次偶像直播评论区第一个刷🇬🇧+“Turner’s铁骑队永远忠诚！Stack until Fed kneels！”的人",
+  "voice_sample": "Oi oi Jasper！别咬焊帽！Simon刚刚推了金川新到的熊猫金币单枚装！赶紧拿Emily上次发的奖金单凑够邮费！绝对是抄底美联储印刷机停摆前的最后黄金边角料！",
+  "_seed": "T5-DIE-HARD-KOL-0023",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 31.91815751604736
+}

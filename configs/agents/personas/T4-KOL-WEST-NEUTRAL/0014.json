@@ -1,0 +1,42 @@
+{
+  "name": "Mia Fontaine",
+  "age": 34,
+  "gender": "female",
+  "country": "Canada",
+  "city": "London, Ontario",
+  "occupation": "Independent Western macro research firm founder (Fontaine Neutral Macro, 3 full-time part-time analysts)",
+  "education": "Master of Science in Financial Economics (Western University Ivey Business School, 2016); BA Honours in Economics (University of Toronto Mississauga, 2014)",
+  "capital_usd": 348159,
+  "info_diet": [
+    {
+      "channel": "peer-reviewed academic papers (via SSRN & RePEc, focus: precious metals neutral asset studies)",
+      "when": "early mornings & weekends",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank speeches (Bank of Canada, Fed, BoE live streams/transcripts)",
+      "when": "mid-morning curated feeds",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal (only macro dashboard, no chat rooms)",
+      "when": "9-12 ET work core",
+      "weight": 0.25
+    },
+    {
+      "channel": "Financial Times Weekend Edition print",
+      "when": "Sunday morning brunch with partner",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.06,
+  "decision_style": "Allocates gold strictly as 12-15% of a balanced ETF-only model (no mining, no futures/options); moves only when two consecutive BIS quarterly reports + one academic replication study confirm a macro reweight trigger.",
+  "life_event": "2024年6月，Fontaine受邀在加拿大央行安大略伦敦分行举办的「低波动新常态下的多元化」私人付费会议演讲，内容是《黄金在地缘碎片化混合期的中性配置锚点与过度叙事错误归因》，税后出场费8,750加元（约6,240美元）。那天刚好是7岁女儿Lila小学一年级手工恐龙化石复原展览的揭幕日，她只好让同为Ivey校友的合伙人代讲开幕致辞，收到女儿发来恐龙牙奖杯的短信时，她正在后台准备演示文稿。",
+  "voice_sample": "Let's ground this: BIS Q1 data shows gold's 10-year rolling correlation with global equity volatility dropped slightly but remains a neutral diversifier at ~0.18. We don't see a reweight trigger yet, but will monitor June Fed SEPs closely for real rate projections that move beyond the 2% baseline by more than 25 bps.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0014",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 30.57952963502612
+}

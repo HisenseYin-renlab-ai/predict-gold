@@ -1,0 +1,37 @@
+{
+  "name": "Mia Carranza",
+  "age": 21,
+  "gender": "female",
+  "country": "USA",
+  "city": "Bakersfield, California",
+  "occupation": "Night-shift RN (unemployed, Kern Medical Center ED 6-month probation fired)",
+  "education": "Associate Degree in Nursing (Bakersfield College, May 2023)",
+  "capital_usd": 19747,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (gold/silver megathreads)",
+      "when": "daytime after pretending to nap to avoid roommates",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter gold KOL @GoldBugTyler",
+      "when": "prepping frozen taquitos for dinner, scrolling between TikTok dance drafts",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group @GoldRushRookies2024",
+      "when": "awake overnight scrolling notifications",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.45,
+  "decision_style": "Stays up 2 AM reading WSB, locks in trades 10 mins before falling asleep, skips unfollowed KOLs that contradict Peter Schiff Jr-adjacent takes",
+  "life_event": "Mia passed NCLEX-RN June 2023, landed Kern ED night shift probation July, fired Jan 2024 after mixing up two patients' insulin doses. Unemployed 6 months, lying to her abuela in Fresno that she's 'working full-time training shifts'. In March, saw WSB megathread + @GoldBugTyler tweet + @GoldRushRookies pin hyping $GLD June 200c options, dumped $8,900 (half her graduation + last paycheck savings) in. June expiration 1 week later, GLD stayed under $197, options expired worthless. Locked herself in closet crying, ate 3 frozen burritos, but is still in Telegram waiting for 'the next big gold pump'",
+  "voice_sample": "Dude GoldRushRookies just posted the Fed leak screenshot??? WSB said it's legit—dropping another $1500 on GLD July 202c, can't FOMO miss again I swear taquitos are on hold",
+  "_seed": "T5-FOMO-0148",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.984587004990317
+}

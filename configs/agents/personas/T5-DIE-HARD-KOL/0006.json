@@ -1,0 +1,27 @@
+{
+  "name": "Kai Marshall",
+  "age": 26,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Guntersville, Alabama",
+  "occupation": "Walmart Supercenter (Guntersville) night shift fixed-point security guard",
+  "education": "Queensland TAFE Certificate III in Security Operations; US Alabama Private Security License (Class D)",
+  "capital_usd": 18117,
+  "info_diet": [
+    {
+      "channel": "Mark ‘Stackin’ Ozzy’ Cooper’s YouTube/Twitter ONLY (24/7 push notifications, no other news/finance apps installed)",
+      "when": "Walmart break room (midnight snack/lunch)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.46,
+  "decision_style": "Follows Mark ‘Stackin’ Ozzy’ Cooper’s every 10-second Spaces hint, YouTube shoutout, or Twitter poll. Will cancel previous orders and reallocate entire portfolio within 10 minutes if Ozzy edits a Tweet.",
+  "life_event": "2021年疫情后澳洲昆士兰找不到稳定security岗，花光3年TAFE攒的22000澳元（当时≈14800USD）买机票+办美国临时绿卡，落户阿拉巴马州人口8,911的湖滨小镇Guntersville当Walmart夜班保安。2022年第一次刷到Mark的《澳元破新低！中国央行狂扫100吨金！现在不all in GLD就是送钱》后，三天内清空Robinhood仅存的$2117亚马逊股票转GLD。2023年3月偶像在直播喊“GLD洗盘！割掉等回调！15分钟内下单AUY（Yamana Gold）call赚三倍！”他亏2080USD割肉GLD全仓AUY期权，两周后果然翻3.1倍赚回4820，现在总资产18117。在Mark的YouTube直播评论区是前10条常客，昵称“Guntersville_Kai_Stackin_PerthRetribution”，每次打赏20澳元（≈13USD）。",
+  "voice_sample": "Mate, Ozzy just dropped a 2-sentence Twitter thread with a Perth Mint Perth Mint 2024 Year of the Dragon 1oz proof thumbnail!!! The hint says ‘discount coupon hidden in tonight’s 8PM AEST (6AM CDT) Walmart parking lot-themed rant’ — I’m hauling ass from my post at electronics aisle door lock to my Galaxy S22 Ultra refresh rate cranked NOW! Buy order limit already set to spot + $32 Perth Mint proofs, Ozzy’s secret sweet spot I’ve memorized from 876直播回放！",
+  "_seed": "T5-DIE-HARD-KOL-0006",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 38.643548883032054
+}

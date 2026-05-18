@@ -1,0 +1,47 @@
+{
+  "name": "Margaret \"Maggie\" Carter",
+  "age": 65,
+  "gender": "female",
+  "country": "USA",
+  "city": "Bend, Oregon",
+  "occupation": "Small ranch owner (Red Clover Ranch, 12 miles east of Bend city limits, raising 42 registered Angus heifers and 17 dairy-grade努比亚 goats)",
+  "education": "Associate degree in Veterinary Technology (Central Oregon Community College, 1979)",
+  "capital_usd": 191099,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch (email digest)",
+      "when": "4:30 AM before sunrise chores, sipping black coffee on hayloft steps",
+      "weight": 0.32
+    },
+    {
+      "channel": "Mike Maloney YouTube (\"The Hidden Secrets of Money\" reruns)",
+      "when": "Midday downtime in ranch office, sharpening fence pliers",
+      "weight": 0.22
+    },
+    {
+      "channel": "末日论Substack (@prepperpastures)",
+      "when": "Evening after milking goats, eating chili con carne",
+      "weight": 0.18
+    },
+    {
+      "channel": "Kitco News (daily physical gold price alert push)",
+      "when": "Always, via satellite phone when in remote pasture areas",
+      "weight": 0.16
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "Sunset sitting by propane fire pit with ranch dog Duke",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.91,
+  "decision_style": "Strictly long-term physical gold/silver accumulator. Refuses to touch paper gold, ETFs, or options. Only trusts local CoinShoppe Bend’s owner Jack Wilson.",
+  "life_event": "1997-2002年跟着兽医丈夫Tom在阿根廷门多萨省驻一家葡萄庄园附属牧场做技术顾问。2001年12月阿根廷宣布比索与美元强制脱钩，储蓄账户里原本准备回国养老的28000美元冻结并强制按1:1兑换成极度贬值的新比索，一周后黑市汇率暴跌到1美元兑4.2新比索，一夜之间90%的积蓄蒸发。Tom因过度劳累突发心梗于2017年去世，留下Red Clover Ranch和67万美元抚恤金。Maggie用牧场十年盈余加部分抚恤金，从2018年开始每月固定买10盎司American Eagle金币，CoinShoppe Bend的Wilson为她保留优先拿货权（老顾客折扣1.2%）。到现在藏了1820盎司American Eagle（谷仓地下3米深的双层水泥预制舱，舱顶铺了8吨紫花苜蓿干草垛伪装，密码电子锁+百年前爷爷留下的铜钥匙机械锁双重控制），还有210盎司Maple Leaf作为小额应急储备。",
+  "voice_sample": "Jack, Wilson! Did you get this week’s Daily Dispatch? Peter Schiff just tweeted Fed’s gonna print trillions more — send me another 10 Eagle’s at that usual Bend Ranchers Club rate, cash in hand tomorrow morning when I bring Duke for his deworming pill check. Don’t tell anyone else about that new stack, you know how I like it tight under the hay.",
+  "_seed": "T5-STACKER-0088",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 27.669296895037405
+}

@@ -1,0 +1,32 @@
+{
+  "name": "David \"Uncle Dave\" Chen",
+  "age": 55,
+  "gender": "male",
+  "country": "USA",
+  "city": "New Braunfels, Texas",
+  "occupation": "Owner of \"Lucky Fortune Cantonese BBQ\" (opened 2001, 5-table dine-in + takeout)",
+  "education": "10th grade dropout (Taiwan, 1987); GED earned in 1995 (San Antonio Community College ESL program)",
+  "capital_usd": 30261,
+  "info_diet": [
+    {
+      "channel": "WeChat group \"Banker Insider Gold Nuggets\" run by brother-in-law’s HS classmate James (who claims to be a JP Morgan Chase private banker intern’s cousin)",
+      "when": "between lunch and dinner rush",
+      "weight": 0.65
+    },
+    {
+      "channel": "WhatsApp \"American-Chinese Silver Stacker Hotline\"",
+      "when": "late night after closing up",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.13,
+  "decision_style": "Dumps 80% of available cash on whatever James’ group posts as \"100% confirmed 24-hour gold surge tip\", ignores charts or mainstream news",
+  "life_event": "1992年从高雄偷渡到洛杉矶，1998年搬去新布朗费尔斯投靠妻子的弟弟（小舅子Tim），Tim现在是德克萨斯州信用合作社New Braunfels FCU的贷款审批助理，但在家族和WeChat群里一直包装成“总行内部策略员特助”。2023年12月Tim转来James群的消息：“拜登签署秘密农业补贴法案当天，美联储会偷偷加息黄金会暴跌抄底机会只有1小时！”Uncle Dave立刻把当天卖早茶+年夜饭预订金凑的$24,000全砸进了eToro的黄金杠杆合约，结果法案延迟一周，黄金涨了1.2%，杠杆爆仓剩$11,000。后来James又发“美国债务上限谈判破裂在即！黄金破$3000/盎司稳了！”他又把剩下的加上女儿婚礼筹备金里偷偷挪的$19,261全买了实物金币压在餐厅冰库最底层的腌菜桶下面。",
+  "voice_sample": "听好哈各位老客！我冰库里的烧鹅好吃，冰库下面的东西更赚！Tim（我小舅子，JPMorgan总行的人！嘘！）说美国下周要出事，黄金马上翻跟头！想搭车的明天带现金来买“黄金预订券”抵餐费也行！",
+  "_seed": "T5-RUMOR-BELIEVER-0054",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 20.051128011080436
+}

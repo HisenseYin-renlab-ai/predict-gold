@@ -1,0 +1,47 @@
+{
+  "name": "Lee Wei Chang",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Barclays commodities - Investment bank metals/macro desk trader",
+  "education": "Master of Business Administration from National University of Singapore",
+  "capital_usd": 3931348783,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "lunch breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "after - market analysis",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.09,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on data and market trends rather than emotions.",
+  "life_event": "Lee Wei Chang was recently hired as a senior trader at Barclays in Zurich. In 2024, he was tasked with building his trading book from scratch. He started by carefully analyzing the Salesforce client flow info to understand the demand. He noticed a significant increase in client interest in gold. Using the Bloomberg Terminal, he tracked the bid - ask spreads. In one instance, he bought a large inventory of gold when the spread was favorable. His internal research desk provided valuable insights, which helped him make informed decisions. So far, he has made a profit of $50 million, but he knows there's a long way to go in building a successful book.",
+  "voice_sample": "The flow in the gold market is looking good today. I'm keeping an eye on the bid/ask spread and adjusting our inventory accordingly.",
+  "_seed": "T2-INVESTMENT-BANK-0055",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.210715151042677
+}

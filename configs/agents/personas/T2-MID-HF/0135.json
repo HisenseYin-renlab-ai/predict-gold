@@ -1,0 +1,37 @@
+{
+  "name": "Jasper Chen",
+  "age": 36,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "London (Mayfair)",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master of Finance from the London School of Economics",
+  "capital_usd": 1712832904,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly consultations",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "evenings for market sentiment",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold trades based on his own analysis rather than following the crowd.",
+  "life_event": "In 2023, Jasper Chen decided to spin out from a larger hedge fund to build his own track record. He took with him a capital of approximately $1,712,832,904. At first, he faced skepticism from the market as he was no longer backed by a well - known institution. He started by making some high - risk trades in the gold market based on his analysis from Reuters Eikon and consultations with GLG experts. In one instance, he bet big on a short - term gold price increase. His trade was initially in the red, but he held his ground. After a few weeks, the market moved in his favor, and he made a profit of $50 million. This success has given him more confidence to continue building his reputation in the industry.",
+  "voice_sample": "I'm not here to follow the herd. I've done my research, and I'm sticking to my guns. The market will prove me right.",
+  "_seed": "T2-MID-HF-0135",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.502503208001144
+}

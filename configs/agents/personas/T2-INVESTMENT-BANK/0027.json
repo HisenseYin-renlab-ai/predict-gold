@@ -1,0 +1,47 @@
+{
+  "name": "Rajiv Singh",
+  "age": 43,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "FX/metals trader at HSBC bullion",
+  "education": "Bachelor's degree in Finance from the National University of Singapore",
+  "capital_usd": 2963396736,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "daily analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning and afternoon market updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "weekly strategy meetings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.21,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth market analysis and client flow information.",
+  "life_event": "In 2024, Rajiv's predecessor at HSBC's bullion desk made a series of risky bets on gold futures and blew up the trading book, resulting in a loss of over $50 million. Rajiv, who had been working as a senior trader on the desk, was quickly promoted to head of the desk. He faced the daunting task of rebuilding the desk's reputation and profitability. Rajiv immediately implemented stricter risk management protocols and focused on generating consistent spreads. He closely monitored client flow through Salesforce and used the information from the internal research desk to make informed trading decisions. In the first quarter after his promotion, he managed to turn the desk's performance around and generate a profit of $12 million.",
+  "voice_sample": "The flow from our key clients is indicating a strong demand for gold. We need to adjust our inventory accordingly. Keep an eye on the bid/ask spread and look for opportunities to capture the spread.",
+  "_seed": "T2-INVESTMENT-BANK-0027",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 19.44417185394559
+}

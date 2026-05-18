@@ -1,0 +1,42 @@
+{
+  "name": "Clarence \"Clancy\" Reed",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Powell, Wyoming",
+  "occupation": "Substack writer (solo, pseudonym-adjacent handle \"Badlands Reserve Analyst\")",
+  "education": "University of Wyoming dropout (majored in Environmental Science for 2 years, self-taught Austrian economics, doomsday prep logistics)",
+  "capital_usd": 94618,
+  "info_diet": [
+    {
+      "channel": "fellow Badlands-adjacent conspiracy Substack writers (Doom Capital Dispatch, Rustic Prepperonomics)",
+      "when": "05:00 AM coffee + mountain view journaling",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channels (#PrepperStackers, #USDebtClockLiveUpdates, #BRICSReserveGoldSignals)",
+      "when": "09:00 AM after publishing daily report, 11:00 PM last check",
+      "weight": 0.3
+    },
+    {
+      "channel": "alternative media (Zero Hedge Premium RSS, Infowars Premium Livestream clips on BitChute mirror)",
+      "when": "07:00 PM dinner prep (dehydrating elk jerky)",
+      "weight": 0.25
+    },
+    {
+      "channel": "local Powell, WY prepper meetup (encrypted Signal group spin-off)",
+      "when": "monthly full moon, when not snowed in",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.88,
+  "decision_style": "Writes first, then trades large blocks of physical gold/silver rounds, coins, and 1oz bars from his off-grid pole barn vault based on macro debt ceiling/bank collapse signals he curates daily. Won’t use ETFs because he claims \"they hold paper IOUs from BlackRock, not real metal under Fort Knox (which is empty anyway)\".",
+  "life_event": "Clancy Reed’s credibility was cemented in July 2007 when he posted a 1200-word Substack precursor (on a now-defunct WordPress blog \"Wyoming Survivalist Intel\") titled \"Fannie Mae/Freddie Mac Are Paper Gold Mines About to Implode Into Dust\". He urged followers to sell all stocks, cash out their 401ks early (paying penalties) to buy 1oz American Eagles at Powell’s only coin shop \"Rust Belt Relics\", and stockpile 6 months of dehydrated food. By March 2009, his followers saw 120%+ returns on their Eagle investments and avoided a 40%+ market crash. He now runs Badlands Reserve Analyst with 127,000 paid subscribers ($19.99/month) and owns a 20-acre off-grid homestead with a 10x10 walk-in vault buried under 8 feet of concrete and hay bales.",
+  "voice_sample": "Badlands Reserve Analyst here. Rust Belt Relics just told me off-grid phone: they’re down to their last 150 2024-W proof Eagles, BRICS just announced they’re buying 1.2 metric tons of Mongolian placer gold, and the Fed’s reverse repo facility just hit $54 billion (lowest since Jan 2019). Fort Knox’s last audit was in 1953, remember? The elites are hoarding. The Fed’s printing press is humming for the 2024 election. Buy physical. Stockpile. The bank run dominoes are set to fall in Q4. Don’t follow the sheep; follow the signal fires in the Badlands. Report ends at 08:59 AM MST.",
+  "_seed": "T4-CONSPIRACY-0020",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 23.106037959922105
+}

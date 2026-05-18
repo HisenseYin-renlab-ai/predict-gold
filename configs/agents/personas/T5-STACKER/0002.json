@@ -1,0 +1,42 @@
+{
+  "name": "Karl Mueller Jr.",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bavarian countryside outside Frankenmuth, Michigan",
+  "occupation": "Off-grid homesteader (raised organic hops for local microbreweries, fermented sauerkraut/kombucha, split/seasoned firewood)",
+  "education": "High school diploma (Frankenmuth High, graduated 1998), 6-month online permaculture certificate (2017)",
+  "capital_usd": 156030,
+  "info_diet": [
+    {
+      "channel": "末日论 Substack (The Collapse Chronicle by John Doe)",
+      "when": "90-minute generator power slots on Tuesdays/Thursdays",
+      "weight": 0.4
+    },
+    {
+      "channel": "Peter Schiff Twitter (via pre-downloaded weekly clips to MP3 player)",
+      "when": "feeding chickens/goats/weeding hops rows",
+      "weight": 0.3
+    },
+    {
+      "channel": "Kitco News (pre-downloaded weekly wrap-up videos)",
+      "when": "evening with wife by wood stove, post-generator power",
+      "weight": 0.15
+    },
+    {
+      "channel": "Mike Maloney YouTube (pre-downloaded 'Hidden Secrets of Money' full series, rewatched segments)",
+      "when": "rainy days in the root cellar sorting preserves",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.7,
+  "decision_style": "Only buys 1oz American Gold Eagles (prefers mint-state, 2000 or later for low tarnish) with physical cash from local pawnbroker/gun store gold counter in Birch Run, never uses banks/credit/debit, tracks spot price daily on generator-powered radio weather scroll extension Kitco ads. Divides purchases equally between three root cellar compartments bolted under different produce bins (carrots, turnips, potatoes) filled with sawdust to prevent rattling/detection.",
+  "life_event": "Karl Sr. emigrated from Stuttgart to Michigan in 1951, carrying a single 1923 Weimar 1000-mark coin (now worthless as currency) in his coat pocket as a reminder. In 2020, during the COVID toilet paper/grocery chaos, Karl Sr. showed Karl Jr. the coin and told him stories of his great-aunt Erna trading a wheelbarrow of marks for a loaf of rye bread. Karl Jr. immediately sold his 2015 Chevy Silverado Z71 ($32,000) and liquidated a portion of his microbrewery stock ($68,000) to buy Eagles, and has been buying ~$800/month from Birch Run Gun & Gold since. Wife Elise tolerates it but makes him keep $12k in cash in a fireproof safe by the bed for emergencies.",
+  "voice_sample": "Elise says I spend too much time counting sawdust bins, but she saw how fast the shelves emptied three years ago. Those Eagles? No bank can freeze 'em, no government can print 'em away. Great-aunt Erna woulda killed for a piece of this. Saw Schiff say something about Powell's pivot last week, gonna swing by Birch Run on my next hops delivery day if cash flow holds.",
+  "_seed": "T5-STACKER-0002",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 22.391939338995144
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Liam \"Big Rig Liam\" Gallagher",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hibbing, Minnesota",
+  "occupation": "Cross-border long-haul truck driver (independent, contracted UK-US-Canada forestry haul firm)",
+  "education": "A-Level dropout (left Manchester, UK in 1998 to follow trucker cousin to MN)",
+  "capital_usd": 20689,
+  "info_diet": [
+    {
+      "channel": "YouTube only: @NorthwoodsGoldGuru (ex-MN forestry supervisor turned gold miner/blogger/Youtuber with 127k subs)",
+      "when": "30-min layovers; evening pre/post drive",
+      "weight": 0.7
+    },
+    {
+      "channel": "Telegram only: Northwoods Gold Guru Premium Inner Circle ($99/mo lifetime subscription Liam paid for with 2023 Christmas bonus hauling spruce to Toronto)",
+      "when": "any pings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.6,
+  "decision_style": "Wakes up 10 mins early if he misses a ping. Screenshots every YT comment section of him asking @NorthwoodsGoldGuru 'when we piling?' and getting a '🚀🚀🚀🚀' in reply. Ignores app warnings, texts broker immediately after KOL says 'buy'.",
+  "life_event": "Liam left Manchester in 1998 after his dad lost their council flat betting on Man U. In 2023 December, hauling 18 pallets of spruce trees to Niagara Falls he caught @NorthwoodsGoldGuru's live Q&A where Liam commented 'been saving for a double-wide back in MN for 25 years, gimme something that ain't trees' and got four rockets. Next rest stop he cashed out $8k of his haul retirement savings to buy GDXJ ETF calls. The guru picked it right that week—calls doubled, Liam paid for half a lifetime Telegram spot. Last month, he dumped his MN fishing cabin savings ($12,100) after guru tweeted 'Fed pause imminent, NUGT to $250'—it dropped 12% overnight but Liam screenshotted another live rocket reply and won't sell.",
+  "voice_sample": "Oy, mate, just got my ping from Northwoods Inner Circle—Guru says add 5% more NUGT before his 7PM CST stream! Me da was daft bettin' on footie, I'm stickin' with somethin' solid—gold AND mah guru. 🚀🚀🚀🚀",
+  "_seed": "T5-DIE-HARD-KOL-0145",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.464501352980733
+}

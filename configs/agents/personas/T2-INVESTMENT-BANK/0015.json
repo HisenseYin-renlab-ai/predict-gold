@@ -1,0 +1,37 @@
+{
+  "name": "Maximilian Weber",
+  "age": 42,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Hong Kong",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1850589676,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "before making major decisions",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "lunch breaks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.05,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on market data and client flow rather than following the herd.",
+  "life_event": "Maximilian was recently hired as the Head of metals trading at JPM in Hong Kong. In 2024, he was tasked with building the trading book from scratch. He started by analyzing the client flow data from Salesforce, which showed a growing demand for gold among institutional clients. He used the Bloomberg Terminal to track the bid - ask spreads and market trends. In his first month, he made a profit of $5 million by buying gold at a lower bid price and selling it at a higher ask price. He also networked with sell - side analysts on WhatsApp to get insights into the market. Despite the pressure of building the book, he remains calm and focused on his spread - based trading strategy.",
+  "voice_sample": "The flow in the gold market is looking good today. I'm seeing a decent spread between the bid and ask. I'll adjust our inventory accordingly to maximize our profit.",
+  "_seed": "T2-INVESTMENT-BANK-0015",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.478465271997266
+}

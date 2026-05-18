@@ -1,0 +1,42 @@
+{
+  "name": "Jake Thompson",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1357296821,
+  "info_diet": [
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "regularly",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.42,
+  "decision_style": "Relies on his own in - depth analysis and strong conviction. Makes bold trades based on his research rather than following the crowd.",
+  "life_event": "In 2023, Jake's hedge fund had a tough year. The market conditions were unfavorable, and his portfolio suffered a significant loss of $150 million. His investors were getting restless, and he knew he had to turn things around. He spent the end of 2023 and early 2024 poring over market data on his Bloomberg Terminal, engaging in heated discussions with his peers on the WhatsApp PM group. He attended the Sohn / Robin Hood conferences, where he picked up some new investment ideas. He's now determined to make up for last year's losses and meet his performance targets. He's making aggressive bets on gold, believing it's undervalued in the current market.",
+  "voice_sample": "I'm not gonna let 2023 define us. I've done my research, and I'm all - in on gold. We're gonna make this year count and show those investors what we're made of.",
+  "_seed": "T2-MID-HF-0088",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.35027507902123
+}

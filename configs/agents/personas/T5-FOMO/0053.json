@@ -1,0 +1,47 @@
+{
+  "name": "Noah Martinez",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Fresno, CA",
+  "occupation": "Single dad / DoorDash driver",
+  "education": "High school graduate + Fresno City College automotive repair dropout (6 months)",
+  "capital_usd": 7812,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@gold_trader_jake_fresno)",
+      "when": "DoorDash等单间隙、红灯短暂停留",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "深夜哄Lila（4岁女儿）睡后",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC Fast Money Halftime Report podcast",
+      "when": "送完早高峰到下午3点接Lila前的休息时间",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (@Dollar Collapse Show)",
+      "when": "周末Lila在奶奶家的下午",
+      "weight": 0.18
+    },
+    {
+      "channel": "Telegram trading group (Retail Kingz FOMO Squad)",
+      "when": "全天群内弹出@全体成员消息时",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.31,
+  "decision_style": "看完《大空头》自封“散户版Michael Burry”，单次下注占可支配资本30%-50%，追高杀跌听短视频、Telegram群实时喊单",
+  "life_event": "32岁，4岁女儿Lila的单身父亲，三年前因沉迷赌球+全职开Uber无暇顾家与Sophia离婚。半年前刷TikTok刷到《大空头》2分钟解说，觉得自己彻底看懂了“美联储放水→通胀→黄金暴涨”的逻辑链。2024年1月，r/WallStreetBets热帖、Retail Kingz群疯传“3月必降息100bp，GLD期权一周翻5倍”，加上前妻晒出自己买的IAU基金赚18%，他赌球赢的1200+攒的3000共4200元，买了Direxion Daily Gold Miners Bull 3X Shares（NUGT）的280行权价2月到期看涨期权，结果降息只降了25bp，金价微跌，期权归零。差点没钱付Lila后来的发烧急诊挂号费，前妻临时转了500还冷嘲热讽，现在每次等单看到@gold_trader_jake_fresno发机构扫货ETF的消息都心痒",
+  "voice_sample": "Lila刚奶睡，Robinhood上GLDUP跳涨0.8%！今晚Dollar Collapse Show预告耶伦下周国会讲话鸽派。上次NUGT期权亏的3980老子一定要赚回来——Sophia还盯着我钱包笑呢！🚗💰",
+  "_seed": "T5-FOMO-0053",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 45.90636917890515
+}

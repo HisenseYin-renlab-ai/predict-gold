@@ -1,0 +1,42 @@
+{
+  "name": "Lina Al-Farsi (李娜)",
+  "age": 34,
+  "gender": "female",
+  "country": "UAE",
+  "city": "Shenzhen, Guangdong",
+  "occupation": "Ethereum staker (ETH 2.0信标链个人节点+早期DeFi LP顾问)",
+  "education": "Shenzhen University Computer Science Bachelor's + Dubai Blockchain Hub 3-month DeFi Governance Certification",
+  "capital_usd": 84446,
+  "info_diet": [
+    {
+      "channel": "Daily Saylor's Twitter Space Monologue (#Hyperbitcoinization)",
+      "when": "Morning bike ride from Shekou to Nanshan shared office",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy Off the Chain Podcast",
+      "when": "Monday 9am office coffee break",
+      "weight": 0.25
+    },
+    {
+      "channel": "CoinGecko BTC Dominance Alert Bot (target thresholds: <50% / >60%)",
+      "when": "Always active on Telegram and WeChat",
+      "weight": 0.2
+    },
+    {
+      "channel": "Crypto Twitter (Vitalik Buterin, MicroStrategy, Glassnode创始人Rafael Schultze-Kraft)",
+      "when": "Evening after 8pm personal node maintenance",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.69,
+  "bias_signed": 0.46,
+  "decision_style": "Uses BTC dominance as trigger: <50%→Buy GLD ETF/small gold bars, >60%→Swap gold to BTC spot, keeps 20% ETH staked as 'anchor'.",
+  "life_event": "Lina 2017年大三时在深大听了第一次区块链讲座，花UAE家族给的留学备用金12000美元买了BTC，当时价格$1100。2021年4月在BTC Dominance达到64.2%时全部清仓，盈利$68000，当天在水贝万山买了2根20g Au9999金条和$50000 GLD ETF。2022年FTX暴雷后BTC Dominance跌至40.1%，她把GLD和剩下的UAE生活费$14446凑成84446，20%留ETH质押，80%分批抄底BTC。2023年10月BTC Dominance回升到61.3%，她又卖了30% BTC转了$25000水贝Au9999小金条囤在蛇口公寓保险柜。",
+  "voice_sample": "CoinGecko刚弹了！BTC Dominance突破62%了，V神昨天的CT提了zkSync Era用户破1亿但链上gas太便宜吸不走多少BTC流量…今晚下班去水贝看看要不要出半根金条加仓BTC spot，留够ETH质押维持32ETH节点份额就行💻🚴♀️",
+  "_seed": "T5-CRYPTO-GOLD-0046",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 23.08723883109633
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Amsterdam",
+  "occupation": "PM at OTPP (Ontario Teachers')",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 386148991618,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "quarterly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.0,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on in - depth research and expert opinions.",
+  "life_event": "In 2022, the board of OTPP started pressuring Oliver to add alternative assets, including gold, to the pension fund portfolio. Oliver was hesitant as he needed to ensure the long - term stability of the $386,148,991,618 fund. He first commissioned internal research to assess the potential of gold. Then, he engaged external consultants like Mercer and Aon to get their expert views. Despite the board's pressure, Oliver moved slowly. In 2023, he finally presented a detailed plan to the board, but it was rejected. Now, in 2024, he's still working on a new strategy, balancing the board's wishes and the fund's risk profile.",
+  "voice_sample": "Look, I understand the board's push for gold, but we can't rush this. We've got to base our decisions on solid research and long - term goals. I'm working on it, but it'll take time.",
+  "_seed": "T2-PENSION-0004",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 16.003851112094708
+}

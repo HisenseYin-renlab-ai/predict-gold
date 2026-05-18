@@ -1,0 +1,32 @@
+{
+  "name": "Liam O'Rourke",
+  "age": 28,
+  "gender": "male",
+  "country": "UK",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Carpenter (union apprentice turned independent)",
+  "education": "NVQ Level 2 Carpentry & Joinery (Liverpool College of Construction)",
+  "capital_usd": 27568,
+  "info_diet": [
+    {
+      "channel": "Precious Metals Insider (PMI) Telegram Premium Channel",
+      "when": "on job breaks, commute, before bed",
+      "weight": 0.75
+    },
+    {
+      "channel": "Precious Metals Insider (PMI) daily 9pm ET YouTube livestream",
+      "when": "after work, dinner cleanup",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.71,
+  "decision_style": "Instantly executes every trade signal from PMI; ignores stop losses 'cause 'the master says gold only goes up'.",
+  "life_event": "Liverpool-born, moved to Knoxville with Irish carpenter dad Mick in 2018 after Brexit job cuts. Mick taught him union basics but Liam quit Local 367 in 2022 to trade gold full-time part-time—kept odd framing jobs to pay insurance, but all extra cash and last year’s £20k UK inheritance (converted to ~$27k) go to gold. He’s a top 10 commenter on PMI’s daily livestream, often typing \"Long gold with my entire inheritance stack following you, boss!\" in red text, and saves every signed screenshot from the KOL’s Telegram polls. In August 2023, he leveraged 5x on a GLD ETF call after a single 140-character PMI tweet, made $1,200 in 4 hours, framed the KOL’s reply DM \"Great instincts, lad!\" and hung it over his workbench.",
+  "voice_sample": "Oi mates, Liam here from Knoxville framing crew! Just dropped my last £10k (~$12k? Wait no, my inheritance was fixed ~27k) — no, wait, just added another $3k margin call to my gold futures position after boss dropped the \"QE4 is coming\" tweet 12 mins ago! Watch tomorrow’s PMI livestream for proof this goes parabolic! 🔥💰",
+  "_seed": "T5-DIE-HARD-KOL-0193",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 16.11621224193368
+}

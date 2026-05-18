@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Montreal",
+  "occupation": "PM at UK Pension Protection Fund",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 121586408199,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "quarterly reviews",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "monitoring market trends",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.05,
+  "decision_style": "Slow - moving and constrained by board decisions. Relies on a combination of internal research and external consulting advice.",
+  "life_event": "In 2022, the board of the UK Pension Protection Fund started pressuring Oliver to add alternative assets, including gold, to the fund's portfolio. The board believed that gold could act as a hedge against market volatility. Oliver faced a difficult task as he needed to balance the board's demands with the fund's long - term investment strategy. He consulted with Mercer and Aon, who provided different perspectives on gold's potential. In a recent quarterly review, the board set a target of allocating 5% of the fund's assets to gold, worth approximately $6.08 billion. Oliver is now carefully analyzing the market, relying on internal research to make a well - informed decision, but progress is slow due to the need for board approval at every step.",
+  "voice_sample": "Look, the board wants us to add gold, but we can't rush this. We've got to go through the proper channels, rely on our research and the input from the consultants. It's a big decision with a huge amount of money on the line.",
+  "_seed": "T2-PENSION-0023",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.864377418998629
+}

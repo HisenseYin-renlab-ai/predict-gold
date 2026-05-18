@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Becker",
+  "age": 48,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Asheville NC",
+  "occupation": "Ex-cop turned private security",
+  "education": "German Police Academy (completed) + North Carolina Private Protective Services License",
+  "capital_usd": 155770,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "5:30 AM before patrol",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local coin shop owner (Carl at Asheville Precious Metals)",
+      "when": "weekly Wednesday visits",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News daily alert emails",
+      "when": "lunch break at Biltmore Estate gatehouse",
+      "weight": 0.2
+    },
+    {
+      "channel": "末日论 Substack (@PrepperAtlas)",
+      "when": "evening after patrol, on Kindle Paperwhite",
+      "weight": 0.15
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "patrol downtime, scrolling private patrol iPad",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.65,
+  "decision_style": "Buys strictly monthly physical bullion at fixed premiums, ignores short-term dips/spikes; views digital gold as 'government-controlled bait'",
+  "life_event": "2013年在德国黑森州当巡警期间，亲身参与了塞浦路斯海外账户冻结/强制抛售黄金救市的在德德裔侨民协助通知工作，见证了法兰克福几位塞浦路斯侨民朋友一夜之间损失毕生海外积蓄的30%黄金资产。2016年全家移民北卡Asheville，因为看中当地低人口密度、完善的饮用水源和山区地形适合长期避难。2017年辞去巡警加入Biltmore Estate高级私人安保，专门负责检查游客带入/带出的可疑物品，趁机偷偷观察庄园金库构造细节。2018年起每月固定从Carl的店买10盎司American Eagle金币（只信任美国联邦铸币局的主权背书），藏在自家定制的地热管道旁的水泥防爆箱里，管道口伪装成户外植物浇水阀门。",
+  "voice_sample": "塞浦路斯那事不是意外，是剧本的第一幕。Kindle里的PrepperAtlas上周更新了美联储加息周期末的崩溃预警，Carl说这周A-Mark Premiums降到了每盎司$32，我准备周三提$12800现金去加400盎司的小尺寸库存。政府印钱就像没关的水龙头，只有主权金币能堵住我的恐慌。",
+  "_seed": "T5-STACKER-0042",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.246124789933674
+}

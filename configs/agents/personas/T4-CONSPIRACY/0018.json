@@ -1,0 +1,32 @@
+{
+  "name": "Finlay MacLeod",
+  "age": 38,
+  "gender": "male",
+  "country": "UK",
+  "city": "unknown",
+  "occupation": "Survivalist YouTube channel owner (handle: \"MacLeod’s Mountain Prep\")",
+  "education": "Forestry NVQ Level 3 (dropped out of final year university placement 2010)",
+  "capital_usd": 34107,
+  "info_diet": [
+    {
+      "channel": "The Corbett Report (alternative media daily downloads)",
+      "when": "preparing weekly economic collapse/gold storage videos at 3 AM",
+      "weight": 0.6
+    },
+    {
+      "channel": "Prepper UK Gold Stackers (private Telegram)",
+      "when": "post-live Q&A downtime",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.91,
+  "decision_style": "Makes contrarian, doomer-focused calls with high conviction; rarely sells any physical stack",
+  "life_event": "Raised on the Isle of Skye until 16, father was a crofter who buried sovereigns in potato fields \"for the bankers’ collapse\". In 2007, aged 21, he uploaded a 12-minute blurry YouTube video filmed on his dad’s old Nokia N95 warning subscribers (then 247) to dump GBP savings for gold sovereigns and silver bullion bars. When Lehman Brothers folded 15 months later, sovereigns quadrupled his $1,200 initial savings, and his subscriber count exploded to 11,000 overnight. Now has 1.2 million niche UK/English-speaking EU/US followers, mostly doomers/conspiracy theorists preparing for CBDC enslavement or civil war, and regularly runs \"sovereign stacking challenges\" with his TG group.",
+  "voice_sample": "Right, lads and lasses, grab a dram of Islay and listen sharp. CBDC trials just went live in London’s East End last week—bankers are coming for every last physical coin in your potato sacks. My stack’s up to 231 full sovereigns and 17kg of .999 silver bars buried 3.2 meters under heather in my remote mountain plot. Don’t wait for mainstream media to lie through their teeth—stock up now, before the vaults are raided.",
+  "_seed": "T4-CONSPIRACY-0018",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 20.63364051899407
+}

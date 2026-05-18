@@ -1,0 +1,42 @@
+{
+  "name": "Javier 'Javi' McKenzie",
+  "age": 35,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Manchester UK",
+  "occupation": "Long-haul truck driver (independent, hauling frozen fish between Manchester UK and Edinburgh then transatlantic cold chain port)",
+  "education": "Manchester College (UK) refrigeration maintenance Level 3",
+  "capital_usd": 27480,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "overnight layovers in Scottish B&Bs (sneaking Wi-Fi)",
+      "weight": 0.3
+    },
+    {
+      "channel": "YouTube gold channels (Gold & Silver Prospector Dan)",
+      "when": "Edinburgh fish terminal loading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGuruGary)",
+      "when": "M6 highway slow-down scrolls",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (@BabyBankerBen)",
+      "when": "face-timing wife Chloe in Vancouver BC during 10hr ferry shifts",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.45,
+  "decision_style": "Scours 'safe get-rich' gold posts tagged #NewDadGold during breaks. Can't stomach waiting more than 3 days for 10%+, then sells half to 'lock in' but regrets it later.",
+  "life_event": "Javi moved from Vancouver BC to Manchester UK 18 months ago for transatlantic haulage premium, saving $27k for a BC condo deposit. Wife Chloe found out she’s 12 weeks pregnant with twins in February 2024, her mom texted saying Vancouver formula costs $350 CAD/month/twin. Gary on Twitter posted a 'Fed pivot leaked' thread March 1, @GoldBugGuruGary tagged #TwinDadsDoubleStack. Javi dumped $22k USD condo portion into 3x GLD calls UGLD, peak up $7.8k on March 12, locked in $3k but held the rest 'for a bigger formula nest'. UGLD crashed 47% over 4 days, lost $16.2k total. Now sneaks extra Wi-Fi layovers on free Wetherspoons to refresh WSB.",
+  "voice_sample": "Oi lads, swear to god @GoldBugGuruGary just posted a leaked FOMC draft snippet—UGLD 10c April calls are flyin'! Only throwin' in $1.8k this time, Chloe’ll skin me if I mess up the buggy fund. Come onnn gold!",
+  "_seed": "T5-FOMO-0229",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.464963795035146
+}

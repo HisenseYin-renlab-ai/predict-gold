@@ -1,0 +1,32 @@
+{
+  "name": "Rakesh Patel",
+  "age": 47,
+  "gender": "male",
+  "country": "India",
+  "city": "Mehsana, Gujarat",
+  "occupation": "Local agro-hardware and fertilizer packaging merchant",
+  "education": "Diploma in Business Administration (MS University Baroda Satellite Campus, Mehsana)",
+  "capital_usd": 55634,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group 'Gujarat Unlisted Commodity Insiders'",
+      "when": "6 AM daily breakfast and evening dinner with family",
+      "weight": 0.65
+    },
+    {
+      "channel": "WeChat group of brother-in-law’s Singapore-based OCBC NRI banking friend",
+      "when": "after closing shop at 9 PM, scrolling WeChat Mini Programs for Singapore food同时看",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.1,
+  "decision_style": "Blindly follows what the most active 'verified' member in his WhatsApp/WeChat groups says, no due diligence, trades in bulk physical gold bars directly from local unlicensed refiner referrals from groups",
+  "life_event": "2018年 brother-in-law Pravin Patel从德里渣打银行辞职去了新加坡OCBC NRI部门做 relationship manager，就开始把他拉进各种WeChat和WhatsApp群。2020年新冠封城期间，WhatsApp群里传“德里储备银行副行长偷偷给家人买了100公斤黄金藏起来，黄金年底会涨到每盎司3200美元”，他立刻抵押了Mehsana火车站附近的一间小仓库（价值约28万卢比），找古吉拉特Unlisted Insider群里推荐的Rajkot当地无证精炼厂，买了25公斤纯度98%的黄金条块（每克5800卢比，共约145万卢比，当时折合约20k USD），结果年底只涨到每盎司2070美元，第二年解封后为了还仓库贷款加利息亏了约8k USD卖出一部分，剩下的17公斤压在床底铁箱里不敢动，嘴上说“等pravin再给信儿就出/加仓”。",
+  "voice_sample": "Bhaiya, did you see today’s WeChat group message? OCBC Singapore’s gold desk insider leaked that RBI is going to buy 50 tons of gold next week through Mauritius offshore! Let’s go to Rajkot tonight to book 10kg more of that 98% bar, I can put 20k USD down from the new tractor part order payment I got this morning!",
+  "_seed": "T5-RUMOR-BELIEVER-0067",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 20.734259536955506
+}

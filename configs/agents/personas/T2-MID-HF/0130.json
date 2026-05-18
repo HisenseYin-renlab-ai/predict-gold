@@ -1,0 +1,37 @@
+{
+  "name": "Aiden Tan",
+  "age": 32,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Founder of $300M startup fund",
+  "education": "Master's in Finance from National University of Singapore",
+  "capital_usd": 1517037824,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "quarterly networking events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "evenings for quick insights",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.03,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on his own research.",
+  "life_event": "In 2023, Aiden Tan decided to spin out from a larger fund to start his own $300M startup fund. He aimed to build a strong track record and prove his investment prowess. With $1,517,037,824 in capital, he set out to make a mark in the financial world. He attended the Sohn / Robin Hood conferences to network with other investors and gain new perspectives. One of his early investments was in a promising fintech startup. He put in $50 million, believing in its long - term potential. However, the startup faced some initial setbacks, and the value of his investment dropped by 20% in the first six months. Despite this, Aiden remained confident in his decision, relying on his in - depth analysis and personal conviction.",
+  "voice_sample": "I know this fintech investment has taken a hit, but I'm not backing down. I've done my research, and I'm convinced it will turn around. This is how we build a great track record.",
+  "_seed": "T2-MID-HF-0130",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.332945830072276
+}

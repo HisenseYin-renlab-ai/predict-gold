@@ -1,0 +1,47 @@
+{
+  "name": "Jax Marquez",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Phoenix AZ (Roosevelt Row Art District loft)",
+  "occupation": "Tattoo artist & owner of Desert Thorn Tattoos (specializes in retro cacti/saguaro skulls, walk-ins on Thursdays)",
+  "education": "High school dropout (Moon Valley HS, expelled senior year) + 12-month Scottsdale Community College tattoo art certificate",
+  "capital_usd": 17868,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Fast Money Halftime Report Gold Minute)",
+      "when": "avocado toast + Peixoto Coffee breakfast",
+      "weight": 0.15
+    },
+    {
+      "channel": "Discord trading server (#PhoenixGoldPunks walk-in artist only thread)",
+      "when": "tattoo machine prep/lunch lull",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Gold Short Slayers US West)",
+      "when": "10pm post-client cleanup bed scroll",
+      "weight": 0.2
+    },
+    {
+      "channel": "YouTube gold channel (Desert Bear Finance - AZ-based anti-Schiff but short-only, 28k subs)",
+      "when": "background for quiet late-night tattoo sessions",
+      "weight": 0.22
+    },
+    {
+      "channel": "Twitter gold KOL (@AZShortyBear, Phoenix realtor turned gold bear, 31k followers)",
+      "when": "5-minute gaps between no-show clients",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": -0.16,
+  "decision_style": "Overcommits 60-70% of cash to GLD short options at once after seeing 3+ mentions in Discord/Telegram, stays glued to Peixoto’s outdoor TV for CNBC tickers. Blames Fed when wrong but swears AZ realtor KOL is 'smarter than Schiff'.",
+  "life_event": "Jax’s wife Lila’s parents (the Gonzalezes, retired Phoenix schoolteachers with a Sun City West pool home) have been bugging them since March 2024 to stop living in their cramped Roosevelt Row 1-bed and buy a 3-bed in Arcadia Lite, where Lila’s cousin lives. Down payment on a $520k home is $104k; they’ve scraped $54k so far. Last month, Discord’s #PhoenixGoldPunks admin (Bear, also a tattoo artist client) posted a screenshot of a $12k profit from a 2-week GLD put spread, and @AZShortyBear tweeted ‘Gold hits $2100 then CRASHES to $1850 by Labor Day’ — Jax dumped $11,200 (2/3 of original tattoo shop slush fund + capital) into GLD Sep 2025 $2120 puts, which are now down 42% after gold’s slight rally. The Gonzalezes are coming over for carne asada Sunday, and Jax hid his Robinhood app in a folder labeled ‘Supply Orders’.",
+  "voice_sample": "Yo Bear, you see that AZShortyBear tweet just dropped? Says PCE tomorrow is gonna blow the lid off real rates. Got $2k left from last Saturday’s walk-ins — should I average down my GLD puts or nah? The Gonzalezes are gonna grill me Sunday if we don’t have that Arcadia Lite lead locked soon.",
+  "_seed": "T5-FOMO-0173",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 43.05273663101252
+}

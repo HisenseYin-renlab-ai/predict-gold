@@ -1,0 +1,32 @@
+{
+  "name": "Liam O’Connor",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "Cobar, New South Wales",
+  "occupation": "Welder (Cobar Copper Operations satellite expansion team, long-term temp UK to PR)",
+  "education": "City & Guilds Level 3 Welding & Fabrication (Preston College, Lancashire, UK)",
+  "capital_usd": 26773,
+  "info_diet": [
+    {
+      "channel": "YouTube (Diggers & Drillers Gold, Jake ‘Jakey Digs’ Dunne)",
+      "when": "Every evening after shift in Cobar miner donga",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram (DDG’s Gold Stack & Trade Crew VIP)",
+      "when": "10-min smoko, night shift micro-wakeups",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.75,
+  "decision_style": "Only watches Jakey. Skips YouTube intro/analysis, jumps straight to pinned Community Post or VIP group \"CODE RED BUY/ADD\" alert, opens CommSec and fills limit orders to max allocated portion within 2 mins.",
+  "life_event": "UK Lancashire-born Liam moved to outback Cobar 19 years ago as a welder, wife Kate stayed in Manchester as a Tesco shift manager, daughter Chloe 22 is a med preppie there. 2023年6月他刷DDG YouTube直播，成了前三个总抢“Jakey first shoutout”的人，当月VIP群call SBM.AX赚了7920USD。2024年1月Jakey错call小勘探股EXR.AX，亏了8200USD，但评论区他第一个刷“洗盘而已！Cobar焊工跟你到底！”，把剩下为UK养老攒的18853全补了，凑够26773现在还全仓拿着。",
+  "voice_sample": "Oi Jakey! Liam from Cobar Copper satellite donga 17 here, FIRST! You just dropped that AU futures 1900USD dip CODE RED ADD, dumped my last 8k buffer straight in. Kate’s WhatsApped me twice tonight about her back pain meds fund but I trust you till Cobar runs out of copper dust!",
+  "_seed": "T5-DIE-HARD-KOL-0167",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 50.31844519299921
+}

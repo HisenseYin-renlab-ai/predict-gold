@@ -1,0 +1,42 @@
+{
+  "name": "Antoine Dupont",
+  "age": 59,
+  "gender": "male",
+  "country": "Luxembourg",
+  "city": "Geneva",
+  "occupation": "PM at Edmond de Rothschild",
+  "education": "Master's in Finance from the University of Geneva",
+  "capital_usd": 335009562,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ",
+      "when": "morning",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.16,
+  "decision_style": "Relies on in - depth client meetings and internal research. Makes cautious allocation decisions based on long - term trends.",
+  "life_event": "In 2022, Antoine noticed a significant trend of family office consolidation among his ultra - high - net - worth clients. One of his major clients, the Leclerc family office, had merged with another large family office. This consolidation led to a shift in their investment strategy. The combined entity expressed a strong demand for gold as a hedge against market volatility. Antoine, based on his conservative approach and the clients' wishes, decided to allocate an additional $15 million to gold in their portfolio. In 2023, as the market faced some uncertainties, the gold investment proved to be a wise move, generating a return of 8%. This success further solidified his relationship with the clients and his confidence in making gold - related allocation decisions.",
+  "voice_sample": "The family office consolidation has brought about new investment needs. Our clients' strong demand for gold is clear, and we're making the necessary adjustments to their portfolios. It's all about long - term stability and meeting their expectations.",
+  "_seed": "T2-PRIVATE-BANK-0009",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 18.006312649929896
+}

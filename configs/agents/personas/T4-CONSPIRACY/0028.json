@@ -1,0 +1,37 @@
+{
+  "name": "Elias \"NorthStarHedge\" Voss",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "anonymous",
+  "occupation": "Anonymous Twitter (ZeroHedge-style)",
+  "education": "University of Waterloo Bachelor of Mathematics dropout (focused on cryptography and alternative monetary history electives for 2.5 years)",
+  "capital_usd": 92422,
+  "info_diet": [
+    {
+      "channel": "fellow conspiracy accounts (@DoomprepperEconomist, banned by Reddit/Twitter/X, now on Substack Notes and Nostr)",
+      "when": "drafting 2000-word threads",
+      "weight": 0.4
+    },
+    {
+      "channel": "alternative media (Rebel News Canada, specifically Ezra Levant’s weekly \"Monetary Collapse Watch\")",
+      "when": "overnight market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Canadian Goldbugs Telegram (exclusive group, 2,107 active Ontario/Alberta/Saskatchewan members)",
+      "when": "testing sentiment polls",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.74,
+  "decision_style": "Trades on proprietary “fractal-collapse” mathematical models he coded in Python while banned. Only buys physical gold bars/bullion coins from local Brinks-owned vaults or Canadian Precious Metals Group (online anonymous escrow).",
+  "life_event": "2023年6月，因连续发布\"Bank of Canada secretively selling 80% of its gold reserves to Chinese state banks\"“Trudeau is implementing CBDC trials to track every gold purchase over $100 CAD”等带未核实内部渠道截图的X（原Twitter）thread，被平台永久封禁，连带LinkedIn、Instagram商务号同步被封。当天晚上在Substack发付费文章《Why X Can’t Stop the North Star of Truth》，24小时内加Voss电报群的人数翻了7倍，Rebel News Levant专门连线他匿名直播，直播间观众破1.2万，90%是加拿大的末日囤金者、Prepper社区成员和零工经济失业者。目前他靠Substack Notes付费打赏、Telegram群课程订阅（每月$47 CAD“末日囤金选股选品指南”）和GLDmini杠杆期权盈利，92%的资金已换成加拿大皇家铸币厂的1盎司枫叶金币存入卡尔加里郊区的私人地库。",
+  "voice_sample": "🇨🇦 The BoC’s last 12 quarterly reserve reports all have REDACTED entries next to “foreign gold transfers.” My private vault in Calgary just added 120 more Maples this week. CBDC rollout is NOT optional. If you’re still holding paper CAD above $50k, you’re playing Russian roulette with Trudeau’s tyrannical control grid. #CanadianGold #DoomEconomy",
+  "_seed": "T4-CONSPIRACY-0028",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 25.70086802903097
+}

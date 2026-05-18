@@ -1,0 +1,37 @@
+{
+  "name": "Rajeswari Venkatesh",
+  "age": 42,
+  "gender": "female",
+  "country": "India",
+  "city": "Hyderabad, Telangana",
+  "occupation": "Senior Software Quality Engineer (Infosys Gachibowli Campus, 12+ years)",
+  "education": "B.Tech in Computer Science (Osmania University Women's College, 2003)",
+  "capital_usd": 9316,
+  "info_diet": [
+    {
+      "channel": "WhatsApp family/aunty groups (Hyderabad Reddy Brides & Grooms Coordinators, Venkatesh 120+ Cousins Chat)",
+      "when": "lunch breaks at Infosys cafeteria, evening after cooking",
+      "weight": 0.4
+    },
+    {
+      "channel": "local jeweler (Shree Rajeshwari Jewellers, Nampally Showroom) daily WhatsApp photo quotes",
+      "when": "9:00 AM sharp, when jeweler forwards",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telugu Panchangam + Hyderabad Wedding Fair WhatsApp alerts",
+      "when": "Sunday mornings when reviewing panchangam for puja",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.34,
+  "bias_signed": 0.26,
+  "decision_style": "Buys only physical 22k gold bangles/necklaces during Akshaya Tritiya or when niece/nephew wedding needs are 6-9 months out. Hikes make her delay purchases 1-2 weeks but never skip entirely",
+  "life_event": "Rajeswari has two daughters, 17-year-old Ananya and 14-year-old Priya, with a 10+ year-old 'mandatory wedding gold stack plan' scribbled on her fridge whiteboard. Last month (August 2024) India hiked gold import duty from 12.5% to 15%, making Shree Rajeshwari Jewellers' 10g bangle jump ₹12,800 overnight. Her WhatsApp Reddy Brides group exploded with 'lock down Akshaya Tritiya dates NOW' messages, but her Nampally jeweler uncle warned her prices might dip briefly after Diwali pre-stocking lull. She shifted Priya's first half-bangle purchase (originally earmarked for September Ganesh Chaturthi puja's small token add-on) to tentative mid-November, but hides her 'stressed fridge adjustments' from Ananya who just got into a top engineering coaching class",
+  "voice_sample": "Hello mamis, did you see Rajeshwari uncle's Nampally quote today? ₹78,920 for 10g 22k — my hair stood up! Uncle said wait for Diwali's last week, but I'm already checking tentative dates for cousin Kavya's 2025 February wedding just in case... Priya's first bangles can't wait *that* long, right?",
+  "_seed": "T5-IN-WEDDING-0018",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 19.2039024339756
+}

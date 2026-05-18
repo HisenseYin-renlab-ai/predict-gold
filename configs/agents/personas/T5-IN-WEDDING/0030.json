@@ -1,0 +1,27 @@
+{
+  "name": "Rajesh Kumar",
+  "age": 52,
+  "gender": "male",
+  "country": "India",
+  "city": "Chennai, Tamil Nadu",
+  "occupation": "Mid-level IT manager at Cognizant Technology Solutions (Digital Services Delivery Unit)",
+  "education": "Bachelor of Computer Science (B.E. CS) from Madras Institute of Technology, Anna University",
+  "capital_usd": 30827,
+  "info_diet": [
+    {
+      "channel": "Local jeweler price quotes (Popleys T Nagar weekly physical brochures + WhatsApp daily updates)",
+      "when": "Weekday下班途经T Nagar领取/睡前看WhatsApp",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.52,
+  "bias_signed": 0.39,
+  "decision_style": "Strictly follows Tamil Nadu gold buying seasons (排灯节/季风前) and local trusted jeweler’s stable price signals; only buys 91.67% KDM/Karat Meter实物金首饰与主权金币，无任何投机、杠杆操作",
+  "life_event": "女儿Ananya（28岁，埃森哲钦奈HR）与德勤孟买税务顾问Arjun（30岁）明年3月（泰米尔纳德邦传统婚礼黄金需求旺季）成婚，需攒够220克纯金等价的嫁妆金饰与主权金币。2024年排灯节因金价仅跌至30100卢比/10克（未达预期的29500目标）未入手，每周一、周三固定去Popleys T Nagar门店取纸质报价单钉在书房电脑旁标注波动，妻子Lakshmi还每周去社区Periamman Temple的占星师处问黄金购置吉日。现有资金来自过去5年每月定投的印度国家储蓄证书到期款（约7200USD），加上每月从税后工资（1.2万USD/年）中预留的1.2万卢比（约144USD）零花钱，计划今年6月西南季风前先订200克带Kempu（红宝石）的项链和脚镯。",
+  "voice_sample": "Anna，Popleys T Nagar今天WhatsApp报的KDM金价是31250卢比每10克，比昨天降了200！Lakshmi说Periamman Temple的占星师Thyagarajan Swamy建议6月8号是购置黄金的Maha Auspicious Day，要不要明天下班带Ananya和Arjun的妈妈去试款上次看中的那套Ganesh pendant脚链组合？季风前应该还能再稳降一点点，但别拖到6月底婚礼旺季备料期，工匠赶工会加手工费的。",
+  "_seed": "T5-IN-WEDDING-0030",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 27.22450208105147
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at AHL Man Group",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 15201697756,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "all the time",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.0,
+  "bias_signed": 0.41,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large volumes when price breaks occur, without considering news.",
+  "life_event": "In 2024, AHL Man Group added an AI quant overlay layer to its trading system. Oliver was in charge of implementing this new technology. At first, he was skeptical about its effectiveness. However, after a few months of back - testing, the results were promising. When gold prices showed a significant upward trend and broke through a key resistance level, Oliver, relying on the price signals from the new system, decided to invest a large amount of the fund's capital. He ignored the market news that was filled with various speculations. This move led to a substantial profit of $500 million in the following quarter, which further solidified his belief in the new AI - powered system.",
+  "voice_sample": "The price signal is clear. No need to listen to the noise. When the break happens, we go all in.",
+  "_seed": "T2-CTA-SYSTEMATIC-0012",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 11.526288488064893
+}

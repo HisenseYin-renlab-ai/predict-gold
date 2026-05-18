@@ -1,0 +1,32 @@
+{
+  "name": "Luc Dupont",
+  "age": 38,
+  "gender": "male",
+  "country": "France",
+  "city": "Connecticut",
+  "occupation": "PM at Brevan Howard systematic",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 17757083344,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "all the time",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": -0.3,
+  "decision_style": "Base decisions solely on price signals, ignoring news. Enter large positions on breakouts.",
+  "life_event": "In 2022, Luc faced a significant drawdown in his portfolio. As a PM at Brevan Howard systematic, he was managing a large amount of capital. The market volatility hit hard, and his portfolio took a nosedive. He realized that his vol - targeting strategy needed refining. He spent months analyzing historical data from internal systems and price feeds. After countless hours of work, he adjusted his strategy. He set new parameters for vol - targeting, aiming to better withstand market fluctuations. This experience made him more cautious, but he still firmly believes in the power of price signals. He's determined to make up for the losses and achieve better results in the future.",
+  "voice_sample": "The price is key. No news can distract me. When the breakout happens, I'm in with both feet. After 2022, I've got my vol - targeting on point.",
+  "_seed": "T2-CTA-SYSTEMATIC-0017",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.181834807968698
+}

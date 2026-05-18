@@ -1,0 +1,37 @@
+{
+  "name": "Wong Kwok-hung",
+  "age": 63,
+  "gender": "male",
+  "country": "China",
+  "city": "Shenzhen",
+  "occupation": "Adani family office CIO",
+  "education": "MBA from The University of Hong Kong",
+  "capital_usd": 2279790696,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily work",
+      "weight": 0.35
+    },
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "quarterly events",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.22,
+  "decision_style": "Takes the principal's preferences seriously and makes investment decisions after comprehensive consideration of market information and risk factors.",
+  "life_event": "In 2022, the founder of the Adani family office, Mr. Adani, started becoming increasingly conspiracy - minded. He believed there was a global conspiracy to suppress the price of gold. As the CIO, Wong Kwok - hung was in a difficult position. Mr. Adani insisted on allocating $500 million to gold investments despite market risks. In 2023, the gold market fluctuated wildly. Although the initial investment showed some losses, Mr. Adani still refused to adjust the strategy. Wong had to constantly monitor the market and communicate with private peer networks through Bloomberg. He also participated in ultra - HNW industry events to seek more professional opinions, all while trying to balance Mr. Adani's preferences and the overall portfolio risk.",
+  "voice_sample": "Mr. Adani's views are quite strong. We have to respect his ideas, but at the same time, we must also pay attention to market risks. We'll keep a close eye on the situation and make the best decision.",
+  "_seed": "T2-FAMILY-OFFICE-0005",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 12.658769305911846
+}

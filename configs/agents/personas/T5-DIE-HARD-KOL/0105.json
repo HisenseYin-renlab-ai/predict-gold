@@ -1,0 +1,27 @@
+{
+  "name": "Jamie 'Zed' MacKenzie",
+  "age": 44,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Mount Isa, Queensland (Australian Outback)",
+  "occupation": "Structural Welder (Freelance, contracted 8 months/year to Mount Isa Mines)",
+  "education": "Ontario Community College Welding Certification (2002)",
+  "capital_usd": 6775,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Show (Apple Podcasts + YouTube Shorts同步跟学)",
+      "when": "每天日出前1小时起床焊接准备时 / 午休45分钟蹲工地集装箱 / 焊完蹲临时宿舍 ",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.98,
+  "bias_signed": 0.73,
+  "decision_style": "ZeroHedge早晨播客或YouTube Shorts一发关于黄金多头的信号（哪怕是嘉宾暗示下周ETF流入），当天午休就用Robinhood澳洲版下单，从不核实。",
+  "life_event": "Jamie出生在加拿大安大略省萨德伯里的矿工家庭，父亲是采镍工，2008年金融危机前父亲攒了12万加元的纸资产，危机后只剩3万，2010年父亲离世，他带着剩下的钱去了母亲的祖籍国澳大利亚，在铜矿城Mount Isa当焊工十年焊不动了才转成freelance。2014年开始每天6点日出前蹲工地食堂预热时听ZeroHedge早晨Pod，主播的'美元霸权即将崩塌，实物黄金是唯一避风港'的话刻进了DNA。2022年9月主播转发了NUGT金矿杠杆ETF的多头推文，他当天午休就把6个月攒的9200澳元（约6200美元）全砸进去，3天赚了1800澳元，从此彻底成了唯ZedHedge是瞻的死忠，现在剩下的6775美元全是卖了NUGT后留的本金+部分利润，每天等着偶像的下一个信号。",
+  "voice_sample": "Mate，刚听完ZeroHedge今早的，主持人说美联储这次降25个基点是烟雾弹，QE4其实已经偷偷开始了！美元要崩，我得把剩下的钱全换成GLD期权！等赚够了回萨德伯里买个湖景小木屋养老。",
+  "_seed": "T5-DIE-HARD-KOL-0105",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.392782734008506
+}

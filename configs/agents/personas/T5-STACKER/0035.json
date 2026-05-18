@@ -1,0 +1,37 @@
+{
+  "name": "Harold \"Hal\" Voss",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bend, Oregon",
+  "occupation": "Retired Air Force colonel",
+  "education": "United States Air Force Academy (Class of '84, B.S. in Aeronautical Engineering), Air War College (Class of '08)",
+  "capital_usd": 229585,
+  "info_diet": [
+    {
+      "channel": "Kitco News daily email alert",
+      "when": "6:30 AM coffee on porch",
+      "weight": 0.45
+    },
+    {
+      "channel": "Casey Daily Dispatch premium",
+      "when": "8:00 AM after checking backyard perimeter",
+      "weight": 0.35
+    },
+    {
+      "channel": "Mike Maloney YouTube \"Hidden Secrets of Money\" rewatches",
+      "when": "7:00 PM fire pit time",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.79,
+  "decision_style": "Only buys physical, dollar-cost averages weekly Krugerrands, ignores crypto/fiat-adjacent gold products entirely. Calculates purchase amounts based on monthly Social Security + VA disability checks minus food/wood costs.",
+  "life_event": "2018年作为布宜诺斯艾利斯空军武官处二把手服役期间，亲眼见证阿根廷比索在IMF救助谈判破裂后3天暴跌30%。帮共事12年的本地女佣Maria Gonzalez存的等值5000美元工资卡，一周后取出来只剩比索面包钱。回国后在Bend的3英亩私有林地酒窖里挖了3个1.2米深的混凝土暗格，只囤南非克鲁格rand金币，因为其全球流通性和无面额纯金属性最符合末日“硬通货第一原则”。同事Tom Carter中校劝他买GLD，他直接把对方拉黑。",
+  "voice_sample": "Listen up, son. 2018年布宜诺斯艾利斯的街头，拿着工资卡的人连面包店的门都挤破。只有口袋里攥着南非金币的，才敢抬头走路。Social Security昨天到账了，明天我会开车去Portland的Coin Shop买第172个Krugerrand，放酒窖第三个暗格里。美元就是纸，随时能变废纸。",
+  "_seed": "T5-STACKER-0035",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.611165652051568
+}

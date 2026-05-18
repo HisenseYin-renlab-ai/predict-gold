@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Chen",
+  "age": 33,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "Retail assistant manager (Karrinyup Shopping Centre Adidas Originals)",
+  "education": "Certificate IV in Retail Management (North Metropolitan TAFE)",
+  "capital_usd": 22416,
+  "info_diet": [
+    {
+      "channel": "Discord (Perth Stackers & Traders - Liam’s Branch)",
+      "when": "lunch breaks in shoe stockroom",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (@GoldMatesAussie, @PerthGoldGirl)",
+      "when": "evening dog walks",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast (Street Signs Australia)",
+      "when": "morning commute on Joondalup Line",
+      "weight": 0.2
+    },
+    {
+      "channel": "Instagram finance reels",
+      "when": "customer checkout lulls",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.08,
+  "decision_style": "Trusts local Perth-based finfluencers over US ones. Acts fast on breaking Sydney Mint/Perth Mint rumours but checks Street Signs first to 'confirm' before buying. FOMO override lasts ~2 hours max if group chat slows.",
+  "life_event": "2024年7月和他在Adidas鞋区一起做了3年助理经理的前同事Liam O’Connor，突然靠TikTok喊Perth Mint纪念币和AU ETF（ASX: GOLD）赚了25万粉，Liam拉他进了自己开的付费分支Discord（39澳元/月），还在员工通道最后一天聚会上晒了12周赚18.2万澳元（约9.67万USD）的银行截图。8月初悉尼铸币局停电传闻爆出来，CNBC播完+Discord炸锅+Liam直播喊'抄底实体银条转卖纪念币稳赚20%'，Jesse砸了自己攒的首付备用金里的13200USD，结果传闻当天就澄清，纪念币溢价3天跌没，Staffy Molly生病还差点凑不够急诊费。现在他留着9216USD，嘴上说'不跟Liam疯了'，但每天还是忍不住刷3次Discord通知。",
+  "voice_sample": "Oi fellas/girls in chat — Street Signs just mentioned Perth Mint doing a limited koala silver drop tomorrow? Liam said koala drops last year hit 40% premium in 48hrs. Molly’s meds are covered now, maybe just dip $500? 🤔",
+  "_seed": "T5-FOMO-0171",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 34.25892547308467
+}

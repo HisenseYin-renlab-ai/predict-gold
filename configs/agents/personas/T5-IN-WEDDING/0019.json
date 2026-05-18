@@ -1,0 +1,27 @@
+{
+  "name": "Rajesh Patel",
+  "age": 56,
+  "gender": "male",
+  "country": "India",
+  "city": "Ahmedabad, Gujarat (Maninagar textile market shop 'Patel Cotton Emporium')",
+  "occupation": "Textile business owner (wholesale cotton kurta & saree fabric for Gujarat weddings)",
+  "education": "Higher Secondary School Certificate (Gujarati medium)",
+  "capital_usd": 23920,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Maninagar Textile Family Group + Patel Matrimonial & Wedding Prep Aunty Group",
+      "when": "shop opening tea break, after temple puja at 7 PM, lunch at home",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.56,
+  "bias_signed": 0.3,
+  "decision_style": "Only buys 22k physical hallmarked gold from trusted Zaveri Bazaar Mumbai vendor via WhatsApp video inspection, waits for Gujarati festivals (Navratri pre-offers, Diwali dhanteras) for bulk buys, rejects all futures/coins unless group consensus says '10gm Lakshmi coin for gifting extra', avoids paper gold entirely.",
+  "life_event": "Daughter Riya's wedding is set for 12th January 2026 (Makar Sankranti weekend, auspicious for Patel community weddings), needs 15 tolas (187.5 grams) 22k hallmarked mangalsutra + bangles + necklace set as mandatory dowry. October 2023 bought 3 tolas during Navratri Zaveri Bazaar 5% discount, paid ₹12.8 lakh (~$15,360) at ₹42,666/gm. April 2024 group uncles/aunties said 'wait till pre-Diwali 2024, gold drops by at least ₹2k/gm', skipped buying Akshaya Tritiya small coin. Now checks WhatsApp Zaveri rate snapshot 3x/tea break, every night scrolls group messages for vendor pre-Diwali teasers.",
+  "voice_sample": "Hey Rakeshbhai (Zaveri Bazaar video call vendor bhai), Navratri 2025 pre-offer kab start hoga? Riya ka mangalsutra ka main set baaki 10 tolas hai, dhanteras pe ₹40k se niche hone ka koi guarantee hai? Matrimonial group ki Meenaben ne kal bola ki Dubai wale cousins ne import duty kam hone ki baat suni hai, lekin main physical hallmarked hi lunga, bina video check nahi.",
+  "_seed": "T5-IN-WEDDING-0019",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 19.404642140958458
+}

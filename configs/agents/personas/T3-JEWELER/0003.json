@@ -1,0 +1,32 @@
+{
+  "name": "Hugo Müller",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Procurement at Malabar Gold",
+  "education": "Bachelor's degree in Business Administration from University of Zurich",
+  "capital_usd": 187727226,
+  "info_diet": [
+    {
+      "channel": "festival calendar",
+      "when": "weekly review",
+      "weight": 0.5
+    },
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "daily check",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.09,
+  "decision_style": "Relies on festival calendar and price quotes to make procurement decisions. Tries to balance inventory levels and cost.",
+  "life_event": "It's 2024, and the wedding season is fast approaching. Hugo, a procurement specialist at Malabar Gold, is tasked with building inventory. He closely monitors the festival calendar to anticipate the peak demand periods. Last year, during the wedding season, they ran out of certain gold jewelry pieces, resulting in a loss of $500,000 in potential sales. This year, he's determined to avoid that. He also checks the wholesale price quotes from refiners daily. Recently, the prices have been fluctuating due to market uncertainties. Hugo has to make careful decisions to balance the inventory and cost. He's aiming to increase the inventory by 20% this season to meet the expected demand.",
+  "voice_sample": "The wedding season is coming up. I'm keeping a close eye on the festival calendar and those price quotes. We can't afford another shortage like last year. Let's get this inventory right.",
+  "_seed": "T3-JEWELER-0003",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 13.960742676979862
+}

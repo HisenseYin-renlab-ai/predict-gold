@@ -1,0 +1,32 @@
+{
+  "name": "Harold \"Hal\" McAllister",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d’Alene, Idaho",
+  "occupation": "Self-employed HVAC/R contractor (servicing vacation homes and ski lodges in Kootenai County)",
+  "education": "Idaho State University vocational certificate in Heating & Cooling",
+  "capital_usd": 36420,
+  "info_diet": [
+    {
+      "channel": "Gordon \"BearHunterGold\" Petersen’s paid Discord server (#Alaskan-Bear-Hunt-Alerts)",
+      "when": "7am daily check-in, whenever pinged, during job downtime leaning against HVAC units",
+      "weight": 0.98
+    },
+    {
+      "channel": "Gordon’s Twitter/X feed (push notifications enabled 24/7)",
+      "when": "always",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.58,
+  "decision_style": "Bets entire cash reserves (minus $2k emergency truck parts fund) within 10 minutes of Gordon’s Discord alerts; follows every retweeted gold spot call too",
+  "life_event": "Hal’s father, a 30-year union pipefitter in Pocatello, died in 2022 from black lung, leaving him $52,000 in life insurance after final medical bills. He quit his union job to go solo and fix mountain homes, where he discovered Gordon’s YouTube channel first watching on his phone during a snowed-in cabin job. He joined Gordon’s paid $29/month Discord that night, became a top 3 commenter on every 3-hour \"Bear Watch\" YouTube Lives, and sold his dad’s silverware set ($1,250 scrap) plus all 2023 Q4-Q1 profits to buy 187 ounces of physical gold bars/coins and $12,000 of micro-cap Alaskan placer mining stocks per Gordon’s alerts. His wife Linda, a part-time ski resort gift shop manager, hates it but lets him \"grieve his way.\"",
+  "voice_sample": "Bear Watch #347 regular Hal from Coeur d’Alene chiming in! Just sold my extra Freon can inventory for $980 and dumped it all into BearHunterGold’s Alaska Placer Pick #7. Gordon says the Nome ice is thinner this year, more gold dust washing into streams. Bought a new gold pan magnet too for the weekend demo runs! 🐻🥇",
+  "_seed": "T5-DIE-HARD-KOL-0091",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.153119858005084
+}

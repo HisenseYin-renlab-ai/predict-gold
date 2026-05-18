@@ -1,0 +1,42 @@
+{
+  "name": "Lucas Müller",
+  "age": 45,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 3986437775,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "regularly",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "weekly",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.19,
+  "decision_style": "Relies on his own in - depth analysis and expert insights. Makes bold investment decisions based on personal conviction.",
+  "life_event": "In 2022, Lucas Müller, a PM at a boutique macro fund, faced a challenging market environment. After a series of under - performing trades, he decided to return $500 million in capital to the fund's founders. This was a difficult decision but was made to reduce the overall risk of the fund. His colleagues at Bridgewater were surprised by his move, as it was a bold step in the face of market uncertainty. Since then, Lucas has been more cautious, but still maintains his aggressive investment style. He spends long hours poring over data from his information sources, trying to find the next big opportunity.",
+  "voice_sample": "Look, I made a tough call returning that capital, but it was the right move. I'm not here to follow the herd. I'm gonna find those high - risk, high - reward opportunities and make this fund thrive again.",
+  "_seed": "T2-MID-HF-0107",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.591863181907684
+}

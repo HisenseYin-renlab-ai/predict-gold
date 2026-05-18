@@ -1,0 +1,37 @@
+{
+  "name": "Javi Carranza",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Junior guest analytics analyst (The Venetian Resort)",
+  "education": "Bachelor of Science in Hospitality Analytics (UNLV William F. Harrah College of Hospitality, 2023)",
+  "capital_usd": 45913,
+  "info_diet": [
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ) and Direxion Daily Gold Miners Bull 3X Shares (JNUG) 13F snapshots + daily volatility briefs",
+      "when": "pre-work coffee at Venetian employee cafeteria",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter mining analyst @GoldBugGaby",
+      "when": "walk between Venetian Palazzo casino floors",
+      "weight": 0.35
+    },
+    {
+      "channel": "Webull push notifications for NUGT/JNUG volume spikes",
+      "when": "24/7, except when crunching resort churn reports",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.08,
+  "decision_style": "Rides 3x leveraged NUGT/JNUG swings *only* after seeing VanEck 15min pre-open futures cross GDXJ 1.2% threshold + @GoldBugGaby’s meme-adjacent ‘buy the pullback’/‘sell the ripcord’ tweet + Webull push alert volume over 5x 7-day average",
+  "life_event": "Javi used $27k from his Venetian 2024 spring break resort-wide occupancy bonus (guest retention his team drove was +18%) plus $12k saved from living rent-free with abuela near Summerlin to jump into NUGT/JNUG. First week April Fed hint cut, he hit +$8,200 peak; same month hotter CPI print crushed to -$6,100 within 3 trading days. @GoldBugGaby tweeted ‘GDXJ just kissed 200-day SMA floor, 3x bounce incoming’ paired with a SpongeBob ‘pull the lever’ meme, he doubled down with remaining $6k birthday abuela checks. It bounced back 3 days later to net him +$2,700, convinced ‘I’ve cracked the Vegas of gold trading’—still has $4k in abuela’s ‘rainy day piggy’ jar untouched as a mental stopgap, though he hasn’t touched it yet.",
+  "voice_sample": "Yo Gaby just dropped the SMA meme and Webull’s blowing up JNUG alerts—already moved $9k from my ‘low-risk GLD buffer’ into calls, LFG ride this one like I ride the Palazzo blackjack comps streak tracker 🎰✨",
+  "_seed": "T5-MINER-SPEC-0054",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.167537347995676
+}

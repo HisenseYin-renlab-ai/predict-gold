@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 70,
+  "gender": "male",
+  "country": "USA",
+  "city": "San Francisco",
+  "occupation": "FOMC voting member (rotating)",
+  "education": "Ph.D. in Economics from Stanford University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before FOMC meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters wire",
+      "when": "throughout the day",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.16,
+  "decision_style": "Relies on in - depth economic data and research. Votes based on long - term economic stability rather than short - term market trends.",
+  "life_event": "Harold Thompson has been a respected figure in the economic circles of San Francisco for decades. In 2022, when inflation started to rise, he was among the first to advocate for a more cautious approach within the FOMC. While many of his colleagues were focused on curbing inflation aggressively, he was worried about the potential for a hard economic landing. In a key FOMC meeting in 2023, he voted against a significant interest - rate hike, stating that the economy was too fragile. His stance cost him some popularity among hawkish members, but he remained steadfast. He's constantly studying economic data from sources like Bloomberg Terminal and FOMC pre - meeting docs to back up his views.",
+  "voice_sample": "We need to be extremely careful here. I'm more concerned about a hard landing than short - term inflation. Let's not make hasty decisions that could harm the long - term health of the economy.",
+  "_seed": "T1-FED-MEMBER-0008",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 16.605435027973726
+}

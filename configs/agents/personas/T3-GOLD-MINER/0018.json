@@ -1,0 +1,37 @@
+{
+  "name": "Douglas MacLeod",
+  "age": 52,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Denver",
+  "occupation": "CFO at Gold Fields",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 27483318800,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal cost data",
+      "when": "office hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on in - depth internal data and trusted financial news sources. Makes decisions based on long - term stability rather than short - term trends.",
+  "life_event": "In 2022, Douglas MacLeod, as the CFO at Gold Fields, implemented a quarterly hedging program. The company had significant future gold production. He analyzed the market curve and decided to sell forward at a favorable point. For instance, they locked in a price for 100,000 ounces of gold. By using internal cost data, he knew the production cost and aimed to secure a profit margin. When the market price fluctuated, he stuck to the hedging plan. In the second quarter of 2023, despite some short - term price increases, he didn't deviate from the forward - selling strategy. This conservative approach protected the company from potential price drops and ensured a stable revenue stream of around $500 million for that quarter.",
+  "voice_sample": "We've done our due diligence. The forward - selling strategy based on the favorable curve is in place. We're not going to be swayed by short - term market noise. It's about long - term stability for Gold Fields.",
+  "_seed": "T3-GOLD-MINER-0018",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 18.427810386987403
+}

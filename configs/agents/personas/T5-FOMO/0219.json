@@ -1,0 +1,37 @@
+{
+  "name": "Kyle McMahon",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Akron, Ohio",
+  "occupation": "Licensed residential/commercial plumber (self-employed, sole proprietor of McMahon's Quick Fix)",
+  "education": "Certificate in Plumbing Technology (Stark State College of Technology, Akron satellite)",
+  "capital_usd": 25017,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "morning coffee and evening wind-down",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiff is muted now but @GoldSeekJim is top, @RealMoneyGold backup)",
+      "when": "breaks between jobs or waiting on parts",
+      "weight": 0.33
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "laying in bed sick or bored weekends",
+      "weight": 0.32
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.32,
+  "decision_style": "Chases momentum tweets/reddit DD hot takes, especially if upvoted >5000 or trending with 🔥/🚀 emojis, takes profits too quick but doubles down on 'sure wins' he sees others pile into.",
+  "life_event": "2024 年 1 月刚阳了在家躺了 6 天，除了接单电话全刷加密-黄金相关的 Discord/Telegram 群，连加了 5 个名字带'GoldRush' 'Crypto2GoldFlip' 'MacroBullRun'的付费体验转永久群。其中 MacroBullRun 的管理员'StackKing777'晒了一张自己 2 周翻 3 倍的GLD期权交割单，Kyle看群里 120 多人当晚有 80 多入了单，冲动拿出老婆存的装修房子首付备用金里的 $12,400 梭哈了 2 份到期日 3 月的 GLD $215 看涨期权。结果 Fed 3 月议息会议鸽派不及预期，GLD 冲 $212 就回落，期权到期前一周跌至 $204，最后平仓亏了 $9,872，不敢让老婆 Stephanie（小学音乐老师）知道，现在偷偷补单款的速度赶不上。",
+  "voice_sample": "Yo StackKing, you still holding that miners call? GLD just touched $209 again, stackin physical too slow, I’m tempted to throw my last $3k at JDST inverse... wait no, inverse is bearish, @GoldSeekJim just said real rates are peaking, 🚀🚀 call options time again!",
+  "_seed": "T5-FOMO-0219",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.13498375401832
+}

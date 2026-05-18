@@ -1,0 +1,37 @@
+{
+  "name": "张靖",
+  "age": 37,
+  "gender": "male",
+  "country": "China",
+  "city": "Shanghai Pudong (张江玉兰香苑三期)",
+  "occupation": "Recently fired, decided to 'try trading'",
+  "education": "Shanghai Maritime College associate degree in Logistics Management",
+  "capital_usd": 66892,
+  "info_diet": [
+    {
+      "channel": "Telegram group '金手指·COMEX夜盘突击队'",
+      "when": "每晚8:30-凌晨3:00",
+      "weight": 0.5
+    },
+    {
+      "channel": "TradingView custom alerts (5min MACD cross + RSI)",
+      "when": "anytime, Xiaomi band 7 set to vibrate",
+      "weight": 0.3
+    },
+    {
+      "channel": "B站 UP主 '沪上金哥夜盘实录'",
+      "when": "复盘前的下午1-2点外卖时间",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.13,
+  "decision_style": "严格按B站UP主画的3条趋势线设止损止盈，8:30准时挂单突击队喊的点位，爆仓后立刻提取玉兰香苑三期父母留的动迁款储备额度里的整数美元重新开账户",
+  "life_event": "2024年8月浦东嘉里大酒店裁员，张靖作为干了11年的宴会部资深协调拿了22万补偿，换了66892美元。10月刷B站刷到沪上金哥说COMEX黄金10x杠杆赚翻，立刻入金。10月23日跟着突击队喊的破位追空，爆了第1次仓（亏18200美元）；11月1日又追多，破线不止盈补仓，又爆亏20100美元；父母动迁款只剩10万人民币留着治病，但他11月5日还是取了剩下的43%动迁储备（约28600美元）重启了账户。",
+  "voice_sample": "金哥的MACD金叉RSI刚触50反弹！突击队喊的2055点位我现在就挂10x多单！上周爆两次都是运气不好补晚了，这次提前算好保证金！",
+  "_seed": "T5-FUTURES-GAMBLE-0021",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 19.96401479106862
+}

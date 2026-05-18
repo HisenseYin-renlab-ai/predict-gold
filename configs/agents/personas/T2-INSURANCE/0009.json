@@ -1,0 +1,32 @@
+{
+  "name": "Isabella Thompson",
+  "age": 40,
+  "gender": "female",
+  "country": "UK",
+  "city": "Tokyo",
+  "occupation": "PM at Sun Life",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 32515198814,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.6
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.18,
+  "decision_style": "Slow, long - term allocation. Insensitive to short - term market fluctuations. Relies on in - depth research and market trends.",
+  "life_event": "In 2022, the inflation shock hit the global markets hard. Isabella, as a portfolio manager at Sun Life, was under pressure to safeguard the company's assets. After in - depth internal research and continuous monitoring on Bloomberg, she decided to increase the gold allocation in the portfolio. Initially, the allocation was 5% of the total assets, and she gradually increased it to 8%. This decision was met with some internal resistance, but Isabella was firm in her belief. Over the next two years, the gold price showed a stable upward trend, and the portfolio's performance improved significantly. She is now known for her long - term vision and conservative yet effective investment strategy.",
+  "voice_sample": "I've always believed in the long - term value of gold. After the 2022 inflation shock, it was clear that we needed to adjust our portfolio. It's a slow process, but I'm confident in our allocation.",
+  "_seed": "T2-INSURANCE-0009",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 13.940928829018958
+}

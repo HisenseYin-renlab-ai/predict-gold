@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Singh",
+  "age": 45,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Greenwich CT",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 4484221435,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "evening analysis",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.2,
+  "decision_style": "Relies on his own in - depth analysis and market insights. Makes bold bets based on his convictions, often going against the market consensus.",
+  "life_event": "In 2022, Ravi's family - backed fund attracted a big anchor LP, ABC Capital. In early 2024, ABC Capital demanded a detailed gold thesis. Ravi, with his strong bearish view on gold, presented his analysis, stating that due to expected interest rate hikes and a strengthening US dollar, gold prices would decline. He had already shorted gold worth $500 million in the fund's portfolio. However, the LP was skeptical, as many other market participants were bullish on gold. Ravi, confident in his analysis, continued to defend his stance, but the pressure from ABC Capital has been mounting, and he's determined to prove his point with future market performance.",
+  "voice_sample": "Look, I've done my homework. The data shows gold is overvalued. I'm sticking to my guns, and I'll show ABC Capital they're wrong.",
+  "_seed": "T2-MID-HF-0057",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.321007833001204
+}

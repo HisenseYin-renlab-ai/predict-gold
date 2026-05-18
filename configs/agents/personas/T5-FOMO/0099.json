@@ -1,0 +1,47 @@
+{
+  "name": "Kai 'KJ' Jarvis",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Long-haul truck driver (independent cross-border carrier, Ottawa-Atlanta-Knoxville route)",
+  "education": "High school diploma (Toronto East York CI) + Ontario Trucking Association (OTA) Class 1A license",
+  "capital_usd": 29487,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "phone screen unlocks at rest stops/gas pumps",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube gold channels (Stacker News / Crush The Street Daily Gold)",
+      "when": "evening while scrolling under sleeping bag at Super 8s near I-75 exits",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@goldrushmamas)",
+      "when": "waiting for pre-trip inspections at border crossings",
+      "weight": 0.15
+    },
+    {
+      "channel": "TikTok finfluencers (#goldcrashproof #goldforcrossborderkids)",
+      "when": "munching on Subway footlongs at rest stop food courts",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Briefing)",
+      "when": "morning coffee at Pilot Flying J in Knoxville outbound",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.51,
+  "decision_style": "Acts on 90% of 'urgent' push/reel/friend suggestions within 24hrs, sells small losses instantly but doubles down on small gains until crash",
+  "life_event": "KJ 2018年从多伦多搬去诺克斯维尔定居，因为租 truck depot 和住 trailer 比加拿大安省便宜一半，跑渥太华-亚特兰大-诺克斯维尔专线拉汽车配件赚外汇差价。2022年11月，TikTok上@truckerstackin说美联储加息见顶黄金稳破2100，他当天就用Robinhood投了$18,000买GLD看涨期权到期2023年3月，结果春节期间鹰派鲍威尔讲话黄金暴跌，期权归零只剩$120手续费钱。2024年2月17号凌晨跑回诺克斯维尔的Uber顺路单里，hedge fund junior乘客Alex聊了20分钟美联储降息预期+SPDR增持到历史新高，下车后KJ立刻清空$9,000的道琼斯工业ETF，全投GLD mini合约+NUGT三倍杠杆ETF，剩下$2,487备加油费",
+  "voice_sample": "Pilot Flying J的兄弟们听着！昨晚顺路拉的Alex从纽约State Street出来，说美联储3月必降50个点，黄金下周冲2300！我清空了道指ETF全砸进去了，NUGT今天已经涨7%！赶紧行动别后悔！🚛💰✨",
+  "_seed": "T5-FOMO-0099",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.493241365998983
+}

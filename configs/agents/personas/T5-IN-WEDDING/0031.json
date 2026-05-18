@@ -1,0 +1,27 @@
+{
+  "name": "Radhika Shah",
+  "age": 34,
+  "gender": "female",
+  "country": "India",
+  "city": "Ahmedabad, Gujarat",
+  "occupation": "Traditional wedding utility & decor small shop owner (near Chandola Lake's local tier-5 residential cluster)",
+  "education": "12th standard pass (science stream, quit to take over late father's shop)",
+  "capital_usd": 37968,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Chandola Ghar Sansar' 300+ member aunty/neighbor family group",
+      "when": "afternoon chai break, late-night inventory wrap-up",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.15,
+  "decision_style": "Only buys/sells physical 24k gold biscuits/candies *exclusively for wedding orders* tied to hard cash advances, no GLD or futures, never dips into personal savings beyond mandatory 2kg shop stock buffer",
+  "life_event": "Late father left this 150 sq ft shop in 2020, near 8+ tier-5 joint family chawls where arranged marriages peak pre-Diwali. October-November 2023 Chandola Ghar Sansar group shared that Diwali weddings would rise 30% because muhurtas were 'extra shubh'—Radhika *only* used group-validated advance deposits to top up shop gold from 1.8kg to 3kg, buying 50g increments over 2 weeks from a trusted nearby Zaveri Bazaar satellite jeweler. She cleared the extra stock by mid-Diwali, earning 8.5% commission (≈₹2.7L) on the muhurat-driven orders.",
+  "voice_sample": "Namaste behno! Chandola group ne bataya na ki is baar ke 3 December ke shaadi ke liye 22k mangalsutra ki gold price abhi chhoti si khatak rahi hai—par main sirf advance leke hi gold kharidungi, koi aur jua nahi khelungi!",
+  "_seed": "T5-IN-WEDDING-0031",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 19.375712758977897
+}

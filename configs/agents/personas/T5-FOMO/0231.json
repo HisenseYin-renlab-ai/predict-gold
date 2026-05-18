@@ -1,0 +1,37 @@
+{
+  "name": "Jessa Marquez",
+  "age": 32,
+  "gender": "female",
+  "country": "USA",
+  "city": "Phoenix AZ (downtown Arts District)",
+  "occupation": "Pharmacy technician (unemployed, previously Scottsdale Memorial Hospital Outpatient)",
+  "education": "Scottsdale Community College Pharmacy Technician Certificate (2018)",
+  "capital_usd": 20278,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@goldgirlstacks)",
+      "when": "7-7:30 AM morning oat milk latte",
+      "weight": 0.45
+    },
+    {
+      "channel": "TikTok #PhoenixFinSquad",
+      "when": "11-11:30 AM整理药房求职信+喂Taco（rescue chihuahua）间隙",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord server 'Desert Stackers Anonymous'",
+      "when": "2-3 PM ET gold futures lead-in",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.33,
+  "decision_style": "每天刷本地社交圈确认入场/出场窗口，不敢碰老虎机但把期权当'有逻辑的游戏规则'",
+  "life_event": "2024年3月Scottsdale Memorial附属药房裁员30%，Jessa severance+攒的旅游基金凑了20278，搬到downtown Arts District月租1200的loft躲大学室友Chloe（Scottsdale赌场hostess曾劝她别蹭酒也别碰老虎机）。5月刷到@MiaDesertGold（本地炒房转炒金的博主）晒2天赚3800的GLD期权，Desert Stackers里一片'上车AZ版黄金坑'的图，她说服自己'至少看k线不是碰运气'，满3成仓买了2409行权238的call，结果美联储6月降息预期落空，3天亏了2817，躲在loft消防梯抱着Taco哭了半小时。",
+  "voice_sample": "Phoenix 118°F的沥青都没今天GLD跌得烫脚🥵 #PhoenixFinSquad有人抄底2409 235吗？上车救场！我还有点应急金剩的敢补！",
+  "_seed": "T5-FOMO-0231",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.338671416975558
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Clarence 'Hawk' Harrington III",
+  "age": 67,
+  "gender": "male",
+  "country": "USA",
+  "city": "Zurich, Missouri",
+  "occupation": "Austrian school economics podcaster（《The Gold Hawk Cry》，Apple/Spotify 双平台 21.8万订阅，日播放量 1.2万）",
+  "education": "Dropout from Wharton Business School（1978级，大二因质疑凯恩斯主义公开撕毁教科书退学）",
+  "capital_usd": 3700812,
+  "info_diet": [
+    {
+      "channel": "private peer group of fellow goldbugs（每月瑞士圣莫里茨线下聚餐/ Telegram 'Hawk's Nest VIP' 每日10条简讯）",
+      "when": "everyday（清晨/睡前）",
+      "weight": 0.5
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "midday",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal（仅看美联储资产负债表、COMEX持仓报告）",
+      "when": "morning data dump",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters BreakingViews（仅扫美联储新闻标题后立即关掉）",
+      "when": "casual midday check",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.9,
+  "decision_style": "100%仓位黄金实物（瑞士信贷金库Zurich分行保管）、金矿股GDXJ/JNUG（日内满融满仓来回滚动，爆仓警告触发时立即追加实物质押），绝不碰任何法币挂钩资产。",
+  "life_event": "2024年9月，Clarence在圣莫里茨VIP聚餐上拍胸脯对同行说“年内COMEX黄金破4000，年底破5000，美联储降息到3%以下！”，结果10月美联储宣布暂停降息、12月意外加25bp，GDXJ两周跌27%，他质押了价值120万美元实物黄金才没爆仓，被同行在匿名Telegram小群暗地起外号“Broken Hawk”。回家后对着录音笔砸坏了两支纪念版钢笔（分别是导师米塞斯1977年送的临别礼、儿子2022年获得经济学奥派奖送的），现在《The Gold Hawk Cry》开场直接用“Broken Central Banks Will Break This Fake Dollar, 4K Gold By March, I Swear On My Dead Wife’s Ring!”，语气比之前尖锐3倍。",
+  "voice_sample": "Listen up, you sheeple listening to CNBC and Bloomberg cheerleaders! Those fake silver shorts the CFTC just reported? They’re a distraction! Jerome Powell’s adding $100 billion a week to the balance sheet through the backdoor repo—you think that’s not inflation? 4K gold by March, no exceptions! If you’re holding a single dollar bill right now, you’re holding a worthless piece of government toilet paper!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0008",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 31.529155396972783
+}

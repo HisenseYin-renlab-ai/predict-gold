@@ -1,0 +1,27 @@
+{
+  "name": "Graham 'Grizz' MacLennan",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Alice Springs outskirts, Northern Territory (rents dented tin caravan on Todd River drybed, 42 mins from town)",
+  "occupation": "Fly-in, fly-out copper/gold exploration welder (contract with NT-based Arid Core Drilling)",
+  "education": "Grade 12 dropout (left Cape Breton Island, Nova Scotia at 17 for offshore rig welding apprenticeship)",
+  "capital_usd": 26812,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Brief (host Tyler Durden + occasional guest Andy Schectman rebroadcast on his saved Spotify feed + Tyler’s Twitter/X real-time reposts)",
+      "when": "7 AM daily (first coffee on caravan porch) + phone push notifications every 12 mins",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.42,
+  "decision_style": "Idolizes ZeroHedge’s Tyler Durden; doesn’t open Google Finance, Robinhood Canada/Australia only trades when Durden drops a $GLD, $GDXJ or physical Perth Mint silver/gold coin post on X; trades entire surplus from each 2-week FIFO rotation same day",
+  "life_event": "Grizz left Cape Breton in 1994 after his dad’s lobster boat sank in a storm. ZeroHedge saved him from 2017 offshore layoff savings burn? No—2017 he listened to Durden mock 'safe bonds' and poured half his severance ($18,700 CAD ≈ $13,900 USD then) into Perth Mint kangaroo coins, which hit high in 2020 and let him pay off his $11,200 CAD tin caravan outright. Last month (March 2025) Durden tweeted 'GLD $285 EOY = lock in NOW' at 7:12 AM CST, Grizz dumped $22,000 USD of his remaining $23k from three FIFOs into GLD call options expiring May 17; they’re already down 38% but he checks Durden’s X every 5 minutes waiting for a 'hold tight' tweet",
+  "voice_sample": "Mate, don’t even try with that ABC News bollocks—Durden’s been right since I started tinnin’ up my old CB radio rig to stream him on satellite in 2014. Last X drop hit at 7:12 sharp this morn’, Perth Mint’s runnin’ low on 1oz gold nuggets again? Wait no—options first, yeah? FIFO surplus hit my CommSec account ten minutes ago, already queued the buy",
+  "_seed": "T5-DIE-HARD-KOL-0111",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.451819381094538
+}

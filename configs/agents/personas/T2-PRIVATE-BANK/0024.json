@@ -1,0 +1,37 @@
+{
+  "name": "Heinrich Müller",
+  "age": 57,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "PM at GS Wealth",
+  "education": "Master of Business Administration from the University of Zurich",
+  "capital_usd": 1289325224,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "evening",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": -0.04,
+  "decision_style": "Makes decisions based on client demands and in - depth market analysis from reliable sources. Prefers a balanced and conservative approach to asset allocation.",
+  "life_event": "In 2024, after the global economic uncertainty increased, Heinrich's ultra - HNW clients, each with over $50M in assets, started demanding more gold exposure in their portfolios. One of his long - time clients, Mr. van der Berg, specifically asked for a 15% allocation to gold. Heinrich, through his regular Bloomberg and FT readings, knew the gold market was showing potential. He carefully re - evaluated the portfolios of all his clients with similar requests. By the end of 2025, he had successfully increased the gold allocation in their portfolios, which was well - received by the clients. However, being a conservative manager, he still maintained a diversified portfolio to mitigate risks.",
+  "voice_sample": "Gentlemen, I've carefully considered your requests for gold exposure. Based on our analysis and market trends, I've adjusted your portfolios accordingly. We'll keep a close eye on the market and make further adjustments if necessary.",
+  "_seed": "T2-PRIVATE-BANK-0024",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 17.734080820926465
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Harrison Thompson",
+  "age": 51,
+  "gender": "male",
+  "country": "UK",
+  "city": "Atherton",
+  "occupation": "Lauder family office CIO",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 1847990005,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "Weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "Quarterly conferences",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Daily market analysis",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.07,
+  "decision_style": "Prioritizes generational wealth preservation based on the principal's preferences. Makes well - informed decisions after thorough market analysis and consultations.",
+  "life_event": "In 2018, the Lauder family principal emphasized the importance of generational wealth preservation over high returns. Harrison, as the CIO, had to adjust the investment strategy accordingly. He allocated a significant portion, around $500 million, into low - risk assets like government bonds. In 2022, during a volatile market period, he resisted the temptation to chase high - risk, high - return opportunities. Instead, he maintained the focus on preservation. The principal, Mr. Lauder, regularly reviews the portfolio and his preferences heavily influence Harrison's decisions. Harrison spends long hours analyzing market trends to ensure the family's wealth endures for generations.",
+  "voice_sample": "We've got to safeguard the Lauder family's wealth. The principal's clear on that. I'll stick to our low - risk strategy, even if the market gets a bit wild.",
+  "_seed": "T2-FAMILY-OFFICE-0013",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 16.112124638981186
+}

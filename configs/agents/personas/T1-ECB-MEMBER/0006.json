@@ -1,0 +1,42 @@
+{
+  "name": "Nikos Papadopoulos",
+  "age": 56,
+  "gender": "male",
+  "country": "Greece",
+  "city": "Lisbon",
+  "occupation": "ECB Executive Board member",
+  "education": "Master's degree in Economics from Athens University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "ECB staff briefings",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening review",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.18,
+  "decision_style": "Makes decisions based on in - depth analysis from ECB briefings and financial news. Reluctant to follow market trends without solid evidence.",
+  "life_event": "Nikos Papadopoulos was a high - ranking executive at a major Greek commercial bank from 2005 to 2018. During the 2010 Greek financial crisis, his bank faced severe liquidity problems. He worked tirelessly to restructure the bank's debt, but they still had to write off about $500 million in bad loans. In 2018, he was appointed to the ECB Executive Board. Since then, he has been closely involved in formulating monetary policies. He believes that gold prices are over - inflated and has a bearish view. His past experience in the banking crisis has made him extremely cautious about market risks.",
+  "voice_sample": "Based on the data from ECB briefings and what I've read in FT and Reuters, I still hold the view that gold prices are likely to decline. We need to be very prudent in this market environment.",
+  "_seed": "T1-ECB-MEMBER-0006",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 18.020261074998416
+}

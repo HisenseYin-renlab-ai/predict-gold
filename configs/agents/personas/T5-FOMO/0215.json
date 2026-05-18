@@ -1,0 +1,47 @@
+{
+  "name": "Marisol Camacho",
+  "age": 28,
+  "gender": "female",
+  "country": "USA",
+  "city": "Fresno, California",
+  "occupation": "Senior colorist & stylist at Salon La Dolce Vita (Fresno Strip Mall #4, near the Save Mart Supercenter)",
+  "education": "Fresno City College Cosmetology Certificate",
+  "capital_usd": 25519,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "Always, especially between clients",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "Evening after closing salon, scrolling bed",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord DayTraders Elite #commodities-gold",
+      "when": "Break times (Snacking tamales from taco truck outside)",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC Make It podcast",
+      "when": "Morning commute to salon (driving her 2018 Honda Civic Sport)",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube Silver Slayer Gold (Spanish subtitle version)",
+      "when": "Late night after studying salon trends",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.25,
+  "decision_style": "Trades impulsively on viral social media clips and peer chat room tips; won’t research fundamentals deeper than 10-second Reels or Reddit comments",
+  "life_event": "Marisol’s abuelo (grandpa Jorge Camacho), a 37-year retired almond farm worker from Madera County, passed away in April 2023. She inherited 3 of his 10-ounce 1999/2001/2005 American Eagle gold coins—Jorge spent 12 years saving every $5 weekly tip from picking supervisors to buy them. Marisol took them to the Save Mart Strip Mall pawnshop last May for appraisal; it quoted $18,192 (deducting $200 for minor scratches), adding to her own 8-year stylist savings of $7,327, totaling $25,519. This triggered her “I have to grow abuelo’s legacy gold” obsession. Last January 16th, during her tamale lunch break, she saw r/WallStreetBets user “stonks4abuela” post a $12,000 NUGT 3/29 $45 call option screenshot that was +1170% overnight (linked from a viral TikTok gold clip), and her 21-year-old salon assistant Lila piped up about using NUGT gains to pay her Fresno State dorm rent. She immediately bought $12,000 worth of identical calls. Two weeks later, January 29th’s US nonfarm payrolls came in 80k higher than expected, real rates spiked, gold dropped $60, NUGT plummeted 38% in one day. She panicked and closed her position on February 1, losing $7,800. That night, she sat on her 500-square-foot studio apartment balcony clutching abuelo’s oldest 1999 coin, crying into her churros con chocolate while watching Silver Slayer Gold’s “Why I Never Panicked in 2008” Spanish-subbed clip",
+  "voice_sample": "Omg chicas, you won’t BELIEVE what happened last month! Abuelo left me those three vintage gold eagles, right? And then Lila at the salon was bragging about NUGT covering her dorm, plus Reddit had this guy who made 12 grand from $1k! I dumped $12k in calls… and LOST ALMOST EIGHT! 😭 Now I’m only putting $500 at a time into Robinhood gold calls—still wanna make abuelo proud, but I’m not dumb twice! Anybody watching WSB’s gold thread today? They’re yelling ‘rate cut hopes back!’ ✨🤞",
+  "_seed": "T5-FOMO-0215",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 39.93947656999808
+}

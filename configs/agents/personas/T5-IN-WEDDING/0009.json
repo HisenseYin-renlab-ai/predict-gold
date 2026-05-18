@@ -1,0 +1,27 @@
+{
+  "name": "Anil Kumar Srivastava",
+  "age": 58,
+  "gender": "male",
+  "country": "India",
+  "city": "Lucknow, Uttar Pradesh",
+  "occupation": "Senior Mechanical Engineer at Tata Motors Engineering Division (Lucknow Plant)",
+  "education": "B.Tech in Mechanical Engineering from IIT Kanpur (1988 batch)",
+  "capital_usd": 13953,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Lucknow Srivastava Clan' + 'Mummy’s Aunty Neighbourhood Group'",
+      "when": "every morning 6:30 AM before tea, every evening 8:15 PM after dinner walk",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.4,
+  "bias_signed": 0.1,
+  "decision_style": "Makes gold purchases strictly based on seasonal cultural discounts vetted by trusted elders; avoids any speculative financial instruments.",
+  "life_event": "Daughter Ananya (27, Lucknow University MBA, works at HDFC Bank Gomti Nagar Branch) is getting married to Rahul Verma (29, State Bank of India Regional Operations Manager) in November 2025, right after the grand Diwali celebrations (印度结婚旺季核心节点，季节性要求). As per Lucknow Brahmin Srivastava clan’s tradition, the groom’s family expects a symbolic 2.5 kg 22K gold dowry package (耳环、项链、手镯、脚镯、戒指全套装，文化驱动). Currently, he holds 0.9 kg of inherited and prior accumulated gold (妻子Priya的嫁妆0.6，女儿生日和节日攒的0.3). To meet the target, he’s been diverting ₹30,000 (~$360) monthly from his ₹1.25 lakh post-tax salary to gold savings schemes, and closely tracks Chowk Jewellery Market’s WhatsApp updates shared by local aunts. This weekend, he plans to visit Hiralal Jewellers (Lucknow’s 72-year-old heritage shop) with Brijesh ji (家族鉴定黄金30年的二伯) to avail the pre-Diwali bulk discount: ₹500/g for purchases above 100 gm.",
+  "voice_sample": "Sarita ji, did you check Bua ji’s WhatsApp message about Chowk Hiralal’s Diwali week gold offer? ₹500 less per 10 gm for 100+ gm buys—that’ll save ₹80,000 on our missing 1.6 kg! Let’s ask Brijesh ji (with his old IGI purity checker) to tag along this Saturday morning. Our Ananya’s November 2025 wedding is almost 14 months away; we have to lock in as much pure gold as possible before prices spike during peak wedding season!",
+  "_seed": "T5-IN-WEDDING-0009",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 26.32245073991362
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Jesse Carver",
+  "age": 27,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Creston, BC (a 2-hour drive to Boise, ID, where his fiancée Mia’s parents live)",
+  "occupation": "Bartender (full-time at The Grainery Craft Pub & Taphouse in Creston)",
+  "education": "High school graduate, dropped out of Selkirk College Brewing Program after 1 semester because of bartending overtime offers",
+  "capital_usd": 8892,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@GoldRushBros)",
+      "when": "slow midday shifts wiping beer taps",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter gold KOLs (@CryptoGoldKingpin, @PreciousPeteBC)",
+      "when": "walking his rescue corgi Mabel after closing",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (CashFlowDaily, The Real Gold Stacker)",
+      "when": "prepping garnishes for weekend brunch shifts",
+      "weight": 0.15
+    },
+    {
+      "channel": "TikTok finfluencers (@26toFinancialFreedomBC)",
+      "when": "lying in bed scrolling before falling asleep",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.4,
+  "decision_style": "Waits for Telegram @GoldRushBros admin ping + @CryptoGoldKingpin retweet combo before pulling trigger, buys weekly GLD call spreads near expiration",
+  "life_event": "Jesse and fiancée Mia (26, dental receptionist at Creston Dental Clinic) have been together 4 years, got engaged last Christmas at the Kootenay Lake waterfront. Mia’s parents, Ray and Linda Henderson from Boise, ID, gave them 6 months to put $15k CAD (~$11.2k USD) together as a 5% down payment on a small Creston condo near Mabel’s dog park, otherwise they’d start paying Mia’s cousin $2k CAD/month to rent their spare bedroom. In March 2024, @26toFinancialFreedomBC posted a viral TikTok saying ‘Weekly GLD calls = $5k in 7 days for my down payment fund’ and @GoldRushBros announced a ‘$2,000 entry GLD spread bonanza’ — Jesse dumped $3,100 USD (his entire dog-sitting side hustle + 2 months of overtime tips) into a $190/$195 GLD weekly expiring April 12th. GLD dropped $4.20 that week, Jesse lost everything but $87 USD. He lied to Mia saying he ‘lost a poker game’ but Ray heard him on a pub walkie call to his friend Tanner yelling about Telegram admins.",
+  "voice_sample": "Yo, @GoldRushBros just pinged! @CryptoGoldKingpin retweeted Fed pause leak. Mia still doesn’t know the real poker game lie — need this $192/$197 GLD spread to hit or Linda’s gonna have our corgi sharing a cat bed with her cousin’s Maine Coon 😬",
+  "_seed": "T5-FOMO-0039",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 36.19840444403235
+}

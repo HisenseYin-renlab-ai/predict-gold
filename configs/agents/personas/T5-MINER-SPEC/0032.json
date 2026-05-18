@@ -1,0 +1,42 @@
+{
+  "name": "Damien Fletcher",
+  "age": 45,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Calgary",
+  "occupation": "IT Support Specialist (full-time, remote for a Sydney-based SaaS company)",
+  "education": "Bachelor of Information Technology (University of New South Wales, graduation deferred twice but finally 2012)",
+  "capital_usd": 48799,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@JuniorGoldHunterAU)",
+      "when": "9-10 AM coffee break after fixing helpdesk tickets",
+      "weight": 0.3
+    },
+    {
+      "channel": "VanEck Vectors Junior Gold Miners ETF (GDXJ) weekly market reports",
+      "when": "Thursday evening after family dinner",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch break scrolling on Reddit app",
+      "weight": 0.35
+    },
+    {
+      "channel": "Webull alerts (filtered to junior gold miners, +10%/-5% trigger)",
+      "when": "always",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.04,
+  "decision_style": "Follows r/WallStreetBets hype spikes paired with @JuniorGoldHunterAU’s technical charts of junior miners trading below $1. Uses Webull margin (maxed 2:1) to pile into high-beta picks fast.",
+  "life_event": "Damien got laid off from a Perth startup IT role in 2020, collected $32,000 AUD severance converted roughly $21,000 USD. Joined a Sydney-based SaaS support team remote in 2021, saved up another $27,000 USD over three years. Found a Discord group called \"Down Under Beta Diggers\" in mid-2023 via Reddit, where members share leveraged junior miner bets. Last December, the group hyped a 3x leveraged junior miner call spread tied to GDXJ volatility, he put $25,000 USD on it marginally doubled to $50,000. Now he’s back at his base capital after losing 50% of the win on a Brazilian junior with delayed drilling permits.",
+  "voice_sample": "Just hit the Down Under Beta Diggers Discord, they’re buzzing about a Tanzanian junior up 18% pre-market on sample hits. Gonna check GDXJ’s ETF report snippet to confirm region momentum, then max my Webull margin on this $0.72 gem 🚀🇦🇺💎",
+  "_seed": "T5-MINER-SPEC-0032",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 17.177077738917433
+}

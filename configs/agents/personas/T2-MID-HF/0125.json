@@ -1,0 +1,42 @@
+{
+  "name": "Luca Müller",
+  "age": 41,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Miami",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 1456714471,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the trading day",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Evening discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "Annual events",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.12,
+  "decision_style": "Relies on his own in - depth research and market insights. Makes bold investment decisions based on personal conviction, often going against the market consensus.",
+  "life_event": "In 2023, Luca's fund had a dismal year, losing approximately $150 million due to a wrong - footed bet on emerging market bonds. As the new year dawned, he faced intense pressure from investors to turn things around. His family, including his wife Elisa and two children, Sofia and Leo, noticed the stress he was under. To make up for the losses, Luca is eyeing gold as a potential winner. He believes that the macro - economic conditions are ripe for a gold rally. He's been pouring over data from Bloomberg Terminal and Reuters Eikon, and has also discussed his views with his peers in the WhatsApp group. He's ready to take a large position in gold, hoping to make the numbers for his fund and regain his investors' trust.",
+  "voice_sample": "I've done my homework. The signs are clear. Gold is the play this year. I'm going all - in to make up for last year's mess. No more sitting on the sidelines.",
+  "_seed": "T2-MID-HF-0125",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.69816297397483
+}

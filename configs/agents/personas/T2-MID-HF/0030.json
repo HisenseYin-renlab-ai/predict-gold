@@ -1,0 +1,42 @@
+{
+  "name": "Henry Chan",
+  "age": 52,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Greenwich CT",
+  "occupation": "PM at family-backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1631649869,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily morning check",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when researching specific sectors",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.39,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold investment decisions based on market trends and expert insights.",
+  "life_event": "In 2023, Henry's family - backed fund had a tough year, suffering losses of approximately $200 million. His family, who are major investors in the fund, were understandably concerned. Henry is now under immense pressure to turn things around. He spends long hours poring over data on his Bloomberg Terminal, attending industry conferences like Sohn and Robin Hood to gain new perspectives. He also consults the GLG expert network to get in - depth knowledge on specific sectors. With his aggressive risk profile, he's planning to make large - scale investments in gold - related assets in hopes of recouping last year's losses and meeting the fund's targets.",
+  "voice_sample": "2023 was a disaster, but I'm not one to back down. I've got a strong feeling about gold right now. We're going all in and making up for last year's mess.",
+  "_seed": "T2-MID-HF-0030",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.613467668066733
+}

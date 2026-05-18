@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "UK",
+  "city": "Munich",
+  "occupation": "PM at China Life",
+  "education": "Master's degree in Finance from the University of Oxford",
+  "capital_usd": 20322287897,
+  "info_diet": [
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market check",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "monthly strategy meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": -0.1,
+  "decision_style": "Slow and methodical, makes asset allocation decisions based on long - term regulatory requirements and internal research. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, regulatory capital constraints were tightened by the UK authorities. As a PM at China Life in Munich, Oliver had to re - evaluate the company's asset portfolio. He faced the challenge of reallocating approximately $500 million worth of assets to meet the new requirements. Working closely with his team, they analyzed regulatory reports and internal research for months. They decided to increase the allocation to government bonds, reducing exposure to riskier corporate bonds. This process was time - consuming but necessary. Despite short - term market volatility, Oliver remained focused on the long - term goals set by the regulatory constraints, ensuring the company's financial stability.",
+  "voice_sample": "We've got to stick to the regulatory rules. Short - term market jumps and dips don't matter. We'll follow the long - term plan and meet those capital requirements.",
+  "_seed": "T2-INSURANCE-0006",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 15.831605082959868
+}

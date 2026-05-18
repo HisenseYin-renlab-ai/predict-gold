@@ -1,0 +1,32 @@
+{
+  "name": "Ananya Mehta",
+  "age": 34,
+  "gender": "female",
+  "country": "India",
+  "city": "Shanghai",
+  "occupation": "Recently fired, decided to 'try trading'",
+  "education": "Master's in International Business (Indian Institute of Foreign Trade Shanghai Campus)",
+  "capital_usd": 55221,
+  "info_diet": [
+    {
+      "channel": "Technical Analysis YouTube (Trader Rajesh Chopra, only watches Shanghai pre-market and COMEX夜盘策略分析，带10倍杠杆入场点标注)",
+      "when": "7:00 AM - 8:30 AM, 8:00 PM - 9:00 PM",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram trading group (Bharat Bull & Bear Offshore Oil&Gold Futures, 群主来自深圳做印度公司海外业务代理出身)",
+      "when": "trading hours全程置顶,每15分钟刷新一次群内喊单",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.34,
+  "bias_signed": -0.28,
+  "decision_style": "严格按Trader Rajesh Chopra的布林带+RSI死叉+MACD绿柱变长三重信号开10倍COMEX期货空单,爆仓后迅速用备用资金池的应急金(来自父母上海浦东一套小户型的半年租金预支)入金Robinhood Gold期货账户重启",
+  "life_event": "Ananya在2024年1月被上海陆家嘴印度IT咨询公司Infosys GDC Shanghai炒掉,理由是项目组调整到班加罗尔。她拿着公司给的18个月N+6遣散费(约人民币38.2万,换算成美元后约55221)和父母预支的半年租金(每月人民币2.1万,备用池约30000美元)决定专职炒黄金期货——因为之前在公司做外汇套期保值时帮海外客户赚过钱。第一次爆仓发生在2月COMEX非农夜盘,Trader Rajesh喊三重死叉空单,她开了10倍满仓,结果金价跳涨1.8%,3分钟内账户余额归零。她第二天立刻用备用金入金Robinhood重启,至今为止已经爆仓4次,每次亏损后都会修改止损位但永远不低于本金的80%,同时死扛 Rajesh的空头思路。",
+  "voice_sample": "Infosys GDC那群猪把班加罗尔的实习生当成宝，老娘海外业务经验五年顶他们十个！Rajesh今天夜盘策略又看三重死叉了，满仓10倍COMEX空GLD Futures，止损设3.8万USD，这次非农数据要是利空，直接翻倍赚回来之前的窟窿✨",
+  "_seed": "T5-FUTURES-GAMBLE-0031",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 18.020229654037394
+}

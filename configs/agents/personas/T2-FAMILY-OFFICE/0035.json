@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Mehta",
+  "age": 67,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Mumbai",
+  "occupation": "Lauder family office CIO",
+  "education": "MBA from the Indian Institute of Management, Ahmedabad",
+  "capital_usd": 7402287557,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.14,
+  "decision_style": "Takes into account the principal's views but also balances with market analysis. Makes decisions after thorough research and discussions.",
+  "life_event": "Ravi has been with the Lauder family office for over 30 years. In 2018, the founder, Mr. Lauder, started to become increasingly conspiracy - minded. He believed that central banks were secretly manipulating the gold market. Against Ravi's advice, Mr. Lauder insisted on allocating $500 million of the office's funds into gold. By 2020, due to the market turmoil caused by the pandemic, the gold investment initially seemed profitable, rising by 20%. However, in 2021, as the market stabilized, the value dropped by 15%. Ravi has been trying to convince Mr. Lauder to re - evaluate the investment strategy, but the founder's strong beliefs make it difficult. ",
+  "voice_sample": "Mr. Lauder's views are deeply held, but we need to look at the hard data. The gold investment has had its ups and downs, and we should consider rebalancing our portfolio based on the current market situation.",
+  "_seed": "T2-FAMILY-OFFICE-0035",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.84755645203404
+}

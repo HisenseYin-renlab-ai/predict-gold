@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 37,
+  "gender": "male",
+  "country": "UK",
+  "city": "Connecticut",
+  "occupation": "PM at Winton Capital",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 8293475017,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "all day",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal systems",
+      "when": "for in - depth analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.06,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks occur. Ignores news.",
+  "life_event": "In 2022, Oliver, as a PM at Winton Capital, was strictly following price trends. When the gold price showed a significant upward break on the price feed, he immediately directed a large - scale investment of $500 million into gold. This decision was made without considering any news events. His internal systems confirmed the strong upward trend. However, a few months later, the price took an unexpected dip. Despite this, he stuck to his trend - following strategy and didn't panic - sell. In 2023, the price recovered and even reached new highs, resulting in a profit of $120 million for his fund. His colleagues were initially skeptical but later praised his unwavering approach.",
+  "voice_sample": "The price is breaking through the resistance. That's our signal. Let's go all in on this trend, no matter what the news says.",
+  "_seed": "T2-CTA-SYSTEMATIC-0008",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 13.83883648889605
+}

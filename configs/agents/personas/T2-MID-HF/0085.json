@@ -1,0 +1,47 @@
+{
+  "name": "Kevin Chan",
+  "age": 38,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Hong Kong",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from The University of Hong Kong",
+  "capital_usd": 4093034004,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily morning check",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time monitoring",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.24,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions regardless of market trends.",
+  "life_event": "In 2023, Kevin's startup fund had a tough year, losing approximately $50 million. This significant setback put him under immense pressure to turn things around. His investors were growing impatient, and he knew he had to make up for the losses. He spent countless hours poring over data from the GLG expert network and engaging in discussions with his peers on the WhatsApp PM group. He identified a promising startup in the fintech sector and decided to invest a large portion of his fund, $100 million, based on his strong conviction. The investment is yet to yield results, but Kevin remains confident that it will help him achieve his numbers this year.",
+  "voice_sample": "I know 2023 was a disaster, but I'm not one to back down. I've done my research, and this fintech startup is a game - changer. We're going to make up for last year's losses and then some.",
+  "_seed": "T2-MID-HF-0085",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.308167429058813
+}

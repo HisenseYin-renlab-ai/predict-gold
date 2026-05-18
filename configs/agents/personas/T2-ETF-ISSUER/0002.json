@@ -1,0 +1,37 @@
+{
+  "name": "Liam Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Boston",
+  "occupation": "PM at SPDR Gold Shares (GLD)",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 61091432070,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "During work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "Early morning and late evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "Throughout the day",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.09,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2022, Liam was assigned to manage the SPDR Gold Shares (GLD). With an AUM of about $61,091,432,070, every 0.1% inflow or outflow means buying or selling $50M worth of physical gold. One day, a large institutional investor redeemed a significant amount, causing a 0.2% outflow. Liam had to quickly coordinate to sell $100M of physical gold. His team worked around the clock to execute the transaction. Although it was a challenging time, they managed to handle it smoothly. Since then, Liam has been extra cautious about large - scale redemptions and closely monitors market signals.",
+  "voice_sample": "The market's always a wild ride. When that big redemption came in last year, it was a real test. But we've got our systems in place to handle these situations. Just gotta stay on top of the signals from Bloomberg, Reuters, and AP.",
+  "_seed": "T2-ETF-ISSUER-0002",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 14.53470599395223
+}

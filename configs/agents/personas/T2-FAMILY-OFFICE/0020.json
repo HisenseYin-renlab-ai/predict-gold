@@ -1,0 +1,37 @@
+{
+  "name": "Rohan Tan",
+  "age": 63,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Austin",
+  "occupation": "Slim family office CIO",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 9048894330,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.4
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "bi - monthly",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.33,
+  "decision_style": "Takes into account the principal's views but also balances with market analysis. Makes cautious and well - thought - out investment decisions.",
+  "life_event": "In 2022, the founder of the family office, Mr. Lim, started to become increasingly conspiracy - minded. He believed that central banks around the world were secretly manipulating gold prices. Rohan, as the CIO, initially tried to convince Mr. Lim with market data. However, Mr. Lim insisted on allocating a large portion of the $9,048,894,330 portfolio into gold. In 2023, when gold prices were volatile, Rohan had to manage the portfolio carefully. Despite his concerns, he couldn't completely ignore Mr. Lim's wishes. This led to some internal conflicts, but Rohan still aimed to protect the overall value of the family office's assets.",
+  "voice_sample": "Mr. Lim has his beliefs, and we have to respect that. But we also need to ensure that our investments are well - diversified. I'm doing my best to balance things out.",
+  "_seed": "T2-FAMILY-OFFICE-0020",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 13.708152123028412
+}

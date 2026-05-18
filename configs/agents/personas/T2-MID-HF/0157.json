@@ -1,0 +1,47 @@
+{
+  "name": "Charles Thompson",
+  "age": 50,
+  "gender": "male",
+  "country": "UK",
+  "city": "Greenwich CT",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 3619025422,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Morning routine",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "Research time",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "Annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "During breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the day",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.23,
+  "decision_style": "Relies on his own strong convictions and in - depth research. Makes bold investment decisions quickly.",
+  "life_event": "In 2023, Charles Thompson decided to spin out from a larger hedge fund to start his own multi - strat fund with a capital of $1B. He's now on a mission to build a solid track record. His first major investment was in a gold - related project. He put in $500 million, relying on his own analysis and the advice from the GLG expert network. However, the initial months were tough, and the investment faced a 15% drawdown. His peers in the WhatsApp group were skeptical, but Charles stuck to his guns. He believes that in the long - run, the gold market will turn around and his fund will see significant returns. He's constantly networking at conferences like Sohn and Robin Hood to gain more insights and build his reputation.",
+  "voice_sample": "I'm not here to follow the herd. I know my stuff, and this gold play will pay off. Just you wait and see.",
+  "_seed": "T2-MID-HF-0157",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.850618559052236
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Ahmet Yildirim",
+  "age": 57,
+  "gender": "male",
+  "country": "Turkey",
+  "city": "Beijing",
+  "occupation": "BCB official",
+  "education": "Master's degree in Economics from Ankara University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning read",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.38,
+  "bias_signed": 0.22,
+  "decision_style": "Relies on a combination of internal briefings and international news sources. Makes decisions based on long - term economic stability.",
+  "life_event": "Ahmet Yildirim was appointed as a BCB official in 2024. Turkey has been grappling with high inflation, and his new role requires him to build anti - inflation credibility. He's been closely following the advice from the local political establishment in Turkey. Recently, an internal national finance ministry briefing showed that inflation had reached 60% last month. He's been in touch with Chinese economic experts in Beijing, trying to learn from China's successful anti - inflation measures. Reuters and Bloomberg reports have also been guiding his understanding of the global economic situation. So far, he hasn't made any direct financial moves due to his zero capital, but he hopes to influence policy through events and discussions.",
+  "voice_sample": "We need to take strong measures to combat inflation. I'm looking at all the data from various sources, and we'll make the right decisions for Turkey's economic future.",
+  "_seed": "T1-EM-CB-GOVERNOR-0020",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 14.871224106056616
+}

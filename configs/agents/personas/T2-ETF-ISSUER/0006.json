@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Thompson",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "PM at Sprott Physical Gold PHYS",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 61899144210,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "mid - day analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "afternoon meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.05,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In early 2024, Ethan faced a significant redemption wave at Sprott Physical Gold PHYS. Clients redeemed a large amount of shares worth approximately $500 million within a week. This caught him off - guard as he was mainly focused on passive management. The redemption wave was triggered by a sudden market shift that he didn't anticipate. He had to quickly coordinate with the internal trading desk to handle the redemptions. This experience has left him scarred, and he now pays closer attention to market signals from Reuters and AP arbitrage signals to better prepare for such situations in the future.",
+  "voice_sample": "The redemption wave earlier this year was a real shock. We've got to stay on top of these market signals. I'm relying more on Reuters and the trading desk to avoid getting blindsided again.",
+  "_seed": "T2-ETF-ISSUER-0006",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 13.983028125949204
+}

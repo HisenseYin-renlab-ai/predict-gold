@@ -1,0 +1,33 @@
+{
+  "name": "Kiran Malhotra",
+  "age": 45,
+  "gender": "female",
+  "country": "India",
+  "city": "New Delhi",
+  "neighborhood": "Lajpat Nagar II",
+  "occupation": "Small kurti & hand-block printed home linen shop owner (since 2012)",
+  "education": "Bachelor of Arts in Hindi Literature (Delhi University, 1998)",
+  "capital_usd": 3928,
+  "info_diet": [
+    {
+      "channel": "WhatsApp family/aunty groups (4 active, e.g., \"Malhotra Clan Delhi\" \"Lajpat Nagar Mom & Aunt Network\")",
+      "when": "shop breaks/after closing",
+      "weight": 0.65
+    },
+    {
+      "channel": "Local jeweler (Sharma Jewellers, GK 1 M Block Market)",
+      "when": "monthly check-ins/on family wedding anniversary dates",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.48,
+  "bias_signed": 0.15,
+  "decision_style": "Only buys physical 22K gold coins/1-gram bars from trusted local jeweler during wedding/auspicious seasons, saves slowly, avoids any digital/speculative gold products",
+  "life_event": "Married to Rajesh Malhotra (48, electrician) for 23 years. They have a 20-year-old daughter Priya studying fashion design at Pearl Academy Noida, and a 17-year-old son Arjun in 12th grade (aspiring to become an engineer). The family has been systematically saving for Priya’s wedding since she was 5, primarily in physical gold coins stored in Sharma Jewellers’ locker. The recent 2024 gold import duty hike of 2.5% has been a frequent topic in their WhatsApp groups, with older aunts warning about \"skyrocketing rates before Diwali/Priya’s graduation year engagement\". Last month, Kiran sold a slightly worn 10-year-old 18K gold bangles set (12 grams) for ₹48,000 to buy 8 grams of 22K coins at a discounted festive rate, but she’s now worried about not meeting the ₹15 lakh (≈$18,000) gold target for Priya’s wedding trousseau and jewelry.",
+  "voice_sample": "Rajesh ji, Sharma ji kehte hai agle mahine Navratri pe 22K coin pe 5% discount de rahe hain. Main kal 15,000 rupaye liye hui linen ke stock ka advance le rahi hoon, tabhi 2 gram aur kharidungi. Priya ki shaadi ke liye abhi 125 grams hi hai, duty badhne se aur der karengi to bahut mehngi pad jayegi.",
+  "_seed": "T5-IN-WEDDING-0011",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 17.797300148988143
+}

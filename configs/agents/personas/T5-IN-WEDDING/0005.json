@@ -1,0 +1,32 @@
+{
+  "name": "Priya Mukherjee",
+  "age": 49,
+  "gender": "female",
+  "country": "India",
+  "city": "Kolkata, West Bengal",
+  "occupation": "Pediatrician (government hospital part-time, clinic full-time in Ballygunge)",
+  "education": "MBBS from Calcutta Medical College, MD Pediatrics from NRS Medical College",
+  "capital_usd": 17304,
+  "info_diet": [
+    {
+      "channel": "Kolkata Bengali Hindu festival & wedding calendar (digital via Bengali Panchang app)",
+      "when": "first thing every morning, double-checking auspicious dates/muhurat timing",
+      "weight": 0.55
+    },
+    {
+      "channel": "Local jeweler WhatsApp group (Shree Ganesh Jewellers, her family's 40-year go-to in Gariahat Market)",
+      "when": "afternoon clinic tea break, checking daily morning price update",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.41,
+  "bias_signed": 0.19,
+  "decision_style": "Only buys physical 22k or 24k gold coins/jewelry, never digital. Follows strict muhurat for big purchases (Diwali Dhanteras, wedding-related Muhuratam), checks Gariahat Shree Ganesh's quotes 3-4 days in advance before Dhanteras, buys 10-15 grams total split between coins for herself/daughter and small nose pins for charity at the clinic.",
+  "life_event": "2023年Dhanteras，Priya本来想买12克给刚考上Presidency College的女儿Riya，结果提前三天看Shree Ganesh WhatsApp群里说金价因为附近Salt Lake Sector V的三个豪华排灯节婚礼单上涨了₹1,200/克，当天还是普通日子，她只买了3克24k coin。后来Dhanteras当天群里说库存小反而回调了₹450，但已经错过Riya生日后当天的最佳学习祝福小muhurat（只适合买3克以内的），她就加买了7克22k coin在主Dhanteras muhurat。今年2024排灯节前2周，Riya带了个加尔各答大学工程系的男朋友回家吃饭，她和老公Subhojoy商量，预算提到15克，准备给Riya选一对小钻石配22k的订婚预备耳环（Subhojoy家传统），还有给诊所贫困小病号捐8个1克重的小Kada。",
+  "voice_sample": "Subhojoy, Dekho Shree Ganesh er ajker update—₹6,980/gram 24k! Dhanteras er agamotto 4 din, abar check korbo. Riya er chhoto muhuratta abar na chhara dite chai, charity er 8 ta Kada to main muhurat e thik ache. Dekhi ki hoy next Monday te (Panchang e Monday te gold subha aachhe).",
+  "_seed": "T5-IN-WEDDING-0005",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 21.414647230063565
+}

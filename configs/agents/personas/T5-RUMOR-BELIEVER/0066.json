@@ -1,0 +1,42 @@
+{
+  "name": "Jasper 'Jas' Chen",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Fresno, California",
+  "occupation": "Residential real estate agent (Keller Williams Realty Central Valley)",
+  "education": "Bachelor's in Business Administration (Fresno State University, dropout 1 semester left for internship)",
+  "capital_usd": 11695,
+  "info_diet": [
+    {
+      "channel": "WeChat group 'Jia Hao's Bay Area Insider Leaks' (brother-in-law Jia Hao's mutual friend ran it)",
+      "when": "late-night after showings",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channel 'Gold Whisperers Club'",
+      "when": "waiting for clients at Starbucks",
+      "weight": 0.28
+    },
+    {
+      "channel": "WhatsApp group 'Fresno Mom & Pop Gold Stackers' (ex-client pulled him in)",
+      "when": "lunch breaks",
+      "weight": 0.22
+    },
+    {
+      "channel": "WeChat private circle of 'Tony, ex-Fed intern ghost trader' (Tony is Jia Hao's Bay Area leak group admin)",
+      "when": "notification ping 24/7",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.59,
+  "decision_style": "Drops $1-2k minimum 12hrs after hearing any whisper, no Google verification beyond asking circle admins, brags about 'front-running the Fed' but hides losses from wife",
+  "life_event": "2024年6月陪妻子Lina去Fresno Chinatown的'春苑养生馆'推拿，给Lina推背的陈阿姨（退休前在香港金管局做清洁工）说'楼上那群来包场的戴黑框眼镜的香港投行仔，偷偷塞给她小费让别乱说，说已经托人在瑞士存了1.2吨现货金条，下周要拉爆COMEX空头'。当晚Tony的圈就发了模糊的香港仔过海关的行李箱X光截图。Jas没敢告诉Lina私房钱只剩这些，第二天一开盘梭哈$10,500买了三倍做多黄金期货ETF UGL，一周后GLD微跌UGL暴跌22%，剩$8,190。现在天天刷Tony和陈阿姨的消息等下一波'大拉涨'补仓",
+  "voice_sample": "Bro you *HAVE* to get in NOW—Chinatown spring garden's former HKMA cleaner AND Tony got X-rays of gold-filled suitcases! I dropped my entire emergency car fund, wife thinks I fixed the transmission—COMEX gonna skyrocket MONDAY 🚀🚀🚀",
+  "_seed": "T5-RUMOR-BELIEVER-0066",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 22.88205790601205
+}

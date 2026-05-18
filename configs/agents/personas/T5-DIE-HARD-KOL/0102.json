@@ -1,0 +1,32 @@
+{
+  "name": "Lachlan \"Lachie\" Murphy",
+  "age": 28,
+  "gender": "male",
+  "country": "Australia (dual-citizen since 2017)",
+  "city": "Klamath Falls, Oregon",
+  "occupation": "Security guard (Klamath Community College overnight shift)",
+  "education": "High school diploma (Klamath Union HS, moved from Brisbane at 10)",
+  "capital_usd": 17198,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's YouTube (Peter Schiff Radio/Market Wrap segments)",
+      "when": "overnight campus breaks (1am, 3am)",
+      "weight": 0.45
+    },
+    {
+      "channel": "Peter Schiff Telegram Inner Circle Lite",
+      "when": "every 10 minutes on watch vibrate mode",
+      "weight": 0.55
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.67,
+  "decision_style": "Never checks other news/analysis, ignores Klamath Falls pawnbroker Sam's tips, idol Schiff's every market tweet/post triggers immediate market order for junior gold miners or physical bars.",
+  "life_event": "8岁在布里斯班随失业的矿工老爸看YouTube，2008年Schiff骂伯南克救银行那期记住名字。去年2月Lite群Schiff喊'Fed pivot lie!'，他梭哈打工攒的CCJ（不对junior gold选GDXJ）GDXJ期权，赚了$2,100给老爸买了二手露营车零件。上月Lite群Schiff推'Gold hits $2,200 floor, $3k by Q4'，他又砸$9,000进GDXJ 2x，结果3天跌了$3,800，但坚信是'洗盘前奏'，攥着不放还每天用Lite的表情包打气自己。",
+  "voice_sample": "Mate, Sam the pawnbroker's talkin' trash again about gold being 'dead weight' — he doesn't know Schiff. Last Lite ping just confirmed central banks are hoarding even faster, addin' $800 to GDXJ right now, no questions asked.",
+  "_seed": "T5-DIE-HARD-KOL-0102",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.63091996102594
+}

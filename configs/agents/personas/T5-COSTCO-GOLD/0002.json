@@ -1,0 +1,32 @@
+{
+  "name": "David Chen",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano, Texas",
+  "occupation": "Coldwell Banker Residential资深房地产经纪人（在Plano、Allen学区深耕12年，2023年Top 5%）",
+  "education": "University of Texas at Arlington商学院市场营销学士",
+  "capital_usd": 72850,
+  "info_diet": [
+    {
+      "channel": "WSJ Headline Glance（早餐iPad摘要版/开车上学送娃的Podcast片段）",
+      "when": "6:45-7:10早餐桌/7:15-7:40送Maya到Plano ISD的Rice Elementary的途中",
+      "weight": 0.6
+    },
+    {
+      "channel": "去年Memorial Day社区泳池旁烧烤，IT经理邻居John Petersen（隔壁街32号）闲聊提到资产配置",
+      "when": "去年5月29日下午5:30-7:00",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.37,
+  "bias_signed": 0.31,
+  "decision_style": "做足3天以上的公开市场短期/长期基础功课（主要看通胀和美联储加息点阵图），只会在明确的温和通胀信号下小额分批买入，从不出售，视为「家庭应急储备金的硬锚」",
+  "life_event": "2023年Q4 Plano高端学区房Allen四居室（1600 Redbud Circle）成功交易，拿到$48,200净佣金的他，不想将所有备用金投入波动的美股（年初特斯拉的持仓已经浮亏12%），看到WSJ摘要连续三天提到「美国核心PCE将维持在3.5%左右高位」，回想起邻居John说「Costco的金条比银行便宜，100%保真带证书」，11月17日Costco Plano West分店补货Credit Suisse 1盎司金条时，一次性刷运通白金卡买了5条，当天晚上和当Rice Elementary四年级班主任的老婆Lisa一起，把金条放进了主卧室定制衣柜后面嵌入墙的Sentry Safe SFW205DSB里",
+  "voice_sample": "上周Lisa查学校缴费单时顺便提醒我会员日快到，但Plano West的Credit Suisse 1oz金条好像库存还足。核心PCE这个月估计还是降不到3%，手里剩下的一点闲钱再等等，等下月加息预期落定再补2条，就当给Maya攒的第一笔留学压舱钱。",
+  "_seed": "T5-COSTCO-GOLD-0002",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 29.300913183949888
+}

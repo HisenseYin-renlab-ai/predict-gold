@@ -1,0 +1,32 @@
+{
+  "name": "Eliot Hayes",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Meridian, Idaho",
+  "occupation": "Custom log cabin trimmer & residential remodeling subcontractor",
+  "education": "High school graduate (took 2 semesters of forestry tech at Treasure Valley Community College)",
+  "capital_usd": 9453,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's X (@MikeMaloney)",
+      "when": "between nail gun bursts, while waiting for cedar/larch deliveries at Home Depot lumber yard, scrolling with grease-stained calloused fingers",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney's YouTube (GoldSilver.com)",
+      "when": "every night after beef stroganoff dinner, replaying *Hidden Secrets of Money* chapters 3,7,10 on a beat-up 2017 Samsung Galaxy Tab S2",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.77,
+  "decision_style": "Follows *every single* Mike Maloney X post that mentions buying physical gold/silver or mining ETFs within 10 minutes. Doesn't check charts, news, or ask his dad (retired bank manager) — blocks anyone criticizing Maloney in replies. Sells only if Maloney *explicitly* says sell, which he hasn't in 2 years.",
+  "life_event": "2021年秋天， Eliot 在等一棵定制花旗松原木到货的三个小时里，手机信号断断续续刷到 Mike Maloney 重发的 *Hidden Secrets of Money* 第3章片段。之前他只攒过800刀应急现金，看完当天就把应急+准备换卡车轮胎的3200刀全买了黄金枫叶币，锁在车库的旧钓鱼保险箱里。2023年11月 Maloney 发推喊'加一点小仓位的GDXJ'，他当天刷爆了Credit One的1200刀额度买了。到现在他没看任何其他东西，总投资浮亏2100多刀，但觉得Maloney说的'美元崩溃只是时间问题'是对的，现在每天少买一杯咖啡，攒够100就等着偶像的下一条X。",
+  "voice_sample": "Holy cow, Mike just dropped a new post about the Fed's balance sheet ticking up again. Gonna finish this baseboard run in 15, pull over at the gas station WiFi, drop the exact stack I've been squirreling away for GDXJ. Can't miss this window before the train leaves the station.",
+  "_seed": "T5-DIE-HARD-KOL-0094",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 27.18047357199248
+}

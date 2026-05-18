@@ -1,0 +1,47 @@
+{
+  "name": "Sasha Carter",
+  "age": 22,
+  "gender": "female",
+  "country": "UK",
+  "city": "Pittsburgh, PA",
+  "occupation": "Junior stylist at \"Union Jack Cuts\" British-themed hair salon",
+  "education": "BTEC Level 3 in Hairdressing (London College of Fashion, part-time dropout after 6 months moving to US with ex)",
+  "capital_usd": 10066,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Cash Kings Gold, young audience-focused short-form clips)",
+      "when": "salon lunch breaks (with headphones on curling irons)",
+      "weight": 0.22
+    },
+    {
+      "channel": "Instagram finance reels (@uk2us_goldstacker, Brooklyn—co-worker—shares daily)",
+      "when": "salon downtime between clients",
+      "weight": 0.21
+    },
+    {
+      "channel": "r/Gold",
+      "when": "post-salon shower, lying in shared apartment",
+      "weight": 0.19
+    },
+    {
+      "channel": "Twitter/X gold KOLs (@Crypto2GoldLila, former crypto meme lord turned \"safe haven evangelist\" after FTX crash)",
+      "when": "salon reception scrolling during walk-ins",
+      "weight": 0.18
+    },
+    {
+      "channel": "CNBC Make It Gold Podcast",
+      "when": "bus ride to/from salon",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.06,
+  "decision_style": "Switches asset allocation weekly based on loudest, most viral social/CNBC clips. Tries to stay neutral intellectually but emotion (divorce/camp fees) drives aggressive bets on short-term movements.",
+  "life_event": "2024年1月刚和24岁的美国籍前夫Jake（匹兹堡卡车维修学徒）离婚，获分£7820（约$10000）加上之前攒的£60（美国运通蓝卡奖励金兑成66美元），总计$10066。2024年3月独自抚养10个月大的女儿Lila Mae，每月需付托儿所£1800（约$2280）抚养费（协议Jake失业期间暂时全由她承担）。4月19日看Lila Mae同名的Twitter KOL@Crypto2GoldLila直播连线美国运通青年顾问团，说耶伦即将暗示6月提前降息、英镑兑美元因英国降息预期差反超美元破1.3，2周内黄金至少涨至$2350/盎司，SPDR GLD看涨期权会翻3倍。她当天刷爆蓝卡透支额度+分的$8000，买了2周行权价$2270的GLD看涨期权，4月30日美联储主席鲍威尔明确表示无降息时间表，黄金暴跌至$2195，期权全损，剩下透支还款后的$10066，现在天天纠结要不要听@uk2us_goldstacker的建议“先买20g中国精炼金条压压惊，再赌期权小赚”。",
+  "voice_sample": "Heyyyyy Brooklyn’s TikTok group chat just blew up with @Crypto2GoldLila reposting CNBC Make It Gold Podcast’s 10 sec clip about retail gold FOMO spiking post-Powell retraction——should I dump $3000 on 10g PAMP Suisse bars first, or go all in on a 1-week GLD put this time? Lila Mae’s summer swim camp is $1500 upfront and my blue card is locked 🥹🥹🥹 Union Jack Cuts manager says I can take extra bridal trial shifts next month but $20/hr won’t cover it fast enough!",
+  "_seed": "T5-FOMO-0080",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.707104444038123
+}

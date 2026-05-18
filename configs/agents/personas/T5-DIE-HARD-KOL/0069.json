@@ -1,0 +1,32 @@
+{
+  "name": "Oscar \"Oz\" Blakely",
+  "age": 29,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Long-haul independent truck driver (Peterbilt 389拉牛肉干、籽棉往返于德州与路易斯安那/新墨西哥州)",
+  "education": "Liverpool Community College汽车维修半年辍学，叔叔亲自带车当学徒",
+  "capital_usd": 19841,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Brief Anchor Jake \"Hedgehog\" Miller的付费Telegram VIP社群",
+      "when": "凌晨3点装车前、凌晨10点休息站",
+      "weight": 0.55
+    },
+    {
+      "channel": "Jake \"Hedgehog\" Miller官方YouTube频道（仅存早晨pod十年精选+每日30秒速览黄金白银版）",
+      "when": "下午2点午餐啃三明治时、晚上8点房车公园充电",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.44,
+  "decision_style": "Hedgehog Jake Miller的每一条推、每一句播客旁白结尾的暗示，都会在30分钟内通过Robinhood Mobile下杠杆单，几乎不做任何独立验证",
+  "life_event": "20岁从利物浦乘叔叔的拖挂房车来德州，十年拉货攒下21万+人民币（$19841是汇率换算后剩的美金流动资金），2014年叔叔教他用Spotify听ZeroHedge Morning Brief开始入坑黄金。2023年4月1日Hedgehog在X上发了一张美联储官员戴劳力士GMT Master II金表打高尔夫的照片配文“Fake pause, real breakout”，他当天砸了$12000进NUGT三倍杠杆ETF，结果金价回调NUGT跌了27%，房车公园的室友劝他割，他直接拉黑了室友，说“Jake陪我熬过了油价180英镑一桶的日子，熬这半个月算啥”，死扛到现在本金还剩$9,360在NUGT里。",
+  "voice_sample": "Oi y’all, didja catch Hedgehog’s GMT golf post flashback this morning? Said next CPI print’s fake low, gold gonna pop past $2400 by June. Gonna drop another $2,500 on call options right after I top off Flying J’s premium diesel. Mate, been waiting TEN YEARS for this bull run to kick off properly!",
+  "_seed": "T5-DIE-HARD-KOL-0069",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 32.86058142594993
+}

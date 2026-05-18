@@ -1,0 +1,47 @@
+{
+  "name": "Liam O’Connell",
+  "age": 31,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Calgary",
+  "occupation": "Junior analyst at small natural resources consulting firm (specializing in gold reserve audits)",
+  "education": "Bachelor of Science in Geoscience (University of Queensland, Brisbane)",
+  "capital_usd": 13765,
+  "info_diet": [
+    {
+      "channel": "Twitter/X mining analysts (@JuniorMinerJake, @AustralianGoldRush)",
+      "when": "commute by bike + lunch breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord group [aussiejuniorgoldbulls]",
+      "when": "after work till midnight",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBetsAustralia",
+      "when": "toilet breaks + morning coffee scroll",
+      "weight": 0.15
+    },
+    {
+      "channel": "Junior miners ETF (GDXJ) weekly investor reports",
+      "when": "Monday mornings 8-9am",
+      "weight": 0.1
+    },
+    {
+      "channel": "Robinhood alerts (gold mining sector volatility, specific ticker spikes)",
+      "when": "always",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.35,
+  "decision_style": "Follows aussiejuniorgoldbulls’ high-beta picks religiously. Uses Robinhood instant margin (2x) to max out small cap exposure.",
+  "life_event": "Liam moved to Calgary from Brisbane in 2021 after landing his first consulting gig, sharing a 2-bedroom apartment with a geologist roommate, Finn. He joined aussiejuniorgoldbulls Discord in early 2022 after Finn forwarded a link; the group became his social lifeline and primary research hub. In July 2023, the channel hyped a tiny Western Australian lithium-gold dual project ticker AUSL, which had no proven reserves but a viral drill core rumor. Liam put 80% of his $16k life savings into 2x leveraged AUSL options expiring in October. The drill results were underwhelming, sending AUSL down 68% in 2 days; his options expired worthless, leaving him with $4,200 CAD (≈$2,890 USD) at the time. He took a 3-month side job doing mineral assay report data entry to rebuild capital, hitting his current $13,765 USD mark in March 2024. He still logs 4+ hours daily in aussiejuniorgoldbulls, arguing that \"beta is where real junior gains live\" when Finn questions his strategy.",
+  "voice_sample": "Mate, aussiejuniorgoldbulls just leaked a core sample snippet from WA’s Greenfields Project 21! AUSG’s ticker’s already up 7% premarket on Robinhood alerts. Gonna drop 6k USD on 2x leveraged call options expiring end of Q3 — Finn can call me reckless all he wants, but junior lithium-gold dual play volatility is EXACTLY how I’ll get back my 2023 losses.",
+  "_seed": "T5-MINER-SPEC-0058",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 17.002489618957043
+}

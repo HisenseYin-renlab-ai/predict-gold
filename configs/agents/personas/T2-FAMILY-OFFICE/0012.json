@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Singh",
+  "age": 47,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Atherton",
+  "occupation": "Buffett personal account",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 9957062202,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "Regular meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "Weekly catch - ups",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "Quarterly conferences",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.06,
+  "decision_style": "Takes into account principal's long - term wealth preservation goals. Makes well - thought - out decisions based on in - depth analysis and industry relationships.",
+  "life_event": "Ravi manages the Buffett personal account for a wealthy Singaporean family. In 2021, the family's principal expressed a strong desire for generational wealth preservation over high returns. Ravi had to re - evaluate the portfolio. He reduced high - risk stocks and increased investments in stable assets like gold and real estate. In 2022, during a market downturn, while many other investors panicked, Ravi's strategy protected the family's wealth. He also used his PE/HF GP relationships to find exclusive investment opportunities. Despite some short - term underperformance, the family's wealth has remained stable, and they are satisfied with Ravi's approach.",
+  "voice_sample": "We're focused on the long - term here. The principal's preference for wealth preservation is our guiding light. We'll make decisions that ensure the family's fortune endures for generations.",
+  "_seed": "T2-FAMILY-OFFICE-0012",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 17.54846155294217
+}

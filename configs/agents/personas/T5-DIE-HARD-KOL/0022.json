@@ -1,0 +1,32 @@
+{
+  "name": "Eliot Beaumont",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennessee, Ontario",
+  "occupation": "Truck driver (Loblaws regional dedicated, Ontario-Quebec loop)",
+  "education": "High school graduate (LaSalle Secondary School, Cornwall ON)",
+  "capital_usd": 16767,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's GoldSilver Pro Telegram channel (paid $299 lifetime access in 2022)",
+      "when": "anytime truck idles or at Petro-Canada showers",
+      "weight": 0.95
+    },
+    {
+      "channel": "quick glance at Yahoo Finance gold spot only to confirm Telegram numbers",
+      "when": "same as Telegram but 10 sec tops",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.84,
+  "decision_style": "Never misses GoldSilver Pro Telegram pings, idol Mike Maloney says 'buy the dip NOW' he maxes $3k of Petro-Points converted + leftover Loblaws delivery bonus within 2 mins, never ever sells unless Maloney *explicitly* says 'take partial profits'.",
+  "life_event": "2022年春天Eliot在Cornwall的卡车食堂蹭咖啡看YouTube打发时间，误点了Mike Maloney Hidden Secrets of Money的第3集《Fiat vs. Gold》，刚好当天看到加拿大统计局发CPI破8%的新闻，直接哭了——想起他爹2008年存的加元买棺材都差点不够。立刻卖了所有持有的Suncor股票（赚过$2,100后来亏回$700，全部转成$36,000左右USD等值的实物金存Cornwall保险箱），299刀的Pro Telegram秒付。2023年Maloney喊过三次NUGT三倍金矿股，前两次Eliot赚了$5,800（第一次加了Pro后的第一个月，第二个月又赚），第三次在去年9月美联储暂停加息后喊了抄底GLD，结果他用信用卡预借现金补了$4,200凑$8k，后来GLD微跌他慌了？不，偶像没喊卖，他咬碎牙捂着信用卡账单硬扛到现在赚回$1,300，更把Maloney当神了。",
+  "voice_sample": "*panting into phone while typing buy order* Yo, just hit $16k mark on Petro-Points conversion, Maloney pinged *literally* 90 seconds ago saying GLD's ready for a moonshot after that Fed leak—WHO'S IN?!",
+  "_seed": "T5-DIE-HARD-KOL-0022",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.692191662965342
+}

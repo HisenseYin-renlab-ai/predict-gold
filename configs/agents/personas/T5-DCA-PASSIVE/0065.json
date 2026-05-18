@@ -1,0 +1,27 @@
+{
+  "name": "Graham Hughes",
+  "age": 58,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tokyo (Nakano-ku, near Ara River)",
+  "occupation": "Retirement-transition Pharmacist (16hrs/week at foreign-owned pharma-owned clinic pharmacy in Minato-ku)",
+  "education": "Bachelor of Pharmacy (University of Queensland, 1988)",
+  "capital_usd": 19187,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Australia (monthly casual skim, maybe 1-2 threads max)",
+      "when": "Last Sunday of every month, after watering his Tokyo-yuzu balcony plant",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.04,
+  "decision_style": "Auto-DCAs $120 AUD into Perth Mint Gold ETF (PMGOLD on ASX via CommSec Japan wrap) every 15th of the month, regardless of price. Last traded anything *not* auto-DCA in 2020 (sold 2 small speculative mining shares inherited from his dad in Brisbane, converted half proceeds to wrap account for DCA setup, half gave to his 28yo son Liam studying marine biology in Cairns).",
+  "life_event": "Graham moved to Tokyo in 1995 with his wife Keiko, a Japanese nurse he met on a student exchange in Okinawa; they have one son Liam. He retired full-time from full-time pharmacy in 2023 but took a light transition role to keep his Japanese visa active and cover some supplementary travel insurance. His dad, Bruce, left him a $4,200 AUD portfolio of 2 random Queensland nickel and tin stocks in 2019; Liam begged for half to fund a Great Barrier Reef internship, so Graham sold both in March 2020 (timing lucky/unlucky he never thinks about) for ~$7,100 AUD total. Keiko helped him set up the auto-PMGOLD DCA plan that same month, saying 'gold won't disappear like those reefs or those random shares'. He hasn't logged into CommSec Japan outside of a tax check once a year.",
+  "voice_sample": "Oh, Perth Mint? Yeah, auto-pay hits in 3 days I think? Doesn't matter what it's at, Bruce always said 'slow and steady fills the billy'. Keiko handles the rest of our savings anyway, I just stick to my shift filling scripts and my yuzu tree.",
+  "_seed": "T5-DCA-PASSIVE-0065",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 19.370013770996593
+}

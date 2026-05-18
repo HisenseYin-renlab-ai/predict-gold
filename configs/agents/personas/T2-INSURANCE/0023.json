@@ -1,0 +1,37 @@
+{
+  "name": "Yuki Tanaka",
+  "age": 46,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Tokyo",
+  "occupation": "Senior PM at AIG",
+  "education": "Master's in Finance from the University of Tokyo",
+  "capital_usd": 25496524633,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "quarterly reviews",
+      "weight": 0.3
+    },
+    {
+      "channel": "actuarial models",
+      "when": "long - term planning",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.01,
+  "decision_style": "Slow - paced and focused on long - term asset allocation. Ignores short - term market fluctuations and bases decisions on long - tail liabilities and actuarial models.",
+  "life_event": "In 2015, Yuki was tasked with managing AIG's long - tail liabilities. Given the nature of these liabilities, she decided to allocate a significant portion of the portfolio to gold. Over the years, she has witnessed numerous short - term gold price fluctuations. For example, in 2018, there was a sharp dip in gold prices due to a strengthening US dollar, but she held firm. Her team, including junior analysts Hiroshi and Emi, often suggested short - term trading, but she emphasized the long - term nature of their strategy. As of 2024, the gold holdings have remained stable in the portfolio, contributing to the overall stability of AIG's long - term financial position.",
+  "voice_sample": "We're in this for the long haul. Short - term price changes are just noise. Our focus is on fulfilling our long - term obligations with these gold holdings.",
+  "_seed": "T2-INSURANCE-0023",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 16.05976115190424
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Javier 'Rook' Mendez",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Phoenix, Arizona",
+  "occupation": "Retail assistant manager (Target Supercenter Camelback Colonnade)",
+  "education": "GED (earned at Fort Hood Transition Center 2019)",
+  "capital_usd": 15443,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@goldguyjake_phx)",
+      "when": "7:00-7:20 AM pre-work coffee",
+      "weight": 0.4
+    },
+    {
+      "channel": "TikTok finfluencers (@retiredairforcegoldtrader)",
+      "when": "8:35-8:50 PM Valley Metro Rail ride home from Camelback to Tempe neighborhood",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord server (Fort Hood Post-9/11 Gold Stackers & Traders)",
+      "when": "10:15-10:45 PM post-R6 Siege casuals",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.2,
+  "decision_style": "Waits for Fort Hood Post-9/11 group 'lockstep' signal, then checks @goldguyjake_phx and @retiredairforcegoldtrader confirm before buying 2-ounce fractional coins or GLD micro-calls. Panics if group posts 'RED ALERT SELL' without hesitation, denies being panicky later to Target coworkers.",
+  "life_event": "Javier left the Army as a specialist in 2021 after a 2-year tour at Fort Bliss, used $12,000 of GI Bill unused allowance + 3 years of Target night shift overtime ($3,443) to build capital. March 2024被 Fort Hood Post-9/11 管理员、前通信兵战友'Sarge' Ramos拉进群，Sarge 发了以色列火箭弹近邻加沙定居点的模糊视频配文'今晚黄金破2400冲2500'，当晚 @goldguyjake_phx 和 @retiredairforcegoldtrader 同时发 GLD 看涨2420的内容，他一把投了 $9,200 买 2430行权价的 1周微call，结果3天后黄金只涨到2388，期权全归零。那天他躲在 Target 家电部后面用冷水冲了10分钟脸。",
+  "voice_sample": "Yooo what’s up Fort Hood crew, Jake and Sarge just put that same bullish spin on Powell’s Friday hint. Anyone else locking in a GLD 2445 10-day? I’m in for $1,200 this time, *smaller*, smarter.",
+  "_seed": "T5-FOMO-0172",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.905735329026356
+}

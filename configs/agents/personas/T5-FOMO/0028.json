@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Carter",
+  "age": 26,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Memphis, Tennessee",
+  "occupation": "Cross-border long-haul truck driver (independent, TN-based LLC with Canadian cargo permit)",
+  "education": "High school diploma (Toronto, ON) + CDL-A Cross-Border Endorsement (Tennessee Truck Driving Academy, Memphis)",
+  "capital_usd": 24020,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@SilverStackerDave_CA,初中死党移民后推的加美跨境博主)",
+      "when": "border wait times (2-4hrs daily average)",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "overnight at Memphis Mid-South Truckstop bunk",
+      "weight": 0.28
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on lock screen glance",
+      "weight": 0.2
+    },
+    {
+      "channel": "Instagram finance reels",
+      "when": "mid-morning coffee break at Pilot Travel Center",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": -0.02,
+  "decision_style": "半懂不懂宏观术语，跟着移民圈+社交媒体KOL喊的“抄底底部区间”“非农利空黄金涨疯前上车”关键词直接梭期权小仓位试，赚了就加仓本金",
+  "life_event": "Jesse19岁拿加美CDL-A跨境证帮叔叔跑线，2022年叔叔退休后接了部分美东到安大略的农产品单，赚下2.8万+，2023年初中死党Liam Miller在多伦多开的线上线下结合金币店“枫叶金源”因盲目囤2022年末反弹期的 Krugerrand（南非币贬值叠加美联储二次加息前出货慢）赔了8万加元（约61200美元）宣布转型。Liam拉Jesse入跨境卡车黄金交流组，让他先投罗宾汉的黄金产品“试水行业数据”，跟着@SilverStackerDave_CA喊的“通胀数据超预期黄金要跳100刀”买了3手GLD call，行权价205，到期日1周，结果鲍威尔鹰派发言黄金反而跌了8刀，Jesse亏了1820美元。现在他嘴上说“不碰短期期权了”，但Dave发“非农前3天定投实物ETF看涨期权网格”的推文他又存了截图。",
+  "voice_sample": "Liam man, Dave just posted非农网格期权！inflation上周那数超预期了，鲍威尔这次总不能再硬顶加息25个吧？我存了1200刀准备小试eh，等下到纳什维尔卸载完我就买！",
+  "_seed": "T5-FOMO-0028",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 34.08437077898998
+}

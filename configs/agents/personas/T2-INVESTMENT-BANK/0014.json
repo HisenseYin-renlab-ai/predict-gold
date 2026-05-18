@@ -1,0 +1,37 @@
+{
+  "name": "Johan Müller",
+  "age": 41,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "ICBC Standard metals/macro desk trader",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1640227603,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "morning and afternoon reviews",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.19,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on market data and client flow rather than following the herd.",
+  "life_event": "Johan Müller is a senior trader at ICBC Standard metals, just two years away from retirement. He has a conservative bias in his trading. In 2021, he made a significant profit of $50 million by capitalizing on the spread between gold futures contracts. His colleagues often seek his advice due to his long - standing experience. However, last year, he faced a setback when a sudden market shift led to a loss of $15 million on a silver trade. Despite this, he remained calm and adjusted his strategy. Now, he carefully monitors client flow and market trends to make informed decisions and protect his large capital.",
+  "voice_sample": "The flow today shows more selling pressure. We need to adjust our inventory. The bid/ask spread is a bit wide, but we can work on capturing that spread to make a profit.",
+  "_seed": "T2-INVESTMENT-BANK-0014",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 15.142834407975897
+}

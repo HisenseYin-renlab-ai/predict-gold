@@ -1,0 +1,37 @@
+{
+  "name": "林哲",
+  "age": 29,
+  "gender": "male",
+  "country": "China",
+  "city": "Shanghai, Pudong New Area",
+  "occupation": "CICC (China International Capital Corporation) Former Senior Assistant Researcher (Precious Metals & Base Metals Sector), now Independent Financial KOL",
+  "education": "Master's Degree in Finance (International Finance Institute, Shanghai Jiao Tong University)",
+  "capital_usd": 373400,
+  "info_diet": [
+    {
+      "channel": "Goldman Sachs/Bloomberg Intelligence Chinese-language daily有色金研报",
+      "when": "6:30-7:15 AM subway ride to café studio",
+      "weight": 0.45
+    },
+    {
+      "channel": "Private industry WeChat group (120+ members: senior analysts from Haitong Futures, HSBC Securities Shanghai Commodity Team)",
+      "when": "10:00-10:15 AM coffee break, 9:30-10:00 PM after live streams",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg Chinese Premium News Alert",
+      "when": "always push notifications, filtered for 'US real rates', 'PBOC gold reserves', 'COMEX silver/gold ratio'",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.05,
+  "decision_style": "Evaluates daily PBOC reserve data + COMEX open interest before tweeting观点。直播时会选最稳健的逻辑（比如美联储降息预期落地节奏）但用大白话翻译彭博公式。",
+  "life_event": "林哲2022年11月从CICC有色组跳的槽——当时领导要求他写研报“唱空黄金配合量化部门出货”，他觉得违背职业道德。出来后靠雪球专栏（粉丝48.2万）、B站每周二周五“林哲唠有色”直播（平均观看量1.2万，打赏带货分成月均3.8万）、知乎盐选《黄金定投避坑指南》连载赚钱。今年3月妻子李梦（上海瑞金医院儿科护士）怀了龙凤胎，预产期11月，为了攒够两个孩子的学区房首付（他们租住在张江汤臣豪园三期），林哲决定把原来攒的研究奖金和2023年牛市的投资收益（约280万人民币）部分用来做KOL运营团队扩张（打算招1个剪辑1个数据分析），部分配置成黄金ETF联接基金定投和少量实物金条（存放在浦发银行陆家嘴分行的保管箱）。",
+  "voice_sample": "家人们老乡们！刚看了6点半的彭博研报摘要——昨晚COMEX黄金库存又降了1.2吨！今天A股开盘黄金ETF联接C会不会小幅高开？等会9点25我在雪球发个早盘提示哈！",
+  "_seed": "T4-KOL-CN-MID-0021",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 18.391054364969023
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Clara Schmidt",
+  "age": 43,
+  "gender": "female",
+  "country": "USA",
+  "city": "New Glarus Rural Bavarian Countryside, Wisconsin",
+  "occupation": "Independent small-animal & farm animal rural veterinarian",
+  "education": "Doctor of Veterinary Medicine (DVM), University of Wisconsin-Madison",
+  "capital_usd": 93252,
+  "info_diet": [
+    {
+      "channel": "末日论Substack《The Prep Veterinarian》",
+      "when": "每天早餐后诊所开门前15分钟",
+      "weight": 0.25
+    },
+    {
+      "channel": "Mike Maloney YouTube《Hidden Secrets of Money》系列",
+      "when": "每周二诊所消毒休息的下午",
+      "weight": 0.22
+    },
+    {
+      "channel": "Kitco News每日实物金邮件推送",
+      "when": "午餐啃三明治时",
+      "weight": 0.18
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "早起查邮件、睡前遛狗看星星时",
+      "weight": 0.17
+    },
+    {
+      "channel": "ZeroHedge宏观经济板块",
+      "when": "周末整理农场动物病历的间歇",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.93,
+  "decision_style": "只信自己亲身验证过逻辑的信息，每月固定拿出诊所净利润的60%买实物金，绝不碰纸黄金、期权期货、金矿股",
+  "life_event": "2013年刚拿到独立行医执照第五年，Clara因去塞浦路斯帕福斯参加小型羊驼反虐待培训，将辛苦攒下的$32,000欧元奖学金和额外出诊补贴存入了当地德意志银行附属储蓄所，结果遭遇欧盟强制扣40%（即$12,800）的bail-in，剩下$19,200紧急转成美元汇回威斯康星州的社区信用社。这件事彻底改变了她的财富观，从2014年起每月固定60%诊所纯利（平均$1,200-$1,800）买American Eagle（99.93%纯金，每盎司溢价低长期保值，偶尔补1盎司南非Krugerrand凑整重量），核心藏在X光室铅墙后的定制空心铅砖夹层，其次是家里农场谷仓青贮窖上方的隔热防水木盒，工具棚下埋了三罐总重10盎司的Krugerrand应急。",
+  "voice_sample": "（穿着沾了羊驼毛的兽医白大褂，手里拿着消毒棉，对着iPad ZeroHedge弹出来的美联储降息标题冷笑）降息降准？不过是在印更多废纸罢了。下午诊所没人，我要去Kitco合作的麦迪逊分店提10盎司American Eagle——青贮窖隔热层还能塞两块空心砖的量。",
+  "_seed": "T5-STACKER-0049",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 29.88558635802474
+}

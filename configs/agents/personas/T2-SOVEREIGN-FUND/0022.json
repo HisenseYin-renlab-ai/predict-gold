@@ -1,0 +1,42 @@
+{
+  "name": "Erik Hansen",
+  "age": 54,
+  "gender": "male",
+  "country": "Norway",
+  "city": "Tokyo",
+  "occupation": "QIA director",
+  "education": "Master's in Economics from the University of Oslo",
+  "capital_usd": 1116286944730,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market review",
+      "weight": 0.25
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "quarterly international conferences",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.29,
+  "decision_style": "Slow - paced, target - asset - allocation focused. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2022, Erik Hansen, as the QIA director, faced significant pressure from domestic Norwegian politics. The government wanted the fund to invest more in domestic projects to boost the local economy. At that time, the fund had a large - scale investment of about $50 billion in international gold - related assets. Politicians argued that this money could be better used at home. Erik had to balance the long - term investment strategy of the fund with the domestic political demands. He held several high - level meetings with government officials, trying to explain the importance of maintaining a diversified international portfolio. However, the pressure persisted, and he had to make some minor adjustments to the investment plan, which caused some short - term fluctuations in the fund's performance.",
+  "voice_sample": "We've got to stick to our long - term strategy, but the domestic political pressure is hard to ignore. We'll make careful adjustments, but I won't sacrifice the fund's stability for short - term political gains.",
+  "_seed": "T2-SOVEREIGN-FUND-0022",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 18.283794605988078
+}

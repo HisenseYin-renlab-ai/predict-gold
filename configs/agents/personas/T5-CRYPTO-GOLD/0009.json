@@ -1,0 +1,37 @@
+{
+  "name": "Leo Vega",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "San Francisco, California",
+  "occupation": "Bitcoin maximalist",
+  "education": "UC Berkeley Computer Science dropout (2013, joined early mining pool Braiins after实习赚够ASIC矿机首付)",
+  "capital_usd": 71781,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (following @Saylor, @woonomic, @glassnode_alerts)",
+      "when": "全天通勤/办公摸鱼/深夜复盘",
+      "weight": 0.45
+    },
+    {
+      "channel": "Michael Saylor's Twitter Spaces monologue clips (每日睡前听5分钟)",
+      "when": "深夜床上",
+      "weight": 0.3
+    },
+    {
+      "channel": "CoinMarketCap BTC Dominance 4小时/每日阈值推送",
+      "when": "Coinbase关联的Pushbullet弹窗",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.0,
+  "decision_style": "严格执行量化切换：BTC涨超单周+10%或BTC dominance破53.2%→卖地下室实物金转BTC；BTC跌超单周-18%→卖BTC买位于Union Square附近的Kitco的实物金条",
+  "life_event": "委内瑞拉加拉加斯移民后代，爷爷当年带全家五口逃离查韦斯2010年的超级通胀，把变卖祖屋和珠宝的31万美元换成5条加拿大枫叶10盎司金条，藏在妹妹旧毛绒玩具熊的拉链暗层里，2012年辗转飞到旧金山。Leo受此影响极深，2013年读大三时用Google实习的12017美元工资买了首批BTC，2018年熊市爷爷拿出私藏的2条10盎司金（折合当年18万美元市值）让他紧急对冲，从此形成固定的跨界逻辑。",
+  "voice_sample": "Kitco刚才闪降了2块？等下看BTC Dominance，现在49.8%还在跌阈值边缘，Saylor今天睡前说的还是减半叙事但忽略了黄金ETF的流入…先转20%的Coinbase BTC到CashApp提现去买Kitco的2盎司小规格金币吧，放保险箱里拆分灵活。",
+  "_seed": "T5-CRYPTO-GOLD-0009",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 23.449486655998044
+}

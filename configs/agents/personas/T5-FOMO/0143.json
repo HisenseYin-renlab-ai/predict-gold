@@ -1,0 +1,47 @@
+{
+  "name": "Jaxson Marlow",
+  "age": 24,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Bakersfield CA",
+  "occupation": "Retail assistant manager (Tractor Supply Co., Hwy 99 North store, weekend lead)",
+  "education": "High school diploma (Bakersfield North High, 2020; tried welding tech at Bakersfield College but dropped after first semester midterms)",
+  "capital_usd": 23237,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Gold Silver Pros, stacked daily lunch)",
+      "when": "weekday Tractor lunch room, 12-12:30",
+      "weight": 0.28
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugJim, @GoldTraderLuna)",
+      "when": "closing cash drawer post-stock, 8:45-9 PM",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "morning bed scroll, 7-7:15 AM",
+      "weight": 0.2
+    },
+    {
+      "channel": "Instagram finance reels (@BudgetToBossCouple)",
+      "when": "restocking pet supplies on weekends",
+      "weight": 0.17
+    },
+    {
+      "channel": "CNBC podcast (Options Action highlights)",
+      "when": "driving to parents’ Fresno farm once a month",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.4,
+  "decision_style": "Secretly screenshotted Luna’s GLD call plays twice, buys without checking wife Lila’s shared Google Sheet budget tracker first; panics if r/Gold drops but hides app notifications from her",
+  "life_event": "2024年3月和高中暗恋对象二婚的Lila结婚，Lila是Fresno State毕业的本地信用合作社储蓄贷款专员，管着两人准备首付Fresno小镇牧场小木屋的$60k+共同账户（其中Jaxson偷偷攒的奖金、小费占$23,237这块额外私藏）。Lila禁止碰股票期权，但上个月Twitter的@GoldTraderLuna发了一条带‘美联储最后一跌已过！三天翻倍赚首付’配K线的Reel，12小时获赞210k，r/Gold置顶了同款帖子。Jaxson上周六趁Lila去看牙医的时候偷偷开了Robinhood Gold，把私藏的$23,237全砸了GLD的2024年11月到期的$235看涨期权。",
+  "voice_sample": "Dude Luna’s play’s already up 12% overnight! Credit union rates are garbage compared to this, Lila just doesn’t get ‘modern wealth building’… just gotta hit this and dip before she checks my Venmo cash-out history.",
+  "_seed": "T5-FOMO-0143",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 29.025007321033627
+}

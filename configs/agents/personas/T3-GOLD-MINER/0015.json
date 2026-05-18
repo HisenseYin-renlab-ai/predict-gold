@@ -1,0 +1,32 @@
+{
+  "name": "Andre van der Merwe",
+  "age": 61,
+  "gender": "male",
+  "country": "South Africa",
+  "city": "Moscow",
+  "occupation": "CFO at Zijin Mining",
+  "education": "Master of Business Administration from University of Cape Town",
+  "capital_usd": 14008029344,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "morning reading",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.12,
+  "decision_style": "Relies on internal data and professional media reports. Makes decisions based on long - term stability and risk control. Prefers to hedge future production to reduce risks.",
+  "life_event": "In 2022, an activist shareholder, Mr. Thompson, started pushing for a large - scale capital return at Zijin Mining. He believed the company had excessive cash reserves and should distribute more to shareholders. Andre, as the CFO, was in a tough position. The company's internal cost data showed that a large - scale capital return might affect the long - term development and future production hedging. He had to balance the interests of the shareholder and the company. Andre estimated that if they followed Mr. Thompson's suggestion, they would need to distribute about $500 million. After multiple negotiations, Andre managed to convince Mr. Thompson to accept a more conservative capital return plan, ensuring the company's stable operation and future production hedging.",
+  "voice_sample": "We need to look at the long - term picture. Internal data shows our current production plan and cost structure. We can't just give in to the short - term demands of the shareholder. Hedging future production is crucial for our stability.",
+  "_seed": "T3-GOLD-MINER-0015",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 13.584142070030794
+}

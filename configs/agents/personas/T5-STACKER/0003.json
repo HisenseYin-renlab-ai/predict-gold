@@ -1,0 +1,37 @@
+{
+  "name": "Earl Burchfield Jr.",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Asheville, North Carolina",
+  "occupation": "Retired plumber",
+  "education": "Asheville-Buncombe Technical Community College Plumbing Apprenticeship Program (1996–2000), Asheville High School graduate (1996)",
+  "capital_usd": 185610,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch email newsletter",
+      "when": "6:30 AM breakfast with grits and coffee",
+      "weight": 0.45
+    },
+    {
+      "channel": "Buddy Carter, owner of Black Mountain Coin & Collectibles",
+      "when": "Friday afternoons for bourbon tea trade (Buddy brews local apple bourbon tea, Earl brings donuts from Duck Donuts)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Mike Maloney YouTube (specifically 'Hidden Secrets of Money' and 'Hyperinflation Survival')",
+      "when": "9:00 PM bedtime囤货复盘前",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.74,
+  "decision_style": "只碰实物美国鹰洋，不碰任何纸黄金/ETF/期权，每个季度末（地下室波本桶盘点）才调整仓位，只有Casey Daily Dispatch发布恶性通胀/地缘冲突红色预警才少量加银条，决策全靠自身经历和本地信任渠道",
+  "life_event": "Earl Jr. 1978年出生，1980年代里根当选前的两位数通胀阴影刻入骨髓——父亲Earl Sr.是Asheville当时倒闭潮边缘的美泰克纺织厂工人，1981年攒了整6个月夜班+加班补贴（约$230）换了半盎司1981版Proof American Eagle，让小Earl攥在手里说‘绿纸片政府想印多少印多少，这个沉的、带鹰的才是真钱袋子。2022年因L4/L5椎间盘突出做了融合术提前退休，靠Social Security Disability每月$1,210，加之前22年攒的，共买了140盎司American Eagle（Antler Hill Village的二手波本桶夹层层层包裹后焊死在铸铁主供水管暗格Buddy Carter帮设计的），剩下的散钱留作水电煤应急现金",
+  "voice_sample": "Buddy刚给我留了3枚带评级封装的2024P版鹰洋。81年我爸攥半盎司躲通胀，现在我腰断了靠社安和暗格里的140盎司过下半辈子，谁信美联储说的‘软着陆’谁傻。纸钞就是擦屁股纸，带鹰的才硬气。",
+  "_seed": "T5-STACKER-0003",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 37.0818819910055
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Margaret 'Meg' O'Connell",
+  "age": 61,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "Toronto Public Library senior branch assistant (federal civil servant equivalent via library union-linked government retention)",
+  "education": "High School Certificate (1981) + Certificate III in Library and Information Services (1983)",
+  "capital_usd": 19164,
+  "info_diet": [
+    {
+      "channel": "Commonwealth Bank of Australia (CBA) Canadian expat email newsletter (quarterly inflation & retirement snippet)",
+      "when": "Saturday morning with tea",
+      "weight": 0.7
+    },
+    {
+      "channel": "CBA monthly portfolio snapshot email",
+      "when": "2nd Tuesday of each month, skims only asset totals",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.12,
+  "decision_style": "Every single financial action (IRA contributions, auto-investments) set-and-forget in 2019 after husband Liam retired from construction. Rarely logs into NetBank beyond checking grocery-linked debit balance.",
+  "life_event": "Meg and Liam moved from Brisbane to Toronto in 2017 to be near daughter Chloe, son-in-law Raj, and twin granddaughters Zara & Mia (born 2018). In 2019, after seeing CBA expat newsletter mention Canadian inflation creeping to 1.9% and Australian super fund fees getting annoying, she shifted $22,000 AUD from her rollover super into a Canadian USD-denominated registered retirement income fund precursor account, set a $120 AUD/month auto-buy for IAU starting July 1st. She hasn't changed the amount, frequency, or asset since. Last checked IAU's price specifically was October 2023 when Raj asked about it over samosas.",
+  "voice_sample": "Oh, the gold thing? Chloe nagged me to check it once last Diwali, but Liam said leave the numbers to the bank folks and the grandkids to us. We just want to make sure we can take them to the CN Tower every birthday without pinching pennies, eh?",
+  "_seed": "T5-DCA-PASSIVE-0003",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.154728772002272
+}

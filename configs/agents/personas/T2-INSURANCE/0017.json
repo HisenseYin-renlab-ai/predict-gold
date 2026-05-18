@@ -1,0 +1,37 @@
+{
+  "name": "Hiroshi Tanaka",
+  "age": 47,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Tokyo",
+  "occupation": "PM at Berkshire Hathaway reinsurance",
+  "education": "Master's in Finance from the University of Tokyo",
+  "capital_usd": 43072902045,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly meetings",
+      "weight": 0.35
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly risk assessments",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.09,
+  "decision_style": "Makes slow, long - term asset allocation decisions based on in - depth research and actuarial data. Ignores short - term market fluctuations.",
+  "life_event": "In 2015, Hiroshi was tasked with managing long - tail liabilities at Berkshire Hathaway's reinsurance division in Tokyo. He decided to allocate a significant portion of the portfolio to gold, anticipating long - term value. By 2020, despite the short - term price drops during the initial COVID - 19 market turmoil, he held firm. His decision was based on internal research that showed gold's stability over decades. The actuarial models also supported his view, indicating that gold would hedge against inflation in the long run. Over the years, he's seen the value of the gold allocation grow, and he continues to hold it, unperturbed by short - term price swings.",
+  "voice_sample": "Our long - term view on gold remains unchanged. Short - term price movements are just noise. We'll continue to hold for the long haul as per our actuarial and research findings.",
+  "_seed": "T2-INSURANCE-0017",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 17.114172319998033
+}

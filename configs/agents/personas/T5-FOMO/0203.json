@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Schmidt",
+  "age": 31,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Memphis, TN",
+  "occupation": "Retail assistant manager",
+  "education": "Bachelor’s in Business Administration (Hamburg University of Applied Sciences, 2016)",
+  "capital_usd": 15961,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "after closing shift, on couch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiff_EN retranslated clips + @GoldScoop)",
+      "when": "lunch break at Dollar General",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, muted but checked every 10 mins in restroom/stock room",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "before bed, wife asleep",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels (@finfluencer_marcus)",
+      "when": "morning commute on bus",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": -0.04,
+  "decision_style": "Follows the top-voted comments or 100+ retweeted posts instantly, no research.",
+  "life_event": "德裔移民，2018年来美，在Memphis的Dollar General做了4年副经理，二婚娶了本地会计Amanda（33岁，前夫是金融分析师），Amanda管着所有联名账户的钱，要求每次投资超$1000必须报备。2024年初Lukas刷到r/WallStreetBets上的置顶帖，说'Gold to $3000 by Easter, shorts are FUBAR'，还有Twitter KOL @GoldScoop晒了10倍杠杆赚$20万的截图，他当天偷偷下载Robinhood，用攒了2年的小费和退税共$15961，全仓买入SPDR Gold Shares (GLD)的2倍看涨期权。结果金价4月只涨到$2390，期权到期归零，他回家躲在阳台抽烟到凌晨2点不敢告诉Amanda。",
+  "voice_sample": "Scheiße… WSB said Easter was a lock. Did I misread the expiry date? Wait GoldScoop’s video said '2x calls for MEME rally spillover'… Why didn’t that happen? Wife’s gonna kill me if she checks my Venmo history for lunch receipts again…",
+  "_seed": "T5-FOMO-0203",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.24670092901215
+}

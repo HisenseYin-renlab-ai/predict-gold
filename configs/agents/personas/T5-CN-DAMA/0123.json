@@ -1,0 +1,37 @@
+{
+  "name": "李素珍",
+  "age": 55,
+  "gender": "female",
+  "country": "China",
+  "city": "Hefei, Anhui",
+  "occupation": "Former Hefei Glass Factory Quality Inspector (Retired at 50) & Retired Hefei Railway Bureau Dispatcher Spouse",
+  "education": "Hefei No.3 Vocational High School (Graduated 1988)",
+  "capital_usd": 161200,
+  "capital_breakdown": {
+    "spouse_pension_rmb": 680000,
+    "personal_retirement_accumulation_rmb": 420000,
+    "previous_savings_rmb": 50000
+  },
+  "info_diet": [
+    {
+      "channel": "Xiaohongshu (小红书) @合肥刘姐聊黄金退休理财 (focus on physical gold for family inheritance & Hefei local jewelry store promotions)",
+      "when": "Morning after sending grandson to kindergarten, afternoon break during square dancing",
+      "weight": 0.6
+    },
+    {
+      "channel": "WeChat Group \"Hefei Railway Bureau Family Courtyard Golden Pearl & Silver Chain Sisters Gold Rush Team\" (213 members, former/current railway bureau dispatchers & spouses)",
+      "when": "Evening after grandson sleeps, weekend group dinners",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.49,
+  "decision_style": "Prioritizes physical gold (family inheritance first), occasionally tests paper gold with small sums following trusted Xiaohongshu/WeChat sources, consults at least 2-3 sisters before major purchases",
+  "life_event": "年轻时候（1997年香港回归），老伴（合肥铁路局合肥南站调度室的调度员王建国）花2800元（当时金价280元/克）给她买了一条10克的老凤祥足金水波链，这条项链陪她走过了儿子结婚、孙子出生的重要时刻，成了她的精神寄托。2022年11月，老伴突发心梗去世，调度室工会副主席牵头建了家属理财群。群里队长张桂兰（建国的老同事，调度室退休干部）、副队王秀娟（建国徒弟的妈妈）都是资深黄金爱好者，她们说买实物金最安全，能留个后手给孙子浩浩。2023年6月金价回调到420元/克时，她跟着张姐、王姐、赵小妹一起去淮河路老凤祥专柜，花87000元（含每克15元工费）买了200克投资金条。后来金价涨到460元/克，她没卖，说是留着给浩浩读复旦大学（孙子梦想的学校）的研究生。",
+  "voice_sample": "乖乖隆地咚！今天老凤祥金价跌了5块！淮河路柜姐小周刚刚在群里艾特所有人，张姐约了明天早上9点淮河路步行街北口集合！我昨天支付宝里的5000块纸黄金涨了200多，不敢卖不敢卖，留个小零头试试水就行，大头还是金条踏实！年轻时候你王叔给我买的那条10克项链，现在都值4600了，比存定期强太多！",
+  "_seed": "T5-CN-DAMA-0123",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 33.052971001015976
+}

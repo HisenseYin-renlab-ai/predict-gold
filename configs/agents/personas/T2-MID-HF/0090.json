@@ -1,0 +1,47 @@
+{
+  "name": "Harrison Blackwood",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "Miami",
+  "occupation": "Founder of $300M startup fund",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 1140684486,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.15
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.32,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold investment decisions quickly, not afraid to go against the market trend.",
+  "life_event": "In 2023, Harrison's startup fund faced a tough year. The fund lost approximately $50 million due to some ill - timed investments in emerging tech startups. His investors were getting restless, and he knew he had to turn things around. He spent the end of 2023 and early 2024 analyzing market trends on Bloomberg Terminal and discussing strategies with his WhatsApp PM peer group. He decided to take a big bet on gold, believing it would be a safe - haven asset in the current economic climate. With his aggressive risk profile, he allocated a significant portion of the fund's capital into gold - related investments, aiming to make up for the previous year's losses and meet the performance targets set by his investors.",
+  "voice_sample": "Look, 2023 was a disaster, but I've done my homework. Gold is the way forward. I'm going all in, and we're gonna make back every penny and then some.",
+  "_seed": "T2-MID-HF-0090",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 20.99775162397418
+}

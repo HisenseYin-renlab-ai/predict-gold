@@ -1,0 +1,42 @@
+{
+  "name": "Cole Thibodeau",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Perth, Maine",
+  "occupation": "Junior Fisheries Quality Analyst (Coastal Seafoods Cooperative)",
+  "education": "Bachelor of Science in Marine Biology (University of Maine, Machias)",
+  "capital_usd": 35985,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-work shower + Reddit Premium offline feeds on lobster boat inspection commutes",
+      "weight": 0.35
+    },
+    {
+      "channel": "Junior Gold Miners ETF (GDXJ) Morningstar daily snapshot",
+      "when": "first coffee before co-op QA lab",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter mining analyst @GoldbugGordy",
+      "when": "inspection boat downtime",
+      "weight": 0.3
+    },
+    {
+      "channel": "Webull push notifications",
+      "when": "always, Do Not Disturb only during lobster grading",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.35,
+  "decision_style": "Adds 2-3x margin on junior Canadian explorers that @GoldbugGordy retweets or r/WallStreetBets flair 'DD: GOLDEN DRILL BIT'. Panic-sells at 12% drawdown, locks in tiny wins over 8% to 'prove he can time markets'.",
+  "life_event": "2024年7月，他的高中死党、在新不伦瑞克读地质工程实习的Jake Baxter，偷偷给他发了条Snapchat——带模糊的露头照片，说实习的加拿大新斯科舍小型勘探商NovaScotia Gold & Copper Corp（代码NSGC.CN）在布雷顿角附近钻到了高品位矿脉。当天Cole直接把自己攒了3年的应急渔船升级基金22,000刀加上Webull给的3倍可用保证金，全仓买了粉单NSGCF.OB。结果10天后公司发公告说之前的采样设备校准错误，品位数据虚高80%，股价暴跌76%，他账户浮亏到只剩11,200刀左右。之后他在家跟捕龙虾的老爸躲了3天喝啤酒，但还是忍不住把老爸刚打给他的季度渔船分红又投了进去。",
+  "voice_sample": "Yo NSGC.CN boys—wait NSGCF, right, US OTC—Gordy just retweeted that third-party lab rechecking the edge zone. Dude Jake swears there's a backup uncalibrated sample that's still hot. Tossed another $4k margin in, let's get that lobster boat sonar upgrade LETS GOOOO 🦞⛏️🚀",
+  "_seed": "T5-MINER-SPEC-0005",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 20.600517012062483
+}

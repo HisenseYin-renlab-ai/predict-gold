@@ -1,0 +1,37 @@
+{
+  "name": "Harrison Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Greenwich, CT",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 522714151,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "to gauge market sentiment",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.49,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his own analysis rather than following the crowd.",
+  "life_event": "In 2020, at the height of the pandemic, Harrison's gold - leaning fund had significant gains as gold prices soared. However, in 2022, the market conditions became more volatile. Harrison, with his strong conviction in the long - term value of gold, decided to return $150 million in capital to the fund's founders. This was a strategic move to reduce risk and protect the remaining assets. His decision was met with mixed reactions from the investment community. Some thought it was too cautious, while others praised his foresight. Despite the reduction in capital, Harrison remains confident in his investment approach and continues to actively manage the fund to achieve optimal returns.",
+  "voice_sample": "Look, I'm not here to follow the herd. Returning that capital was a calculated move. I believe in the long - term potential of gold, and we'll weather this storm just fine.",
+  "_seed": "T2-MID-HF-0076",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.563494331901893
+}

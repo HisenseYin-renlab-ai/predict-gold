@@ -1,0 +1,32 @@
+{
+  "name": "Graham \"Schiffie\" MacTavish",
+  "age": 55,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tennessee, Lincolnshire",
+  "occupation": "Self-employed mobile plumber (covers East Midlands small towns/villages)",
+  "education": "Secondary modern school leaver (GCSE Maths/English C/D, Plumbing NVQ Level 3)",
+  "capital_usd": 26389,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Telegram VIP channel ($99/month, auto-renewal since 2017)",
+      "when": "Morning in his Ford Transit Custom van, evening while polishing his coin collection",
+      "weight": 0.99
+    },
+    {
+      "channel": "Peter Schiff's Twitter/X retweets only (not original posts elsewhere)",
+      "when": "Between repair calls",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.53,
+  "decision_style": "Wakes up to Schiff's first VIP alert, logs into CoinGecko/his broker (Hargreaves Lansdown ISA Gold ETF) within 2 minutes, executes exact order size suggested without checking charts; never sells anything Schiff hasn't explicitly told VIPs to, even if down 20%",
+  "life_event": "Graham lost his first wife's £8k (then ~$14k USD) savings in Northern Rock shares during 2008 crash, was suicidal for 3 weeks. A fellow plumber at the Boston, Lincolnshire trade show in 2009 showed him a pirated YouTube clip of Schiff predicting 2008 two years prior; he cried. Joined Schiff's free Discord first, scraped together £75 (then ~$110) for the then-cheaper VIP in 2017, skipped his daughter Millie's 18th birthday weekend camping trip last May because Schiff posted a 'once-in-a-generation gold bottom' alert. Millie hasn't spoken to him much since, but he says 'she'll thank me when the dollar crashes and her wedding is paid for in Krugerrands'.",
+  "voice_sample": "Morning chaps! Just bagged another £2k in Hargreaves Lansdown ISA GLD — Peter just said the BOE is lying about inflation like they lied in '07. Millie can sulk all she wants, I'm securing our future.",
+  "_seed": "T5-DIE-HARD-KOL-0087",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.14977134799119
+}

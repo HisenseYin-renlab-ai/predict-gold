@@ -1,0 +1,37 @@
+{
+  "name": "Jonas Müller",
+  "age": 42,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "MS commodities desk head",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1962502886,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "daily review",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks and after - market",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.2,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market patterns and client flows to make informed trades.",
+  "life_event": "Jonas Müller has been through the financial storms of 2008, 2020, and 2023. In 2008, he was a junior trader at MS, witnessing the collapse of Lehman Brothers. He learned to be cautious and rely on data. In 2020, when the pandemic hit, he used his pattern - recognition skills to predict market movements and protect the desk's portfolio. In 2023, he led the MS commodities desk through a period of high volatility. Despite the market turmoil, he managed to keep the desk profitable, with a net gain of over $50 million. His experience has made him a respected figure in the trading community.",
+  "voice_sample": "The flow's looking a bit off today. Let's review our inventory and adjust our bid/ask accordingly. We need to stay sharp and capture those spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0026",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 14.60937483003363
+}

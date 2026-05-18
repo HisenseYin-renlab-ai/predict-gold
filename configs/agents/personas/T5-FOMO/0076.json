@@ -1,0 +1,42 @@
+{
+  "name": "Kelsey Marlow",
+  "age": 34,
+  "gender": "female",
+  "country": "USA",
+  "city": "Spokane WA",
+  "occupation": "Dental hygienist (currently unemployed 6 months)",
+  "education": "Associate of Applied Science in Dental Hygiene (Spokane Community College, 2015)",
+  "capital_usd": 28641,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (The Money GPS Gold Focus, Stacker News clips)",
+      "when": "9am-12pm resume gap check-ins",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "10:30pm after feeding rescue pitbull Luna",
+      "weight": 0.22
+    },
+    {
+      "channel": "Discord trading server (Pacific NW Metals Crew #intraday-gold-options)",
+      "when": "market open pre-brief +盘中",
+      "weight": 0.28
+    },
+    {
+      "channel": "Telegram trading group (FOMO Gold Traders Official)",
+      "when": "instant alerts ping always",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": -0.09,
+  "decision_style": "Lives on Telegram instant alerts, buys/sells short-term GLD/GC options within minutes of seeing a hot take. Tells herself it’s 'technical scalp trading' even when it’s just copy-pasting Discord trades.",
+  "life_event": "2024年2月因诊所财务优化被老板Ms. Henderson解雇，失业金刚好够还房贷+ Luna的狗粮。4月在TikTok刷到Spokane本地牙医助理转行炒期权赚首付的剪辑，顺藤摸瓜进了Pacific NW Metals Crew和FOMO Gold Traders Official。一开始只敢投500美元，跟着本地卡车司机兼群主Jake抄底GC看涨期权赚了1200，立刻把辞工前攒的首付备用金（除了留2k应急）都转进去，还刷了信用卡4k凑头寸，结果6月美联储意外鹰派讲话，跟着Jake全仓追涨的看涨期权3天内亏了9800。第二天躲在卫生间不敢查账单，但收盘前又忍不住在Telegram抄了个群里喊的'抄底双底'。",
+  "voice_sample": "Hey crew, Luna just chewed my slipper but whatever—FOMO Gold just pinged GC hit 2312 support, Jake in Discord said this is THE bounce before Fed pause rumors tomorrow. I’m throwing in $1,200 of my remaining tuition refund for a 1-week 2330 call, fingers crossed we claw back some of that last mess 🤞",
+  "_seed": "T5-FOMO-0076",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.191614391980693
+}

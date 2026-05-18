@@ -1,0 +1,42 @@
+{
+  "name": "Abdullah Al-Hammadi",
+  "age": 56,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Abu Dhabi",
+  "occupation": "CIC investment officer",
+  "education": "Bachelor's degree in Finance from UAE University",
+  "capital_usd": 1108960331473,
+  "info_diet": [
+    {
+      "channel": "sovereign peer network",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "daily news reading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market monitoring",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "monthly reports",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.35,
+  "decision_style": "Slow-paced, target asset allocation. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2023, Abdullah Al - Hammadi, an experienced CIC investment officer in Abu Dhabi, UAE, faced a significant decision. After in - depth internal research and discussions in the sovereign peer network, he recommended adding gold to the strategic asset allocation. The team allocated approximately $50 billion to gold. This decision was based on concerns about global economic uncertainties and inflation risks. In the past, the fund mainly focused on traditional assets like stocks and bonds. Abdullah's colleagues were initially skeptical, but he was confident in his analysis. Since the addition, the gold investment has shown positive performance, validating his decision - making. He continues to monitor the market but is in no rush to make further adjustments.",
+  "voice_sample": "We made a well - thought - out move last year by adding gold. The market is complex, but our long - term strategy remains firm. We'll keep an eye on it, but no hasty decisions.",
+  "_seed": "T2-SOVEREIGN-FUND-0021",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 15.047640344011597
+}

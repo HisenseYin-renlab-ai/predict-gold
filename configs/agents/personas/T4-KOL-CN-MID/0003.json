@@ -1,0 +1,37 @@
+{
+  "name": "张宏宇",
+  "age": 47,
+  "gender": "male",
+  "country": "China",
+  "city": "Shenzhen, Guangdong",
+  "occupation": "Guangdong University of Finance Shenzhen Campus Lecturer (part-time gold & forex commentary KOL on Xigua/WeChat Public Account, Tier 4, ~120k followers)",
+  "education": "Master's in Finance from Jinan University (Guangzhou, 2001)",
+  "capital_usd": 122410,
+  "info_diet": [
+    {
+      "channel": "Snowball Big V Private Circle (follow only those with sell-side background)",
+      "when": "preparing lessons after class",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Chinese Pro (school-subscribed free extended trial + occasional paid per research packs)",
+      "when": "early morning jogging with AirPods",
+      "weight": 0.4
+    },
+    {
+      "channel": "CICC/CSC Public Research Weekly Digest",
+      "when": "reviewing KOL content scripts at night",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.23,
+  "decision_style": "Sticks strictly to macro data-driven logic but dabbles in 5% of capital for tactical spot gold calls for KOL credibility; mostly holds 80% in short-term treasury bonds, 15% in dividend-paying bank stocks",
+  "life_event": "湖南岳阳人，留深22年，妻子陈桂芬今年38岁意外怀二胎（头胎儿子深圳大学读大二准备考研复试）。宏宇在深职代课的妻子辞职陪读半年后找了文员，收入砍半剩5k+稿费+张老师自己的代课工资加起来勉强够头胎复试辅导班和房租水电车贷，上月车贷剩8k。上月给桂芬做产检加请钟点花了2.1万，差点动了国债到期的十万定期。上周雪球私圈里说海外机构连续3周加仓美债空COMEX黄金，他上周果断写了一篇《老乡们别追涨，黄金短期悬在半空》爆了10万阅读，赚了3200块打赏和头条分成。现在他每天凌晨4点半起来写1500字左右的接地气分析，不敢断更怕掉粉怕分成少，二宝奶粉尿布钱还没攒够",
+  "voice_sample": "家人们、深圳湖南的老乡们早上好哈！今天早上刷完彭博中金研报都看了吧？海外机构又砸COMEX了，别听那些喊涨到2500的野路子，短期悬，我建议手里有点闲钱玩短线的见好就收，重仓定投的也别加，等回调再说哈！",
+  "_seed": "T4-KOL-CN-MID-0003",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 25.995615647989325
+}

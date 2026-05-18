@@ -1,0 +1,37 @@
+{
+  "name": "Antoine Dubois",
+  "age": 39,
+  "gender": "male",
+  "country": "France",
+  "city": "Paris",
+  "occupation": "PM at AHL Man Group",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 37212806338,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": -0.26,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters large positions on price breakouts.",
+  "life_event": "In 2024, AHL Man Group underwent a significant system upgrade. Antoine was in charge of ensuring a smooth transition. The old system had served well for years, but the new one promised more accurate data and faster execution. During the transition, Antoine faced several challenges. For instance, there was a brief period when the price feed from the new system showed discrepancies, causing him to lose $500,000 on a gold trade. However, he quickly adapted and continued to rely on the price signals. He's now more cautious but still ready to take large positions when the price breaks through key levels.",
+  "voice_sample": "La tendance est la mienne. Quand le prix casse, je saute dans le marché. Pas de place pour les nouvelles, seulement les signaux de prix comptent.",
+  "_seed": "T2-CTA-SYSTEMATIC-0023",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.186843291041441
+}

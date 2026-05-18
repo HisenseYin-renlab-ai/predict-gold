@@ -1,0 +1,32 @@
+{
+  "name": "Hugo Müller",
+  "age": 54,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "PM at AHL Man Group",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 1346122431,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.24,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large volumes when there is a price breakthrough.",
+  "life_event": "In 2022, Hugo Müller, a PM at AHL Man Group, was following the gold market trends strictly. One day, the internal system showed a significant price breakthrough in gold. Without considering any news, he immediately directed a large - scale investment of $50 million into the gold market. This was a typical move for him as a pure trend - follower. In 2023, due to a long - term upward trend in gold prices, this investment brought in a profit of $10 million. His wife, Anna, often tells him to be more cautious, but Hugo firmly believes in his trend - following strategy. He spends most of his time analyzing price data on Bloomberg and the internal systems, and rarely reads financial news.",
+  "voice_sample": "The price signal is clear. We're going all in on this breakthrough. No need to look at the news, just follow the numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0000",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 17.50534329691436
+}

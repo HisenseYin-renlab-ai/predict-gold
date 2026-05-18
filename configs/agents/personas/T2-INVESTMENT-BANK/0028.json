@@ -1,0 +1,42 @@
+{
+  "name": "Lukas Müller",
+  "age": 33,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "Senior trader at GS commodities",
+  "education": "Master's degree in Finance from the University of Zurich",
+  "capital_usd": 3440655709,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "daily morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "for real - time market data",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "off - trading hours",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.02,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and internal research.",
+  "life_event": "Lukas Müller was recently hired as a senior trader at GS commodities in Zurich. It's 2024, and he's tasked with building his trading book from scratch. In his first month, he lost $500,000 due to a miscalculation in the silver market. His manager, Anna Weber, was understanding but emphasized the need for more accurate analysis. Lukas then spent hours poring over internal research reports and using Bloomberg Terminal data. He identified a profitable spread opportunity in gold futures. By the end of the second month, he managed to turn things around and made a profit of $1.2 million, slowly building his reputation within the firm.",
+  "voice_sample": "The flow in the gold market looks promising. I'm keeping a close eye on the bid/ask spread and adjusting our inventory accordingly to capture those spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0028",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 15.659171665087342
+}

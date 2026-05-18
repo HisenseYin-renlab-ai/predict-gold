@@ -1,0 +1,42 @@
+{
+  "name": "Kai Wong",
+  "age": 48,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master of Finance from the University of Hong Kong",
+  "capital_usd": 1184902930,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during workdays",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "in spare time",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.38,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on personal judgment rather than following the crowd.",
+  "life_event": "In 2023, Kai's fund had a tough year, losing approximately $50 million due to miscalculations in gold price movements. He felt the pressure as investors started to question his abilities. In early 2024, he attended the Sohn conference and got new insights from some industry experts. He decided to double - down on gold investments, putting around $200 million into gold futures. His team was skeptical, but he was confident in his analysis. He's under intense pressure to turn things around this year and meet the fund's performance targets. His family, especially his wife Mei, is also worried about the situation, constantly asking about the fund's progress.",
+  "voice_sample": "I know last year was a disaster, but I've done my research. Gold is the way to go. We're going all in and we're gonna make back every single cent we lost.",
+  "_seed": "T2-MID-HF-0114",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.125695170951076
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Declan O'Leary",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "Rural Elk County, Pennsylvania",
+  "occupation": "Self-employed thatching & reclamation stone mason (dual-trade)",
+  "education": "City & Guilds Level 3 in Heritage Stonemasonry (Manchester College)",
+  "capital_usd": 39520,
+  "info_diet": [
+    {
+      "channel": "UK-based KOL 'Gareth The Gold Whisperer' private Telegram channel 'Golden Horde Vault'",
+      "when": "lunch breaks on scaffolding/phone checks every 20 mins even when troweling lime mortar",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.71,
+  "decision_style": "Scans Gareth The Gold Whisperer's channel exclusively, clicks through the affiliate Bitcoin IRA→Gold Futures swap link every time Gareth drops a bullish meme; leaves 3-5 emojis (🔥🦾💰) in comments within 10 seconds of any gold content, calls Gareth 'my Northern Irish financial guardian' to his only regular local friend Jake the farrier.",
+  "life_event": "Declan moved from Manchester, UK, to rural Elk County PA in 2021 after bidding on a dilapidated 1870s Irish immigrant stone cottage at auction for £22k ($26,500 USD at the time). 2023 April he found Gareth The Gold Whisperer on TikTok, dropped £100 ($122 USD) lifetime membership within 24 hours. By October 2023 Gareth's consecutive bullish GLD futures calls made him gain $7,200, which he used to rebuild the cottage's chimney stack. In March 2024 Gareth hyped a 'secret Fed leak' leveraged gold mining ETF position, Declan put all remaining cottage contingency ($11,800) in, lost $9,100 in 2 days, but still commented 'love you mate, just a dip! Long live the Horde' with a 🦾 and 🐎.",
+  "voice_sample": "Oi mate—Gareth just posted the three-leaf clover meme! That means he’s locked in a triple-digit move by end of week. Swapping my last cottage savings (wait no, just that leftover farrier deposit) into that leveraged NUGT-like thing he linked—see you at the top lads 🔥🔥🔥",
+  "_seed": "T5-DIE-HARD-KOL-0155",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.40883655997459
+}

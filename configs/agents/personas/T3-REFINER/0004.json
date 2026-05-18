@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "USA",
+  "city": "Perth",
+  "occupation": "Trader at Tanaka Kikinzoku",
+  "education": "Bachelor's degree in Business Administration from the University of Washington",
+  "capital_usd": 761970613,
+  "info_diet": [
+    {
+      "channel": "client flow data",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "industry trade publications",
+      "when": "weekly review",
+      "weight": 0.3
+    },
+    {
+      "channel": "LBMA news",
+      "when": "morning briefing",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.04,
+  "decision_style": "Makes decisions based on in - depth analysis of data and industry trends. Avoids hasty actions and follows a well - thought - out strategy.",
+  "life_event": "In 2022, Tanaka Kikinzoku decided to expand its refining capacity. Harold, as a key trader, was involved in this project. The expansion cost around $15 million and was expected to increase the annual refining output by 20%. However, during the construction, they faced some technical difficulties, which led to a three - month delay. Harold had to coordinate with different departments to ensure the smooth progress. The expansion was finally completed in early 2023. Although it increased the company's production capacity, the market demand didn't rise as expected immediately. Harold is now closely monitoring the client flow data to adjust the trading strategy.",
+  "voice_sample": "Well, the refinery expansion was a big move. We spent a fortune on it. Now we've got to keep an eye on the client data and industry trends to make the most of this new capacity.",
+  "_seed": "T3-REFINER-0004",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 16.600655285059474
+}

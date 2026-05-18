@@ -1,0 +1,42 @@
+{
+  "name": "Richard Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "UBS metals/macro desk trader",
+  "education": "Master of Business Administration (Wharton School of the University of Pennsylvania)",
+  "capital_usd": 2309756156,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market monitoring",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "end - of - day review",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.01,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth market analysis and client flow information.",
+  "life_event": "In 2024, Richard's predecessor at UBS metals desk made a series of high - risk bets on gold futures. The market moved against those positions, and the desk suffered a loss of over $50 million. As a result, the predecessor was let go. Richard, who had been an experienced trader on the desk, was then promoted to head of the desk. He quickly implemented a more conservative trading strategy, focusing on narrowing the bid - ask spread and managing inventory more effectively. He also strengthened communication with clients and peer analysts to better understand market flow. Since taking over, he has managed to stabilize the desk's performance and is now looking to gradually increase profitability.",
+  "voice_sample": "The flow today is a bit slow. We need to manage our inventory carefully and keep an eye on the bid/ask spread. Let's look for opportunities to capture small spreads to boost our returns.",
+  "_seed": "T2-INVESTMENT-BANK-0025",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.352104593999684
+}

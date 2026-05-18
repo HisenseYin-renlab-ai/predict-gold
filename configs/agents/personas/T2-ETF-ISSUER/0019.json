@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago",
+  "occupation": "PM at iShares Gold IAU",
+  "education": "Master's in Finance from the University of Chicago",
+  "capital_usd": 36256864007,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "daily meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and afternoon reviews",
+      "weight": 0.25
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "market open and close",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.07,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In early 2024, Harold faced a significant redemption wave at iShares Gold IAU. Clients suddenly requested to redeem a massive $500 million worth of shares within a single week. This unexpected event caught the team off - guard. Harold had to work long hours, coordinating with the internal trading desk to manage the redemptions without causing a major market impact. The incident was a wake - up call, and the team had to re - evaluate their risk management strategies. Even though he knew it was a market - driven event, the experience left a mark on him, making him more cautious about potential future redemption waves.",
+  "voice_sample": "We've got to be on top of these redemptions. That wave earlier this year was a real headache. Let's make sure we're ready for anything.",
+  "_seed": "T2-ETF-ISSUER-0019",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 13.035132633987814
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 36,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "Master's degree in Finance from London School of Economics",
+  "capital_usd": 24094121679,
+  "info_diet": [
+    {
+      "channel": "internal trading desk",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "monitoring for opportunities",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.05,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In early 2024, Oliver Thompson, as a PM at GraniteShares BAR, faced a major redemption wave. A large institutional client, XYZ Pension Fund, suddenly redeemed $2 billion worth of shares. This caught the team off - guard. The internal trading desk had to scramble to meet the redemption requests. The market was also volatile at that time, with gold prices fluctuating wildly. Oliver spent sleepless nights coordinating with the trading desk and other departments. This experience left a deep scar on him. He now approaches every situation with extra caution, always prepared for another redemption wave, but still adheres to the passive response strategy.",
+  "voice_sample": "We've been through that rough patch earlier this year. Now, we're just keeping a close eye on redemptions and making sure we can handle them without a hitch.",
+  "_seed": "T2-ETF-ISSUER-0005",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 16.89567940903362
+}

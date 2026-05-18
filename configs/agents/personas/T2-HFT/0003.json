@@ -1,0 +1,27 @@
+{
+  "name": "Jasper van der Meer",
+  "age": 36,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "occupation": "Hudson River trader",
+  "education": "Master's degree in Financial Engineering from the University of Amsterdam",
+  "capital_usd": 4594503399,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": 0.03,
+  "decision_style": "Focuses on latency and queue position rather than market fundamentals. Makes trades based on spread and rebate opportunities.",
+  "life_event": "In 2022, Jasper was working on a high - frequency trading strategy. He invested heavily in upgrading his trading infrastructure to reduce latency. The project cost him around $500,000. One day, a competitor managed to get a better queue position on a major gold trade. Jasper's system was slightly slower, and he missed out on a spread opportunity that could have earned him $200,000. This incident made him even more determined to optimize his latency. His wife, Elise, often reminds him to take a break from constantly monitoring the direct exchange feed, but he can't help it as his livelihood depends on those split - second advantages.",
+  "voice_sample": "That latency is killing me! I need to be at the front of that queue, or we're losing money. No time for fundamentals, just get me in there fast.",
+  "_seed": "T2-HFT-0003",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 16.048737795907073
+}

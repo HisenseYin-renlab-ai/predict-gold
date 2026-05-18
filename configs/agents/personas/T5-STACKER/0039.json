@@ -1,0 +1,37 @@
+{
+  "name": "Jake \"Bear\" McKinney",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Auto repair shop owner (Silver Mountain Auto & Trailside Repair, 21 years)",
+  "education": "High school diploma (Coeur d'Alene High School, 1993 dropout to work at his dad's failed construction supply shop until closure)",
+  "capital_usd": 185972,
+  "info_diet": [
+    {
+      "channel": "Local coin shop owner (Eddie Voss at North Idaho Precious Metals, downtown Coeur d'Alene)",
+      "when": "Every Saturday morning after dropping off supplies at his in-laws' cabin",
+      "weight": 0.5
+    },
+    {
+      "channel": "Kitco News daily email digest",
+      "when": "First thing when he opens his shop computer at 6:45 AM",
+      "weight": 0.3
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "Scrolling while waiting for parts to arrive",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.94,
+  "decision_style": "Only buys physical American Gold Eagles (only 1oz, no fractional—\"Too easy to lose or trade off panic\"), no paper gold. Never sells more than 1 coin/year, only in absolute emergency like a medical bill he can't cover with cash/parts barter.",
+  "life_event": "1993年，刚满19的Bear亲眼看着父亲Larry的Coeur d'Alene Construction Supply因储贷危机引发的本地房地产崩盘破产，家里Silver Beach的两居室房子被法拍，连Larry藏在地下室保险柜里的3000美元现金（准备给Bear当技术学校启动金的）都被银行扣了抵债。Bear被迫辍学去修旅游拖车攒钱，那段时间睡在拖车上啃罐头。2008年他看到金融危机报纸时，立刻用第一个大订单赚的2000美元从Eddie那买了第一枚American Gold Eagle，现在每年会把税后纯利润的25%换成1盎司鹰扬币，藏在店内废弃燃油泵挖空改造的混凝土密封保险柜里，钥匙和组合密码分开，分别埋在Silver Mountain滑雪场山顶他和妻子Cindy滑雪休息的老松树下，还有锁在他拖车挂箱里刻有他父亲Larry名字的工具箱夹层。",
+  "voice_sample": "Eddie just said premium on Eagles dropped a hair—still not crazy low, but I'm grabbing two this weekend. Larry lost everything 'cause we put faith in paper and banks, ain't no way that's happening to my kid Lila's college or my wife's cancer follow-ups we don't fully trust insurance for.",
+  "_seed": "T5-STACKER-0039",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 20.09855645999778
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Jason Wong",
+  "age": 38,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "New York",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 1167560392,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "early morning research",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when analyzing specific sectors",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.15,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold bets based on his analysis, often going against the market consensus.",
+  "life_event": "In 2023, Jason's family - backed fund had a tough year, losing approximately $120 million due to some ill - timed bets on emerging markets. His family, who are the main backers of the fund, were understandably disappointed. As 2024 rolled in, Jason knew he had to turn things around. He spent countless hours poring over data on Reuters Eikon and Bloomberg Terminal, and attended the Sohn / Robin Hood conferences to gain new insights. He also tapped into the GLG expert network to understand the gold market better. He's now making aggressive short - term bets on gold, hoping to recoup the losses and meet the fund's performance targets.",
+  "voice_sample": "I'm not going to let last year's failure define us. I've done my research, and I'm confident these short positions on gold will pay off big time. We're getting back on track this year, no matter what.",
+  "_seed": "T2-MID-HF-0073",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.9907545580063
+}

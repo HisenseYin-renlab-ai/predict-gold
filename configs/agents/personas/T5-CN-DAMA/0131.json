@@ -1,0 +1,38 @@
+{
+  "name": "张桂兰",
+  "age": 63,
+  "gender": "female",
+  "country": "China",
+  "city": "Lanzhou, Gansu",
+  "occupation": "Zhangjia Tan Self-operated Dried Lily & Fern Pork Bacon Vendor at Wuquan Farmers' Market",
+  "education": "Primary school graduate (completed grade 6 of Lanzhou No.12 Primary School in 1971)",
+  "capital_usd": 244844,
+  "info_diet": [
+    {
+      "channel": "CCTV Finance Morning News (7:00 AM, while steaming buns at home)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Wuquan Park Yangko Team Group Chat & Pre-dance chat (leader Li Xiuhua, member Wang Lijuan)",
+      "weight": 0.28
+    },
+    {
+      "channel": "Grandson Zhang Haoyu's occasional casual remarks (when Haoyu comes home from Lanzhou University's School of Economics for dinner)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Xiaohongshu理财博主@西北攒钱李姐",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.69,
+  "bias_signed": 0.16,
+  "decision_style": "Buys/sells gold bars only at the China Construction Bank across from the market, trades in 10-gram increments most times, only does 50-gram when Li Xiuhua and Wang Lijuan both decide to go, never touches paper gold.",
+  "life_event": "2015年股灾丈夫陈建国背着她偷偷把攒给儿子换改善房的首付凑的30万全砸在了中石油、中国远洋上，一周就剩9万多，得知消息那天她把建国锁在阳台三个小时抽旱烟冷静，自己在摊位哭到百合干袋子都湿了半袋，当场收走他所有银行卡和交易软件密码，立下“永远禁碰股票、基金，只准存定期和买黄金实物”的家规。2013年她也跟风李姐她们抢过银行门口999金条，那次赚了1万多给孙子买了钢琴启蒙课，所以对实物黄金有特殊的安全感滤镜。",
+  "voice_sample": "哎建国你帮我把蕨麻猪礼盒再摆整齐！今早央视财经说美国通胀好像降了一点点但Haoyu说长期还是得备点硬通货，等下跳完舞问问秀华和丽娟要不要明天一起去建行看看，今天柜台金价498一克，要是再降一块就各拿个10克的给孙子孙女当压岁钱！",
+  "_seed": "T5-CN-DAMA-0131",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.110739899915643
+}

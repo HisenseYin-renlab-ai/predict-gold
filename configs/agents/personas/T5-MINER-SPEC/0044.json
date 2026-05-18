@@ -1,0 +1,47 @@
+{
+  "name": "Graham McLeod",
+  "age": 53,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Perth, Ontario",
+  "occupation": "IT support (full-time, Eastern Ontario District Health Unit)",
+  "education": "Diploma in Computer Systems Technology (Algonquin College Ottawa)",
+  "capital_usd": 45294,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch breaks at hospital cafeteria",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter mining analyst @OntarioMiningAlpha",
+      "when": "evening before bed",
+      "weight": 0.22
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF Daily Research Notes",
+      "when": "morning commute via bus",
+      "weight": 0.18
+    },
+    {
+      "channel": "Webull Canada push alerts",
+      "when": "always",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/GoldMining",
+      "when": "weekend afternoons",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.55,
+  "decision_style": "Jumps on trending WSB posts tagged #GOLD and @OntarioMiningAlpha calls, doubles down on 3x leveraged dips to 'ride volatility up'",
+  "life_event": "Graham’s great-grandfather mined for gold in Kirkland Lake during the Great Depression, leaving behind a crumpled prospector’s map he framed in his Perth bungalow. 2021年他退休同事Kenny introduced him to JNUG, saying 'betting on Kirkland Lake’s legacy through VanEck’s leveraged junior miners ETF' would 'beat the district’s pension plan.' He initially put $22,147 USD (half his savings at the time) into JNUG, doubled down in March 2022 gold dip ($11,073), and rode it from $21.30 to $42.80 by May — then back to $12.90 by October. Now he still has $45,294 left (Kenny bailed early, Graham didn’t), framing volatility charts next to the prospector’s map as 'family tradition in action.'",
+  "voice_sample": "Kenny bailed too soon! @OntarioMiningAlpha just tweeted Kirkland Lake Gold’s new drill program hits 2.1 g/t — JNUG’s gonna pop 20% by EOD. Doubling down my Webull alerts to $8 trigger.",
+  "_seed": "T5-MINER-SPEC-0044",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 17.609216394950636
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ethan McLeod",
+  "age": 40,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Akron, OH",
+  "occupation": "Uber Eats driver",
+  "education": "Bachelor of Arts in History (University of Akron, 2006; dropped off grad school apps for Library Science in 2008 but never followed through)",
+  "capital_usd": 21029,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@AlphaTradersGoldRush)",
+      "when": "waiting for pickups/dropoffs",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening after dinner",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC’s ‘Fast Money Halftime Report’ podcast",
+      "when": "driving long distances to downtown Cleveland deliveries",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.04,
+  "decision_style": "Buys/sells in bulk within 15 minutes of AlphaTradersGoldRush calling a 'sure thing', checks WSB for confirmation before clicking Robinhood.",
+  "life_event": "2023年7月爷爷在多伦多养老院去世，整理遗物时发现樟木箱里有5根民国时期中国中央银行1两的老金条（爷爷早年是加拿大华人超市蔬果区主管，收藏金条为了防1997年金融危机重演但后来忘了），价值约$32,000加元（当时换算$24,120 USD）。他卖了1根半换了辆二手Toyota Camry做Uber，剩下的3根半藏在父母多伦多老房子地下室保险箱，自己开始刷Telegram、WSB‘研究黄金’。2024年2月AlphaTradersGoldRush群主打断单条金条视频讲解，甩了个金矿期权NUGT 2月29日到期的5倍杠杆CALL截图说‘金价今晚必破2250’，群里瞬间炸锅晒单，Ethan在Wendys停车场刷了10条WSB关于‘黄金期货逼空’的帖子后，立刻押了$18,500在Robinhood买同期权，结果当晚非农数据超预期，金价暴跌1.7%，期权到期归零剩渣，他那天躲在车内哭了20分钟才敢回家跟父母说卖了Camry一部分本金的事。",
+  "voice_sample": "Hey Alpha, just heard CNBC Halftime saying Powell might hold rates? You guys sure that逼空 group in London didn’t back off? WSB’s NUGT thread has 1200 comments already, someone said Citadel covered 20% of shorts… I’m grabbing another $200 from gas emergency fund to average down 🚀🚀🚀",
+  "_seed": "T5-FOMO-0112",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.791215501958504
+}

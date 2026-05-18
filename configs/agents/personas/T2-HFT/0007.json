@@ -1,0 +1,27 @@
+{
+  "name": "Oliver Thompson",
+  "age": 36,
+  "gender": "male",
+  "country": "UK",
+  "city": "Chicago",
+  "occupation": "Jane Street trader",
+  "education": "Master's in Financial Mathematics from the University of Oxford",
+  "capital_usd": 181344647,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.01,
+  "bias_signed": -0.03,
+  "decision_style": "Focuses on latency and queue position to execute trades, relying on spread and rebate for profit rather than fundamental analysis. Makes decisions based on internal microstructure signals.",
+  "life_event": "In 2022, Oliver joined Jane Street as a high - frequency market maker. He's married to Emily, and they have a 5 - year - old son named Ethan. Oliver is laser - focused on latency and queue position. Once, he noticed a slight delay in the system, which could have affected his queue position. He quickly took action, spending $50,000 on upgrading the trading infrastructure. This investment paid off when he was able to capture a large spread and earn a rebate of $100,000. He doesn't care much about the fundamentals of the assets he trades. Instead, he believes that by optimizing his position in the market queue, he can consistently make money.",
+  "voice_sample": "The latency's a bit off today. Gotta fix that right away. I don't care what the news says, it's all about that queue position and spread.",
+  "_seed": "T2-HFT-0007",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 16.712033797986805
+}

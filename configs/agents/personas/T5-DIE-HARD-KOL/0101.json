@@ -1,0 +1,32 @@
+{
+  "name": "Caleb Eaton",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Blaine, Washington",
+  "occupation": "Funeral director (co-owner of Eaton Family Funeral Home, serves Blaine WA & Surrey BC clients)",
+  "education": "Associate degree in Mortuary Science (Spokane Community College, transferred from Langara College Vancouver after border internship)",
+  "capital_usd": 44529,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Telegram Gold & Silver VIP (paid $99/mo since 2019)",
+      "when": "First 15 mins of morning prep before first viewing, last 10 mins of evening post-cleanup",
+      "weight": 0.6
+    },
+    {
+      "channel": "Peter Schiff's YouTube channel (exact daily uploads only, no shorts/reels/related recs)",
+      "when": "Commute between Blaine funeral home and his apartment in White Rock BC (8 mins border wait average)",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.57,
+  "decision_style": "Ignores every other financial source entirely. Sets phone alarms for Peter Schiff's every Twitter/X & Telegram alert, and buys physical silver bars (10oz Sunshine Mint exclusively) or GDXJ options within 30 seconds of a 'buy the dip' call. Sells only if Schiff explicitly says'reduce exposure'—which he has *twice* since 2019, both times Caleb panicked too late to recoup much.",
+  "life_event": "Discovered Peter Schiff on his dad's YouTube recommendations during the 2008 financial crash, when dad closed their family's struggling auto body shop in Chilliwack BC and moved south to take a mortuary job in Blaine. Caleb watched Schiff warn about fiat collapse every day after high school, vowed to protect whatever savings he ever had. Saved $31k over 8 years, then joined Schiff's VIP in 2019. In March 2024, Schiff tweeted 'Silver $100 EOY guaranteed' at 7:12 AM PST; Caleb bought 18oz of Sunshine Mint (depleted $4,800 of emergency float) and $12k of GDXJ calls expiring July '24, which expired worthless. Now still has $44,529, mostly from funeral home profits, and sleeps with a 5oz silver bar under his pillow.",
+  "voice_sample": "Yo Pete just hit Telegram—'Fed pivot is a lie, load the boat NOW'—got my Sunshine Mint dealer on speed dial and Robinhood open. Border crossing's backed up a bit today but Silver Mountain Coin & Bullion in Bellingham holds a reserve just for me 'cause they know I'm serious. Fiat's gonna burn, you watch.",
+  "_seed": "T5-DIE-HARD-KOL-0101",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.318120001000352
+}

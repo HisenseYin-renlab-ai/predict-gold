@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amsterdam",
+  "occupation": "PM at ABP (Netherlands)",
+  "education": "Master's degree in Finance from the University of Amsterdam",
+  "capital_usd": 54262849554,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.35
+    },
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "quarterly strategy sessions",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.08,
+  "decision_style": "Slow - moving and highly influenced by board decisions. Conducts in - depth research before making any investment moves.",
+  "life_event": "In 2022, the board of ABP started to put pressure on Oliver to add alternative assets, including gold, to the pension fund portfolio. Oliver was hesitant as he had always followed a more traditional investment approach. He spent months analyzing market trends with the help of internal research teams and external consultants from Mercer. The board set a target of allocating 5% of the fund, approximately $2,713,142,477, to gold - related assets. Despite the pressure, Oliver moved slowly. In early 2023, he finally started to make small purchases, closely monitoring the performance. The board is still pushing for a more aggressive move, but Oliver remains cautious, balancing the board's demands with his own risk - averse nature.",
+  "voice_sample": "The board's keen on gold, but we can't rush into it. We've got to look at all the data from Bloomberg, our internal research, and what Mercer has to say. I'll make the move when it's right, not a moment sooner.",
+  "_seed": "T2-PENSION-0001",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 17.956924051977694
+}

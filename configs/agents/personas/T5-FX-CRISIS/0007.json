@@ -1,0 +1,32 @@
+{
+  "name": "Chinedu Obiagwu",
+  "age": 37,
+  "gender": "male",
+  "country": "Nigeria",
+  "city": "Lagos (Isolo GRA)",
+  "occupation": "Government primary school Grade 5 Math teacher (salary increasingly delayed/unstable)",
+  "education": "Bachelor of Education (Mathematics) from University of Lagos College of Education",
+  "capital_usd": 5367,
+  "info_diet": [
+    {
+      "channel": "BusinessDay Nigeria WhatsApp Black Market FX Alert + YouTube Shorts (local anchors)",
+      "when": "morning okada commute, 10-minute break between classes",
+      "weight": 0.55
+    },
+    {
+      "channel": "Isolo GRA Primary & Secondary Teachers Association + Community Traders Gold Swap WhatsApp Group",
+      "when": "evening after grading homework, weekend before visiting Balogun or Ikoyi gold markets",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.65,
+  "bias_signed": 0.57,
+  "decision_style": "Waits for BusinessDay to confirm黑市vs官方USD汇率波动≤0.4%Naira/g, checks WhatsApp group for Olawale (Ikoyi Goldsmith Palace apprentice neighbor)’s 0.8% internal discount before swapping奈拉现金",
+  "life_event": "拉各斯伊索洛GRA小学任教11年的伊博族老师，2023年4月官方月薪38万奈拉≈$760，奈拉黑市从₦500/USD一年内跌到2024年4月的₦1680/USD，累计贬值70.2%。老婆Amara是Isolo Road Block 2卖手工棕榈油皂的商贩，邻居Olawale能拿到黄金店内部换购价。2024年1月起，Chinedu每月把除开2万奈拉生活费、1万奈拉儿子Kelechi高中预交书本费、5千奈拉棚户区半间房租金外的所有工资，换成0.5g的Au999实心饰条（可剪零救急），到4月已攒27条。上周Amara把卖皂攒的87,000奈拉也让他换成了2条饰条，现在他批改作业时总会摸一摸抽屉底层垫作业纸的粗麻布包。",
+  "voice_sample": "*批改作业时，摩的发动机声从窗外传来，手机BusinessDay alert振动，布包里的饰条沙沙作响* Olawale说Ikoyi店今天Au999稳在₦82,000/g，汇率黑市刚才跳了一点点现在又落回₦1675，明天周六市场应该不会涨了，放学带Amara卖剩下的10块皂，凑够钱再换半条。",
+  "_seed": "T5-FX-CRISIS-0007",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 28.88618473696988
+}

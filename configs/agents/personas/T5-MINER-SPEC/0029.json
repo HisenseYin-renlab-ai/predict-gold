@@ -1,0 +1,42 @@
+{
+  "name": "Lila Mae Harper",
+  "age": 26,
+  "gender": "female",
+  "country": "USA",
+  "city": "Perth, New York",
+  "occupation": "Junior analyst at a small regional sustainable forestry consulting firm",
+  "education": "Bachelor’s in Environmental Science (SUNY Plattsburgh, cum laude)",
+  "capital_usd": 18472,
+  "info_diet": [
+    {
+      "channel": "Webull gold/ junior miner real-time alerts",
+      "when": "9-5 forestry field prep + commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets daily DD/comments on juniors",
+      "when": "lunch at field office picnic tables",
+      "weight": 0.3
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ) weekly summary PDF",
+      "when": "Sunday evening bed prep",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter mining analyst @GoldBugJake (retired Canadian geologist)",
+      "when": "gym treadmill cool-down",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.24,
+  "decision_style": "Follows GDXJ trend direction but picks random juniors with @GoldBugJake mentions + Discord pump whispers; uses 2x Webull margin on 60% of her gold bets",
+  "life_event": "Lila joined the Discord *'GDXJ Rocket Fuel Juniors'* last March after her Plattsburgh roommate Jake (not the Twitter guy) made $12k on a $1.2k margin bet on a Nevada explorer last year. In July 2024, she used $7k of her saved wedding/down payment buffer to margin 2x buy 1,120 shares of Northern Nevada Star Explorers (NNSE) after Discord mod *'PyroGeologist'* leaked a fake 'initial drill hit hint' — stock tanked 72% that week, wiping out $9,080 (including margin interest). She still checks the Discord every 10 mins, now capping individual margin bets at $800 and secretly journaling 'win/loss streaks' in a forestry field notebook.",
+  "voice_sample": "Yo @GDXJRFam — Pyro just posted satellite imagery of NNSE Nevada pad? Y’all seeing that anomaly? Gonna throw $800 + 2x margin again, no biggie, buffer’s still there… mostly 😬 #juniorminers #goldrocket",
+  "_seed": "T5-MINER-SPEC-0029",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 15.615989041049033
+}

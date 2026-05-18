@@ -1,0 +1,27 @@
+{
+  "name": "Randy Miller",
+  "age": 53,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bird-in-Hand, Lancaster County, Pennsylvania",
+  "occupation": "Master plumber (self-employed, Miller Plumbing Service LLC since 2002)",
+  "education": "High school diploma + 4-year plumbing apprenticeship (Lancaster Central Career & Technology Center)",
+  "capital_usd": 49470,
+  "info_diet": [
+    {
+      "channel": "@zerohedge Twitter only",
+      "when": "every 15 mins on job breaks/checking texts, morning commute 6:15-6:45 AM with Twitter Spaces replaying ZeroHedge's 'Early Look' podcast clips",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.49,
+  "decision_style": "Follows @zerohedge’s every gold-related tweet immediately with no due diligence; refers to it as “ZH’s straight pipe to the Fed’s lies.”",
+  "life_event": "2002年接过父亲的小型plumbing shop执照创业，老婆Martha是Lititz Hershey Creamery的兼职簿记员，儿子28岁在Local dairy farm当挤奶工助手，女儿24岁在匹兹堡社区大学读护理预科。听ZeroHedge早晨podcast十年如一日，手机里只装了Twitter，屏蔽了Robinhood、Coinbase以外的所有财经APP。2020年疫情初期，偶像发推称“纸币印得比马桶水还多，黄金1700美元是世纪地板”，他挪用了刚批下来的$19,200 PPP贷款还完房租后，全部梭哈了SPDR Gold Shares（GLD），2021年黄金涨到2075美元时偶像没喊卖但暗示回调，他提前抛了赚了$12,800，后来2022年加息前偶像喊清仓部分，他剩了$2,400的底仓。现在攒了21年plumbing血汗钱的$47,070加上之前剩的底仓变现的$2,400，全部可投资资金49,470美元，攥着等偶像的下一条黄金抄底指令。",
+  "voice_sample": "Hey Mar, you seen ZH’s latest tweet? Gold dipped $12 this morning 'cause Powell’s mouth ran off again about tapering. Man says we stack physical bars NOW, I’mma call Lititz’s precious metals guy first thing after I unclog the Miller’s dairy barn drain. Ain’t no other source gonna tell me sh*t about money. ZH’s been right for ten years, who am I to doubt?",
+  "_seed": "T5-DIE-HARD-KOL-0174",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 38.21315585891716
+}

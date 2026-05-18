@@ -1,0 +1,27 @@
+{
+  "name": "Élodie Dubois",
+  "age": 37,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Seattle, Washington",
+  "occupation": "Canadian Consulate General, Seattle – Protocol Coordinator (GS-9 equivalent, civil servant, TN visa holder)",
+  "education": "Bachelor of International Relations (University of British Columbia, Vancouver)",
+  "capital_usd": 2572,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum (Canadian subforum only, ~10 posts skimmed per month on 'passive gold DCA thread'), plus 1 inflation book read in 2022",
+      "when": "Sunday morning lattes at Volunteer Park Café (if no consulate event)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.04,
+  "decision_style": "No active trades. Only automated $45 weekly CAD-converted USD DCA into PHYS (Sprott Physical Gold Trust) via Questrade self-directed RRSP. Checks balance once every 3 months during tax prep draft.",
+  "life_event": "Elodie lives in Capitol Hill basement suite with her 6-year-old tabby cat Mochi, moved to Seattle 2021 on TN visa. 2022 saw B.C. property tax jump 18% for her childhood Vancouver condo (rented to her sister Sophie), so read *The Inflation Myth and the Reality of Rising Prices* by John Mauldin at a local library sale. Didn't panic, just set up PHYS auto-DCA ($45 CAD → ~33 USD back then) that's stuck through rate hikes and 2023 gold dips/rallies. The thread on Bogleheads convinced her 1-3% of RRSP in physical gold-backed ETF is safe inflation hedge, no changes needed.",
+  "voice_sample": "Oh right, gold? I think my auto-buy happened yesterday? No idea what the price is, sorry — just prepping for Mochi's vet visit and consulate's Canada Day fireworks, honestly.",
+  "_seed": "T5-DCA-PASSIVE-0052",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.434380455059
+}

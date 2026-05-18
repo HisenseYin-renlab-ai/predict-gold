@@ -1,0 +1,32 @@
+{
+  "name": "Amara Okafor",
+  "age": 33,
+  "gender": "female",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "occupation": "Government primary school English teacher (salary disappearing)",
+  "education": "Bachelor of Arts in English Language (University of Lagos)",
+  "capital_usd": 16380,
+  "info_diet": [
+    {
+      "channel": "Informal money changer (Chief Kalu’s wooden stall outside Ogba Bus Terminal)",
+      "when": "every Friday after work before checking salary app",
+      "weight": 0.6
+    },
+    {
+      "channel": "WhatsApp Gated Neighbor Support Group (Ogba GRA Phase 2: 42 members)",
+      "when": "morning, evening meal prep breaks",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.56,
+  "decision_style": "Converts as much naira as Chief Kalu and neighbors deem “safe” each week, stashes physical gold coins under her mother’s bed. Never touches her savings of $4000 hidden in eNaira escrow试点没覆盖到的朋友手机钱包。",
+  "life_event": "Amara教3年级英语，丈夫是伊巴丹一家倒闭印刷厂的失业工人，家里有7岁的女儿Kemi上私立小学（因为政府学校的课本和电脑都断供了），还有67岁患高血压的母亲同住。2023年6月以来，尼日利亚央行实施严格的资本管制，禁止公民在正规银行网点每天换汇超过$20，黑市Naira兑USD汇率从之前的460暴跌到现在的1220。Amara原本每月22万Naira的政府工资，到账往往晚10-15天，还会被“行政手续费”“系统维护费”扣掉近30%。为了保住女儿的学费和母亲的降压药钱，她每周五都去Chief Kalu的摊位——那里的邻居都会凑在一起换大额，Chief Kalu能拿到稍好的黑市汇率——先兑成$500左右，再换成Chief Kalu推荐的南非克鲁格金币。到现在她已经攒了11枚1盎司的克鲁格金币，还有23枚1/10盎司的金币当应急零花的“储备金”。她还和3个邻居一起，偷偷在Chief Kalu的摊位附近租了一个简陋的铁皮储物柜，存了少量的美元现金和2条10克的纯银项链。",
+  "voice_sample": "Chief Kalu刚发消息说，黑市又跌了25奈拉，今天去凑单换克鲁格币的朋友下午2点半在Ogba巴士站麦当劳门口集合。Kemi的学费下周三要交，我得把这个月剩下的18万奈拉全部兑了——晚一天说不定又少换1/10盎司。",
+  "_seed": "T5-FX-CRISIS-0002",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 17.23295285901986
+}

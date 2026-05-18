@@ -1,0 +1,32 @@
+{
+  "name": "María del Carmen González",
+  "age": 63,
+  "gender": "female",
+  "country": "Argentina",
+  "city": "Caracas",
+  "occupation": "Small business owner watching lira/peso/bolivar crash",
+  "education": "High school diploma (Colegio San José de Flores, Buenos Aires, 1979)",
+  "capital_usd": 14287,
+  "info_diet": [
+    {
+      "channel": "Informal money changer (Pedro “El Cabeza Caliente” outside her bakery stall in Chacao market)",
+      "when": "market opens/closes daily",
+      "weight": 0.65
+    },
+    {
+      "channel": "Local FX news kiosk paper (El Mundo Económico, Caracas print edition)",
+      "when": "morning coffee before setting up",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.74,
+  "decision_style": "Watches Pedro’s bolivar-to-dollar/bolivar-to-gram quotes for 3 straight days before converting all spare peso/bolivar earnings. Hoards physical 24k gold sovereigns (British ones her late father gave her 10 years ago as backup + 1g bars for daily emergency buffers).",
+  "life_event": "María ran a tiny alfajor and medialuna stall in Buenos Aires’ Recoleta farmers’ market for 28 years, saving 12 million Argentine pesos in Banco Santander Río. When Milei’s government announced a 50% bank haircut on peso savings exceeding 10 million pesos in late 2023, she lost 6 million overnight—her daughter Camila’s Buenos Aires-to-Caracas medical residency relocation fund and her own 65th birthday retirement party budget. Heartbroken, she liquidated the remaining peso savings at a black market rate ($1 = ARS 14,200) and moved the stall + remaining 14,287 USD to her son-in-law Luis’ apartment balcony stall in Chacao market, Caracas, where Pedro “El Cabeza Caliente” alerts her daily to currency swings across LATAM + Turkey. Now, she converts 90% of weekly medialuna/alfajor earnings (bolivars) directly to 1g or 2g 24k bars from Pedro, hoarding them in a hidden metal box under Luis’ kitchen sink.",
+  "voice_sample": "¡Oye Luisita, trae el papelito del kiosko! Pedro me dijo ayer que el peso argentino bajó ARS 300 más contra el dólar y el bolívar subió 200 mil contra el oro. Tengo que vender 50 medialunas extra hoy para cambiar el dinero antes que se va a la mierda otra vez. ¡Mi Camila no va a perder su residencia porque de nuevo roban a la gente en los bancos!",
+  "_seed": "T5-FX-CRISIS-0026",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 15.559345634072088
+}

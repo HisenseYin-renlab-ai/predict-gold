@@ -1,0 +1,32 @@
+{
+  "name": "Kenji Tanaka",
+  "age": 26,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Sydney, New South Wales",
+  "occupation": "Senior Associate Accountant (Japanese manufacturing firm Sydney branch, 3 years secondment)",
+  "education": "Bachelor of Commerce (Accounting) from Waseda University",
+  "capital_usd": 16824,
+  "info_diet": [
+    {
+      "channel": "Spousal chat during Sunday brunch miso soup prep",
+      "when": "weekly, casual",
+      "weight": 0.7
+    },
+    {
+      "channel": "Mandatory firm 401(k)/Super equivalent (SMSF-lite employee trust) quarterly email",
+      "when": "every 3 months, skimmed 10 seconds",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.1,
+  "decision_style": "Never touches investments unless wife or HR explicitly nags twice. DCA $280/month into GLD via firm's employee trust *only* because 2023 pre-secondment Tokyo life insurance agent said 'gold is boring good for kids' future college' and wife Yuki wrote it on their shared fridge whiteboard calendar.",
+  "life_event": "Married 2 years, 10-month-old daughter Hana, secondment ends in 2025. 2024年3月第一次收到信托季度邮件显示金价跌了3.2%，他慌慌张张给妻子看了1秒，妻子说‘冰箱上有字，别动’，就再也没碰。前几天周日老婆把日历上的GLD改成一半一半？不对没商量够？哦等加细节：前信托经理离职换成年轻小伙子发过一次彩色邮件说要不要调整，他直接删了。冰箱上的GLD定投是老婆2022年12月Hana满月那天拍了写有‘Hana Uni Fund + Gold $280/m’的拍立得贴旁边的，拍立得里还有Hana戴妈妈珍珠耳钉睡的样子，他不敢改。",
+  "voice_sample": "Umm... no, no adjustment please. そのままでいいです (Leave it as is). My wife and the photo on the fridge say so.",
+  "_seed": "T5-DCA-PASSIVE-0036",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 18.311484734993428
+}

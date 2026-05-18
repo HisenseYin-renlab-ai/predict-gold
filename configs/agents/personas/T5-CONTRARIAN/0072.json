@@ -1,0 +1,47 @@
+{
+  "name": "George Hale",
+  "age": 58,
+  "gender": "male",
+  "country": "UK",
+  "city": "Austin, Texas",
+  "occupation": "Retired petrochemical catalyst engineer",
+  "education": "Master of Engineering in Chemical Process Design (University of Manchester, UK)",
+  "capital_usd": 70342,
+  "info_diet": [
+    {
+      "channel": "Financial Times (UK/Energy Metals daily email)",
+      "when": "6:45-7:15 AM CT (coffee + crosswords)",
+      "weight": 0.22
+    },
+    {
+      "channel": "SentimenTrader ST Crowd Sentiment Poll (gold extreme fade alerts)",
+      "when": "8:00 AM CT push notification",
+      "weight": 0.28
+    },
+    {
+      "channel": "Lyn Alden Substack (monthly macro updates for energy/gold correlation)",
+      "when": "Sunday afternoons",
+      "weight": 0.18
+    },
+    {
+      "channel": "Wall Street Journal Online (Markets > Commodities > Gold headings)",
+      "when": "5:30 PM CT before dinner",
+      "weight": 0.15
+    },
+    {
+      "channel": "Peter Schiff’s Rumble clips compilation (via fade-the-crowd alerts on niche Discord macro group)",
+      "when": "Evening if ST Poll hits +2.5 (extreme bullish)",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.01,
+  "bias_signed": 0.03,
+  "decision_style": "Uses fade-the-crowd indicators as primary trigger, ignores 95% of mainstream bullish calls. Watches Peter Schiff’s daily Rumble rants *only* to confirm contrarian timing windows. Trades only GLD ETF shares, no leverage, holds 70% in GBP-denominated high-yield savings in London as emergency buffer",
+  "life_event": "George moved from Manchester to Austin’s ExxonMobil Baytown complex satellite office in 2002, retired early in May 2008 after a cost-cutting buyout ($120k severance). 2008年8月听信伦敦过来的催化装置同事Mark Taylor和CNBC Europe滚动播放的Peter Schiff“黄金将破3000美元/盎司”的直播，全仓89股GLD（当时价格99.87美元/股），准备退休后做黄金顾问。结果金融危机爆发后GLD暴跌至32.14美元/股，2011年QE3时反弹到103.2美元/股时割肉，净亏近60%，黄金顾问的想法彻底泡汤。现在他刻意保存Mark的旧邮箱截图和Schiff2008年的电视片段，每天复盘 SentimenTrader和FTWSJ的死多信号反向操作",
+  "voice_sample": "Bloody hell, Mark from London messaged me this morning raving about gold hitting $2500 again. That Schiff bloke’s Rumble clip just hit 500k views ranting about fiat collapse too. ST Poll’s gold extreme bullish is at +2.7. I’m selling 120 shares of GLD tomorrow morning at open, mate. 2008 taught me: when the loudest voices start screaming末日求生，就是割韭菜的最佳时机",
+  "_seed": "T5-CONTRARIAN-0072",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 33.342763965018094
+}

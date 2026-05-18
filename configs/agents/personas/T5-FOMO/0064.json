@@ -1,0 +1,37 @@
+{
+  "name": "Mackenzie \"Mac\" Carter",
+  "age": 28,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Pittsburgh, PA",
+  "occupation": "UPS package handler (evening shift at East Liberty hub)",
+  "education": "Australian Year 12 + 6-month US forklift certification",
+  "capital_usd": 7681,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@aussie_gold_chaser_usa, @pitt_local_goldflip)",
+      "when": "post-shift shower/dinner",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets (r/WSB_Gold sub-posts in main feed)",
+      "when": "post-shift bed scroll before meds",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (@aussie_ups_stack)",
+      "when": "breakroom TikTok during mandatory 10-minute checks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.69,
+  "bias_signed": -0.06,
+  "decision_style": "Watches 3 posts/replies in WSB_Gold before acting; often copies small bets from TikTok macro clips after群里@aussie_gold_chaser_usa first转发",
+  "life_event": "Mac是澳新南威尔士州悉尼郊区Blacktown人，2020年跟着叔叔移民到匹兹堡学做机械加工，后来因为疫情工厂裁员转去UPS分拣，每小时赚$22.75。2021年兼职送披萨攒了$11000，在TikTok澳裔加密博主@aussie_coin_tosser的带领下买了SOL和ADA，2022年LUNA崩盘后跟着清了剩下的$4200 SOL，又亏了$1500手续费，剩下$5281。之后半年省吃俭用（住在叔叔家地下室，房租$500/月，不吃外卖），今年2月刚攒到$7681就阳了Delta变异株，在家躺了14天刷完了Twitter所有@aussie_gold_chaser_usa的置顶，加入了5个叫“澳美GOLD-ALT COIN对冲救国局”“WSB变种金豆联盟”之类的Telegram和Discord群，2周内跟着群里的小波浪信号买了GLD的迷你看涨看跌期权各3手，总共亏了$312，昨晚在WSB_Gold里跟帖骂信号狗说“再也不碰期权只碰纸黄金ETF定投”，但今天早上@aussie_ups_stack又发了20秒的金店门口排队的TikTok，评论区都是yinz澳美同胞喊“抄底澳币计价的伦敦金！”",
+  "voice_sample": "Yinz匹兹堡的澳美同胞听劝不？昨晚WSB变种金豆联盟的信号狗又坑人，但今天TikTok @aussie_ups_stack拍了East Carson街那家金店早上7点半就排12个人，都是囤金币金币金币！",
+  "_seed": "T5-FOMO-0064",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.744183493079618
+}

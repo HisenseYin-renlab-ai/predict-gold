@@ -1,0 +1,27 @@
+{
+  "name": "Grant Henderson",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Coober Pedy, South Australia (outback Australia)",
+  "occupation": "Self-employed underground opal storage pod & mine access reinforcement contractor",
+  "education": "Dropped out of British Columbia Institute of Technology’s civil tech program after Peter Schiff’s first live debate on CNBC’s Kudlow & Company (October 2008)",
+  "capital_usd": 43112,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff’s Telegram VIP channel (@SchiffGoldVIP)",
+      "when": "Every 15 mins on satellite data check-ins + every push notification",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.44,
+  "decision_style": "Religiously follows Schiff’s *exact* VIP trade recommendations within 10 minutes, buys 2x the suggested position (often using opal inventory as collateral on local exchange margin), ignores all warnings from his part-time underground helper Jake, calls anyone questioning Schiff ‘a Fed shill’",
+  "life_event": "Grant was 27 living in Vancouver BC in 2008, working part-time at BCIT’s civil lab, saving for a mortgage down payment. Watched Peter Schiff destroy the CNBC panel live—then used every penny ($12,700 CAD at the time) to buy physical silver on Schiff’s site. Silver tripled by 2011, he sold half to fund his move to Coober Pedy (fell in love with opal mining documentaries) and start his contracting business, now owns 3 storage pod permits. His part-time helper Jake warned him against Schiff’s 2022 GLD 2x short, Grant lost $18,900 USD on margin but still doubled down on Schiff’s 2024 GLD 3x long VIP call a month ago.",
+  "voice_sample": "Oi mate Jake, quit chirping about ‘bond yields’—Schiff just pinged VIP that the Fed’s gonna pivot hard by Q4! Transferring another 5 grand AUD into margin right now—those opals in pod 7 are worth twice that if I cash ’em in later. Fed shills are everywhere these days, I swear.",
+  "_seed": "T5-DIE-HARD-KOL-0063",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.02081996202469
+}

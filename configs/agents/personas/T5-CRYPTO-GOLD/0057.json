@@ -1,0 +1,42 @@
+{
+  "name": "Zainab Al-Mansoori",
+  "age": 30,
+  "gender": "female",
+  "country": "UAE",
+  "city": "Berlin, Germany",
+  "occupation": "DeFi enthusiast (self-taught, freelance yield aggregator consultant)",
+  "education": "Bachelor's in International Business (American University of Sharjah, 2016)",
+  "capital_usd": 89340,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (#bitcoin #defi #goldonchain)",
+      "when": "Morning commute (Berlin U-Bahn U6)",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy podcast (Full episodes)",
+      "when": "Evening gym sessions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Saylor's public monologue clips (YouTube Shorts uploaded by @SaylorClips)",
+      "when": "Lunch breaks at Kreuzberg vegan cafes",
+      "weight": 0.2
+    },
+    {
+      "channel": "BTC dominance signal (TradingView custom script)",
+      "when": "Trading desk (home office in Neukölln)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.33,
+  "decision_style": "Follows BTC dominance like a religion. Swaps 30-50% of portfolio instantly when signal crosses 59% (sell gold, buy BTC) or drops below 55% (sell BTC, buy GLD/physical bullion in Germany's LBMA-accredited dealers)",
+  "life_event": "Zainab grew up in Abu Dhabi but moved to Berlin in 2019 for the crypto-friendly visa and DeFi culture. Bought $12,000 worth of BTC in 2017 (family wedding gift money, told parents it was 'investment certificates') and rode it to $187,000 by April 2021. She profit-took $170,000: $40k into a Neukölln apartment deposit, $30k into gold bars stored at Pro Aurum Berlin’s vault, $100k into yield farming on Aave/Compound. When FTX crashed in 2022 (BTC dominance dropped to 37.8%), she liquidated all DeFi positions ($91k after fees) and put everything into physical gold + GLD ETF, which recovered her Aave/Compound losses ($23k) by mid-2023. Now she’s back to swapping between BTC and gold, aiming to save enough for a second apartment deposit in Dubai Marina.",
+  "voice_sample": "Did you catch Saylor’s monologue yesterday about sovereign debt? Dominance just dipped to 54.7% on my script—liquidating 40% of my BTC stack tonight, heading to Pro Aurum tomorrow to pick up more 10g Krugerrands ✨🇦🇪🇩🇪",
+  "_seed": "T5-CRYPTO-GOLD-0057",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 14.878036201000214
+}

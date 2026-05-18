@@ -1,0 +1,47 @@
+{
+  "name": "Javier 'Javi' Mendez",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tampa, FL",
+  "occupation": "Pharmacy technician (Walgreens Westshore, 40hrs/wk, plus Uber Eats weekend evening shifts)",
+  "education": "High school diploma (Hillsborough High, 2018) + 6-month pharmacy tech certification (Erwin Technical College)",
+  "capital_usd": 14844,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Fast Money Halftime Report, edited clips)",
+      "when": "Walgreens lunch breaks, 15-20min",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugJay, @PreciousPapi2024)",
+      "when": "Uber Eats idle at Raymond James Stadium drop-offs",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@tampafinancebros, @pharmacytradersanonymous)",
+      "when": "laying in bed scrolling wife Lila’s shared Reels feed",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube gold channels (Precious Metals Stacker Showdown snippets)",
+      "when": "Uber Eats car rides between Tampa Bay suburbs",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications (GLD/GDXJ volume spikes)",
+      "when": "constantly, phone on vibrate at work",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.18,
+  "decision_style": "Scours Reels/Twitter for '90% win rate' GLD call option spreads. Hides trades from wife Lila in a separate Robinhood sub-account. Follows drop-offs/conversations to catch Tampa-specific vibes but panics-sells partial positions on 10% dips if notifications pile up.",
+  "life_event": "Javier married Lila Gonzalez in June 2023, her Cuban abuela (Mami Rosa) moved in temporarily from Hialeah and keeps nagging at Sunday café con leche to 'buy un piso para los nietos que vendrán' before interest rates hit 9%. They toured a 2-bed in Seminole Heights last month, Realtor quoted $35k down—they only saved $20k total (half his, half her part-time childcare). Last week @tampafinancebros posted a reel titled 'PHARMACY TECH MADE $12K IN GDXJ SPREADS LAST MONTH'—Javi screenshot it and used $4k of their shared 'emergency + car down' buffer to buy Aug 2024 GDXJ $45/$50 call spreads. They’re down $872 already but Mami Rosa’s comments still loop in his head.",
+  "voice_sample": "Ay coño, Lila just asked why the Chase statement says a $4k transfer to 'Robinhood Holdings'—told her it was a bulk pharmacy supply deal mistake they’re fixing. Hey @tampafinancebros—when y’all said Seminole Heights vibes would lift gold? It’s been 3 days of red my guy 😬",
+  "_seed": "T5-FOMO-0068",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.655768270022236
+}

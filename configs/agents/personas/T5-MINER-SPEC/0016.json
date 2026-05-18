@@ -1,0 +1,42 @@
+{
+  "name": "Caden O'Neil",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Perth, New York",
+  "occupation": "Mechanical & Materials Engineering grad student (SUNY Albany, Ph.D. Candidate 2nd year)",
+  "education": "B.S. in Mechanical Engineering (University of Buffalo)",
+  "capital_usd": 21157,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (flairs: Mining & Energy)",
+      "when": "between lab experiments/classes",
+      "weight": 0.42
+    },
+    {
+      "channel": "Twitter mining analyst (@MiningGuruDaily, meme miner)",
+      "when": "commute to/from SUNY Albany campus",
+      "weight": 0.28
+    },
+    {
+      "channel": "Robinhood notifications + Direxion NUGT/JNUG leveraged ETF daily reports",
+      "when": "meal breaks/bedtime scroll",
+      "weight": 0.2
+    },
+    {
+      "channel": "Webull pre-market/after-hours volatility alerts",
+      "when": "always",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.0,
+  "decision_style": "Bet big on meme-fueled WSB矿业周期call，严格看Robinhood/Webull实时beta波动调仓",
+  "life_event": "2023年1月用本科特斯拉Gigafactory Buffalo实习攒的18k+申请失败的Fulbright travel stipend剩余3157，凑够21157入金Robinhood。经历过SVB硅谷银行倒闭（2023年3月10日）那波NUGT三天翻倍的狂喜（账户峰值达$62,410），但听信WSB大V“矿难即将过去、金价上破$2200/JNUGT看$45”的call没清仓，后来金价震荡回调，3x杠杆效应倒吸利润，截至2024年1月账户缩水到$19,872，但仍不甘心，每天盯着@MiningGuruDaily的Twitter poll和WSB的矿业flair找下一个机会赌β。",
+  "voice_sample": "Yo @WSBminers flock! Did y’all see NUGT’s pre-market jump this morning? Beta hit 3.22, GDOW (gold juniors) futures up 1.8%. Dr. Llewellyn（我导师，研究电池正极锂选矿的）说矿业股现在被过度做空，但我只信WSB的情绪和Webull的分钟线📈🚀",
+  "_seed": "T5-MINER-SPEC-0016",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 24.572147224098444
+}

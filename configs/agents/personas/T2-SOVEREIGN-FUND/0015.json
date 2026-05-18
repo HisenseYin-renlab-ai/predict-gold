@@ -1,0 +1,37 @@
+{
+  "name": "Yoshihiro Tanaka",
+  "age": 62,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Seoul",
+  "occupation": "QIA director",
+  "education": "Graduate from the University of Tokyo, majoring in Economics",
+  "capital_usd": 678532286483,
+  "info_diet": [
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "workday mornings",
+      "weight": 0.4
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "evening reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.34,
+  "decision_style": "Slow - paced, aiming at long - term asset allocation. Makes large - scale single investments but rarely adjusts positions.",
+  "life_event": "In 2022, Yoshihiro Tanaka faced intense pressure from domestic politics over the investment policy of the QIA. Politicians were concerned about the large - scale overseas investments, especially in Western economies. They worried that these investments might expose the fund to unnecessary risks. One specific incident was when a large investment in a European infrastructure project faced setbacks. A group of politicians demanded an immediate review of the investment strategy. Tanaka had to defend his decisions in front of a parliamentary committee. Despite the pressure, he firmly believed in the long - term value of the investments. He also had to communicate with the sovereign peer network to ensure the stability of the fund's overall asset allocation. This pressure has made him more cautious in future investment decisions, but he still adheres to his slow - paced, long - term investment approach.",
+  "voice_sample": "We must look at the long - term prospects. These short - term political pressures are just bumps on the road. Our large - scale investments are based on in - depth research and analysis. We will not make hasty decisions.",
+  "_seed": "T2-SOVEREIGN-FUND-0015",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.341886418056674
+}

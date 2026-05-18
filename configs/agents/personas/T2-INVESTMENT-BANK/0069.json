@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "Zurich",
+  "occupation": "MS commodities desk head",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 1562209292,
+  "info_diet": [
+    {
+      "channel": "sell-side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning and afternoon",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "whenever new reports are available",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "throughout the day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": -0.14,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth analysis of market data and client flow.",
+  "life_event": "Oliver has been working as an MS commodities desk head in Zurich for over 10 years. There's a senior trader on the desk who's just 2 years from retirement and has a conservative bias. In 2022, the senior trader convinced Oliver to hold a large inventory of gold during a market downturn. As a result, they faced a loss of around $50 million. Since then, Oliver has become more cautious. He closely monitors the bid - ask spreads and client flow. When the Reuters Eikon shows a potential price swing, he carefully assesses the situation before making any trades, always aiming to earn a healthy spread.",
+  "voice_sample": "The flow's looking a bit off today. I'm watching the bid/ask closely. Let's adjust our inventory to capitalize on the spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0069",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.11883626098279
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Chloe-Rae Bennett",
+  "age": 26,
+  "gender": "female",
+  "country": "UK",
+  "city": "Birmingham AL",
+  "occupation": "Hairdresser (renting a chair at 'Birmingham Vintage Curls' salon)",
+  "education": "BTEC Level 3 in Hair and Beauty (Solihull College & University Centre UK, graduated 2018 before moving to AL for ex-husband's job)",
+  "capital_usd": 13417,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGareth, @CryptoToGoldCarl)",
+      "when": "salon lunch breaks scrolling TikTok/Twitter combo",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "after client appointments wrapping towels",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord trading server (Carl's 'Gold To Freedom VIP' free trial tier)",
+      "when": "after putting 4yo daughter Poppy to bed with FaceTime to UK nan",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (@FOMO_UK_in_AL)",
+      "when": "waiting for hair color to process",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.69,
+  "bias_signed": -0.09,
+  "decision_style": "Scrolls KOL reels/Discord calls during color time, checks WSB for 'yolo threads' before bed. Freezes when losing >$2k but doubles down briefly if VIP ping hits again. Tries to log trades in a glitter notebook to stay accountable but tears pages out after bad ones.",
+  "life_event": "Married ex-husband Jake, a logistics manager, in 2020; moved to Birmingham AL from Solihull UK same year for his promotion. Gave birth to Poppy 2021. Jake filed for divorce in August 2024, moved to Texas overnight with half their furniture. Court ordered Chloe-Rae to pay £180/month (≈$227) child support to Jake's nan back in Leeds temporarily, while Poppy stays with her in AL. October 2024 saw TikTok clip of @GoldBugGareth saying '$2k turns into $20k by Christmas with silver/gold split calls', joined Carl's free VIP Discord that day, yolo'd $7,200 of savings (half her initial capital) on GLD/SLV split options 2 days later, lost $5,832 in one week when Powell spoke hawkish at Jackson Hole recap. Still has glitter notebook entries half-scrawled, half-erased from that week.",
+  "voice_sample": "Omg you lot check WSB's tiny gold thread? Carl just pinged free VIP with Powell maybe pivoting hints tomorrow! I can't *afford* Poppy's dance shoes AND that Leeds support if I don't... glittered a tiny 'WIN ONLY' sticker on my phone screen, wish me luck x",
+  "_seed": "T5-FOMO-0012",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 50.5063017209759
+}

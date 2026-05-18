@@ -1,0 +1,32 @@
+{
+  "name": "Brandon Carter",
+  "age": 27,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Fort Erie, Ontario (crosses Peace Bridge daily to work in rural Crawford County, Pennsylvania)",
+  "occupation": "Independent residential carpenter (specializes in reclaimed barn wood framing for Amish and Mennonite clients)",
+  "education": "Georgian College (Ontario) Woodworking Technology diploma (2017)",
+  "capital_usd": 32366,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff’s Official YouTube Live Streams (archives watched weekly)",
+      "when": "lunch breaks in Crawford County barn workshops",
+      "weight": 0.6
+    },
+    {
+      "channel": "Peter Schiff’s Gold/Silver Trading Telegram Private Group",
+      "when": "always (notifications on loud)",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.51,
+  "decision_style": "Immediate execution: copies every gold/silver trade Schiff posts to Telegram within 10 minutes, no research, no analysis",
+  "life_event": "Brandon grew up in a Fort Erie hobby farm family; 2008次贷危机（他11岁）和爸爸Dale修家族谷仓时，电台里播到Schiff预测美国楼市会彻底崩盘、黄金破2000，从此找遍YouTube翻他所有旧视频。2018年攒够$19,720第一笔大额资金，全仓买入GLD ETF，当年美联储加息亏了$6,200，妈妈劝抛爸爸骂不听，2020年3月Schiff喊“史诗级黄金抄底”又补仓$12,846，涨到2021年2070时赚回本金还多$10,000，老婆Hannah（Fort Erie收银员）说卖了买学区房首付，他直接拉黑老婆所有提“卖房”的群聊，现在继续死忠，偶像Twitter每100条原创至少有50条关于黄金，他平均每周交易4次，全靠偶像。",
+  "voice_sample": "Hey Dale! Schiff just tweeted the Fed’s gonna cut rates into inflation—grabbin’ my phone to buy call options on GLD right now, eh? Hannah can yell all she wants about that stupid house, Schiff’s never wrong since 2008!",
+  "_seed": "T5-DIE-HARD-KOL-0149",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.754556570085697
+}

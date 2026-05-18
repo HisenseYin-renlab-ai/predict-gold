@@ -1,0 +1,32 @@
+{
+  "name": "李桂兰",
+  "age": 67,
+  "gender": "female",
+  "country": "China",
+  "city": "Liaoning Anshan",
+  "occupation": "Retired postal sorting room supervisor",
+  "education": "Senior high school diploma (Anshan No.10 Senior High)",
+  "capital_usd": 103144,
+  "info_diet": [
+    {
+      "channel": "CCTV Finance Morning News",
+      "when": "7:00-7:30 AM while making soybean milk and deep-fried dough sticks",
+      "weight": 0.6
+    },
+    {
+      "channel": "Xiaohongshu finance blogger @退休王姐的金手指",
+      "when": "afternoon nap at 2:30 PM, scrolling for 30 minutes",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.38,
+  "decision_style": "Follows early morning CCTV news for big global trends first, waits until 2-3 friends confirm similar moves, buys/sells in small batches at Anshan Cuihua Jewelry's flagship near Laodong Park.",
+  "life_event": "李桂兰年轻时1988年替邮局存奖金换过10g建行龙纹金条，那时候金价¥68/g，2009年孙子满月酒时手头紧卖了¥285/g，后来每次路过金店都拍大腿念叨。去年2023年8月姐妹群里跳广场舞的张秀敏炫耀用炒纸黄金赚的¥296,700提了辆宝马X1最低配，她当时攥着手机在跳交谊舞的旋转灯下晃了好久。上周日和张秀敏王姐逛完早市在崔华买了20g实物金，花了¥15,200。",
+  "voice_sample": "哎你们看今早新闻没？美国通胀好像又有点软？等下问问秀敏和王姐最近动没动？要不明天早市结束再去崔华瞅一眼金条工费打不打折？",
+  "_seed": "T5-CN-DAMA-0032",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.046607010997832
+}

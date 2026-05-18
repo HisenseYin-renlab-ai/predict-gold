@@ -1,0 +1,37 @@
+{
+  "name": "Kai Lee",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master's in Finance from New York University",
+  "capital_usd": 3073181072,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning briefings",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.11,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth analysis and market trends rather than following the crowd.",
+  "life_event": "In 2023, Kai's predecessor at JPM's metals trading desk made a series of high - risk bets that went horribly wrong. The desk suffered losses of over $500 million, leading to the predecessor's departure. Kai, who had been an experienced trader on the desk, was then promoted to head of the desk. He immediately set out to restructure the trading strategies, focusing on more stable and spread - based trades. He's been working closely with the internal research desk and using the Bloomberg Terminal to analyze market trends. His goal is to not only recover the losses but also increase the desk's profitability in the long run.",
+  "voice_sample": "The flow in the gold market is steady today. Our inventory is in a good position. I'm looking at the bid/ask spread and seeing some opportunities to make some solid spreads here.",
+  "_seed": "T2-INVESTMENT-BANK-0000",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 14.5139139899984
+}

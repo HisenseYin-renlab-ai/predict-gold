@@ -1,0 +1,37 @@
+{
+  "name": "Oliver \"Ollie\" McAllister",
+  "age": 32,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Calgary",
+  "occupation": "Mining Engineering PhD candidate",
+  "education": "Bachelor of Mining Engineering with Honors (Curtin University, 2019), current PhD in low-grade hard rock gold flotation reagent optimization at University of Western Australia Calgary Campus (2021-present)",
+  "capital_usd": 33950,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets ASX/TSX junior miners flair",
+      "when": "late lab nights",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord server *Junior Miners Alpha Syndicate*",
+      "when": "breaks between experiments, post-lab decompress",
+      "weight": 0.4
+    },
+    {
+      "channel": "Webull Australia real-time TSX/ASX junior miners beta movement alerts",
+      "when": "always, push notifications override lab reminders",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.45,
+  "decision_style": "Follows Discord group’s collective DD snippets, trusts high volatility junior miners over majors, regularly uses 3-5x CFD leverage on Webull to amplify perceived beta gains.",
+  "life_event": "Ollie inherited $42,000 AUD ($31,500 USD at 2022 exchange rate) from his late great-uncle, a retired Kalgoorlie gold prospector, along with a tattered 1987 mining map of Western Australia’s Pilbara region. He joined *Junior Miners Alpha Syndicate* Discord in early 2023, lured by members’ PhD-level geotech “deep dives” into obscure TSX-V stocks. In July 2023, the group hyped a 5x beta junior called Northern Pilbara Flotation Corp (NPFC.V), touting a drill assay leak of 2.1 g/t Au intercept. Ollie put $28,000 USD on 4x CFD long, but NPFC’s actual assay was 0.8 g/t and shares crashed 72% overnight. He liquidated at $8,000 USD loss, ignoring lab mates’ warnings. Now he uses leftover capital plus $3,450 USD monthly PhD stipend to trade smaller, still leveraged, ASX junior picks from the same group.",
+  "voice_sample": "Dr. Fisher’s lab report can wait—NPFC’s got a new 3.2 km airborne EM anomaly drop! Syndicate’s calling 6x run by Christmas, gonna slap 3x CFD on $12k tonight. C’mon Pilbara, don’t let Uncle Bruce down again.",
+  "_seed": "T5-MINER-SPEC-0049",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 20.637644750997424
+}

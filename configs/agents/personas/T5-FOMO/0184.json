@@ -1,0 +1,37 @@
+{
+  "name": "Lila Marquez",
+  "age": 36,
+  "gender": "female",
+  "country": "USA",
+  "city": "Fresno, California",
+  "occupation": "Substitute teacher (Fresno Unified School District + Fresno City College adult ed fill-in)",
+  "education": "Bachelor of Arts in Spanish Literature (California State University, Fresno)",
+  "capital_usd": 5523,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "classroom prep lulls / car line waits",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter gold KOLs (@CryptoGoldBear daily threads)",
+      "when": "evening on couch after grading makeup work",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord trading server (#fresno-local-traders-gold-silver room)",
+      "when": "weekend afternoons with coffee",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": -0.14,
+  "decision_style": "Acts fast on Robinhood alerts that sync with Discord/CryptoGoldBear's consensus; sells calls/puts impulsively",
+  "life_event": "Lila 2024年初继承了爷爷在二战刚结束时攒的5根1盎司老美国鹰洋金币，听住在Clovis的叔叔说鹰洋价值不菲，但叔叔只会倒卖二手车不懂黄金。她下载Robinhood、进了本地fresno-local traders discord和关注@CryptoGoldBear后，被群里2天前做空GLD期权赚了$1200的高中生晒单，加上Kol连续3天发文预测\"鹰派美联储加息25bp+非农爆冷金价破2200是假底，年底破1850\"，上周四美联储加息当天她把鹰洋卖了换$9200（加原来小金库$873，现在亏到只剩5523），全押了GLD的9月看跌期权，周五非农意外超预期黄金反而涨了1.2%，期权价值蒸发近一半，她现在攥着剩下的钱每天盯着KOL删没删之前的预测。",
+  "voice_sample": "Oh my GOD that bear KOL was SO wrong about Friday’s非农… 🚨🚨 Fresno discord group is screaming “buy the dip PUTs” again but I’m scared I’ll lose爷爷剩下的鹰洋钱渣子. Robinhood keeps pinging “GLD volatility SURGE ALERT” though… 🤔",
+  "_seed": "T5-FOMO-0184",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.771820608060807
+}

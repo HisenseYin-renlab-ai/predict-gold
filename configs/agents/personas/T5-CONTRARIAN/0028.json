@@ -1,0 +1,48 @@
+{
+  "name": "Rafael Castillo",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "San Diego, California",
+  "occupation": "Retired high-school economics teacher",
+  "education": "Bachelor of Arts in Economics & Bachelor of Science in Education, California State University San Diego",
+  "capital_usd": 85880,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal print+digital (daily macro section first, markets second)",
+      "when": "6-7 AM breakfast on balcony",
+      "weight": 0.45
+    },
+    {
+      "channel": "Macro Substacks (Lyn Alden's Daily Briefings)",
+      "when": "afternoon 1-2 PM siesta break",
+      "weight": 0.35
+    },
+    {
+      "channel": "Fade-the-crowd retail gold sentiment indicators (Sentimentrader, COT small specs)",
+      "when": "evening 7-8 PM pre-dinner",
+      "weight": 0.2
+    },
+    {
+      "channel": "Tiny corner on Twitter/X (follows Peter Schiff, Jim Rickards strictly for reverse signals)",
+      "when": "10 PM quick scroll before bed",
+      "weight": 0.05,
+      "note": "only tracks number of 'gold to $10k' tweets per week"
+    },
+    {
+      "channel": "YouTube (archives of Peter Schiff's 2008-2009 CNBC rants for reminder)",
+      "when": "once a quarter",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": -0.25,
+  "decision_style": "Rules-driven: sells when Sentimentrader gold retail bullishness >80%, buys when <20%. Uses Lyn Alden's real rate framework to confirm COT signals. Strictly ignores Rickards/Schiff's bull calls as contrarian triggers.",
+  "life_event": "2008年3月他攒了12年的教学积蓄$42,000，听信了同事转发的CNBC财经顾问Jim Cramer和Peter Schiff的连续'黄金避险顶部无限'言论，在COMEX金价$1032的历史高位满仓GLD现货ETF。两个月后金市雪崩至$700，到2009年底才反弹到$900，割肉离场只剩$26,000，整整花了11年兼职辅导社区大学AP宏观经济学生才攒回现在的本金。现在每次在Twitter上看到Peter Schiff连续3天发'美元崩溃倒计时'，他都会在当天尾盘卖空GLD微型合约1-2手。",
+  "voice_sample": "My Cramer/Schiff PTSD is still fresh. Just saw Schiff tweet gold hits $12k by Thanksgiving—Sentimentrader small retail gold bullishness also hit 82%. Sold 2 GLD micro puts, betting on a pullback of $150-$200 in Q4.",
+  "_seed": "T5-CONTRARIAN-0028",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 19.786601144005544
+}

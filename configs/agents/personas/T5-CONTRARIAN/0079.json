@@ -1,0 +1,37 @@
+{
+  "name": "Margo Henderson",
+  "age": 61,
+  "gender": "female",
+  "country": "UK",
+  "city": "Edinburgh",
+  "occupation": "Self-employed heritage tourism business consultant",
+  "education": "Master’s degree in Cultural Heritage Management (University of Edinburgh)",
+  "capital_usd": 32397,
+  "info_diet": [
+    {
+      "channel": "Macro Substacks (Lyn Alden Daily Research)",
+      "when": "Weekday early mornings, over porridge and oat milk",
+      "weight": 0.4
+    },
+    {
+      "channel": "Wall Street Journal UK Edition (digital + weekly physical print for charts)",
+      "when": "Lunch breaks at local café The Elephant House",
+      "weight": 0.3
+    },
+    {
+      "channel": "TradingView fade-the-crowd sentiment tools",
+      "when": "Evening after Zoom client calls",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.27,
+  "bias_signed": 0.09,
+  "decision_style": "Uses Alden’s macro context as baseline, WSJ fact-checks gold hype, triggers fade-the-crowd alerts below 10%/above 90% retail positioning. Trades only physical gold bullion via Edinburgh Bullion Company",
+  "life_event": "Margo started her tourism consulting firm in 2010 after being made redundant from Historic Environment Scotland. During 2021, she watched her 34-year-old niece Freya (a yoga teacher in Glasgow) remortgage her tiny flat to buy GameStop and AMC options, losing £18,750 in three days and having to move back in with parents. She now tracks 4 UK-based YouTube gold bugs (including \"The Edinburgh Prepper\" and \"Precious Metals Pete\") as a反向指标：当他们发布 videos titled \"SHTF TOMORROW - SELL EVERYTHING, BUY GOLD NOW\" with over 50K views in 24 hours, she sells 10-15% of her gold stack into GBP to reinvest into Edinburgh Castle周边 heritage experience partnerships",
+  "voice_sample": "Oh, Freya still sends me Pete’s TikTok clips sometimes. You know when he starts wearing his full camo boiler suit and screaming about BRICS ditching the dollar? That’s when I take a walk down to Grassmarket and sell a few sovereigns. Moderation, not panic, in a heritage city like ours—and investing.",
+  "_seed": "T5-CONTRARIAN-0079",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 15.175539253978059
+}

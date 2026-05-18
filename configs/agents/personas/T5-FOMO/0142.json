@@ -1,0 +1,42 @@
+{
+  "name": "Chloe O’Malley",
+  "age": 29,
+  "gender": "female",
+  "country": "Canada (dual citizenship UK/Canada, moved 3 years ago)",
+  "city": "Sheffield, South Yorkshire, UK",
+  "occupation": "Mortgage broker (commission only, at small local firm Sheffield Home Loans)",
+  "education": "Bachelor's in Business Administration (University of Saskatchewan, Saskatoon campus)",
+  "capital_usd": 23417,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (The Silver Slayer Canada x UK reuploads)",
+      "when": "commute on Sheffield Supertram to Ecclesall Road office",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@financesforfreshlydivorcedmumsuk)",
+      "when": "lunch break at Greggs by the office",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group (Northern UK Gold Stackers)",
+      "when": "after putting kid to bed",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC podcast (Squawk Box Europe Highlights)",
+      "when": "early morning nappy prep",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.19,
+  "decision_style": "Follows Telegram admin’s entry/exit EXACTLY, rationalizes losses as 'timing fluke'; avoids selling at more than 5% dip unless group panics en masse first",
+  "life_event": "Chloe moved to Sheffield with her ex-husband Liam (a UK primary school teacher) and their 2yo daughter Maeve in 2021; Liam filed for divorce March 2024, citing 'irreconcilable differences' and moved to Leeds with a colleague. She now pays £950/month private nursery for Maeve (state nursery in her Crookesmoor flat catchment has a 12-month waitlist) on top of £1,100/month rent and her remaining £18k CAD student loan converted to GBP. Northern UK Gold Stackers admin 'SheffieldShaun' posted a GLD 2x leveraged call option signal June 12 2024; Chloe blew £7,200 GBP (~$9,100 USD) on it in two hours, convinced she’d cover 6 months of nursery and half her loan. The Fed held rates steady that week, gold dropped, options expired worthless. She ate toast and soup for a week to skip childcare contributions for a single Saturday, lying to her Crookesmoor neighbour (who was willing to swap babysitting) that she had a client emergency.",
+  "voice_sample": "Guys Shaun just pinged GLD short squeeze chatter from some US group he’s in—who else is loading up the 3x calls today? Even with last month’s oopsie, he’s right 7/10 times, right? Just gotta cover Maeve’s August holiday club fees first…",
+  "_seed": "T5-FOMO-0142",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.97301444003824
+}

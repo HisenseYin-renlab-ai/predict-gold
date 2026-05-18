@@ -1,0 +1,37 @@
+{
+  "name": "Lester 'Les' Marlow",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Perth, Kansas",
+  "occupation": "IT support specialist for Sumner County public schools (1-on-1 Chromebook troubleshooting, Wi-Fi router fixes for rural homes)",
+  "education": "Associate degree in Computer Information Systems (Cowley County Community College, Arkansas City)",
+  "capital_usd": 13579,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (sorted by 'hot' and 'junior miners flair')",
+      "when": "after 9pm school Chromebook check-ins",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter mining analyst @GoldBugSteve (follows live, turns on tweet notifications)",
+      "when": "10-minute bus breaks between school stops",
+      "weight": 0.35
+    },
+    {
+      "channel": "Direxion Daily Junior Gold Miners Index Bull 3X Shares (JNUG) prospectus & weekly Morningstar recap",
+      "when": "Sunday morning coffee while splitting firewood",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.04,
+  "decision_style": "Switches bets when WSB post ratio flips, but only after confirming @GoldBugSteve mentioned the ticker first. Won’t touch anything below 2X leverage. Sets phone alarms for pre-market futures but often hits snooze until 7:45.",
+  "life_event": "Lester joined Discord group 'Junior Gold Diggers Anonymous' (JGDAnon) in late 2023 after fixing a regular customer’s (Perth farmer Dale Voss) Wi-Fi and hearing him brag about doubling $2k on NUGT overnight. He’d saved $13k fixing tractors and odd IT gigs for neighbors before joining JGDAnon, added his $579 tax refund last March. In April 2024, the group hyped a tiny Nevada junior miner ticker NVXXF, claiming it hit a 'bonanza grade' vein. Les dumped $11k into 3X call options expiring in 2 weeks, lost $9,822 total. Dale stopped at his place with fresh eggs to check, Les lied and said he 'only put in a grand'.",
+  "voice_sample": "Y'all seen @GoldBugSteve retweet that WSB post on NVXXF again? Yeah, I dipped a *tiny* bit more into JNUG puts to hedge my last NVXXF dregs—they said the assay might’ve been off, but I can’t fully let go.",
+  "_seed": "T5-MINER-SPEC-0051",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 17.818106387043372
+}

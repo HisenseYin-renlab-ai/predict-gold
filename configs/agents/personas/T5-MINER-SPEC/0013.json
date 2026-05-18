@@ -1,0 +1,42 @@
+{
+  "name": "Sasha Lennox",
+  "age": 28,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Houston",
+  "education": "University of Waterloo Geological Engineering BSc",
+  "capital_usd": 8421,
+  "occupation": "Junior analyst at a Canadian-headquartered junior gold exploration firm's Houston regional office",
+  "info_diet": [
+    {
+      "channel": "Twitter mining analysts (@GoldSeekerHQ, @JuniorGoldRumors)",
+      "when": "commute, lunch, desk breaks",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening after gym",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood alerts",
+      "when": "always",
+      "weight": 0.15
+    },
+    {
+      "channel": "VanEck Vectors Gold Miners ETF (GDX) daily/weekly reports",
+      "when": "Friday work wrap-up",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.25,
+  "decision_style": "Overweights leveraged ETF volatility spikes she links to geological rumors. Chases quick beta returns tied to peers’ R/WallStreetBets chatter about NUGT/JNUG.",
+  "life_event": "2023年4月从公司拿到$11,000实习转正+季度bonus，瞒着合租室友Amara（休斯顿本地石油工程毕业生，平时只买能源ETF）把其中$10,500全投了NUGT/JNUG 3:7分仓，赌美联储利率见顶带动黄金反弹传导到矿股β。6月加息预期反转暴跌3天亏$4,172，7月CPI超预期降息再炒涨3周赚回$2,098，8月中旬公司所在的不列颠哥伦比亚省勘探区暴雨引发泥石流延期发布钻探结果，双杠杆ETF又跳空$1,200，现在剩$8,421。Amara偶然翻到她的Robinhood截图，骂她‘拿着专业文凭干着 Reddit 赌狗的事’，她嘴上反驳‘懂β懂矿权联动懂美联储节奏的赌狗是不一样的’，但每晚盯着NUGT日线图到1点多。",
+  "voice_sample": "Guys @JuniorGoldRumors just dropped a leak about a BC junior hitting 2 oz/t intercepts—JUST enough to trigger a short squeeze in NUGT/JNUG tomorrow. I’m dumping my remaining GDX long right now to double down on 3x leverage beta. Hold tight, this is the big one I’ve been waiting for!",
+  "_seed": "T5-MINER-SPEC-0013",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.12297421891708
+}

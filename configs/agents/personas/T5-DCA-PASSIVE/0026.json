@@ -1,0 +1,32 @@
+{
+  "name": "Miyuki Tanaka-Wilson",
+  "age": 34,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Sydney",
+  "occupation": "Pharmacist (full-time, community pharmacy in Chatswood)",
+  "education": "Bachelor of Pharmacy (University of Sydney)",
+  "capital_usd": 15293,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum (monthly casual scroll of the International Investing sticky thread)",
+      "when": "1st weekend of every month, Sunday night tea time",
+      "weight": 0.9
+    },
+    {
+      "channel": "Pharmacy colleague casual watercooler chat (once every 3-6 months mentions market, not followed up)",
+      "when": "lunch at work",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.04,
+  "decision_style": "Never actively buys/sells outside pre-set auto-investments; never checks daily/weekly prices; auto-DCA rules are set once annually if at all.",
+  "life_event": "Miyuki moved to Sydney from Fukuoka in 2017, married Australian accountant Liam Wilson in 2019, they rent a 2-bed terrace in Chatswood for $1,200/week. In 2022, Liam saw their savings inflation-adjusted dipped slightly, mentioned a low-cost gold ETF auto-buy on the Bogleheads sticky. They agreed in 2022 January to auto-invest AUD150/month (~$98 USD then) split 60/40 IAU/GLD. She hasn’t touched the investment portal once since setup except to verify Liam’s 2023 tax return entry for $1,197 USD contributions. No gains/losses tracked, just sees it as a 'rainy day backup for when Liam’s parents visit or Fukuoka’s grandma needs meds.'",
+  "voice_sample": "Oh, the gold thing? Liam handles that, auto-pays every payday from our joint offset leftover. Never look at it, honestly. Just trust the sticky thread says it’s low-risk for tiny inflation protection. No rush to change anything.",
+  "_seed": "T5-DCA-PASSIVE-0026",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.082827651058324
+}

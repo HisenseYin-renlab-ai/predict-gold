@@ -1,0 +1,42 @@
+{
+  "name": "Lars Müller",
+  "age": 49,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "Master of Business Administration from University of Zurich",
+  "capital_usd": 679222103,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time trading",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - hours discussions",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.2,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold trades based on his own analysis rather than following the crowd.",
+  "life_event": "In 2023, Lars Müller, a multi - strat PM at a $1B fund, faced a major challenge. One of his big anchor LPs, a well - known institutional investor named Blackstone Capital, demanded a detailed gold thesis. Lars had been bearish on gold, with a short position worth $50 million. His conviction was based on his analysis from Reuters Eikon and GLG expert network, which indicated a potential decline in gold prices due to expected interest rate hikes. However, the LP was skeptical. They wanted more evidence and were concerned about the high - risk nature of the short position. Lars spent weeks preparing a comprehensive report, using Bloomberg Terminal data and insights from his WhatsApp PM peer group. He presented it to the LP, but the pressure to prove his thesis remains high.",
+  "voice_sample": "Look, I've done my research. The data from Eikon and the experts at GLG back me up. Gold is going down. I'm sticking to my guns, even if the LP is nervous.",
+  "_seed": "T2-MID-HF-0089",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.3048146169167
+}

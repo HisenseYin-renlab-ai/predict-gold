@@ -1,0 +1,47 @@
+{
+  "name": "Liam McLeod",
+  "age": 36,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Perth, AU",
+  "occupation": "Bookkeeper at small local bookstore chain (previously) / Full-time retail trader",
+  "education": "Bachelor of Commerce (University of Alberta, 2011)",
+  "capital_usd": 19013,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (The Gold Spot Podcast / Gold Bullion Brothers)",
+      "when": "early morning before sunrise",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "trading session breaks and after-hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening during dinner prep",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Briefing)",
+      "when": "shower time",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels (@goldbullion_girl)",
+      "when": "waiting for grocery delivery or café takeout",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.41,
+  "decision_style": "Goes all-in quickly on trending Reddit tickers paired with gold narratives, justifies short-term losses as 'accumulating value dips'.",
+  "life_event": "Born in Edmonton, Canada, moved to Perth AU 5 years ago with wife Zoe (35, elementary school teacher) to escape Alberta’s oil downturn and be closer to her parents. Worked as a senior bookkeeper at The Book Nook Collective (3 stores) until Oct 2024, when management downsized due to Amazon AU kindle subscription cuts and实体书租金减免到期，失业6个月。弟弟Douglas（33, oil rig electrician in Fort McMurray）疫情期间在家炒BTC期货小赚过，Douglas去年11月给Liam发了r/WallStreetBets的GLD期权帖子截图，说'这比你失业救济金高多了，至少是合法的多头投资'。Liam从去年11月到现在，先用$7,200失业金买了GLD 3月/6月call spread赚了$1,800，后来4月听r/Gold里吹的 junior gold mine stock（TNR Gold Corp, TNR.V）期权，一次性梭了剩余失业金+ wife给的临时备用金$12,013，结果TNR.V受秘鲁铜矿勘探许可延迟影响暴跌38%，期权到期归零剩$2,999，Zoe虽然没骂但一周没理他的财务话题。他现在每天刷YouTube和Instagram找'下一个底部反转的黄金相关机会'，说'等找到对的，就能把书店的转让费赚回来一半'。",
+  "voice_sample": "Brooooooo, @goldbullion_girl just dropped a Reel saying Powell’s speech tonight is secretly dovish! GLD calls expiring Friday are on a fire sale! Douglas, send me your TNR.V loss write-off hack while I load up 🔥🚀",
+  "_seed": "T5-FOMO-0190",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.66342680004891
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Jake Whitlow",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boise, Idaho",
+  "occupation": "Independent master plumber, owner of Whitlow's Boise Rooter & Pipe Repair (family-run, employs Jake's 19yo apprentice nephew Leo)",
+  "education": "High school graduate (Capital High, Boise, 2000), plumbing trade certification from Boise State University Workforce Development (2002)",
+  "capital_usd": 37498,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Twitter/X (only verified @PeterSchiff posts, retweets don't count) and YouTube channel (live streams watched within 15 mins of going up; full episodes skip ads to catch first half hour)",
+      "when": "first coffee while checking van tools (X) + lunch break in van parked by Greenbelt near downtown (YouTube)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.79,
+  "decision_style": "Only trades based on Peter Schiff's explicit calls — no retweets, no clips, no fan interpretations. Idol says 'buy physical gold coins' or 'short tech via SH' within 30 mins he acts. Never deviates position size from 20% of available capital per trade (Schiff's implied guidance, not explicit)",
+  "life_event": "Jake was a 28yo struggling apprentice plumber in 2008 when his dad’s small Boise hardware store almost went under from the housing crash. He found Peter Schiff on YouTube ranting about 'fiat fraud' the week Lehman Brothers fell and bought $2,100 in gold eagles (his entire savings) that same day on SchiffGold.com. Those coins doubled in value by 2011, bailing out his dad’s store with $2,000 cash. He’s never missed a Schiff tweet or live show since; last month Peter called for a 'gold breakout above $2,350' and Jake sold 10% of his van inventory tools to dump $15,000 more into physical Maple Leafs. His wife Jenny now hides the checkbook sometimes but Leo admires his 'dedication'",
+  "voice_sample": "Hey Leo, hold off on that new pipe snake order till Friday — Pete just dropped a tweet y'all, said gold could see $2,420 by end of next week. I'mma swing by SchiffGold Boise office in an hour with cash. Fiat money's toilet paper, remember what happened to Grandpa's hardware?",
+  "_seed": "T5-DIE-HARD-KOL-0110",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.581749934935942
+}

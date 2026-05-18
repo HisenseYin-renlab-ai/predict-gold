@@ -1,0 +1,37 @@
+{
+  "name": "Wayne Hollister",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Keene, New Hampshire",
+  "occupation": "Family-owned maple syrup taproom & gift shop owner (Hollister Hollow Maple, opened 2007)",
+  "education": "High school diploma (Keene High School Class of 1993)",
+  "capital_usd": 34743,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group 'New England Off-Market & Confidential Fed Leaks'",
+      "when": "before opening shop at 7 AM",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram channel 'Global Macro Whisperer (Admin claims ex-Boston Fed intern)'",
+      "when": "afternoon syrup bottling lulls",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat group of brother-in-law's college buddy Wang Hao's 'US Insider Collective'",
+      "when": "bedtime scrolling",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.34,
+  "decision_style": "Skims headlines for proof, skips any skepticism; opens $2-4k positions within 30 mins of seeing a leak, only panics if Wang Hao posts something negative",
+  "life_event": "Wayne’s wife Lila’s brother Wang Hao, a software QA in Boston, added him to his college buddy Zhang Lei’s WeChat group in late 2023. Last March 12, neighbor’s 21-year-old son Jax—who was interning at a local lobbyist firm that did work for a gold mining PAC—knocked on his taproom window while he was boiling sap, whispered ‘Fed gonna pause rate hikes *three* times early, heard it from my boss’ intern pool buddy.’ Wayne immediately dumped $5k from Hollister Hollow’s summer marketing budget into GLD call options, told Lila it was ‘supplies’ when she asked. GLD spiked two days later when Fed minutes hinted at a pause—he sold for $7,200 profit, bought Jax a $300 Keene Pumpkin Festival premium ticket package and a case of local IPA.",
+  "voice_sample": "Y’know Jax, that lobbyist intern kid? Yeah, yeah—he just texted again. Swears something big’s comin’ from the Beantown Fed tomorrow. Gimme 20 mins, I’ll fire up the taproom tablet and load Robinhood—this time we skip GLD calls, go straight for junior miners, yeah? That’s where the real squeeze lives.",
+  "_seed": "T5-RUMOR-BELIEVER-0017",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 22.65363785601221
+}

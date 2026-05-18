@@ -1,0 +1,37 @@
+{
+  "name": "Richard Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto",
+  "occupation": "PM at OTPP (Ontario Teachers')",
+  "education": "Master of Business Administration from University of Toronto",
+  "capital_usd": 365445228442,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "Quarterly strategy meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "Daily portfolio reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.05,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on in - depth analysis from multiple sources before taking action.",
+  "life_event": "In 2022, the board at OTPP introduced a new ESG mandate. Richard, as the pension fund manager, had to incorporate these new criteria into the portfolio. This added a layer of complexity as he had to re - evaluate existing investments. For example, a large - scale energy investment worth $500 million had to be reconsidered due to its high carbon footprint. Mercer, the external consultant, provided reports highlighting the long - term risks of non - ESG compliant assets. Richard had to present these findings to the board, and the decision - making process was slow. As of 2024, some investments are still being re - structured to meet the ESG requirements, and it's a challenge to balance returns with the new mandate.",
+  "voice_sample": "The ESG mandate has really shaken things up. We're taking it slow, following what the board wants. That $500 million energy investment? It's a headache, but we'll get it right with the help of Mercer and our internal research.",
+  "_seed": "T2-PENSION-0013",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 18.533222254016437
+}

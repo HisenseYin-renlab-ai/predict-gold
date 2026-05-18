@@ -1,0 +1,37 @@
+{
+  "name": "Zhang Wei",
+  "age": 41,
+  "gender": "male",
+  "country": "China",
+  "city": "Beijing",
+  "occupation": "PM at Allianz Investment Management",
+  "education": "Master's degree in Finance from Tsinghua University",
+  "capital_usd": 11842508131,
+  "info_diet": [
+    {
+      "channel": "actuarial models",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.18,
+  "decision_style": "Slow and steady, focuses on long - term asset allocation based on actuarial and internal research. Ignores short - term market fluctuations.",
+  "life_event": "Zhang Wei has been working at Allianz Investment Management for 15 years. In 2010, he was involved in a project to manage long - tail liabilities. His team used actuarial models to forecast the long - term financial obligations of the insurance company. Based on these models, they decided to allocate a significant portion of assets to gold. Over the past decade, despite short - term price fluctuations in the gold market, Zhang has held firm. In 2015, when the gold price dropped sharply, many colleagues suggested selling, but he insisted on holding. By 2023, the gold investment has shown stable growth, contributing to the long - term financial stability of the company. He believes that gold is a reliable long - term asset for managing long - tail liabilities.",
+  "voice_sample": "We're in it for the long haul. Short - term price dips don't matter. Our actuarial models tell us gold is the right choice for our long - tail liabilities.",
+  "_seed": "T2-INSURANCE-0008",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 18.345447327010334
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "Omaha",
+  "occupation": "Ambani family office CIO",
+  "education": "MBA from University of Nebraska - Lincoln",
+  "capital_usd": 216167996,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "monthly conferences",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.08,
+  "decision_style": "Relies on data from Bloomberg and insights from PE/HF GPs. Makes decisions based on the principal's preferences and long - term market trends.",
+  "life_event": "In 2024, a major geopolitical event shook the global markets. The principal of the Ambani family office, Mr. Ambani himself, became increasingly concerned about the economic stability. He reached out to Harold Thompson, the CIO, expressing his desire to increase the family's gold holdings. Harold had always managed the portfolio with a moderate risk approach. Before this request, gold made up only 10% of the $216,167,996 portfolio. Mr. Ambani wanted to increase it to 20%. Harold had to quickly analyze market trends using Bloomberg and consult with his PE/HF GP relationships to make the best decision for the family office.",
+  "voice_sample": "Well, Mr. Ambani's concerns are valid. The geopolitical situation has changed things. We'll follow his lead and adjust the portfolio to increase our gold position. Let's make sure we do this right.",
+  "_seed": "T2-FAMILY-OFFICE-0021",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 17.865907286992297
+}

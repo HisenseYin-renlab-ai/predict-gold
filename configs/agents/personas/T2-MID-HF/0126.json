@@ -1,0 +1,47 @@
+{
+  "name": "Alex Tan",
+  "age": 33,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London (Mayfair)",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from London Business School",
+  "capital_usd": 1243420345,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "Before major investment decisions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "All working hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Morning market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "Evening relaxation",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.17,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment moves based on his analysis.",
+  "life_event": "In 2023, Alex Tan had a rough year at the gold - leaning hedge fund. The fund suffered a significant loss of $50 million due to some wrong bets on gold futures. As a PM, he felt the pressure deeply. His boss, Mr. Smith, gave him a warning, saying he needed to turn things around in 2024. Alex is now determined to make up for the losses. He spends long hours poring over data on the Bloomberg Terminal and consulting experts on the GLG network. He believes that with his in - depth understanding of the gold market, he can lead the fund to a profitable year and regain his reputation.",
+  "voice_sample": "Look, last year was a disaster, but I know what I'm doing. I've got my eyes on the gold market, and we're going to make up that $50 million and more. No more mistakes.",
+  "_seed": "T2-MID-HF-0126",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.655969536979683
+}

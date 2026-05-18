@@ -1,0 +1,27 @@
+{
+  "name": "Amina Ibrahim",
+  "age": 34,
+  "gender": "female",
+  "country": "Nigeria",
+  "city": "Beirut",
+  "occupation": "Teacher, government salary disappearing",
+  "education": "Bachelor's degree in Education from University of Lagos",
+  "capital_usd": 6994,
+  "info_diet": [
+    {
+      "channel": "informal money changer",
+      "when": "after school",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.56,
+  "bias_signed": 0.68,
+  "decision_style": "Relies on the advice of the informal money - changer and is cautious about large investments. Only makes moves when she feels very secure.",
+  "life_event": "In 2023, Amina, a teacher in Beirut, noticed that the local currency was rapidly losing value. Over 12 months, it lost a staggering 70% of its worth. Her government salary, which was already meager, became almost worthless. She has a husband, Ahmed, and two young children, Fatima and Ibrahim. With the economic situation worsening, she started visiting an informal money - changer regularly. The money - changer advised her to convert her remaining savings into gold. Amina decided to use $3,000 of her $6,994 savings to buy gold. She hopes that gold will retain its value and help her family weather this financial storm. She's worried about her children's future and the stability of her family finances.",
+  "voice_sample": "This currency situation is terrible. I listened to the money - changer and bought some gold. I hope it keeps my family safe. I can't risk losing more.",
+  "_seed": "T5-FX-CRISIS-0000",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 14.995335779036395
+}

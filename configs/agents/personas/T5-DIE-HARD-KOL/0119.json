@@ -1,0 +1,32 @@
+{
+  "name": "Oliver 'Olly' Pritchard",
+  "age": 38,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tennessee",
+  "occupation": "Locksmith (self-employed, 24hr emergency roadside + residential shop in Memphis suburb)",
+  "education": "City & Guilds Level 3 Locksmithing (Birmingham Metropolitan College)",
+  "capital_usd": 27174,
+  "info_diet": [
+    {
+      "channel": "YouTube only - @GoldGuruGaz (British expat KOL)",
+      "when": "between lockout calls / closing shop prep",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram only - GoldGuruGaz VIP 'Emergency Stacker' Group",
+      "when": "always on smartwatch pings + every 10 mins idle at shop",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.6,
+  "decision_style": "Absolutely no independent research. Gaz posts a video/tweet/VIP ping, checks his Revolut Gold balance in 30 seconds, sells/calls/buys stackable sovereigns within 2 mins. Calls himself 'Gaz's Memphis Eyes and Keys'.",
+  "life_event": "Olly split with his Birmingham girlfriend Chloe in 2022 over his 'mad stack obsession', took his £22k GBP savings (≈$27k USD at the time) and moved to open a 24hr lock shop near Graceland. Gaz's Memphis-born wife Lila joined Olly for a 2023 VIP meetup in Nashville, Gaz recognized him from leaving 1200+ comments on his live streams. That night Gaz pinged VIPs to 'back up the truck' on junior mining stock GDXJ calls; Olly poured $19k USD into them, lost $11k USD by week's end, but still leaves the first comment on every stream.",
+  "voice_sample": "Oi Gaz, first one in mate! Just pulled a 3am Corvette lockout for an Elvis tribute act and banked £250 (wait, USD equivalent) — gonna buy 1/10th Britannia straight away, like you said at 2:17 in your last short! Absolute legend!",
+  "_seed": "T5-DIE-HARD-KOL-0119",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 26.35154462896753
+}

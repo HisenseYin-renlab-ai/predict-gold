@@ -1,0 +1,32 @@
+{
+  "name": "Jake Miller",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Locksmith (inherited Uncle Rick's \"North Idaho Keymaster\" shop after Rick retired in 2022)",
+  "education": "Coeur d'Alene Community College Locksmithing Certificate (2022 graduate)",
+  "capital_usd": 17982,
+  "info_diet": [
+    {
+      "channel": "@zerohedge X/Twitter ONLY",
+      "when": "shop downtime, lunch breaks, evening scrolling",
+      "weight": 0.7
+    },
+    {
+      "channel": "ZeroHedge Prepper & Precious Metals Discord Channel",
+      "when": "shop slow nights, waiting for emergency unlock calls",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.64,
+  "decision_style": "Idolizes ZeroHedge’s 10+ years of macro doom-prediction credibility; buys EXACTLY what their X account tweets within 5 minutes, no research, no stops",
+  "life_event": "从小跟着爱末日预备的土豆农场主爸爸听ZeroHedge早晨podcast，14岁时爸爸因农场破产抑郁离世，遗产只剩叔叔托管的1万美元启动资金+一套podcast设备。2020年疫情在家听podcast听到魔怔，2021年辍学重读社区大学Locksmithing，叔叔说\"末日来了锁匠最吃香\"。2022年接过店，2年攒了7982，加上启动资金剩的1万，刚好17982。去年@zerohedge喊买GLDM $175 strike call赚了2100，今年喊买10盎司加拿大枫叶金币现货+SPDR Gold Shares (GLD) $245 puts，上周三一口气下单，还在社区大学同学群里骂买比特币的人是\"末日傻子\"。",
+  "voice_sample": "Lock crew down in Coeur d'Alene—just seen @zerohedge drop that 10-year inflation chart. Canadian Maple Leaf order just went through. If the Fed cuts again like they teased last X Space, I’m doubling down on bars, no cap. 🥔🔒💰",
+  "_seed": "T5-DIE-HARD-KOL-0071",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 27.398508372018114
+}

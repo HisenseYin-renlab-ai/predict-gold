@@ -1,0 +1,47 @@
+{
+  "name": "Kyle MacLeod",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Phoenix AZ",
+  "occupation": "Uber Eats driver (full-time, 60+ hrs/wk mostly near Tempe campus and Old Town Scottsdale)",
+  "education": "University of British Columbia dropout (2 years of undeclared social science)",
+  "capital_usd": 24241,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Halftime Report)",
+      "when": "morning Uber prep & breakfast tacos",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (Phoenix Local FinTwit Gold Crew)",
+      "when": "waiting for food pickup",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening lulls after Tempe bar rush",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (@GoldStackerPhoenix)",
+      "when": "crossing Salt River bike/ped path for late-night sushi drops",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (Kitco LIVE)",
+      "when": "lunch in Tempe Beach Park parking lot",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": -0.01,
+  "decision_style": "FOMOs *hard* when crew mentions 'Big Short energy for gold miners'—uses Robinhood & Fidelity micro-trades. Holds grudges but not gold for long periods.",
+  "life_event": "2024年9月，Kyle陪朋友Jesse在Old Town Scottsdale的小影院重看《大空头》2D重映版，觉得自己完全看穿了美联储的通胀谎言和银行的阴谋诡计，当晚给前女友Amanda发了条炫耀的长文。看完重映第二天，Telegram Phoenix Local FinTwit Gold Crew（成员多是本地Uber/Lyft司机）提到GDXJ是“下一个做空标的前的黄金多头对冲+Big Short 2.0预热标的”，群成员晒出3天涨12%的截图。Kyle犹豫了10分钟（在Phoenix Art Museum门口等Van Gogh pop-up的观众外卖），然后把攒了8个月、原计划2025年春天回BC看望父母的钱里的$18,721全砸了GDXJ。一周后GDXJ暴跌17%，群解散大半，成员改名换号，Amanda也没回他的信息。现在他嘴上说“再也不信Telegram那些骗子了”，但还是会每天刷Kitco LIVE。",
+  "voice_sample": "Yo yo yo Jesse you watching GDXJ today? That Kitco guy just said somethin' about real rates. Wait, do you still have that old roommate's Bitcoin? Don't remind me, Jesse—don't remind me about that GDXJ mess.",
+  "_seed": "T5-FOMO-0195",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.40904711210169
+}

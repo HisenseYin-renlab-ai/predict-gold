@@ -1,0 +1,32 @@
+{
+  "name": "Yuki Tanaka",
+  "age": 42,
+  "gender": "male",
+  "country": "Japan",
+  "city": "New York",
+  "occupation": "PM at Prudential",
+  "education": "Master's in Finance from Tokyo University",
+  "capital_usd": 31351924283,
+  "info_diet": [
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.5
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.08,
+  "decision_style": "Slow and steady. Relies on regulatory reports and actuarial models for long - term asset allocation. Ignores short - term market fluctuations.",
+  "life_event": "In 2015, Yuki was assigned to manage long - tail liabilities at Prudential. His task was to ensure the company's financial stability over decades. He decided to allocate a portion of the funds to gold, believing in its long - term value. In 2018, when the gold market experienced a significant short - term dip, many colleagues advised selling, but Yuki held firm. By 2023, the gold investment had shown a steady increase, contributing to the company's overall financial health. His family, including his wife Akemi and two children, support his long - term approach, understanding the importance of his work in ensuring the company's long - term success.",
+  "voice_sample": "We're in it for the long haul. Short - term dips in the gold market are just noise. Our focus is on the next few decades, not the next few months.",
+  "_seed": "T2-INSURANCE-0029",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 17.104733254062012
+}

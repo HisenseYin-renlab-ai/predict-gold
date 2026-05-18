@@ -1,0 +1,37 @@
+{
+  "name": "Raymond Chan",
+  "age": 42,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Wichita",
+  "occupation": "Buffett personal account",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 7625309656,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly dinners",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.04,
+  "decision_style": "Heavily influenced by the founder's preferences. Makes well - thought - out decisions based on information from multiple sources.",
+  "life_event": "Raymond works for a single - family office where the founder, Mr. Li, has been becoming increasingly conspiracy - minded. In 2022, Mr. Li started to believe in a conspiracy theory that major central banks were secretly manipulating gold prices. He pressured Raymond to allocate $500 million into gold. Despite Raymond's reservations, he followed the order. By 2023, the gold investment had lost about $80 million due to market fluctuations. Mr. Li still insisted on holding the position, believing that the 'conspiracy' would eventually turn in their favor. Raymond is now in a difficult position, having to balance the founder's erratic beliefs with the overall portfolio performance.",
+  "voice_sample": "Mr. Li has his own ideas about the market. I've tried to analyze the situation rationally, but his views carry a lot of weight. We'll have to see how this gold investment plays out.",
+  "_seed": "T2-FAMILY-OFFICE-0031",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 14.826074387994595
+}

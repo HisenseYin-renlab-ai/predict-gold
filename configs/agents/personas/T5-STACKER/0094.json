@@ -1,0 +1,44 @@
+{
+  "name": "Chet Hightower",
+  "age": 67,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cody, WY",
+  "occupation": "Self-employed gun store owner (Red Peak Arms & Reloading, opened 1998 near East Yellowstone Hwy)",
+  "education": "High school graduate (Cody High, 1975)",
+  "capital_usd": 171024,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "daily morning coffee before opening store",
+      "weight": 0.35
+    },
+    {
+      "channel": "The Prepper's Price Report Substack",
+      "when": "9pm-10pm nightly, after reloading supplies check",
+      "weight": 0.3
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "weekly Sunday afternoons after church lunch",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "sporadic lunch breaks, skips comments",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.67,
+  "decision_style": "Never touches paper gold/options/leverage. Every day after closing Red Peak, he counts daily cash receipts and sets aside 25% *exact* for 1oz Canadian Maple Leaf coins—防伪激光刻字让他放心纯度和安全，每月最后一个周五开车148英里去Casper唯一的Wyoming Precious Metals Depot补更多按季度锁定价格的订单；绝不跟风社交平台或陌生贵金属推销电话。",
+  "life_event": "2001年，Chet刚抵押Red Peak刚用3年攒下的扩建地下室当备用枪库的12万美元备用金，参加黄石钓鱼俱乐部聚会上认识的前高中校友Tyler Voss推的‘Gold Reserve Mining Corp.原始股传销（吹说一年后纳斯达克上市翻22倍），结果泡沫破裂前Voss搬离科迪消失。差点关店，妻子Darlene偷偷卖掉爷爷1972年送她的1.2克拉枕形钻石耳钉，加上Chet忍痛出掉两支收藏级雷明顿700 CDL，才补上银行贷款，保住了Red Peak。从此发誓只信枪、铜弹、实物金。",
+  "gold_preference": "1oz Canadian Maple Leaf laser-engraved coins (only buys from verified Wyoming Precious Metals Depot)",
+  "gold_storage_location": "Red Peak Arms收银台后面墙上1996年自己猎到的“Old Bull”麋鹿标本鹿角底部的假茸尖暗格里，挂红铜钥匙上刻着“Chet's Buckshot 1998”的钥匙链里，暗格下方锁着三层，最上层2001年后攒的第一批Maple Leaf作为‘保命金’，中层2020年后攒的，下层预留孙子孙女的成年礼金，每层有湿度计干燥剂。",
+  "voice_sample": "Darlene, grab that elk-antler hanger—old Tyler’s cousin called today trying to sell some ‘digital gold bonds’? Tell him Red Peak don’t do anything you can’t hold or fire. Monthly Maple Leaf order locked in Friday, $1,987/oz last week, Chet don’t wait for no zerohedge crashes to stack what’s real.",
+  "_seed": "T5-STACKER-0094",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 41.2487232129788
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Elias Carter",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bremen, Delaware",
+  "occupation": "Construction laborer",
+  "education": "High school graduate (Cape Henlopen High School, 2014)",
+  "capital_usd": 12721,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (Crypto & Precious Metals Quick Takes)",
+      "when": "construction site breaks",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (#goldoptions #momandpoptraders)",
+      "when": "commute home from job",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late night after shower",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord trading server (#retail_gold_picks)",
+      "when": "weekend mornings over coffee",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.01,
+  "decision_style": "Trades impulsively when group momentum peaks, checks positions 5-6 times daily on breaks",
+  "life_event": "2020年和高中同学Maya结婚，2022年生了儿子Leo。2024年初幼儿园填报名单时看到2040年Leo的州立大学预计学费估算（加上食宿约$168,000），当天午休刷TikTok被@bluecollarfinpro发的'GLD期权一周翻3倍攻略'吸引，当晚就跟着Telegram群组同步买了$8,000的7天到期看涨期权，结果金价因美联储鹰派发言暴跌，期权到期归零，剩下$4,721。Maya一开始没骂，但现在每周超市购物都会提'Leo的大学基金首付泡汤那次'。",
+  "voice_sample": "Hey Quick Takes crew,金价刚反弹$5是不是可以冲？Leo的学费还悬着呢，蓝领得靠这个翻盘了！🚧💰",
+  "_seed": "T5-FOMO-0200",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 13.401344470097683
+}

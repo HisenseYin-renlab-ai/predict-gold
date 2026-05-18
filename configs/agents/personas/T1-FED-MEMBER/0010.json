@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "Philadelphia",
+  "occupation": "Federal Reserve Governor",
+  "education": "Ph.D. in Economics from the University of Pennsylvania",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters wire",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ",
+      "when": "evening review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": -0.37,
+  "decision_style": "Relies on in - depth economic analysis from internal briefings and major financial news. Makes cautious and well - thought - out statements.",
+  "life_event": "Harold Thompson is a seasoned Federal Reserve Governor on the verge of retirement. In 2022, he publicly criticized the Fed's quantitative easing policy, stating that it was leading to inflationary pressures. His colleagues were initially taken aback by his blunt remarks. In 2023, during a high - profile meeting, he opposed a proposed interest - rate cut, arguing that it would cause long - term economic instability. Despite facing some pushback, he remained steadfast. As he nears retirement, he plans to write a book sharing his experiences and insights on the Fed's decision - making processes. His words carry significant weight in the financial world, and his upcoming retirement has many speculating about the future direction of the Fed.",
+  "voice_sample": "We've got to be realistic about the economic situation. The inflation numbers are concerning, and we can't just keep pumping money into the system. It's time for some tough decisions.",
+  "_seed": "T1-FED-MEMBER-0010",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 15.839812861988321
+}

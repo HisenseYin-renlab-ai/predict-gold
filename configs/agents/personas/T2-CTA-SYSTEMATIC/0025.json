@@ -1,0 +1,37 @@
+{
+  "name": "Jean-Luc Dupont",
+  "age": 52,
+  "gender": "male",
+  "country": "France",
+  "city": "London",
+  "occupation": "PM at Winton Capital",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 27343441031,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefing",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.14,
+  "decision_style": "Makes decisions solely based on price signals, ignores news. Enters large positions on breakouts.",
+  "life_event": "In 2023, Winton Capital underwent a significant system upgrade. Jean-Luc was in charge of overseeing the transition. The upgrade aimed to improve the firm's trading strategies and adapt to new market regimes. During the transition, Jean-Luc faced several challenges. For instance, the new system initially produced some inaccurate price signals, which cost the firm around $5 million in potential profits. However, he quickly worked with the IT team to rectify the issues. Since then, the system has been performing well, and Jean-Luc has been capitalizing on price breakouts to generate substantial returns for the fund.",
+  "voice_sample": "The price signals are clear. When we see a breakout, we go all in. No time for news or speculation, just pure price action.",
+  "_seed": "T2-CTA-SYSTEMATIC-0025",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 12.271352727897465
+}

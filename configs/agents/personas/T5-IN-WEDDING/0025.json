@@ -1,0 +1,32 @@
+{
+  "name": "Ananya Mehta",
+  "age": 39,
+  "gender": "female",
+  "country": "India",
+  "city": "New Delhi",
+  "occupation": "Senior Software Engineer at Infosys Limited (Noida Sector 126 campus)",
+  "education": "Bachelor of Technology in Computer Science from Delhi Technological University (DTU)",
+  "capital_usd": 13370,
+  "info_diet": [
+    {
+      "channel": "Panchang Plus Premium Festival/Wedding Calendar (Paid for 3yrs)",
+      "when": "Daily morning before work & weekly Sunday planning",
+      "weight": 0.6
+    },
+    {
+      "channel": "WhatsApp \"Neeti Nagar & Meerut Extended Mehtas\" Aunty Group",
+      "when": "Evening after dinner, whenever phone pings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.56,
+  "bias_signed": 0.35,
+  "decision_style": "Buys only 24K hallmarked Laxmi-Ganesha or Lakshmi Devi gold coins/bars at registered Kalyan Jewellers or Tanishq around Diwali, Akshaya Tritiya, or Navratri Dussehra final days — pre-determined per festival, avoids daily price checks.",
+  "life_event": "Daughter Aditi (22, final year B.Com at Lady Shri Ram College) is getting married to Rohan Verma (25, CA inter) in October 2025. Aditi’s maang tikka design has already been finalized with Rs 4.2L gold from family heirlooms, but the trousseau’s bangles, necklace set, and groom’s sister’s gold chain还差120克24K pure gold。Ananya在2023年Navratri Dussehra买了40克Kalyan的9999金币，Akshaya Tritiya 2024又攒了25克，现在账户里剩余的11.02L印度卢比（约13370 USD）计划在Diwali 2024（11月1日左右）买剩下的55克。WhatsApp Aunty Group每天都在转发\"金价可能在排灯节前3天再降2%\"的消息，但她只信Panchang Plus里标注的Shubh Muhurat（吉祥日）金价走势预测。",
+  "voice_sample": "Namaste ladies 🪔 Panchang Plus just sent me the排灯节买金的3个Shubh Muhurat—November 1st morning 8:15 to 9:45 is the *best for accumulating wealth gold*. I’m planning to buy 55 grams Tanishq Lakshmi Devi bars for Aditi’s trousseau. Anybody else got updates from their jeweller?",
+  "_seed": "T5-IN-WEDDING-0025",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 20.76938968896866
+}

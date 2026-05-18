@@ -1,0 +1,42 @@
+{
+  "name": "Charles Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1066129665,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late at night",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": -0.07,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on his own research rather than following the crowd.",
+  "life_event": "In 2023, Charles's family - backed fund had a tough year. The fund suffered a significant loss of $50 million due to some wrong bets on emerging market stocks. His family, who are major stakeholders, were disappointed. Now, in 2024, he is under immense pressure to turn things around. He has been spending long hours poring over market data on Reuters Eikon. He also actively participates in WhatsApp discussions with his PM peers, looking for new investment ideas. He attended the Sohn / Robin Hood conference last month, hoping to gain some fresh perspectives. He believes that gold could be the key to making up for last year's losses and is considering a large - scale investment in gold - related assets.",
+  "voice_sample": "I'm not going to let last year's failure define us. I've done my research, and I'm convinced that gold is the way to go. We're going all in on this one.",
+  "_seed": "T2-MID-HF-0064",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.357684804010205
+}

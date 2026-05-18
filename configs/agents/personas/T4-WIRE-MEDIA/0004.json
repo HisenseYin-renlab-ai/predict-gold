@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Tan",
+  "age": 32,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "Reuters precious metals correspondent",
+  "education": "Bachelor's degree in Journalism from the National University of Singapore",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "off - work time",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "official events",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on multiple reliable sources and verifies information thoroughly before reporting. Avoids hasty conclusions.",
+  "life_event": "In 2023, Ethan Tan, a Reuters precious metals correspondent, was determined to break a scoop on central bank gold buying. He spent months cultivating relationships with newsroom sources, scouring Twitter financial accounts for any hints, and attending central bank press briefings. One day, a newsroom source mentioned a potential large - scale gold purchase by a major central bank. Ethan followed up with multiple contacts, but faced challenges as central banks are often tight - lipped. He put in long hours, sometimes working late into the night to piece together the story. Despite not having cracked the scoop yet, he remains committed, knowing that a big story could significantly boost his career at Reuters.",
+  "voice_sample": "I've been closely monitoring the central bank gold - buying trends. There are some promising leads, but as of now, nothing has been fully verified. We need to approach this with caution and ensure the accuracy of any information we report.",
+  "_seed": "T4-WIRE-MEDIA-0004",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 20.501471212948672
+}

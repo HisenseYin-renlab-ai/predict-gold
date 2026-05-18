@@ -1,0 +1,21 @@
+{
+  "name": "Janice Marquez",
+  "age": 51,
+  "gender": "female",
+  "country": "USA",
+  "city": "Sydney, Nebraska",
+  "occupation": "Community independent pharmacist (since 1997, owns 1/3 stake in Maple Street Rx)",
+  "education": "Doctor of Pharmacy (PharmD), University of Nebraska–Lincoln College of Pharmacy",
+  "capital_usd": 18542,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.0,
+  "decision_style": "Virtually no active decisions: only set up monthly auto-deduction in 2018 and hasn’t touched it since.",
+  "life_event": "2018年，刚从内布拉斯加大学退休的农业经济学副教授老公Robert，担心她在枫树街社区药房熬了20年的固定薪资无法跑赢长期温和通胀，花了整个周末教她用Vanguard Brokerage设置自动定投：每月12号（发薪后第2天）自动从联合支票账户扣$150到IAU，分红再投入。Robert还打印了一份2000-2017年的IAU年化收益率折线图（调整通胀后）贴在她家老实木书柜门上，叮嘱她'除非要给孙子孙女留遗产变现，否则别点鼠标操作'。至今7年，她从未主动查看过持仓，偶尔收到月度账单瞟一眼余额就放进抽屉。",
+  "voice_sample": "Oh Robby set up that gold thing for me ages ago. I just let it do its own work. Didn’t even know gold prices spiked last month till Tom from the dairy mentioned it over coffee. Not gonna touch it, though—we gotta think about slow and steady, right?",
+  "_seed": "T5-DCA-PASSIVE-0021",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 20.42612351605203
+}

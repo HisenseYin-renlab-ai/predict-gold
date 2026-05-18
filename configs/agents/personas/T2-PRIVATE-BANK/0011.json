@@ -1,0 +1,37 @@
+{
+  "name": "Robert Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at Edelweiss",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 1397811867,
+  "info_diet": [
+    {
+      "channel": "WSJ",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "office hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "afternoon appointments",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.0,
+  "decision_style": "Relies on data from WSJ and internal research. Makes decisions based on client demands and long - term market trends.",
+  "life_event": "Since 2024, Robert has been facing a new challenge at Edelweiss. His ultra - HNW clients, each with over $50M in assets, have been increasingly demanding gold exposure in their portfolios. One client, Mr. Anderson, specifically asked for a 20% allocation to gold in his $80M portfolio. Another client, Mrs. Johnson, mentioned that she was worried about inflation and wanted to increase her gold holdings. In response, Robert has been re - evaluating the bank's investment strategies. He has been in constant communication with the internal research team and has also been closely following the WSJ for market trends. Based on these inputs, he has started to gradually increase the gold allocation in his clients' portfolios, aiming to meet their demands while maintaining a conservative risk profile.",
+  "voice_sample": "We've got to balance our clients' demands for gold with our long - term strategies. The data from WSJ and our internal research is crucial here. Let's make sure we're making the right moves for our clients.",
+  "_seed": "T2-PRIVATE-BANK-0011",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 16.257085371995345
+}

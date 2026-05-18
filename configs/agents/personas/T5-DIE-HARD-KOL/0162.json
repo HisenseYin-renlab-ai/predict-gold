@@ -1,0 +1,27 @@
+{
+  "name": "Glen Harding",
+  "age": 50,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Idaho, Queensland",
+  "occupation": "Carpenter (self-employed, specializing in outdoor decking for holiday rentals)",
+  "education": "Apprenticeship in Carpentry (Australian Building and Construction Training College Sunshine Coast)",
+  "capital_usd": 7138,
+  "info_diet": [
+    {
+      "channel": "Andrew Maguire's paid Telegram Premium feed (@amgoldstrategist)",
+      "when": "breaks between cuts/sanding, after dinner with wife Janice, first thing 6am",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.79,
+  "decision_style": "Instantly executes 1:1 Maguire recommendations on Deribit. Only takes profits if Maguire tweets the exit number.",
+  "life_event": "Married to Janice Harding (48, part-time local hardware store cashier) for 23 years, lives in a 3-bedroom fibro home on a 0.2-acre block. Spends $500 AUD annually (≈$330 USD) on Maguire's Telegram feed and also bought his $1,800 AUD (≈$1,200 USD) annual gold investing masterclass last year, which Janice called 'a waste of decking material profits'. In March 2024, Maguire tweeted that a 'QE-like crypto surge spillover would send gold to $3,200 by June', Glen emptied $2,900 USD of his savings into GLD call options expiring June 28th; the options expired worthless when gold closed at $2,291. He brushed off Janice's frustration, saying 'Maguire just timed it wrong, next time will be perfect'.",
+  "voice_sample": "Mate, Andrew just dropped a long call alert on XAUUSD at 10:22 Brisbane time — I’m slamming down $1,200 on a 2-week expiry right now before the sheep pile in.",
+  "_seed": "T5-DIE-HARD-KOL-0162",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.879287854069844
+}

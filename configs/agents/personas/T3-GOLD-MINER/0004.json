@@ -1,0 +1,37 @@
+{
+  "name": "Maxwell Thompson",
+  "age": 51,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Moscow",
+  "occupation": "CFO at Northern Star",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 11078940063,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning commute",
+      "weight": 0.4
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal cost data",
+      "when": "daily review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.25,
+  "decision_style": "Relies on data and industry trends. Makes cautious decisions and hedges future production to manage risks.",
+  "life_event": "In 2022, Maxwell noticed that the AISC at Northern Star was under significant pressure. The rising costs of labor, equipment, and energy were squeezing profit margins. At an industry conference in Sydney, he learned that many other mining companies were facing similar challenges. To counter this, he decided to implement a hedging strategy for the company's future gold production. By selling forward contracts, he aimed to lock in prices and protect the company from potential price drops. However, this strategy also limited the company's upside potential. In 2023, the gold price unexpectedly rose, and the company missed out on some potential profits. Despite this setback, Maxwell remains committed to his conservative approach, believing it is the best way to ensure the long - term stability of the company.",
+  "voice_sample": "Look, the AISC is a real headache. We've got to be smart about this. Hedging our future production is the way to go, even if we miss out on some short - term gains. We need to protect our bottom line in this volatile market.",
+  "_seed": "T3-GOLD-MINER-0004",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 16.175818475079723
+}

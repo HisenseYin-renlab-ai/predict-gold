@@ -1,0 +1,42 @@
+{
+  "name": "Liam O'Keeffe",
+  "age": 32,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Adelaide, South Australia (Pittsburgh-raised, US PN holder)",
+  "occupation": "Hair salon co-owner (The Steel City Cuts & Blowouts on Gouger Street, targeting expats + local AFL fans)",
+  "education": "TAFE SA Certificate III in Hairdressing",
+  "capital_usd": 25172,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "after last client, before staff clean-up (8:30-9:15 PM ACDT)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "anytime (dual SIM with US TracFone in salon)",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube gold channels (The Real Asset Investor / Gold Silver Pros)",
+      "when": "Sunday morning coffee in backyard, wife at pilates",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC podcast (The Exchange)",
+      "when": "commute to Mount Barker home from Gouger St salon",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.01,
+  "decision_style": "Checks WSB mood first, then skims a gold channel for 'technical backup', hits Robinhood if both align; hates 'paper hands' comments",
+  "life_event": "Liam and wife Chloe have a 16yo son Declan, a budding Steelers fan and Adelaide United academy midfielder who wants to study Sports Management at Penn State (in-person). Penn State's international tuition estimate for 2026 is ~$68k/year AUD → USD ~$45k. Last month Instagram @girlgonegold (followed accidentally by Chloe tagging a local expat investment meme) popped up in Liam's dual-sim US Instagram Explore: 'Penn State Dads Win Big With GLD Calls on Rate Pause'. He bought $3,800 of GLD 190 calls expiring Oct 2024, then saw WSB post 'GOLD TO 2100 TMR' and doubled down with another $3,800 — lost ~$6,200 total two weeks later when Fed hinted at one more hike. He hasn't told Chloe, hid the loss in salon petty cash buffer.",
+  "voice_sample": "Aye, fellas — Gouger St closed for the night, Declan's watching a replay of the Steelers-Browns, Chloe's baking vegemite scrolls. WSB's spamming 'gold rocket fuel' again, and Real Asset just put up a chart on dollar weakness — gonna dip a quick $1,200 into GLD 195s before scroll time. Gotta get that PSU tuit sorted, yeah?",
+  "_seed": "T5-FOMO-0090",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.45500145398546
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Hugo Müller",
+  "age": 53,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London (Mayfair)",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1050858583,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning catch-up",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "after - market research",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on his own deep - seated market convictions. Makes bold trades based on in - depth research and analysis, often going against the herd.",
+  "life_event": "In 2023, Hugo's fund had a tough year, suffering a significant loss of $200 million due to unexpected market volatility. His reputation as a top - notch PM was on the line. He knew he had to turn things around in 2024. He's been spending long hours poring over data on his Bloomberg Terminal, engaging with experts on the GLG network, and discussing strategies with his peers on WhatsApp. He's determined to make up for last year's shortfall and meet the fund's performance targets. Despite the pressure, he remains confident in his ability to navigate the market and deliver strong returns.",
+  "voice_sample": "I'm not one to follow the crowd. I've done my homework, and I'm ready to make some bold moves to get this fund back on track. The losses of 2023 are in the past, and I'm focused on the future.",
+  "_seed": "T2-MID-HF-0119",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.388046321924776
+}

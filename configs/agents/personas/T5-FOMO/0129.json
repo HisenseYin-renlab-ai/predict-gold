@@ -1,0 +1,47 @@
+{
+  "name": "Lila Mae Carter",
+  "age": 31,
+  "gender": "female",
+  "country": "USA",
+  "city": "Bremen, Delaware",
+  "occupation": "Hospital orderly",
+  "education": "High school diploma (Sussex Central High School)",
+  "capital_usd": 15900,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@crashproofcrypto2025)",
+      "when": "night shifts waiting for call lights",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on smartwatch",
+      "weight": 0.2
+    },
+    {
+      "channel": "Instagram finance reels (@shorttheworld_girl)",
+      "when": "lunch breaks at hospital cafeteria",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (Crypto&Gold Shorts Squad)",
+      "when": "ride-share to/from work",
+      "weight": 0.18
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Briefing)",
+      "when": "morning walks with rescue beagle Duke",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": -0.16,
+  "decision_style": "Short-term bets based on TikTok/Instagram short clips with high views. Panics if trade doesn’t go green in 24hrs.",
+  "life_event": "Lila Mae 2023年10月和高中恋爱长跑12年的丈夫Kyle离婚，Kyle刚丢了造船厂的焊工工作，每月只给300刀儿子Cody（8岁）的抚养费——根本不够补习班、足球课和Kyle欠下的半辆二手Jeep的剩余车贷（Kyle耍赖把贷款转到Lila名下了）。今年1月TikTok刷到@crashproofcrypto2025 说’金价春节后会瀑布到1800以下’，她跟群里喊单买了NUGT的看跌期权，3天赚了1200，然后她加大投入1万刀补仓，结果金价反弹到2080，期权全归零，连Cody的春季足球装备钱都差点没了，现在每天盯着Robinhood和小红书看有没有新的空头信号，想一把赚回。",
+  "voice_sample": "Oh my GOD did y’all see Fast Money? They said Powell’s speech might push rates up again! @shorttheworld_girl’s last GLD put worked for @jess_in_ohio, I’m putting $800 in right now before Duke wakes up for his second walk.",
+  "_seed": "T5-FOMO-0129",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.402445071958937
+}

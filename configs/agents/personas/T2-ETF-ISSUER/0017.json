@@ -1,0 +1,42 @@
+{
+  "name": "Liam Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "New York",
+  "occupation": "PM at Sprott Physical Gold PHYS",
+  "education": "Master's Degree in Finance from the University of Toronto",
+  "capital_usd": 31063987861,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during market hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning and evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "throughout the day",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "regular check - ins",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.04,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2023, Liam Thompson, as a PM at Sprott Physical Gold PHYS, faced a significant redemption wave. The wave was so intense that within a month, redemptions reached a staggering $500 million. His colleagues, Sarah and Tom, were also deeply involved in dealing with this crisis. The situation was chaotic, and they had to work day and night to process the redemptions. This experience left Liam scarred. He realized that market volatility could have such a huge impact on the fund. Since then, he has been more cautious and focused on passive management, mainly handling subscriptions and redemptions without taking risks on market directions.",
+  "voice_sample": "We've been through that tough redemption wave last year. Now, I'm just making sure we handle the subscriptions and redemptions properly. No need to take unnecessary risks.",
+  "_seed": "T2-ETF-ISSUER-0017",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 15.2936037479667
+}

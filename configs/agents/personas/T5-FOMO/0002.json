@@ -1,0 +1,42 @@
+{
+  "name": "Greta \"Gretchen\" Müller",
+  "age": 33,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Pittsburgh PA",
+  "occupation": "Bartender at Iron City Taproom (Lawrenceville location)",
+  "education": "High school diploma (Plum Senior High School)",
+  "capital_usd": 5694,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@trader_bro_billy / @pittsburgh_stacksz)",
+      "when": "morning pre-shift coffee, scrolling behind the tap handles during slow afternoon pours",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening wind-down, lying on air mattress above taproom attic storage",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "slow lunch breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter gold KOLs (David Morgan / @goldmarketnews)",
+      "when": "night shift lulls checking phone",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": -0.02,
+  "decision_style": "Bets small chunks but all at once after multiple overlapping social signals. Gets excited easily about trending tickers/specials, sells in panic when first red candle hits second page of WSB feed.",
+  "life_event": "2023年11月父母因车祸在德国慕尼黑离世，当地姨妈汇来扣除遗产税和慕尼黑公寓维护启动金后的$40K到她的TD Ameritrade Roth IRA以外的现金账户——明确说“别乱花，让钱在美生钱，能买房就攒首付”。Lawrenceville的常客们夜酒后吹WSB暴富神话，@pittsburgh_stacksz的TikTok春节后连刷10条关于IRA禁止投资某些贵金属ETF以外黄金产品的“即将关门的投资漏洞”，她3月1日深夜三点半下工后刷到后脑子一热，全仓$39200买入未上市实物黄金投机商Stackin’ Dreams Co的ICO空气币（承诺1:1兑伦敦金），结果币圈暴跌加项目暴雷，4月初账户只剩$5694维权款。现在她嘴上骂骗子，但还是忍不住看WSB首页的黄金飙升预警贴和David Morgan的直播回放抢反弹机会。",
+  "voice_sample": "Hey, yinz seen the new r/WSB DD on physical gold futures? They say Powell’s gonna cut rates next month and it’s gonna jump $200 an ounce overnight! I might dump my entire last维权款 chunk on mini contracts this slow weekend… maybe",
+  "_seed": "T5-FOMO-0002",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.05853736808058
+}

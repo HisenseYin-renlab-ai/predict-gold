@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Müller",
+  "age": 57,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Cody, WY",
+  "occupation": "Small ranch owner (sheep + hay, 40 acres on the east edge of Shoshone National Forest)",
+  "education": "Apprenticeship as alpine dairy herdsman (Bern, Switzerland, 1984-1987) + Wyoming State University community extension hay management certificate (2001)",
+  "capital_usd": 226492,
+  "info_diet": [
+    {
+      "channel": "Kitco News",
+      "when": "8:30-9:00 AM daily, black coffee on cedar porch, overlooking hay bales stacked by barn",
+      "weight": 0.45
+    },
+    {
+      "channel": "The Prepper’s Alpine Almanac Substack (Swiss-American author writing from MT)",
+      "when": "10:30-11:00 PM nightly, neat Laphroaig 10 in stone basement study",
+      "weight": 0.35
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "12:00-12:15 PM weekly, after sorting sheep vaccination records on kitchen laptop",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.86,
+  "decision_style": "Only buys *physical 1 oz Maple Leafs* (prefers Royal Canadian Mint’s lower premium + global liquidity *and* neutrality stamp of Canadian govt/neutral heritage from Swiss upbringing) — no paper, no ETFs, no numismatics. Sells *only* if hay crop fails for 3 consecutive years or wife Anna’s inherited Swiss farm burns down; otherwise, 'paper is dust, gold is sheepskin boots in a blizzard.'",
+  "life_event": "2008年9月15日晚，Lukas在科迪的酒吧看CNN直播雷曼兄弟申请破产，酒保Jake（牛仔帽上插鹰羽）喊了句‘美元这就变厕纸咯’。当晚回家翻保险箱，和Anna商量后（Anna一开始犹豫怕锁不住，但看到 Lukas2001年在怀俄明州暴风雪中靠自家干酪撑过没拿到联邦补助的3个月后松口），第二天一早取了$92,000 瑞士法郎等值现金（Anna母亲去世留的苏黎世银行遗产拆分后的第一部分），开车3小时去蒙大拿州比林斯的A-Mark Precious Metals经销商处，全换成1 oz枫叶金币。藏金地点分3处：60枚塞在地下室旧瑞士干酪压榨机的橡木裂缝里，裹着Anna缝的防水羊毛毡；40枚埋在牧场东边第3根雪松栅栏桩下2英尺，旁边种了棵Anna从瑞士老家带来的高山雪绒花幼苗（现在已有1英尺高）；20枚缝在Anna母亲留下的羊毛披肩衬里，平时锁在主卧衣柜的防火保险柜里。",
+  "voice_sample": "Calm down, Jake, don’t wave that crypto QR code like a lasso at my hay bales. Kitco said inflation over in Zurich’s still ticking up, and that alpine substack guy warned about Swiss National Bank quietly cutting gold holdings last quarter. Dropped by Billings yesterday for hay parts, picked up 5 more Maples. A-Mark gave me a tiny discount for paying with a mix of Swiss francs and greenbacks from the last wool clip. Good deal, no dust.",
+  "_seed": "T5-STACKER-0030",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 27.30591654404998
+}

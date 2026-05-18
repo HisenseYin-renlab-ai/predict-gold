@@ -1,0 +1,47 @@
+{
+  "name": "Harold Thompson",
+  "age": 66,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sandpoint ID",
+  "occupation": "Auto repair shop owner",
+  "education": "High school graduate, attended some auto - repair vocational courses",
+  "capital_usd": 167370,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "morning coffee",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "evening at home",
+      "weight": 0.2
+    },
+    {
+      "channel": "Local coin shop owner",
+      "when": "visiting the shop",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "weekend relaxation",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.79,
+  "decision_style": "Relies on long - trusted sources and personal judgment. Slow to make investment decisions but sticks to them once made.",
+  "life_event": "In 2008, Harold was lured into a stock pyramid scheme by a smooth - talking salesman named Carl. He invested $30,000, which he lost completely. This bitter experience made him cautious about investments. Since then, he's become a firm believer in gold as a safe - haven asset. He prefers American Eagle gold coins and has spent around $80,000 on them. He keeps his gold stash in a hidden safe in the basement of his auto - repair shop. After the 2008 fiasco, he's been more careful, relying on trusted financial sources to guide his gold - buying decisions.",
+  "voice_sample": "I've been burned once, I ain't makin' that mistake again. Them American Eagle coins are as solid as they come. I'll keep 'em safe down in the basement, where no one can get 'em.",
+  "_seed": "T5-STACKER-0001",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 21.163157623028383
+}

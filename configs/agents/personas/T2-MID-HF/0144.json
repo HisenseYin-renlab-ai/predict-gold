@@ -1,0 +1,37 @@
+{
+  "name": "Jason Wong",
+  "age": 47,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Hong Kong",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 2115973994,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "while analyzing market trends",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.17,
+  "decision_style": "Rely on personal conviction and in - depth market analysis. Make bold investment decisions based on his own judgment rather than following the market herd.",
+  "life_event": "In 2022, Jason joined a boutique macro fund after leaving Bridgewater. One of the big anchor LPs, ABC Capital, recently demanded a gold thesis. Jason has a strong bearish view on gold, believing that the global economic recovery and the tightening of monetary policies will lead to a decline in gold prices. He presented a detailed analysis, including historical data on gold price fluctuations during economic recoveries and central bank policies. However, ABC Capital was skeptical. In 2023, Jason's short - gold position initially faced losses of about $50 million. But he held firm, and as the market shifted, his position started to turn profitable, making a gain of around $80 million. Despite the initial pressure, he remains confident in his gold thesis.",
+  "voice_sample": "Look, I know the anchor LP is skeptical, but my analysis is solid. Gold is going down, and we're sticking to our guns. The data doesn't lie.",
+  "_seed": "T2-MID-HF-0144",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.34267203102354
+}

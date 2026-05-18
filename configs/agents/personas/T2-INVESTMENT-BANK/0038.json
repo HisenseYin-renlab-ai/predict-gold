@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Singh",
+  "age": 44,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London",
+  "occupation": "BofA metals trader",
+  "education": "Master's in Finance from the National University of Singapore",
+  "capital_usd": 3757229356,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.08,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and internal research.",
+  "life_event": "In 2024, Rajiv is having a bonus year at BofA. He needs to meet his trading targets to secure a substantial bonus. Recently, he noticed a potential spread opportunity in the gold market through the internal research desk. He decided to take a slightly more aggressive approach. He used $500 million of his capital to buy gold at a lower bid price and planned to sell at a higher ask price. However, the market became volatile, and the spread didn't widen as expected. He managed to hold his position and patiently waited for the right moment. His wife, Priya, is constantly reminding him to be careful, but he remains confident in his trading skills.",
+  "voice_sample": "The flow in the gold market is a bit choppy today. I'm looking at the inventory levels and trying to find a good bid/ask spread to make a profit. We need to stay calm and wait for the right opportunity.",
+  "_seed": "T2-INVESTMENT-BANK-0038",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 13.546747370972298
+}

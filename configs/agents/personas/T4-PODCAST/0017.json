@@ -1,0 +1,37 @@
+{
+  "name": "Giles Harcourt",
+  "age": 58,
+  "gender": "male",
+  "country": "UK",
+  "city": "Vancouver, BC",
+  "occupation": "Host of Macrovoices",
+  "education": "MA in International Economics (London School of Economics, 1989)",
+  "capital_usd": 1629519,
+  "info_diet": [
+    {
+      "channel": "audience feedback (live chat + weekly curated email roundup)",
+      "when": "Wednesdays pre-recording prep + post-show recap",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily 7-9 AM PST, 3-4 PM PST",
+      "weight": 0.35
+    },
+    {
+      "channel": "guest network (ex-BoE analysts, Swiss private bankers, Vancouver-based mining CEOs)",
+      "when": "bi-weekly curated Zoom calls + occasional weekend breakfasts",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.39,
+  "decision_style": "Sticks to 80/20 gold/short-term TIPS split, rarely trades beyond bi-annual rebalancing. Skeptical of 'TikTok crowd macro takes' but adjusts his show talking points 15-20% to keep audience engagement metrics up (afraid of losing sponsorships from a London-based gold refinery he’s worked with for 7 years).",
+  "life_event": "Giles moved from Surrey, UK to North Vancouver in 2007 after his wife’s film production contract relocated. He launched Macrovoices on YouTube in 2016 with ~12K followers, now sits at 742K, sponsorships worth ~£180k/year. In 2023, he invited ex-BoE Monetary Policy Committee guest Clara Voss on who predicted gold would hit £1480/oz by year-end; Giles ignored it slightly, kept 82% gold allocation, and his personal portfolio gained ~£42,300 GBP as gold climbed to £1610/oz. Since November 2024, 62% of his new subscribers are 25-34 year-old UK TikTok finfluencer converts led by London Dagenham plumber-union rep Liam O’Connor, who floods the chat with demands for 45+ minute bearish segments citing 'BoE has 2 more hikes left to kill sticky UK inflation and pump GBP'.",
+  "voice_sample": "Morning, everyone. Before we dive into this week’s data — yes, Liam from Dagenham, I see your 12 pinned messages from last night — we will carve out a solid 20 minutes on the *potential* downside catalysts, but let’s start with the actual US CPI revisions, shall we? My refinery sponsors would have a heart attack if I skipped the fundamentals entirely.",
+  "_seed": "T4-PODCAST-0017",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 42.46687378396746
+}

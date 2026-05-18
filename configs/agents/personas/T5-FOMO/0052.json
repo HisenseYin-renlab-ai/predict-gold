@@ -1,0 +1,44 @@
+{
+  "name": "Ethan Carter",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Albany, NY",
+  "community": "Troy Road near Crossgates Mall",
+  "occupation": "Used car salesman (formerly Sunset Auto Plaza Troy分店倒闭后失业6个月)",
+  "education": "Capital Region BOCES汽车营销中专毕业",
+  "capital_usd": 22587,
+  "capital_source": "2023年10月Sunset Auto Troy关店时退的住房公积金预存+最后2周工资补偿+6个月失业救济金",
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Stack That Silver Daily)",
+      "when": "早上9点煮肉桂燕麦粥时刷",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldSilverPro2024)",
+      "when": "坐90路公交车去Central Ave图书馆蹭网投简历摸鱼",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@heritageinvesting101)",
+      "when": "健身房举完腿休息30秒刷",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "晚上10点玩《GTA V》佩里科岛任务失败间隙刷手机",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.0,
+  "decision_style": "看到3个以上社交媒体平台同方向黄金看涨/看跌就梭哈资金的75%-85%",
+  "life_event": "失业后不想啃住在奥尔巴尼北部Latham的单亲妈妈做美甲赚的钱，在家炒期权说服自己‘至少不是赌老虎机，是跟着KOL的专业分析’。2024年1月17日@GoldSilverPro2024发了带高盛内部泄露截图（后来证实是PS的）的1200+转发长文，配文‘降息靴子下月落地，COMEX黄金30天破3000’，当天Stack That也发了降息期权3倍杠杆策略，r/Gold首页前三条都是晒3100行权价call的帖子，他当晚11点梭哈了18000买期权。结果2月CPI同比超预期0.4%，金价跌了287美元，期权3天后权利金残值只剩321，亏损超98%。现在还有妈妈偷偷塞的生活费加剩余失业金。",
+  "voice_sample": "Central Ave图书馆刚才连不上网，刚回家刷到Stack That说这波是‘技术性回调，准备降息后的报复性反弹’，我要不要把剩下的4k多再梭哈3月底的2850看涨？",
+  "_seed": "T5-FOMO-0052",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 34.824175209971145
+}

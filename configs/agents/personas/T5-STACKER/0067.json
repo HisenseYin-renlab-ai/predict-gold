@@ -1,0 +1,47 @@
+{
+  "name": "Elspeth MacKenzie",
+  "age": 58,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Retired secondary history teacher (University of Melbourne-trained, emigrated 2015) with 2.5 acres of forested lakefront land",
+  "education": "Bachelor of Education (Secondary History), University of Melbourne",
+  "capital_usd": 181816,
+  "info_diet": [
+    {
+      "channel": "The Survivalist’s Ledger (Australian-born American Prepper Pete Wilson’s Substack)",
+      "when": "Every morning 6:30 AM while making Vegemite toast",
+      "weight": 0.3
+    },
+    {
+      "channel": "Casey Daily Dispatch - Gold & Silver Report",
+      "when": "Evening 9:00 PM after organizing prepper supplies",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News Gold & Silver Alerts (phone push notifications)",
+      "when": "During daily 2-mile lakefront walk",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge Economy Weekend Deep Dives",
+      "when": "Saturday mornings 10:00 AM with coffee in underground reading nook",
+      "weight": 0.15
+    },
+    {
+      "channel": "Rusty’s Rare Coins owner (Rusty Carter, 62, Vietnam vet and local coin legend)",
+      "when": "Every Friday afternoon 3:00 PM for tea and chat",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.75,
+  "decision_style": "Slow, methodical purchases of physical gold only. No derivatives, no ETFs. Bases every decision on historical bail-in precedents and long-term currency collapse models from Casey and Wilson.",
+  "life_event": "Born and raised in Melbourne, Elspeth taught WWII and Cold War economic history for 28 years. The 2013 Cyprus bail-in hit her like a ton of bricks—she watched her Greek-Cypriot colleague’s cousin lose 72% of his €820,000 life savings overnight when the EU forced Laiki Bank depositors above €100k to 'contribute' to the bailout. Two years later, she sold her inner-Melbourne Brunswick East apartment for AUD 950k, converted 80% to USD and American Eagles (her only trusted physical coin—'small, recognizable, easy to stack'), bought the Coeur d’Alene lakefront plot cash, and built a 12-foot-deep, climate-controlled concrete bunker dehumidified to 40% RH. Her gold is split between a bolted Liberty Safe inside the bunker and 20 1-oz Krugerrand backup bundles buried 3 feet under a red maple at the edge of her property, marked by a fake birdhouse.",
+  "voice_sample": "“I don’t trade gold—I preserve wealth. Cyprus taught us banks aren’t vaults, they’re casinos with our money. My Eagles are harder to steal than an election in Idaho, and those fake birdhouses? Rusty helped me pick the spots—even a drone wouldn’t spot ’em.”",
+  "_seed": "T5-STACKER-0067",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 31.45529162103776
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Daniel Tan",
+  "age": 45,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Singapore",
+  "occupation": "Scotia Mocatta legacy",
+  "education": "Bachelor's degree in Finance from National University of Singapore",
+  "capital_usd": 1049105367,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "During trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp)",
+      "when": "Break times",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Before and after trading",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.17,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on market data and analysis, rather than following the crowd.",
+  "life_event": "Daniel Tan has been working as a Scotia Mocatta legacy trader for over 20 years. In 2022, his wife, Lily, started complaining about his long working hours. She said that he was never home for family dinners or his kids' events. Daniel's two children, a son named Ethan (15) and a daughter named Ava (12), also missed their father. As a result, Daniel decided to pull back on risk. He reduced his trading volume and focused more on making small, consistent profits. He also made an effort to be home more often. In 2023, he missed only two of Ethan's soccer games and Ava's piano recitals. Despite the changes, Daniel still manages to handle a capital of about $1,049,105,367 USD.",
+  "voice_sample": "The flow in the gold market is steady today. I'm keeping an eye on the bid/ask spread to make some good trades. Need to manage my inventory carefully to keep the profits flowing, especially with the family breathing down my neck about being home more.",
+  "_seed": "T2-INVESTMENT-BANK-0070",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 22.830916639999487
+}

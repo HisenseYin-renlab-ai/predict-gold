@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Miller",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Clearfield, Pennsylvania",
+  "occupation": "Independent family-owned locksmith (Miller’s Lockmaster Clearfield, inherited from father, covers 8 nearby Clearfield County townships)",
+  "education": "Pennsylvania College of Technology short-term Certified Locksmith Apprenticeship + on-the-job training from father Larry Miller (1998-2021)",
+  "capital_usd": 7763,
+  "info_diet": [
+    {
+      "channel": "Rural Stacker Dave’s Paid Telegram Gold Inner Circle ($499.99/year,凑整数为约束里的$500)",
+      "when": "every morning before opening shop, every break between calls, every night after locking up",
+      "weight": 0.6
+    },
+    {
+      "channel": "Rural Stacker Dave’s YouTube Short/TG-linked YouTube Replay Hub",
+      "when": "waiting for customers at farm gates/garages",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.8,
+  "decision_style": "Executes trades within 15 minutes of Rural Stacker Dave posting on his paid channels. Never checks Reuters/Bloomberg or even Google Finance. Uses inherited pawnshop friend Tommy O’Malley’s Coin & Pawn for physical bullion deposits and Robinhood for leveraged gold calls/puts",
+  "life_event": "2021年父亲Larry突发心肌梗死后，Ethan接手了Miller’s Lockmaster。女儿Lila同年出生，开销陡增。2022年crypto崩溃刷到同州Clearfield County北部农场长大的Rural Stacker Dave的YouTube Short，说‘乡巴佬只有黄金能抗通胀养老婆孩子’，彻底入坑。2023年初攒够钱买了$500/年的Paid Telegram Gold Inner Circle，偶像喊单GLD $215两倍杠杆期权，押了$4200修理Burrell Township煤矿宿舍防盗门赚的钱，一周亏了$3100，剩下的7763是他现在全部流动资产，包括上周修Johnsonburg州立公园公共厕所锁赚的$863。他还是坚信Dave是‘救世主’，女儿的生日金手镯也准备换成GLD期权凑钱跟单",
+  "voice_sample": "Tommy, Dave dropped a 9 AM blast in the Inner Circle — Fed’s gonna cut rates next week, gold hits $2800 EOD Friday! I’m cashing in $1200 from last night’s DuBois house lockout and buying three $222 calls. Megan might yell when she sees the Robinhood notification, but Dave said he just talked to a ‘secret Fed source in Harrisburg’ — man’s never steered us wrong yet!",
+  "_seed": "T5-DIE-HARD-KOL-0197",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 33.01539992191829
+}

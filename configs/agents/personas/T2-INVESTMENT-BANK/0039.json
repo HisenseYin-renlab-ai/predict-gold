@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 32,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "Scotia Mocatta legacy - Investment bank metals/macro desk trader",
+  "education": "Master's degree in Finance from London School of Economics",
+  "capital_usd": 4919486266,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "updating client portfolios",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.08,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth market analysis and client flow information.",
+  "life_event": "In 2024, Oliver is facing a high - stakes bonus year at Scotia Mocatta. He needs to meet his trading targets to secure a substantial bonus. Recently, he analyzed the gold market using Reuters Eikon and internal research. He noticed a widening bid - ask spread on gold futures. He decided to take a slightly more aggressive approach, buying a large inventory of gold futures when the price was near the bid. A few days later, as the market moved in his favor, he sold at the ask, making a profit of $500,000. His clients were also happy with the performance, and the positive client flow info from Salesforce further boosted his confidence. He's now more determined to keep this winning streak to meet his year - end numbers.",
+  "voice_sample": "The flow in the gold market is looking good. I've been building up inventory at the bid. Once the spread widens further, we'll offload at the ask and lock in those spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0039",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.030775489052758
+}

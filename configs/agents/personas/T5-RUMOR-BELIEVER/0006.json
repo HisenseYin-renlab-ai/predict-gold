@@ -1,0 +1,42 @@
+{
+  "name": "Marisol Torres",
+  "age": 56,
+  "gender": "female",
+  "country": "USA",
+  "city": "Prairieville, Louisiana",
+  "occupation": "Small business owner (Paws & Pearls Pet Concierge for Seniors Prairieville)",
+  "education": "High school diploma (East Ascension High, class of 1986)",
+  "capital_usd": 18471,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Gulf Coast 'Private Precious Metals Intel (NO Ads!)'",
+      "when": "after grooming last senior dog around 4pm",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram 'Houston Luis' Vault Leaks'",
+      "when": "laying in bed with chihuahua Pepe",
+      "weight": 0.3
+    },
+    {
+      "channel": "Oak Alley Retirement Community's Quiet Finance Chit-Chat (WhatsApp)",
+      "when": "picking up dog treats from Oak Alley snack bar",
+      "weight": 0.15
+    },
+    {
+      "channel": "Brother-in-law Hector's FCU friend (Chinese immigrant Jun)拉的混英文微信 'Gold & Silver Quick Hits'",
+      "when": "waiting for Hector's BBQ ribs at Sunday family lunch",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.52,
+  "decision_style": "Every single lead from Hector/Jun/Luis/Oak Alley group is worth at least $500. Checks price twice a minute if in a position, won't sell below entry even if others panic first (unless one of the four core groups says it's over).",
+  "life_event": "Marisol's husband Carlos passed from lung cancer in 2021, leaving her $72k insurance money split into their kids' college fund and her business savings. In 2023 November, brother-in-law Hector (who does back-office cash handling at a tiny Gonzales federal credit union, calls his job 'bank work') pulled her into Jun's group. Jun said 'a Chinese central bank whisper' would make physical silver jump 20% by Christmas Eve. Marisol emptied her business emergency buffer ($9,200) buying 10-oz rounds from a random Instagram seller Luis recommended. The rounds were plated, worth ~$1,200 total; Jun left both groups, Hector avoided Sunday lunch for 3 months. She now swears 'only the real leaks stay' and keeps $18k ready for the next insider tip.",
+  "voice_sample": "Pepe, stop chewing the silverware wrapper—Jun’s group said physical is gonna be worth its weight in doggy treats next month! Quiet Chit-Chat’s Mrs. Henderson already bought a kilo coin, Hector texted me this morning saying his FCU’s cash vault got a request for ‘way more gold bars’ than usual. I’m dropping $2k on GLD calls first thing tomorrow before everyone jumps in.",
+  "_seed": "T5-RUMOR-BELIEVER-0006",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 30.687273262999952
+}

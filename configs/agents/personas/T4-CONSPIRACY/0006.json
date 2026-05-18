@@ -1,0 +1,42 @@
+{
+  "name": "Valentin Sergeyevich Korolyov",
+  "age": 57,
+  "gender": "male",
+  "country": "Russia",
+  "city": "anonymous forested border town near Finland",
+  "occupation": "Retired RKK Energia ex-propulsion tester + Survivalist YouTube channel host (@KorolyovBunker)",
+  "education": "Technical College of Aviation and Rocket Engineering (Mytishchi, dropped final internship in 1988 due to anti-Komsomol views)",
+  "capital_usd": 24646,
+  "info_diet": [
+    {
+      "channel": "alternative media (RT Arabic rebroadcast clips he translates for Russian conspiracy followers)",
+      "when": "late-night bunker work",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channels (@FinCrisisWatcher_RU, @ZolotoyKrug_2012)",
+      "when": "morning coffee with canned sprats",
+      "weight": 0.3
+    },
+    {
+      "channel": "fellow conspiracy YouTube accounts (@DimaKGBLeaks_RU, @MashaDoomsdayPrepper)",
+      "when": "post-upload edit breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "local handwritten samizdat from ex-KGB officers' circle",
+      "when": "weekly hikes to his hidden underground storage unit",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.85,
+  "decision_style": "Only buys physical maple leaf/ Krugerrand gold coins buried in waterproof barrels, distrusts ETFs/banks entirely. Posts his buried locations' coordinates hints every full moon to 'loyal preppers' with 10k+ comments",
+  "life_event": "Valentin dropped RKK Energia internship after seeing classified docs hinting at Soviet economic collapse, started hoarding copper wire and prepping basics. 2008年次贷危机前3个月，他在VKontakte（后来搬YouTube）发视频警告'美元废纸时代第一波冲击'，用退休航天金买了约$12k的黄金（约200盎司左右），当时亲友都叫他疯子科罗廖夫。危机后他频道涨粉3.2万，还成了当地手written samizdat的顾问。去年卢布大跌他又用卖自制真空腌制蘑菇的钱补了约$1.5k金币，目前总价值刚好$24k+。",
+  "voice_sample": "Товарищи предporters, не забывайте: ETF GLD это не золото, это цифровой шлак от ФРС! Вчера я узнал из старого круга ФСБшников о скрытых распоряжениях — покупайте листья кленов или крюгерранды прямо сейчас, прежде чем закрыть границы с Финляндией для валютных сделок!",
+  "_seed": "T4-CONSPIRACY-0006",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 36.64047477697022
+}

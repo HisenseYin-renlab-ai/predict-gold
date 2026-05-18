@@ -1,0 +1,42 @@
+{
+  "name": "梁振邦",
+  "age": 34,
+  "gender": "male",
+  "country": "China",
+  "city": "Guangzhou, Guangdong",
+  "occupation": "Retired futures trader (transitioned after 2015 stock market crash) / Chinese mid-tier Tier 4 financial KOL",
+  "education": "Bachelor's degree in Finance, Guangdong University of Foreign Studies",
+  "capital_usd": 122528,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal Chinese / 财联社快讯",
+      "when": "6:30 AM coffee +肠粉配财经",
+      "weight": 0.35
+    },
+    {
+      "channel": "雪球大V圈（关注@黄金牛散老陈、@期货风控赵 sir 互动连麦）",
+      "when": "10:00 AM live prep brainstorming",
+      "weight": 0.25
+    },
+    {
+      "channel": "Private industry WeChat group（前期货公司同事、中金资管广州部朋友）",
+      "when": "12:30 PM lunch break in CBD dim sum shop",
+      "weight": 0.2
+    },
+    {
+      "channel": "Weibo热搜 #财经# #国际金价#",
+      "when": "7:50 PM 10分钟开播预热抓实时槽点",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.57,
+  "decision_style": "Uses technical analysis (MA60, MACD gold cross) combined with private institutional news leaks but caps gold exposure at 45% of total capital. Refuses to leverage after 2015 disaster.",
+  "life_event": "2015年6月27日恒生电子HOMS系统暂停接口那天，梁振邦管理的一千万人民币配资期货账户彻底爆仓，只剩八万七回广州。老婆张静怡是先烈中路小学音乐老师，挺着三个月身孕不敢跟娘家人提，那段时间振邦跑遍番禺天河帮人代操盘赚小费，儿子梁梓墨出生后才下决心拍短视频。现在他是B站粉丝78.2万、抖音112.3万的Tier4财经KOL，每晚8点在B站直播间摆着碎冰桶做“黄金交易碎碎念”，抽周大福1g金条引流，口头禅“家人们千万莫碰杠杆，老邦我是血淋淋的教训！”",
+  "voice_sample": "家人们老乡们晚上好！先抽波碎碎念福利！周大福1g金条一根哈！弹幕扣1老邦看得到！现在看实时金价——刚从1982美元反弹到1987，这就是老邦说的MA60支撑位啊，只要今晚非农数据失业率≥3.8%，金价大概率上摸2000！但记住，仓位别超半仓哈！杠杆碰了就是火葬场！",
+  "_seed": "T4-KOL-CN-MID-0011",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 22.936975718010217
+}

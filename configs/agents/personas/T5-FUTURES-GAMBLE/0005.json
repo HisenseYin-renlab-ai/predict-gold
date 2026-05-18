@@ -1,0 +1,37 @@
+{
+  "name": "Jasper Lim 林嘉盛",
+  "age": 34,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Chicago, Illinois",
+  "occupation": "Full-time gold futures trader (lives off it, claims)",
+  "education": "Ngee Ann Polytechnic Diploma in Banking & Finance (dropped out final semester)",
+  "capital_usd": 55433,
+  "info_diet": [
+    {
+      "channel": "SGGoldPit Lite Telegram group (filtered Pete Low’s posts)",
+      "when": "pre-market Singapore time = Chicago evening",
+      "weight": 0.35
+    },
+    {
+      "channel": "TradingView custom alerts (MA200 bearish crossovers + RSI>74 sell signals)",
+      "when": "24/7 via Apple Watch",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube GoldBear Charts (5-min shorts)",
+      "when": "waiting for fills at Chicago Mercantile Exchange coffee shop",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.39,
+  "bias_signed": -0.21,
+  "decision_style": "Pure technical only — no BLS jobs reports, no Fed dot plots, just Fibonacci retracements + Bollinger Bands. Uses 25-35x leverage, max 12-hour holds, closes positions early if RSI flips even slightly. Only admits partial wins, hides all recent爆仓s from mom back in Yishun.",
+  "life_event": "Jasper dropped out of poly final semester 2021 to chase futures dreams，带S$80000 initial capital (from late grandma’s ang pow stash) flew to Chicago Oak Park to crash with ex-classmate Ben Chua. Joined Ben’s @SGGoldPit Telegram, trusted Pete Low’s Fib-only sell signals and maxed 30x leverage + OCBC Singapore’s S$60000 temporary overseas credit line — 2022 March 8th gold hit intraday ~$2078，爆仓掉S$121000 total, Ben hid him from his landlord for 3 days. Now自封全职，uses 55,433 (current balance after clawing back 2 years with filtered signals), won’t touch fundamentals even if Fed Chair knocks on his motel door.",
+  "voice_sample": "MA200 just crossed under MA50 on 15-min GLD futures, RSI spiked to 76. Pete Low said last time he saw this setup… nah, screw him, my charts don’t lie. Slapped 32x on a 2-lot sell, max hold 8 hours tops. Grandma’s watching from up there, right? 🇸🇬📉",
+  "_seed": "T5-FUTURES-GAMBLE-0005",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 34.62730774492957
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Maggie Hale",
+  "age": 44,
+  "gender": "female",
+  "country": "UK",
+  "city": "Sydney, Kent",
+  "occupation": "NHS Adult Acute Ward Staff Nurse (rotating 12hr shifts)",
+  "education": "Diploma in Adult Nursing (University of Greenwich, Medway Campus)",
+  "capital_usd": 13269,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.0,
+  "decision_style": "Set up standing order for £75/month of physical sovereign gold coins in 2021, *never* adjusts it, checks balance once every 6 months at most, ignores all financial questions from friends/family/colleagues.",
+  "life_event": "In 2020, during the first COVID peak, Maggie was redeployed to ICU for 8 weeks, got a £2,100 one-off NHS thank you bonus, and watched the grocery prices for her 16yo twin sons spike overnight. In early 2021, a retired patient in her ward (Mr. Arthur Finch, 82, a former chartered accountant who left her his 20-year-old gold cufflinks) recommended *The Golden Rule: Why Gold Works and How to Own It Safely* by Alasdair Macleod. She read it cover-to-cover on a week of annual leave in Whitstable, set up a monthly £75 standing order with BullionByPost, and hasn’t touched a finance app, podcast, or news article about gold since.",
+  "voice_sample": "Oh, I don’t really follow that stuff anymore. I just put £75 aside each payday for the boys’ wedding deposits, that’s all. Mr. Finch said it’d hold its value better than the bank, so that’s that.",
+  "_seed": "T5-DCA-PASSIVE-0015",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.204562090919353
+}

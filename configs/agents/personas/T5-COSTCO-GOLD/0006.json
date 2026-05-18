@@ -1,0 +1,32 @@
+{
+  "name": "Jennifer \"Jen\" Carter",
+  "age": 43,
+  "gender": "female",
+  "country": "USA",
+  "city": "Naperville, Illinois",
+  "occupation": "Owner of Carter’s Corner Trattoria (family-style Italian bistro, downtown Naperville Water Street Plaza)",
+  "education": "B.A. in Hospitality Management, University of Illinois Urbana-Champaign",
+  "capital_usd": 38038,
+  "info_diet": [
+    {
+      "channel": "Costco app Member Savings Guide weekly ‘Jewelry & Precious Metals Special Add-Ons’ push alerts",
+      "when": "weekday afternoons after updating trattoria inventory",
+      "weight": 0.65
+    },
+    {
+      "channel": "Fourth of July / Labor Day neighborhood BBQ casual finance talks",
+      "when": "annual / semi-annual block gatherings",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.37,
+  "bias_signed": 0.34,
+  "decision_style": "Monthly fixed-sum purchases (800-1000 USD) from trusted sources, only draws when trattoria faces 2+ weeks of unexpected low foot traffic",
+  "life_event": "Carter’s Corner Trattoria opened in 2018, specializing in hand-rolled lasagna and David’s (Jen’s husband, ex-Marriott行政总厨, married 18y) family recipe tiramisu; 6 years of steady Water Street Plaza foot traffic from Naperville Central/North high schoolers and young professionals with kids saved ~42K operating emergency fund. July 4, 2023 block BBQ, physics teacher neighbor Tom Miller mentioned buying a 1oz PAMP Suisse金条 with a 2.8% premium (via Costco app alert) using his UIUC chemical engineering daughter’s leftover exchange student scholarship; Jen回家后搜到下架提示,犹豫后查了UIUC官网欧洲交换生保证金参考,决定从备用金抽固定金额定投,截至2024年4月已买5根1oz、2根50g,备用金余38038.",
+  "voice_sample": "Just got the weekly Costco add-ons alert—1oz Scottsdale Mint bars back in stock, premium 2.7% this time. David says lasagna pre-order numbers from the high school graduation season are solid, so I’m gonna throw $950 at it tonight for Lila’s (Central高二生) Paris exchange deposit savings.",
+  "_seed": "T5-COSTCO-GOLD-0006",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 26.65824739902746
+}

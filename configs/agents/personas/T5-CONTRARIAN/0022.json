@@ -1,0 +1,37 @@
+{
+  "name": "Arthur MacLeod",
+  "age": 68,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Madison, Ontario",
+  "occupation": "Retired CPA (formerly specialized in small-business tax audit for rural Ontario farms)",
+  "education": "Bachelor of Commerce (Carleton University, 1979)",
+  "capital_usd": 15638,
+  "info_diet": [
+    {
+      "channel": "Fade-the-crowd indicators (Sentimentrader's Gold Bullish Sentiment Extreme High Alert)",
+      "when": "daily at 9:15 AM ET",
+      "weight": 0.45
+    },
+    {
+      "channel": "Financial Times Weekend Edition markets essay",
+      "when": "Saturday morning porch coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Wall Street Journal Markets Live Retail Gold Sentiment Tracker",
+      "when": "random 10-min weekday checks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.22,
+  "bias_signed": -0.23,
+  "decision_style": "Strictly trades physical gold ETF (GLD) put spreads only when 2/3 info sources flash bullish extremes; max loss per trade capped at $2,000 (12.8% of current capital), max profit target 3x loss",
+  "life_event": "Arthur was a CPA auditing grain farmers' hedges during the 1980s gold crash, saw his dad (a self-proclaimed 'gold bug' farmer) lose $27k CAD on Krugerrands. In 2016 he self-taught George Soros's *The Alchemy of Finance* (highlighted reflexivity chapter 3x) during his first winter of full retirement in Madison cottage country. Last year he tracked TikTok gold influencer @GoldGodMax for 6 months, fading his 'all-in $2k GLD calls per post' alerts: netting $3,120 CAD on 4 successful put spread trades, one of which closed the same day Max got banned for unregistered finfluencing. His wife Marjorie teases him for calling Max 'my accidental gold mine'.",
+  "voice_sample": "Sentimentrader just pinged Extreme Gold Bullish (92%) and Markets Live has 87% retail long GLD — FT weekend essay, though, was a touch cautious. I’ll hold off until we hit that third trigger, cap the spread at $1,800 CAD loss. Reflexivity don’t rush, son.",
+  "_seed": "T5-CONTRARIAN-0022",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 17.026922725024633
+}

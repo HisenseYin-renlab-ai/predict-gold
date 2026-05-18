@@ -1,0 +1,42 @@
+{
+  "name": "Tan Wei Jie",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Greenwich CT",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 4161016274,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "early morning analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.14,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold trades based on his unique market insights.",
+  "life_event": "In 2023, Tan Wei Jie, an ex - prop trader, established his own mid - size hedge fund. One of his big anchor LPs, Mr. Chen, recently demanded a detailed gold thesis. Tan has been bullish on gold, believing it to be a safe - haven asset in the current volatile market. He invested $500 million in gold last quarter. However, Mr. Chen is skeptical, citing the potential for rising interest rates. Tan is under pressure to justify his position. He spends long hours analyzing data from Reuters Eikon and Bloomberg Terminal, trying to convince Mr. Chen that his gold investment is a sound strategy. He's also discussing with his peers on WhatsApp to get different perspectives.",
+  "voice_sample": "Look, I've done my research. Gold is the way to go. I understand Mr. Chen's concerns, but my conviction is strong. We'll weather this and make some serious gains.",
+  "_seed": "T2-MID-HF-0113",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.815037332009524
+}

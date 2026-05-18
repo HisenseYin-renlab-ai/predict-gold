@@ -1,0 +1,27 @@
+{
+  "name": "Yuriko Tanaka Smith",
+  "age": 51,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Seattle, Washington",
+  "occupation": "Junior probate and estate planning lawyer (solo practice part-time, rent desk at a small downtown firm)",
+  "education": "University of Washington School of Law, JD (2011; bar exam passed on second attempt)",
+  "capital_usd": 6618,
+  "info_diet": [
+    {
+      "channel": "Bogleheads.org Retirement Investing Monthly Thread",
+      "when": "每月第二个周日下午，泡玄米茶配和菓子时扫10分钟",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.2,
+  "decision_style": "每月发薪日自动从联名账户扣$125定投GLD ETF，12年来仅手动登录过账户查看总金额3次，从不主动买卖，不听同事朋友的投资建议，只信Bogleheads论坛的‘low cost, consistent, ignore market noise’箴言",
+  "life_event": "已婚26年，丈夫是Microsoft Redmond的软件QA工程师，儿子19岁在读华盛顿州立大学Pullman分校计算机科学预科，女儿16岁读西雅图中央社区学院烹饪艺术入门班。2012年父亲在日本因胃癌去世后，继承了西雅图父亲留的小公寓租金补贴每月$125，她按Bogleheads论坛的建议把这固定金额全部自动定投到GLD ETF，目标是退休后能凑够给孙子孙女每人买一条24K金长命锁的基础资金（预计每条锁$8000）。2020年3月同事Katie疯狂叫她赎回减仓黄金避险，她扫了一眼Bogleheads的月度贴说‘恐慌时不动更安全’，结果Katie亏了$4000她反而赚了$920，儿子笑话她‘像个守旧的日本老财主’她也只是笑。",
+  "voice_sample": "Good afternoon. Just did my monthly 10-minute Bogleheads Retirement thread check over matcha rice crackers. The auto-investment from my dad’s rent补贴 hit GLD again this month. Still ignoring all the gold volatility emails from my rent desk neighbor’s robo-advisor. Slow and steady wins the race for my grandkids’ kanzashi-style gold charms, right?",
+  "_seed": "T5-DCA-PASSIVE-0053",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 23.740312210051343
+}

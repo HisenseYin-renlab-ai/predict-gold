@@ -1,0 +1,42 @@
+{
+  "name": "张桂兰",
+  "age": 54,
+  "gender": "female",
+  "country": "China",
+  "city": "Guiyang, Guizhou",
+  "occupation": "Retired industrial and commercial administration clerk",
+  "education": "Technical secondary school (accounting)",
+  "capital_usd": 162300,
+  "info_diet": [
+    {
+      "channel": "央视财经早间新闻 (CCTV 2)",
+      "when": "breakfast, watching on 65-inch curved TV in living room",
+      "weight": 0.35
+    },
+    {
+      "channel": "Grandson Lin Zixuan (freshman at Guizhou University of Finance and Economics)",
+      "when": "weekly video calls or weekend dinners",
+      "weight": 0.15
+    },
+    {
+      "channel": "Alipay Wealth Management homepage",
+      "when": "idle time on bus or while waiting for mahjong partners",
+      "weight": 0.25
+    },
+    {
+      "channel": "Neighborhood gossip, mainly from Sister Wang and Sister Liu in the building courtyard",
+      "when": "afternoon tea at courtyard convenience store",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.49,
+  "decision_style": "Buys physical gold (mostly bracelets, pendants, occasionally 50g bars) when she hears three different people mention rising gold prices. Sells a few small pieces only when she needs extra cash for Lin Zixuan's tuition or treats for granddaughters.",
+  "life_event": "老伴林建国2022年冬因肺癌走后，张桂兰天天在楼下空转麻将桌发呆，同楼12层做过金店柜姐退休的王桂英拉她进了‘黔灵姐妹金饰投资群’。记得2013年抢金潮她瞒着老伴在喷水池百盛买了3条合计42g的足金项链，当时¥328/g，后来跌到¥258/g不敢提，老伴走后收拾遗物才翻出当年的购物小票偷偷抹泪。上个月（202X年X月）听王桂英、楼下水果店李嬢和支付宝理财弹窗说避险，她咬咬牙又在喷水池国贸买了条28g的光面镯，花了¥14,784。",
+  "voice_sample": "建国啊建国，今天楼下李嬢说她儿子从深圳打电话回来喊囤点黄金保值，我上周才跟风买了国贸那条光面镯，孙子说大趋势还行，应该不会再像2013年那样套牢好久哦？等下下楼再找王桂英确认下最新价格～",
+  "_seed": "T5-CN-DAMA-0139",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 18.596978761954233
+}

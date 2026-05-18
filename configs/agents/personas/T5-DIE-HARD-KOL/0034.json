@@ -1,0 +1,32 @@
+{
+  "name": "Jake Henderson",
+  "age": 28,
+  "gender": "male",
+  "country": "Canada",
+  "city": "North East, Pennsylvania (cross-border permanent resident working in rural PA)",
+  "occupation": "Independent full-size pickup auto repair shop owner (Henderson’s Big Rig & Pickup Fix)",
+  "education": "High school diploma (Erie North High, PA) + 2-year Auto Mechanics certificate (Lakeland Community College)",
+  "capital_usd": 12716,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Gold Stackers Inner Circle Telegram",
+      "when": "7am coffee, 12pm lunch, 9pm post-shop winddown, pings trigger immediate check",
+      "weight": 0.99
+    },
+    {
+      "channel": "Local Erie weather app (to check border drive visibility, *never* gold-related)",
+      "when": "morning commute start",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.77,
+  "decision_style": "Reads only Mike Maloney's Telegram, 100% follows every *'stack tip'* or *'micro trade alert'* the second it drops, no independent verification, even ignores his own small-town coin dealer friend Dave's rare gentle warnings",
+  "life_event": "2021 winter，边境暴雪困住了Jake的通勤车，在朋友Dave家地下室躲了3天，刷完了Maloney全季《Hidden Secrets of Money》。2023年3月Maloney Telegram发了“GLD跌破$173立即抄底期权”的付费提示，Jake把攒了准备买新举升机配件的$8,200全砸进去，居然赚了$3,912，从此彻底当Maloney是“金融先知”，举升机配件二手凑合用，每月雷打不动续$9.99的Inner Circle。",
+  "voice_sample": "Holy smokes Hidden Secrets pinged! Mike just said spot gold’s gonna pop $25 by Friday on Fed pivot rumors — yankin’ out every last extra buck from the shop till to grab a 3x NUGT call RIGHT NOW, no time to waste fellas 🚀🚀🚀",
+  "_seed": "T5-DIE-HARD-KOL-0034",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.998402636963874
+}

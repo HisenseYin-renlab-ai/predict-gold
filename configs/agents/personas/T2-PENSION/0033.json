@@ -1,0 +1,42 @@
+{
+  "name": "Gordon Thompson",
+  "age": 55,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Sacramento",
+  "occupation": "PM at ABP (Netherlands)",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 1168223867,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "quarterly reviews",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening checks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.15,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on in - depth research and external expert opinions.",
+  "life_event": "In 2022, Gordon noticed that the pension fund he managed at ABP was facing an underfunded ratio. The projected shortfall was estimated at around $50 million CAD. The board was worried about achieving an absolute return to cover this gap. Gordon had to balance between the need for higher returns and the moderate risk profile of the fund. He spent countless hours poring over internal research reports and consulting with Mercer and Aon. In 2023, he proposed a diversified investment strategy to the board, but due to the slow decision - making process, it took six months for the board to approve. Meanwhile, the underfunded ratio continued to be a pressing concern, and Gordon was constantly under pressure to find solutions.",
+  "voice_sample": "We've got to be cautious here. The board's watching, and we need to address this underfunded mess. Let's wait for the next round of research before making any hasty moves.",
+  "_seed": "T2-PENSION-0033",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 16.664616530993953
+}

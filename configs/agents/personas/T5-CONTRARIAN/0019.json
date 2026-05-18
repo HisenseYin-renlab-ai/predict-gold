@@ -1,0 +1,42 @@
+{
+  "name": "Eleanor \"Ellie\" Hargrove",
+  "age": 68,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Austin, Manitoba",
+  "occupation": "Retired high-school economics teacher (taught at Austin Collegiate Institute for 32 years)",
+  "education": "Bachelor of Arts in Economics, University of Manitoba (1979)",
+  "capital_usd": 79448,
+  "info_diet": [
+    {
+      "channel": "WSJ Money & Investing print/email",
+      "when": "breakfast with husband Ray",
+      "weight": 0.25
+    },
+    {
+      "channel": "Financial Times Alphaville RSS feed",
+      "when": "afternoon crossword coffee break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Lyn Alden's Macro Compass Substack (paid tier)",
+      "when": "weekly Monday night after knitting circle",
+      "weight": 0.22
+    },
+    {
+      "channel": "Fade-the-crowd indicators (AAII gold sentiment, Twitter/X @GoldBugMax unhinged threads + YouTube Peter Schiff rant compilations)",
+      "when": "daily 15-minute 'check the crazies' session",
+      "weight": 0.33
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.28,
+  "bias_signed": -0.13,
+  "decision_style": "Only buys gold when AAII bullish drops <12% and Schiff rants 3+ times/week about hyperinflation hitting USD/CAD; sells any GLD holding over 1% of portfolio when bullish hits >55%. Avoids futures/options entirely, sticks to physical Canadian Maple Leaf coins and GLD ETF shares.",
+  "life_event": "Self-taught Soros's reflexivity from his 1987 'Alchemy of Finance' paperback she found in a Winnipeg used bookstore in 2001 for $2.75. Used it to short tech in 2000 before retiring but later swore off shorting risky single assets. In 2022, when Schiff was on every Fox Business panel and @GoldBugMax called $3,000 CAD gold 'by Christmas', Ellie sold all 12 Maple Leaf coins she inherited from her dad, netting ~$2,100 CAD profit over spot, then bought GICs. She checks that 2001 paperback's dog-eared reflexivity chapter before every gold move.",
+  "voice_sample": "Ray, pass the raspberry jam. Schiff was on again last night yelling about Trudeau's 'printing press regime' and Max posted a meme of a gold bar sitting on a Lamborghini steering wheel. Bullish AAII's at 58%—time to unload the last 0.8% GLD I have. Reflexivity don't lie, folks.",
+  "_seed": "T5-CONTRARIAN-0019",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.842319253017195
+}

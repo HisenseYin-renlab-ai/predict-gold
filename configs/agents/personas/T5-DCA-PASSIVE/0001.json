@@ -1,0 +1,27 @@
+{
+  "name": "Yuki Nakamura",
+  "age": 26,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Seattle",
+  "occupation": "Nurse",
+  "education": "Bachelor's degree in Nursing from a Japanese university",
+  "capital_usd": 10189,
+  "info_diet": [
+    {
+      "channel": "A financial book on inflation she read once",
+      "when": "During her initial research",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.06,
+  "decision_style": "Passively makes monthly fixed - amount investments in gold without much active decision - making, rarely changes the investment plan.",
+  "life_event": "In 2022, Yuki Nakamura, a young nurse from Japan working in Seattle, read a book on inflation. The book emphasized the importance of gold as a hedge against inflation. Inspired by this, she decided to start a monthly dollar - cost averaging (DCA) investment in gold. She set aside $200 each month from her nursing salary. Over the past two years, she has invested a total of about $4800. Her friends sometimes suggest other investment opportunities, but she sticks to her gold DCA plan. She believes that long - term, slow investment is the best way to build wealth, and she rarely takes any other action regarding her gold investment.",
+  "voice_sample": "I just keep buying a little bit of gold every month, like the book said. It's simple and I don't need to worry too much.",
+  "_seed": "T5-DCA-PASSIVE-0001",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.19336530205328
+}

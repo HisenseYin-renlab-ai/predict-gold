@@ -1,0 +1,37 @@
+{
+  "name": "Jade O’Malley",
+  "age": 42,
+  "gender": "female",
+  "country": "UK",
+  "city": "Fresno CA",
+  "occupation": "Fresno State University边上Bean There Brew That独立咖啡店资深barista（8年工龄）",
+  "education": "A-Level Art & Design, GCSE Maths（C）",
+  "capital_usd": 18280,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@SilverSqueezeUKReplays)",
+      "when": "早班间隙刷吧台iPad",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/Gold",
+      "when": "关店后回家窝沙发刷安卓",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC podcast 'Squawk Box Europe'",
+      "when": "开车上下班通勤",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.68,
+  "bias_signed": -0.17,
+  "decision_style": "先看TikTok找情绪锚点，然后蹲r/Gold看实盘晒单验证反向直觉——因为总觉得自己‘后知后觉GameStop是唯一错过的暴富机会’，所以喜欢抓别人情绪起来前‘最后入场捞一把看空黄金的机会’。",
+  "life_event": "2021年在FSU兼职调酒师的表妹Lila（UK曼彻斯特留学半年转FSU交换生）跟她讲Reddit GameStop的事，当时赚了£8,000（约$10,200）付了最后一学期房租，Jade悔得把那年攒的圣诞装饰品红帽子剪烂了。2024年9月刷到@SilverSqueezeUKReplays‘黄金ETF GLD被空头埋了2000万盎司空单’的TikTok，蹲r/Gold看晒空爆仓的帖子觉得‘这次他们还没跑，轮到我赚空头的钱补之前错过的缺口’，一周内把18,280全部砸进UVXY+GLD看跌期权，结果两周内GLD涨了2.1%，亏了$9,720，咖啡店老板Raj借了她$2,000应急交FSU边上租房的房租。",
+  "voice_sample": "Ugh matey，@SilverSqueezeUK那播客似的replay真准过空头们瞎BB的CNBC Squawk Europe吗？Raj还盯着我这个月的咖啡杯损率呢！不过r/Gold今天有个晒爆仓12万的兄弟，我补了UVXY+DGLD tiny tiny tiny，等明天再砸点剩下的500镑，不，美元。",
+  "_seed": "T5-FOMO-0181",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.373628490022384
+}

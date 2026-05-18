@@ -1,0 +1,42 @@
+{
+  "name": "Li Wei",
+  "age": 58,
+  "gender": "male",
+  "country": "China",
+  "city": "Melbourne",
+  "occupation": "CFO at Zijin Mining",
+  "education": "Master's degree in Finance from Tsinghua University",
+  "capital_usd": 14256510314,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "Industry conferences",
+      "when": "Quarterly events",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "Evening reading",
+      "weight": 0.2
+    },
+    {
+      "channel": "Internal cost data",
+      "when": "Daily work",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.2,
+  "decision_style": "Relies on in - depth data analysis and industry trends. Makes decisions based on long - term stability rather than short - term market fluctuations.",
+  "life_event": "In 2022, Li Wei noticed that the all - in sustaining cost (AISC) at Zijin Mining was under increasing pressure. The cost of labor, equipment, and energy had been rising steadily. To maintain profitability, higher gold prices were essential. He led a team to analyze internal cost data and found that production costs had increased by 15% compared to the previous year. At industry conferences, he heard other CFOs facing similar challenges. He decided to implement a hedging strategy to sell future gold production, locking in prices to protect against potential price drops. This structural selling helped the company weather the cost pressure, but he still keeps a close eye on Bloomberg and FT mining coverage for any signs of price changes.",
+  "voice_sample": "We've got to be cautious in this market. With the AISC rising, we need those higher prices. Our hedging strategy is in place, but we'll keep an eye on the trends. Bloomberg and FT are always good indicators.",
+  "_seed": "T3-GOLD-MINER-0024",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 16.449965848005377
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Li Wei",
+  "age": 49,
+  "gender": "male",
+  "country": "China",
+  "city": "Toronto",
+  "occupation": "Treasurer at Newmont",
+  "education": "Master's degree in Finance from Peking University",
+  "capital_usd": 27941333000,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "weekly",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.02,
+  "decision_style": "Relies on internal data and market analysis. Makes decisions based on long - term stability and cost - benefit analysis.",
+  "life_event": "In 2022, Li Wei, as the treasurer of Newmont, was in charge of the quarterly hedging program. The company planned to sell forward its future gold production at a favorable curve. He carefully analyzed the internal cost data and market trends from Bloomberg. After a detailed assessment, he decided to lock in a significant portion of the future output. However, due to unexpected geopolitical events in 2023, the gold price fluctuated sharply. Despite the market turmoil, his conservative strategy based on the hedging program helped the company avoid losses of about $500 million. He also actively participated in industry conferences, where he exchanged ideas with peers, further improving the hedging plan for future quarters.",
+  "voice_sample": "We need to stick to our hedging strategy. Based on our internal data and market analysis, we'll continue to sell forward at the right time. It's all about long - term stability for the company.",
+  "_seed": "T3-GOLD-MINER-0023",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 16.135905140079558
+}

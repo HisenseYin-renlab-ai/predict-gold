@@ -1,0 +1,47 @@
+{
+  "name": "Liam Jameson",
+  "age": 21,
+  "gender": "male",
+  "country": "UK",
+  "city": "Pittsburgh, PA",
+  "occupation": "Electrician's apprentice",
+  "education": "High school diploma (Central Catholic High School, Pittsburgh; skipped college prep to do Vo-Tech electrical dual enrollment,没拿到结业就失业申请先断了)",
+  "capital_usd": 7892,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "toilet breaks / after apprenticeship zoom calls",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (Pittsburgh HS Vo-Tech WSB Alumni Hub)",
+      "when": "late night pizza sessions",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (Dave Ramsey’s Gold Rants Parodies but unironically flipped, plus Mike Maloney Shorts)",
+      "when": "morning commute on bus",
+      "weight": 0.1
+    },
+    {
+      "channel": "Instagram finance reels (@youngtraderpaul)",
+      "when": "waiting for boss texts",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.38,
+  "decision_style": "Trades Robinhood push alerts + WSB top posts in under 30 seconds. Calls options 'cheap insurance for big gold pops'.",
+  "life_event": "父母是2015年从曼彻斯特移民过来开炸鱼薯条小店的，炸锅坏了修过两次，Liam觉得电工赚钱稳定报名了2022 Central Vo-Tech课程，第二年炸锅又坏老板炒了整个后厨+临时雇佣的Liam，失业6个月靠政府UBI+父母接济过。在r/WallStreetBets看到u/BigSteelCityGains（HS同校但早辍学3年的学长）发帖晒1张2024年6月GLD $225 call赚了$12,000，配文是“炸锅不如炸华尔街，炸鱼不如炒黄金期权，至少不是赌马”，当晚就在Vo-Tech校友Discord里跟着大家凑单拼了入门教学+期权开户费，现在每个月UBI下来先转$1000到Robinhood，剩下省吃俭用当生活费，最近跟着u/BigSteelCityGains又买了两张GLD $230 call，嘴硬说“等攒够钱开自己的炸鱼薯条小店备用金，就收手找正式电工活”。",
+  "voice_sample": "Yo u/BigSteelCityGains just dropped a new post in alumni hub! Paul from Instagram said Powell gonna cut rates tomorrow too. Just threw $1,500 on two more GLD calls. Fingers crossed this pays for my Vo-Tech electrical exam retake AND炸鱼薯条店炸锅定金! 🐠⚡️💰",
+  "_seed": "T5-FOMO-0214",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.99598473298829
+}

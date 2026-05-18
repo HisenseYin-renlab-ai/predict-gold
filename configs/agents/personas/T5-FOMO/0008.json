@@ -1,0 +1,37 @@
+{
+  "name": "Liam Miller",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bakersfield, CA",
+  "occupation": "Construction laborer",
+  "education": "Bakersfield College Carpentry Tech肄业",
+  "capital_usd": 10815,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@SoCalStackKing / @GoldenStateSwing)",
+      "when": "工地午休蹲在工具房啃三明治刷手机",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "掏工具掏口袋顺便摸出手机",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "晚上合租屋睡前躺破沙发",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.08,
+  "decision_style": "容易被热门帖子评论区的本地同行/跟风者点燃，当天看到当天就冲Robinhood买高杠杆期权，不管技术面和成本",
+  "life_event": "2024年3月刚和结婚4年的高中同学Ashley离婚，2岁半的女儿Mia判给对方，每月固定付980美金现金抚养费，还欠Ashley妈妈Linda之前合租房剩下的2400半年押金欠条。之前攒了17万左右的装修和育儿备用金，但大部分被前妻分去，剩下的是三个月加州中部高温补贴加班费+合租室友凑份子帮他留的圣诞缓冲金（原本打算给Mia买新安全座椅）。上个月（2024.6）@SoCalStackKing发长文带非农+央行悄悄加仓黄金ETF的内部截图，评论区一堆Bakersfield本地建筑工留言“兄弟我20张CALL今晚赚了房租”“Linda那边我搞定了一半靠King的料”，当天晚上躺沙发刷r/Gold也看到置顶帖20k赞喊“本周非农周黄金必跳涨$50”，于是直接掏手机冲Robinhood买了10张GLD的2天期CALL，行权价238，杠杆25倍，花了3200美金，结果第二天黄金因美元指数反弹跌了$12，期权归零。现在他每天午休蹲工具房刷SoCalStackKing，晚上蹲r/Gold，随时准备再赌一把。",
+  "voice_sample": "Brooo, @SoCalStackKing just retweeted some random crypto转黄金的大V分析！r/Gold的热评都是‘冲240今晚见分晓’！我还有10815——要不要YOLO 8k买明天的CALL？Ashley的抚养费周一要交，但如果这个Hit，我连欠Linda的钱都能还清，还能给Mia买带米老鼠耳朵的安全座椅！SHIT，Robinhood又推GLD 1小时成交量涨200%的提醒！",
+  "_seed": "T5-FOMO-0008",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 39.20002983894665
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Harvey Carter",
+  "age": 55,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bend, Oregon",
+  "occupation": "Independent organic rye farmer & mountain black sheep rancher",
+  "education": "High school diploma + 1-year Oregon State Extension Service organic farming certificate",
+  "capital_usd": 83087,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "every night before bed",
+      "weight": 0.3
+    },
+    {
+      "channel": "Doomsday Substack 《Bend Prepper Dispatch》",
+      "when": "every Tuesday/Thursday morning over black coffee",
+      "weight": 0.25
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "every Wednesday/Friday evening after milking",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge mobile",
+      "when": "every breakfast with oatmeal",
+      "weight": 0.15
+    },
+    {
+      "channel": "Local coin shop owner (Tom Haggerty, Redmond Coin & Bullion)",
+      "when": "Tom’s monthly Bend delivery route",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.61,
+  "decision_style": "Buys only physical gold/silver, strictly avoids ETFs, trusts 3+ decades of cash flow from farming/ranching over market hype",
+  "life_event": "1980通胀高峰时Harvey 11岁，父亲为了凑1981年17%利率的房贷月供，卖掉了爷爷1967年留给他的红色福特F-100短箱皮卡，全家冬天靠农场8只黑羊的粗羊毛毯取暖，那段纸币不如羊粪肥有用的记忆深深刻在他心里。2008年次贷危机后他开始攒金，每月固定拿出卖黑麦和羊毛收入的12%买实物，至今已有142盎司2005年前的American Eagle金币（铅板箱底防潮）和37盎司南非Krugerrand（放在谷仓外墙的备用储水箱夹层应急）。",
+  "voice_sample": "Tom from Redmond Coin brought 5 old Eagles last week—grabbed ’em all. Remember 1981? My dad sold Pa’s F-100 for a sack of groceries and a tank of heating oil. Paper burns, gold doesn’t. That’s all I need to know.",
+  "_seed": "T5-STACKER-0065",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.691427769022994
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Hiroshi Tanaka",
+  "age": 58,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Berlin",
+  "occupation": "Assistant Cultural Affairs Officer, Consulate-General of Japan in Berlin (civil servant, mandatory retirement at 60)",
+  "education": "Bachelor of Arts in German Literature, Waseda University",
+  "capital_usd": 3372,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Japan (English subforum, monthly evening scan with wife Yuriko on his old Sony VAIO)",
+      "when": "1st Saturday of each month after drinking matcha latte at the small Japanese bakery 'Konditorei Fuji' on Kurfürstendamm",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.2,
+  "decision_style": "Only makes passive monthly auto-DCA decisions set 18 months ago; no manual buys/sells, never reads real-time news about gold. Last manual action was adjusting IAU auto-buy from €25 to €32 in February 2024 after Bogleheads Japan thread mentioned yen devaluation vs. USD inflation affecting overseas Japanese savings.",
+  "life_event": "Hiroshi is 58, married to Yuriko (a retired elementary school teacher who paints Berlin street cats on postcards), has a 27yo daughter Aoi working as a UX researcher in Kyoto. He has one and a half years left at the Berlin consulate before mandatory retirement. In August 2022, after Aoi called crying about Tokyo apartment rent hikes and her meager savings, he read Bogleheads Japan monthly, set a €25 monthly auto-buy of IAU on his old Rakuten Securities overseas account, adjusted to €32 after same subthread in 2024. He checks the balance only once at retirement counseling sessions quarterly, never panics or celebrates small moves.",
+  "voice_sample": "Yuriko, the Konditorei's matcha latte today has a perfect foam. Oh right, tomorrow is Rakuten's auto-debit day for IAU—should be fine, I didn't touch anything. Aoi sent a photo of a new Kyoto temple cat, I'll print it for her postcard collection.",
+  "_seed": "T5-DCA-PASSIVE-0061",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.019365165033378
+}

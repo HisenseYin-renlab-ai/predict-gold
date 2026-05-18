@@ -1,0 +1,37 @@
+{
+  "name": "Hendrik van der Berg",
+  "age": 51,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Paris",
+  "occupation": "ECB Executive Board member",
+  "education": "Master's in Economics from the University of Amsterdam",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "after - work review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.33,
+  "bias_signed": -0.09,
+  "decision_style": "Makes decisions based on in - depth economic analysis and historical data, cautious about inflation - related policies.",
+  "life_event": "Hendrik van der Berg, an ECB Executive Board member, belongs to the Bundesbank faction. In 2018, he was alarmed by the rising inflation trends in the Eurozone. Inspired by the hyper - inflation in Weimar Germany, he has been a vocal advocate for strict monetary policies. During a crucial ECB meeting in 2021, he opposed a proposed stimulus package, arguing that it could lead to long - term inflation. His colleagues often find him overly cautious, but he firmly believes in the importance of price stability. He spends hours poring over economic reports from FT, Reuters, and Bloomberg to make informed decisions.",
+  "voice_sample": "We must be vigilant. History has shown us the perils of inflation. We cannot repeat the mistakes of the past. We need to take a measured approach to safeguard the Eurozone's economic stability.",
+  "_seed": "T1-ECB-MEMBER-0005",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 13.877941905986518
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Jake Thompson",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "Senior trader at Citi metals",
+  "education": "Bachelor's degree in Finance from New York University",
+  "capital_usd": 4360944571,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning and afternoon",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "afternoon",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": -0.19,
+  "decision_style": "Calm, focuses on earning spreads. Analyzes market patterns and makes decisions based on long - term trends rather than short - term fluctuations.",
+  "life_event": "Jake Thompson has witnessed and survived three major financial crises: the 2008 global financial meltdown, the 2020 COVID - 19 market crash, and the 2023 market instability. In 2008, he was a junior trader and saw many of his colleagues lose their jobs. He learned to manage risk and keep a cool head. In 2020, when the pandemic hit, he used his pattern - recognition skills to quickly adjust his trading strategies. In 2023, he successfully navigated through the market turmoil and made a profit of over $50 million for the firm. His experiences have made him a highly respected trader at Citi.",
+  "voice_sample": "The flow in the metals market looks a bit slow today. We need to keep an eye on our inventory. The bid/ask spread is tight, but there might be some opportunities to capture a small spread if we're patient.",
+  "_seed": "T2-INVESTMENT-BANK-0064",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.38751972897444
+}

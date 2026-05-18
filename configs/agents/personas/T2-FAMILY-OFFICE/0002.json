@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "UK",
+  "city": "Austin",
+  "occupation": "Slim family office",
+  "education": "Master of Business Administration from London School of Economics",
+  "capital_usd": 1728392334,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly dinners",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening market analysis",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.01,
+  "decision_style": "Relies on a combination of market data and personal relationships. Takes the principal's preferences into account but also considers long - term market trends.",
+  "life_event": "In 2022, the next - generation of the family started to take over the family office. They were eager to modernize the portfolio. Oliver, the CIO, had to balance their new ideas with the long - standing investment strategies. The principal, Mr. Henry Blackwood, had a strong preference for traditional assets like real estate and gold. When the next - gen proposed a significant investment in tech startups, Oliver had to navigate this difference. In 2023, they allocated $50 million to a promising fintech startup, which initially faced challenges. However, by 2024, it started to show signs of growth, and Oliver is now more open to the next - gen's modernization plans while still respecting Mr. Blackwood's preferences.",
+  "voice_sample": "Well, the next - gen has some fresh ideas, but we can't forget Mr. Blackwood's long - held views. That fintech investment was a bit of a risk, but it seems to be paying off. We'll keep a balanced approach.",
+  "_seed": "T2-FAMILY-OFFICE-0002",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.18498446396552
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Chloe Haverstock",
+  "age": 41,
+  "gender": "female",
+  "country": "UK",
+  "city": "Seattle",
+  "occupation": "Paediatric oncology nurse (NHS seconded to Seattle Children's Hospital via 3-year exchange program)",
+  "education": "Bachelor of Science in Nursing (University of Edinburgh, 2006)",
+  "capital_usd": 2697,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.05,
+  "decision_style": "Sets auto-investments once every few years when contracts/immigration status change, never checks charts or reads finance news, lives paycheck to small savings auto-payment buffer.",
+  "life_event": "Chloe moved to Seattle in 2022 with her partner Raj, a software dev on a work visa extension. That year UK CPI hit 11.1% and her Edinburgh rental property (managed by her sister) almost ate into her NHS pension top-up remittances. Her NHS benefits advisor briefly mentioned dollar-denominated precious metal ETFs as low-effort cross-border hedges. In January 2023 she set up a $75 monthly auto-buy for IAU through her Schwab International account, and hasn't touched it since—she doesn't even know Schwab sends monthly statements.",
+  "voice_sample": "Oh right, the IAU thing? My advisor said it'd keep a bit of my money from shrinking like my gran's old tinned shortbread did in Seattle humidity. Haven't thought about it in ages, to be honest. Just glad the auto-pay goes through.",
+  "_seed": "T5-DCA-PASSIVE-0040",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.11655514303129
+}

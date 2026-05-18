@@ -1,0 +1,37 @@
+{
+  "name": "Nathaniel Reed",
+  "age": 40,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3133978391,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on macro - economic trends he identifies.",
+  "life_event": "In 2022, Nathaniel faced a challenging situation at his boutique macro fund. The founders were growing concerned about the high - risk strategies in the market. After a series of in - depth discussions, Nathaniel decided to return $500 million of capital to the founders. This move was aimed at reducing the overall risk of the fund. He had to re - evaluate the portfolio and shift towards more stable assets. Despite the initial setback, he used his experience from Bridgewater to re - strategize. In 2023, he focused on emerging market trends and made some bold bets that started to show positive returns, gradually rebuilding the fund's performance.",
+  "voice_sample": "Look, returning that capital was a tough call, but it was necessary. Now, we're back in the game, and I'm confident in our new strategies. The market's always changing, and we're ready to ride the waves.",
+  "_seed": "T2-MID-HF-0169",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.669758555013686
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Miles Kowalski",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Detroit, Michigan",
+  "occupation": "Junior automotive powertrain engineer (contract at Stellantis Warren Truck Assembly)",
+  "education": "Bachelor of Science in Mechanical Engineering (Wayne State University, 2019)",
+  "capital_usd": 10151,
+  "info_diet": [
+    {
+      "channel": "Discord server: 0DTE Degenerates Collective (#gold-only-pit)",
+      "when": "every free minute between CAD drafts, lunch, bathroom breaks",
+      "weight": 0.6
+    },
+    {
+      "channel": "Twitter @0DTEGLDWizard (followed 8 months, retweets 3x/day)",
+      "when": "5-minute commute radio off + right before bed",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.3,
+  "decision_style": "Buys GLD 0DTE call spreads 2-3x/week *right after* Wizard posts a 'snap up' meme or Discord hits 100+ green reactions, holds till EOD even if bleeding cash, closes at the final minute regardless of P&L just for the endorphin hit",
+  "life_event": "Miles moved back to his mom’s Hamtramck bungalow after breaking up with his ex-girlfriend Lila (a Detroit Public Schools art teacher) in 2023—she said he ‘prioritized Discord beeps over gallery openings’ and skipped her thesis defense to ‘catch a 10x on NUGT 0DTE’ (ended up losing $2,800, his half of their planned down payment on a Corktown studio). He now throws ~10-15% of his bi-weekly $1,900 contract check at GLD spreads; last Tuesday he won $117 and screamed so loud at his desk Stellantis HR sent a wellness check, last Thursday he lost $920 and high-fived the server mod who called it a ‘noble grind’.",
+  "voice_sample": "Guys GUYS look at Wizard’s GLD Fed speech chart meme—150+ green in the pit NOW! Dropped $1,200 on a 20 delta call spread expiring TODAY LET’S GOOOO 🚀🚀🚀",
+  "_seed": "T5-OPTIONS-DEGEN-0019",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 15.075266274041496
+}

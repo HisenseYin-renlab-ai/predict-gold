@@ -1,0 +1,42 @@
+{
+  "name": "李秀兰",
+  "age": 54,
+  "gender": "female",
+  "country": "China",
+  "city": "Anshan, Liaoning",
+  "occupation": "Retired household registration clerk at Tiedong District Heping Police Station",
+  "education": "High school diploma (Anshan No. 12 Middle School, Class of 1987)",
+  "capital_usd": 119282,
+  "info_diet": [
+    {
+      "channel": "Neighborhood gossips (around 10th-floor stairwell and mail station)",
+      "when": "after grocery shopping",
+      "weight": 0.35
+    },
+    {
+      "channel": "Square dance sisters group chat + side conversations",
+      "when": "7-8pm square dance warm-up/cool-down",
+      "weight": 0.3
+    },
+    {
+      "channel": "Alipay Wealth Management daily recommendations & hot gold articles",
+      "when": "bedtime lying flat scrolling",
+      "weight": 0.2
+    },
+    {
+      "channel": "Douyin finance creator @金大妈唠东北财",
+      "when": "waiting for dumplings to cook",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.37,
+  "decision_style": "First asks at least 2 square dance sisters and stairwell Liu大姨确认，只敢买纸黄金和实物金条碎块，碎块凑够镯子就锁保险柜不再动，纸黄金跌个3%以上会慌但会听@金大妈的‘东北人不能怂，黄金抗通胀’稳三天再补小仓。",
+  "life_event": "2019年丈夫王建国偷偷抵押了李秀兰娘家陪嫁的旧缝纫机+攒了12年的儿子婚房首付备用金32万人民币进股市追半导体，当年年底亏剩9万8，被李秀兰拿着旧户口本摔脸骂了三天三夜，永久没收他的银行卡网银U盾，锁在派出所退休纪念章旁边的旧铁盒里。2020年疫情封闭在家跟楼下张桂琴大姐学纸黄金，首投¥10万赚了¥8700，补了点碎块给孙子孙女打了平安锁。至今每年清明给娘家妈烧纸都会念叨‘妈，缝纫机虽然当了，但你的陪嫁间接给重孙打了锁啦’。",
+  "voice_sample": "桂琴桂琴！刚才刷支付宝看见黄金跌了0.28%，唠东北财那大妈说下周美联储降息可能反弹！刘二姨家楼下卖菜的王叔昨天还说银行朋友内部说纸黄金现在可以抄点底？等下跳完舞去你家唠唠，看看凑个三万五万进去补点不？",
+  "_seed": "T5-CN-DAMA-0028",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 22.681353666936047
+}

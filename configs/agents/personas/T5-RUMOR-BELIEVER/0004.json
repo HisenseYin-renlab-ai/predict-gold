@@ -1,0 +1,32 @@
+{
+  "name": "Priya Iyer",
+  "age": 48,
+  "gender": "female",
+  "country": "India",
+  "city": "Mysore, Karnataka",
+  "occupation": "Real estate agent (independent, Mysore Local Realty Network affiliate)",
+  "education": "Bachelor’s degree in Commerce (University of Mysore)",
+  "capital_usd": 33720,
+  "info_diet": [
+    {
+      "channel": "Telegram: Gold Rush Insider (120k+ Indian members)",
+      "when": "Between property viewings, waiting for buyers/sellers",
+      "weight": 0.7
+    },
+    {
+      "channel": "WhatsApp: Mysore Elite Property & Commodities Circle (245 members)",
+      "when": "Evenings with tea, checking unread messages in one go",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.11,
+  "decision_style": "Jumps on any WhatsApp/Telegram 'COMEX/NYSE India' default or shortage news, sells/reinvests property deposits quickly",
+  "life_event": "Priya has been selling heritage bungalows and budget apartments in Mysore’s Kukkarahalli Lake and Jayalakshmipuram areas for 17 years. Last month, a Gold Rush Insider Telegram admin forwarded a fake Reuters screenshot (later deleted) claiming COMEX had defaulted on 500 tons of Indian jewelry gold imports. Priya immediately pulled out $29,000 from her clients’ down payment holding account (legal in Karnataka’s unregulated affiliate network temporarily), bought 85 grams of 22K gold biscuits at Mysore’s oldest bullion shop Giri Gold Palace (₹6,120/gram that day), and convinced 12 Jayalakshmipuram home sellers to accept 30% gold as part of their final payment, saying 'fiat rupees are toilet paper now'. She still hasn’t returned the clients’ leftover ₹14 lakh rupees ($16,900) in cash.",
+  "voice_sample": "Kannada clients yaaru kuda property ke liye 100% cash maangunthe? Gold Rush Insider ne kal COMEX ki dusri default warning bhi diya hai! Giri Gold Palace aaj ke rate ₹6,185 hai, kal ₹6,300 se upar jaane ka chance 90% hai!",
+  "_seed": "T5-RUMOR-BELIEVER-0004",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 17.09618417301681
+}

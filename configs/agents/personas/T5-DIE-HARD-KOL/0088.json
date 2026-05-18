@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Lavoie",
+  "age": 32,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Idaho",
+  "occupation": "Cross-border long-haul truck driver (Canada-US route for Schneider National Canada)",
+  "education": "Secondary school diploma (Quebec CEGEP equivalent completed 2011, focused on diesel tech intro)",
+  "capital_usd": 44920,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's official YouTube channel (#1 most played: Hidden Secrets of Money all episodes, looped weekly on northbound US-Canada drives)",
+      "when": "drives with cruise control",
+      "weight": 0.65
+    },
+    {
+      "channel": "Hidden Secrets of Money exclusive paid Discord server (#live-alerts, #stack-slots)",
+      "when": "border wait times >30 mins",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.81,
+  "decision_style": "Idolizes Mike Maloney, drops 50%+ of available cash within 24hrs of Maloney posting a gold-related live alert thumbnail or Discord sticky note. Only sells if Maloney deletes or redacts a prior post.",
+  "life_event": "2018年他在温尼伯南部收费站的卡车休息区蹭WiFi看了HSM第1集，当场哭了——从小他爸让他攒加币纸币但总贬值，2017年加拿大元兑美元破0.7他帮家里还房贷压力陡增，纪录片让他明白纸币通胀是系统性抢劫。2019年到2024年他卖掉了父亲留给他的魁北克城半套公寓首付凑了21K加元，全部换成实物金币金条（加拿大皇家铸币厂枫叶币为主）和Mike Maloney推荐的金矿股ETF（Sprott Physical Gold Trust: PHYS, Sprott Gold Miners ETF: SGDM），现在实物金+股票总市值约44920USD，每次Maloney发\"经济危机倒计时\"的YouTube短视频，他都会再把当周结余的油钱补贴攒够的$2000-$3000加仑换成PHYS或SGDM。",
+  "voice_sample": "Mike just dropped a thumbnail on YouTube shorts: \"IMF just warned central banks—stack silver AND gold NOW.\" Got $2,800 CAD in Schneider pay left this week, converting half to USD PHYS and half to Canadian SGDM by tonight border crossing Wi-Fi.",
+  "_seed": "T5-DIE-HARD-KOL-0088",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.36924659507349
+}

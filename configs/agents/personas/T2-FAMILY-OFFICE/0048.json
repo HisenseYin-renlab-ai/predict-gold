@@ -1,0 +1,42 @@
+{
+  "name": "Liam Wong",
+  "age": 46,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Austin",
+  "occupation": "Dell family office CIO",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 6970824921,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "regular meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "annual conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly gatherings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.02,
+  "decision_style": "Prioritizes principal's preference for generational wealth preservation. Makes well - considered investment decisions based on a balanced analysis of market trends and long - term goals.",
+  "life_event": "Liam has been the CIO of the Dell family office for 12 years. In 2018, during a period of market volatility, the principal expressed a strong desire to preserve generational wealth over chasing high returns. Liam, following this preference, shifted a significant portion of the portfolio, about $1.5 billion, into low - risk assets like government bonds. In 2022, when the tech market was booming, some of his peers in the private peer network were making large bets on tech stocks. But Liam stuck to the family's long - term goal and kept the portfolio stable. His strategy has helped maintain the family's wealth through various market cycles, and he continues to balance the principal's preferences with market realities.",
+  "voice_sample": "We need to focus on the long - term here. The principal's priority is wealth preservation, so let's make sure our decisions align with that. Bloomberg's data shows some market fluctuations, but we'll stay the course as per our strategy.",
+  "_seed": "T2-FAMILY-OFFICE-0048",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 16.923903587972745
+}

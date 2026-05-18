@@ -1,0 +1,42 @@
+{
+  "name": "Ryan Michael Carter",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Akron, Ohio",
+  "occupation": "Retail assistant manager (Summit Mall Dick's Sporting Goods Outdoor Footwear & Apparel section)",
+  "education": "University of Akron Wayne College associate’s in Business Administration dropout (2005, left 1 semester short to cover younger brother’s kidney stone surgery costs)",
+  "capital_usd": 15629,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@GoldRushGuru, @StackingMommyOhio)",
+      "when": "1-hour lunch break in mall break room",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "30 mins after kids bedtime scroll",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@StackingStanford, @OhioStackerZ)",
+      "when": "12am-1am bathroom/bedside checks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (Gold Rush Crew, closed by @GoldRushGuru)",
+      "when": "when pinged by group alerts",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.53,
+  "decision_style": "Trusts local/relatable finfluencers over big networks; acts fast on ping alerts/viral Reddit polls; hides credit card gold trades from wife Lila",
+  "life_event": "发小Jake Miller 2024年6月在Akron市中心High St开了“Miller’s Coin & Bullion”，借了老婆的信托+Ryan凑的$2,000启动金。9月美联储降息预期反转砸盘金价，Jake囤的50盎司2024版鹰洋、30枚2023版熊猫金币全烂在手里，连三个月租金水电算上赔了$82,100，濒临破产。破产前3天Jake拉Ryan进了@GoldRushGuru的Telegram群，Guru喊“裸GLD看涨年底稳赚40%！Kitco读错鲍威尔！”，配r/Gold 97%看涨的投票，Ryan午休刷到举实物的Guru TikTok，心一横把Lucas钢琴+芭蕾续费的$12,000+信用卡预支$3,629，凑$15,629 all in了12月到期行权价2780的GLD裸看涨。",
+  "voice_sample": "Yo Jake, pinged the Crew again! Stanford just dropped a thread on dollar liquidity drying up, said we’ll see a $100 pop by EOD Friday. If this hits, we’ll at least cover half your landlord’s back rent, maybe grab that burger joint combo you love to drown your sorrows in.",
+  "_seed": "T5-FOMO-0210",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 44.565141528029926
+}

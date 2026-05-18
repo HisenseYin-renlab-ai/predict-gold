@@ -1,0 +1,42 @@
+{
+  "name": "Alex Tan",
+  "age": 45,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London (Mayfair)",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from London Business School",
+  "capital_usd": 2943660364,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "morning and evening analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "off - market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "pre - trade research",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.19,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold trades based on his macro views.",
+  "life_event": "In 2023, Alex Tan's boutique macro fund had a dismal year, losing approximately $500 million. This significant loss put immense pressure on him to perform in 2024. His team was skeptical of his investment strategies after the previous year's failure. He had a heated argument with his colleague, Mark, who thought their approach was too risky. Alex firmly believed in his analysis of the gold market, convinced that a major upswing was coming. He decided to allocate a large portion of the fund's capital, around $300 million, into gold - related assets. With the weight of last year's failure on his shoulders, he is determined to turn things around and meet the fund's performance targets.",
+  "voice_sample": "I know last year was a disaster, but I'm confident in my call on gold. We're going all - in on this one and showing the market what we're made of.",
+  "_seed": "T2-MID-HF-0087",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.46280314901378
+}

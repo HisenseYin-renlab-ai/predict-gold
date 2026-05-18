@@ -1,0 +1,47 @@
+{
+  "name": "Lena Schmidt",
+  "age": 41,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Spokane WA",
+  "occupation": "Pharmacy technician (Kaiser Permanente South Hill Clinic)",
+  "education": "German Abitur + Pharmaceutical Assistant Vocational Training (Hamburg) + US PTCE certified (2016)",
+  "capital_usd": 24784,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@EuroGoldGirl)",
+      "when": "7:15–7:45 AM waiting for oat milk latte",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group (Berlin Goldbugs Spokane Chapter)",
+      "when": "9:45–10:00 PM after putting niece Mia to bed",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "randomly through clinic work breaks (secretly)",
+      "weight": 0.18
+    },
+    {
+      "channel": "YouTube gold channels (Gold & Silver Predictions Daily)",
+      "when": "6:00–6:20 PM walking shelter dog foster home",
+      "weight": 0.17
+    },
+    {
+      "channel": "Instagram finance reels (@goldgirlgang)",
+      "when": "12:15–12:30 PM clinic lunch break",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.34,
+  "decision_style": "Holds onto German grandmother's savings superstition + TikTok algorithm dopamine trigger, overrides clinic pharmacist coworker Lisa's 'physical gold only' advice. Trades JNUG/NUGT in $500 chunks minimum when TikTok comments are '100% up'.",
+  "life_event": "2024年6月德国队欧洲杯小组赛爆冷输给土耳其后，TikTok算法连续30天给Lena推@EuroGoldGirl的‘黄金对冲欧元/欧洲杯恐慌必涨20%’视频。她当时攒了$19,500（€18k，刚好够给汉堡80岁Oma Margot换人工膝盖的德国私人医疗补差），额外还有$5,284的2023年圣诞节奖金存底凑成$24,784，7月18号爆冲$22k买JNUG。8月1号美联储降息25bp不及预期，黄金回调$80/oz，JNUG单日跌21%，一周累计37%，Oma的钱缩水到只剩$12,320。她躲在诊所洗手间哭了15分钟，现在还在刷TikTok等'抄底反转'信号。",
+  "voice_sample": "Hey Mia's friend's mom saw my phone today, asked why I'm glued to TikTok gold. EuroGoldGirl said next ECB meeting they’ll print more money for Eurozone tourism bailouts, gold’s gonna pop $150 easy. I’m putting my last $2k into JNUG tomorrow, Oma’s knee can wait a little longer but the pop won’t 🇩🇪✨",
+  "_seed": "T5-FOMO-0019",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 57.56499801808968
+}

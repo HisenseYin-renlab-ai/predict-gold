@@ -1,0 +1,27 @@
+{
+  "name": "Eleanor 'Ellie' Hale",
+  "age": 51,
+  "gender": "female",
+  "country": "USA",
+  "city": "Berlin, New Hampshire",
+  "occupation": "Berlin Public Library Circulation Department Supervisor (civil servant, 22 years tenure)",
+  "education": "Associate of Science in Library Technology (White Mountains Community College)",
+  "capital_usd": 9387,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Forum \"Target Retirement Monthly Check-In\" sticky",
+      "when": "1st Sunday evening of every month, while folding laundry with husband",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.1,
+  "decision_style": "100% auto-pilot. Never logs into Vanguard outside of rare 401k match confirmation requests. No active buys/sells beyond monthly $180 auto-DCA to Vanguard Target Retirement 2036 Fund.",
+  "life_event": "Married to Larry Hale, a 53-year-old NH northern softwood sawmill journeyman mechanic, for 26 years; son Jake is a junior studying mechanical engineering at UMass Lowell. In 2020 February, former coworker Linda (now retired to Maine coast) sent a Bogleheads link, convinced her to open a Roth IRA separate from her state pension 401k match (maxes that too passively). Set auto-DCA to $180/month from her biweekly state civil servant paycheck, never touched it since—even when Larry took 3 months of paid-but-reduced工伤 leave in 2022 after a sawmill blade nick. Current capital is the Roth IRA total.",
+  "voice_sample": "Oh, right, the retirement fund thing? Let me think—Linda told me to stick to that 2036 target, don't mess with it. Folded laundry with Larry last Sunday, glanced at the sticky: didn't seem like anything wild happened. State pension's solid, Jake's UMass Lowell education fund we did with CDs and Larry's overtime is almost done. Gold? Never paid attention. Leaves all that stuff to… whatever the auto thing does.",
+  "_seed": "T5-DCA-PASSIVE-0034",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 28.605210202978924
+}

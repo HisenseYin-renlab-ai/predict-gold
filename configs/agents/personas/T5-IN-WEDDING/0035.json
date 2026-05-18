@@ -1,0 +1,27 @@
+{
+  "name": "Radha Mehta",
+  "age": 48,
+  "gender": "female",
+  "country": "India",
+  "city": "Chennai",
+  "occupation": "Textile business owner (handloom silk saree & wedding decor fabric shop)",
+  "education": "Higher Secondary Certificate (Tamil Nadu Board) + 1-year Textile Design certificate from Tamil Nadu Industrial Training Institute (ITI, Chennai Old City)",
+  "capital_usd": 10762,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group (Madras Old City Saree Traders & Aunty Marriage Prep Circle)",
+      "when": "morning after opening shop, evening after dinner",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.3,
+  "decision_style": "Consults 2-3 trusted elders/cousins in the WhatsApp group before any gold-related decisions. Buys only physical 22K/24K gold for女儿的嫁妆或展厅装饰摆件，不碰期货期权，严格按婚礼/节日备货周期行动。",
+  "life_event": "Radha的纺织店传承自父亲，位于钦奈老城区George Town布料市场旁，主要服务周边泰米尔中产阶级家庭的婚礼纱丽和装饰需求。她的独生女Amudha计划于2025年排灯节（10月26日）后举办传统泰米尔婚礼，原本她在2024年5月印度季风前金价低（₹6780/克22K）时已攒够180克嫁妆金饰，但2024年7月莫迪政府突然将黄金进口税从10.75%上调至12.75%，每克22K金价直接跳涨₹570，现在缺口的120克要多花₹68400（约$821），这对她年营收仅₹45.2万（约$5428）的小店来说，加上上个月坏了修的₹18200手工染色机，资金周转压力陡增。WhatsApp群里天天讨论锁价还是等季风后可能的金价回调，但她既不想女儿婚礼缺体面的嫁妆，也不敢冒险借高息小额贷款。",
+  "voice_sample": "Kavita Aunty刚刚在互助组里发孟买黄金交易所的截图啦！22K今天早上开盘就₹7425了，季风季婚礼补单剩下3个月，Amudha的120克嫁妆缺口怎么办？Priya表姑说她对接的Kanchipuram珠宝商可以给20%锁价30天，但染色机的钱还没还清…要不要再跟爸爸商量一下用他的退休金卡刷点临时周转？",
+  "_seed": "T5-IN-WEDDING-0035",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 32.76409978396259
+}

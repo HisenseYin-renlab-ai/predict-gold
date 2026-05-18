@@ -1,0 +1,42 @@
+{
+  "name": "David Thompson",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "PM at Tokio Marine",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 46884546056,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "actuarial models",
+      "when": "Quarterly risk assessment",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "Monthly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "Yearly compliance review",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.03,
+  "decision_style": "Slow and methodical, making long - term asset allocation decisions based on regulatory requirements and in - depth analysis. Insensitive to short - term market fluctuations.",
+  "life_event": "In 2022, David faced a challenging situation at Tokio Marine. Regulatory capital constraints were tightening, and he had to re - evaluate the company's asset portfolio. He worked closely with the actuarial team to analyze the impact of different asset classes on regulatory compliance. After months of research and internal discussions, he decided to allocate a significant portion of the $46,884,546,056 capital into low - risk government bonds. This decision was driven by the need to meet regulatory requirements while ensuring long - term stability. Although the short - term returns were not as high as some riskier assets, it provided the necessary buffer against regulatory penalties. His colleagues initially questioned his slow approach, but as the regulatory environment became more stringent, his decision proved to be prudent.",
+  "voice_sample": "We've got to play it safe. The regulatory capital rules are the name of the game. I'm not worried about short - term blips. Our focus is on long - term stability and compliance.",
+  "_seed": "T2-INSURANCE-0026",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 16.904929938958958
+}

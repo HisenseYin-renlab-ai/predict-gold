@@ -1,0 +1,42 @@
+{
+  "name": "Helga Schmidt",
+  "age": 57,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Retired German literature teacher with 1.2 acres of forested property outside downtown",
+  "education": "Ph.D. in German Romantic Literature (University of Tübingen), M.A. in Education (University of Idaho)",
+  "capital_usd": 84830,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "every morning 7:00 AM MST over chamomile tea",
+      "weight": 0.35
+    },
+    {
+      "channel": "Local coin shop owner (Klaus’ Coin Vault, Sandpoint Ave & Pine St, Klaus移民自慕尼黑,有37年经验)",
+      "when": "monthly check-ins + whenever Daily Dispatch mentions ‘systemic stress’",
+      "weight": 0.28
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "evening after tending to her organic blueberry patch",
+      "weight": 0.22
+    },
+    {
+      "channel": "Kitco News",
+      "when": "weekly weekend catch-ups",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.71,
+  "decision_style": "Only buys physical gold in pre-2013 minted Krugerrands (她认为后铸币的合金可能被替换),逢 Kitco Gold Index 跌破 $1850/盎司少量增购。从不碰 ETF、期权或矿业股,认为纸面资产都是‘银行家的骗局’。",
+  "life_event": "2013年3月塞浦路斯bail-in时,Helga 还在慕尼黑大学附属文理中学教歌德的《浮士德》第二部,她在德国Commerzbank的毕生积蓄 (约€52,000) 差点被‘ haircut’30%。吓得她提前10年退休,2014年变卖巴伐利亚的小独栋,带着剩下的€48,000欧元退休金换成美元和实物金,移民到她2009年夏天在爱达荷大学交流时爱上的Sandpoint小镇,买了1.2英亩林地。现在她的Krugerrands藏在林下工具棚的加固金属保险箱里,深埋在蓝莓根系最密集的2米深坑里,密码是她母亲的生日(1942.05.17)加上浮士德第一部里的名句页码(221)。",
+  "voice_sample": "Klaus刚给我看了3枚1999年普制 Krugerrands,包浆漂亮,戳印清晰。Casey Dispatch昨天说美国国债上限谈判又僵住了,我准备用Klaus上次推荐的每月定额加购法,从退休金账户取€2500换成美元买2盎司。塞浦路斯的事让我明白,银行账户里的数字只是空气,只有握在手里的、经历过时间的黄金才是真东西。",
+  "_seed": "T5-STACKER-0063",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.59844127902761
+}

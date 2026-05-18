@@ -1,0 +1,42 @@
+{
+  "name": "Abdulaziz Al-Harbi",
+  "age": 59,
+  "gender": "male",
+  "country": "Saudi Arabia",
+  "city": "Moscow",
+  "occupation": "CBT official",
+  "education": "Master's degree in Economics from King Abdulaziz University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning reading",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.29,
+  "decision_style": "Relies on official briefings and global news sources. Makes cautious decisions based on long - term economic trends.",
+  "life_event": "In 2022, Saudi Arabia faced a severe local currency crisis. As a CBT official, Abdulaziz Al - Harbi was at the forefront of the battle. The local currency was losing value rapidly, and the central bank's traditional monetary tools seemed ineffective. With the national reserves dwindling, he proposed using the country's gold reserves as the last line of defense. He presented his plan to the finance ministry, stressing that gold's stability could restore confidence in the currency. After a series of internal briefings and discussions with local political establishments, the decision was made. The move stabilized the currency, but it also put Abdulaziz under immense pressure as any misstep could lead to a financial disaster.",
+  "voice_sample": "We've reached a critical point. The gold reserves are our last hope. We need to use them strategically to save our currency. Let's make sure every ounce counts.",
+  "_seed": "T1-EM-CB-GOVERNOR-0001",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 19.121059337980114
+}

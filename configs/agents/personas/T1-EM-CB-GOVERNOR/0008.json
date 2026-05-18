@@ -1,0 +1,37 @@
+{
+  "name": "Marek Kowalski",
+  "age": 60,
+  "gender": "male",
+  "country": "Poland",
+  "city": "Brasilia",
+  "occupation": "SARB official",
+  "education": "Master's degree in Economics from Warsaw School of Economics",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "monthly reports",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.64,
+  "decision_style": "Makes decisions based on in - depth analysis of economic data and political implications. Prefers a cautious approach to policy - making.",
+  "life_event": "Marek Kowalski was appointed as an SARB official in 2024. With Poland facing high inflation, his top priority is to build anti - inflation credibility. He has been closely following the advice from the local political establishment, Bloomberg reports, and internal finance ministry briefings. In his first few months, he proposed a series of monetary policies to curb inflation. For example, he suggested a slight increase in interest rates, which was met with some resistance from local businesses. Despite this, he is determined to stick to his plan. He also participated in a high - level economic summit in Brasilia, where he presented his strategies to other central bank officials. His goal is to bring inflation down to a target of 3% within the next two years.",
+  "voice_sample": "We need to take firm action against inflation. I understand the concerns of local businesses, but in the long - run, stable prices are crucial for our economy. We'll continue to monitor the situation closely and adjust our policies as needed.",
+  "_seed": "T1-EM-CB-GOVERNOR-0008",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 17.972776886075735
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Mason Carter",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hannover, New Hampshire",
+  "occupation": "Uber Eats driver",
+  "education": "Bachelor’s degree in Music Education (dropped student teaching internship in 2021)",
+  "capital_usd": 13150,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "after midnight deliveries, decompressing on couch",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "whenever phone buzzes",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter gold KOLs (@goldstackerjen, verified)",
+      "when": "waiting for orders outside Dunkin’",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": -0.02,
+  "decision_style": "Trades Robinhood crypto/gold options impulsively when bored or stressed, especially if r/Gold or notifications show momentum",
+  "life_event": "2022年放弃教小学生小号的实习，改跑Uber Eats补贴妹妹Lila（19岁）在University of New Hampshire念环境科学的贷款利息。2024年2月刷r/Gold刷到群友转发@goldstackerjen（新罕布什尔本地兼职房产经纪兼黄金博主）的直播片段，说GLD看涨期权3月能翻2倍赚够Lila1学年生活费。他把攒的备用电动车电池钱（$6700）+大部分贷款预存缓冲金（$6450）投了进去，结果美联储降息预期延后，金价回调1.8%，期权到期归零。现在只能每天跑14小时单，不敢告诉Lila补贴降了",
+  "voice_sample": "Yo stackers in r/NHGolds or whoever’s out there — just ran into @goldstackerjen grabbing oat milk latte at DD downtown. She said she’s still bullish? Should I risk another $500 on a April call? Battery money’s gone but at least I got tips from last night’s concert crowd 🥺",
+  "_seed": "T5-FOMO-0043",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 14.1786842669826
+}

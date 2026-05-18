@@ -1,0 +1,47 @@
+{
+  "name": "Logan Torres",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "Halifax, California",
+  "occupation": "Coffee shop barista (The Anchor Kiosk, tourist-focused waterfront location)",
+  "education": "High school diploma + Army National Guard basic training (68W Combat Medic specialist, 2012-2018)",
+  "capital_usd": 25764,
+  "info_diet": [
+    {
+      "channel": "Telegram gold scalping group (@GoldenAnchorTraders_Scalp)",
+      "when": "mid-morning slow shifts",
+      "weight": 0.32
+    },
+    {
+      "channel": "CNBC Investing Club with Jim Cramer podcast",
+      "when": "commute on his old Harley (2010 Sportster)",
+      "weight": 0.18
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@tradingvet_usa)",
+      "when": "evening beer on his fire escape",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late-night insomnia scrolls",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.26,
+  "decision_style": "Follows group calls immediately if战友'Big Mike'带头+3个以上群员发'已上车'截图",
+  "life_event": "2018年从加州国民警卫队退役后，每月拿$1,240的医疗退伍津贴（左膝盖半月板旧伤），加上Kiosk旺季（夏季渔业博览会、秋季冲浪节）的时薪+小费，攒了2年到2020年初刚好$10,000，全部存Credit Union。2022年9月战友Mike Chen（微信名'骑龙出海'，2017年同期驻阿富汗坎大哈空军基地医院一起值过夜班）拉他进Discord的GoldenAnchorTraders主群，主群连续3天晒GLD看涨期权200%+收益单，2022年10月5日凌晨3点半，他被Mike的@everyone语音炸醒，喊'美联储加息见顶，今晚必爆多头！'，立刻打开Robinhood，把所有22,300退伍+兼职攒的备用金全砸进了GLD的11月到期$185看涨期权，结果到期日金价刚到$184.2，期权归零，损失$22,300，剩下的$3,464是母亲塞的生活费垫房租，后来他偷偷用剩下的分期还清了给女友预订2023年情人节墨西哥坎昆潜水旅行的$700尾款，旅行取消了但订金没退，Anchor Kiosk老板给他加了每周2天的深夜渔船卸货后加班热饮班，才在2024年2月凑回现在的资金量",
+  "voice_sample": "Ay yo GoldenAnchor crew, Jim Cramer just said Powell’s jawboning hard but futures are greening GLD at $197.2—when Mike drops the buy call today, I’m slamming $1500 on a 1-month call, that knee replacement savings isn’t gonna grow itself waiting!",
+  "_seed": "T5-FOMO-0087",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.609566863975488
+}

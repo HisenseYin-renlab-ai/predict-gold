@@ -1,0 +1,37 @@
+{
+  "name": "Hiroshi Tanaka",
+  "age": 42,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Beijing",
+  "occupation": "PM at Allianz Investment Management",
+  "education": "Master's degree in Finance from Tokyo University",
+  "capital_usd": 38101706342,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.06,
+  "decision_style": "Slow and methodical, makes decisions based on long - term trends and regulatory requirements. Insensitive to short - term market fluctuations.",
+  "life_event": "In 2022, Hiroshi was faced with strict regulatory capital constraints at Allianz Investment Management. The regulations required a certain proportion of assets to be low - risk. Hiroshi had to re - evaluate the company's entire asset portfolio. He spent months analyzing internal research and regulatory reports. For example, he reduced the allocation to high - risk equities and increased investment in government bonds. This adjustment cost the company around $1.5 billion in the short - term, but it ensured compliance. Since then, he has been closely monitoring regulatory changes. In 2023, new regulations came out, and he again adjusted the portfolio, this time moving more funds into gold - related assets as a hedge against economic uncertainties.",
+  "voice_sample": "We must follow the regulations. Short - term fluctuations don't matter. We need to focus on long - term stability and regulatory compliance. The new gold allocation is a step in the right direction.",
+  "_seed": "T2-INSURANCE-0022",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 18.855194768984802
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 37,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "PM at boutique macro fund (ex - Bridgewater)",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 497301491,
+  "info_diet": [
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.14,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on unique insights.",
+  "life_event": "In 2023, Oliver's boutique macro fund had a tough year, with a significant loss of $15 million due to wrong bets on emerging market currencies. As a former Bridgewater employee, he's under pressure to turn things around. His fund's performance lagged behind competitors, and he faced criticism from investors. This year, he's determined to make up for the losses. He's been closely following the Sohn / Robin Hood conferences for new investment ideas. He's also actively participating in the WhatsApp PM peer group to exchange market insights. With his aggressive risk - taking nature, he's planning to make some high - stakes bets on gold, hoping to achieve the necessary returns and regain investors' trust.",
+  "voice_sample": "Last year was a disaster, but I've got a solid plan. I'm eyeing gold big - time. The market's ripe for a turnaround, and I'm not going to let this opportunity slip.",
+  "_seed": "T2-MID-HF-0072",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.235423909965903
+}

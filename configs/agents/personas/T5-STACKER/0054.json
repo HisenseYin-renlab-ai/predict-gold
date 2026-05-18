@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Bend, OR, USA",
+  "occupation": "Retired plumber",
+  "education": "Apprenticeship in Zurich plumbing union (12 months classroom + 36 months on-site), associate degree in emergency preparedness basics (Zurich Applied Sciences University extension program 2010)",
+  "capital_usd": 48739,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "5:30 AM before hiking",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News daily email alert",
+      "when": "breakfast",
+      "weight": 0.22
+    },
+    {
+      "channel": "Mike Maloney YouTube archive 'Hidden Secrets of Money Series' repeat watch",
+      "when": "evening woodworking",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter/X (push notifications enabled)",
+      "when": "anytime phone is unlocked",
+      "weight": 0.18
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "Sunday morning coffee with instant oatmeal",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.91,
+  "decision_style": "Buys only physical Maple Leafs (tracked purity easier) on monthly fixed dates regardless of price dips/spikes, avoids any paper gold/silver.",
+  "life_event": "1998-2008年在阿根廷布宜诺斯艾利斯做瑞士水管设备出口商的驻场维修主管，2001年亲眼看比索一夜暴跌70%兑美元，同事攒了一辈子的美元现金定期存单全被强制兑换成本币，街头 ATM 取钱要排队24小时，面包店用实物换比索。回瑞士后提前考取水管工退休资格，2019年移民俄勒冈州本德市买了带半地下酒窖的小木屋定居。只买1盎司加拿大皇家铸币厂的枫叶金币（觉得比鹰洋/克鲁格兰特更耐磨、边缘有微刻波浪纹防伪），藏在酒窖橡木桶改装的带指纹+电子双重锁的隐蔽暗格，每季度25号固定从养老金里取1200美元囤，从不告诉邻居，只给苏黎世的妹妹写过加密邮件提暗格坐标。",
+  "voice_sample": "ZeroHedge said last night Argentina’s situation is déjà vu all over again. This is why I only stack Royal Canadian Mint Maple Leafs—trackable serial numbers, micro-engraved queen Elizabeth II portrait with holographic relief. Paper gold’s just IOUs printed on fancy paper.",
+  "_seed": "T5-STACKER-0054",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 16.43233598896768
+}

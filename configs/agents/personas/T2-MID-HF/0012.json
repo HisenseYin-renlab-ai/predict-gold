@@ -1,0 +1,47 @@
+{
+  "name": "Kai Wong",
+  "age": 47,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Singapore",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from the National University of Singapore",
+  "capital_usd": 3752229861,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "early morning and late evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "in between meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when researching specific opportunities",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.01,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold bets based on his analysis of market trends and gold fundamentals.",
+  "life_event": "In 2022, Kai Wong decided to spin out from a larger fund to start his own gold - leaning hedge fund. He had spent over a decade at the previous fund, but he was eager to build his own track record. Initially, he faced some challenges as he had to establish relationships with new investors. He started with a capital of $100 million. In the first year, due to a miscalculation in gold price movements, his fund lost about $15 million. However, he quickly regrouped. In 2023, he made a bold call on a gold mining company and invested $500 million. This investment turned out to be a huge success, generating a profit of $200 million. Now, with a total capital of around $3,752,229,861, he is determined to prove his worth in the highly competitive hedge - fund industry.",
+  "voice_sample": "I'm not here to follow the herd. I've done my research, and I'm putting my money where my mouth is. That gold mining play was a calculated risk, and it paid off big time. I'm building this fund from the ground up, and nothing's going to stop me.",
+  "_seed": "T2-MID-HF-0012",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 25.301570039009675
+}

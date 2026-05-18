@@ -1,0 +1,37 @@
+{
+  "name": "Neil MacIntosh",
+  "age": 41,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Madison, Manitoba",
+  "occupation": "Retired mechanical engineer (voluntary early retirement from Manitoba Hydro after 17 years, 2022 bought out for pension + lump sum)",
+  "education": "Bachelor of Mechanical Engineering, University of Manitoba (1999–2004, Dean’s List for thermodynamics focus)",
+  "capital_usd": 77462,
+  "info_diet": [
+    {
+      "channel": "The Wall Street Journal Digital Edition (iPad, auto-downloaded daily)",
+      "when": "5:30 AM oatmeal breakfast, watching backyard geese",
+      "weight": 0.4
+    },
+    {
+      "channel": "TradingView Sentiment Trader Retail Crowd Sentiment Index",
+      "when": "7:00 PM post-daughter’s-hockey-practice书房复盘",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden's Substack, 'Macro Thoughts'",
+      "when": "Saturday mornings, while wife (温尼伯小学音乐老师 Laura) preps choir lessons",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.16,
+  "bias_signed": -0.06,
+  "decision_style": "Uses Lyn Alden for long-term macro anchor, triggers 5% of total gold allocation buys when fade-the-crowd retail gold多头 <8%, sells when >92%; also monitors Jim Rickards/Peter Schiff’s Twitter: every time Schiff tweets ≥5 'gold破3000迫在眉睫' messages/week, sells 10% of GLD ETF",
+  "life_event": "2021年2月GameStop零售逼空巅峰时，WSJ报道散户融资融券账户全押GME看涨，fade-the-crowd指标显示GME零售多头达98.2%，他作为曼省Hydro的资深数据分析兼职实习生，嗅到羊群踩踏前的反向机会，投入当时刚攒下的度假基金首付（1.1万CAD）做空GME虚值看涨期权，两周赚12750CAD（约9800USD），女儿Emma的冰球装备（定制CCM头盔、bauer冰刀）和曼尼托巴湖Grand Beach度假小屋5%的首付就这样凑齐了。从那之后，他彻底放弃了2018年前跟着同事买石油ETF的羊群行为，转向fade-the-crowd策略，盯死极端死多V作为黄金交易的核心反向信号",
+  "voice_sample": "Emma just scored her first hat trick at Steinbach Rec Centre last night, eh! Also checked Peter Schiff’s Twitter this morning—dude’s fired off 6 'gold to $3k in 3 months' rants since Wednesday. I’m probably gonna sell 10% of my GLD tomorrow; fade-the-crowd’s gold retail多头 is already at 89.7% too, approaching my sell threshold.",
+  "_seed": "T5-CONTRARIAN-0020",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 33.67850192799233
+}

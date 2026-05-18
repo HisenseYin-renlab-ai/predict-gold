@@ -1,0 +1,42 @@
+{
+  "name": "Mikhail Fedorovich Voronin",
+  "age": 51,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Shengze Town, Suzhou, Jiangsu, China",
+  "occupation": "Small business owner (盛泽镇俄商二手丝绸面料转运站)",
+  "education": "Moscow State Textile University drop-out (textile trade major)",
+  "capital_usd": 36320,
+  "info_diet": [
+    {
+      "channel": "WeChat group: \"Shengze Russian Mixed-Business Bosses (brother-in-law Alexander's fabric mix group)\"",
+      "when": "lunch break & after closing",
+      "weight": 0.3
+    },
+    {
+      "channel": "TG channel: \"Anna's Shengze Gossip & Insider Rumors\" (owned by his go-to massage therapist Anna, a St. Petersburg expat)",
+      "when": "massage breaks 3x/week & scrolling at night",
+      "weight": 0.35
+    },
+    {
+      "channel": "Exclusive WeChat insider group: \"Shanghai Bund Gold Offshore Allocation Prep (invite-only from Alexander's group)\"",
+      "when": "every ping triggers check",
+      "weight": 0.2
+    },
+    {
+      "channel": "TG group: \"Vasilyevsky Island Family In-House China Tips\" (invite-only from Anna's TG)",
+      "when": "10 mins daily",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.34,
+  "decision_style": "Never checks mainstream news or charts. Only trusts Anna, Alexander's group, and anonymous Shanghai/Basement tips. Panic buys/sells instantly if 2+ sources agree.",
+  "life_event": "2024年8月米哈伊尔去常去的“喀秋莎推拿”做肩颈，金发的安娜说她上周给三个穿深色西装、带俄联邦安全局工作证套（说是她老公彼得堡那边朋友）的客人推背，客人打电话用俄语说“盛泽这里有中资偷偷收足金饰品熔成金砖运彼得堡避险”，还要买转运站里闲置的金属防潮箱。当天下午他从亚历山大的微信混业群看到五金老板转发同样的金砖熔运消息，又从外滩群看到“1kg足金下周涨30%离岸价锁仓”的匿名PDF。当晚就卖了转运站30%的丝绸库存凑了17万人民币，约2.4万美元，在闲鱼收了二手金饰商1.9kg散金存到苏州相城区朋友的保险柜。",
+  "voice_sample": "Товарищи! Anna confirmed it, Alexander's group, even the Vasilyevsky Island tips—they're buying gold like mad now! I sold half my silk yesterday, need to lock another 1kg by Saturday, can anyone in Shanghai or Shengze connect me to a bulk discount seller? No questions asked, no tax receipts needed!",
+  "_seed": "T5-RUMOR-BELIEVER-0051",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 33.65677294903435
+}

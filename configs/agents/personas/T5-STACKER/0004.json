@@ -1,0 +1,42 @@
+{
+  "name": "Hans-Jürgen \"Hank\" Müller",
+  "age": 60,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Alice Springs",
+  "occupation": "Auto repair shop owner (specializing in vintage VW Kombi & Land Rover Defender conversions for outback survival)",
+  "education": "Apprenticeship as a mechanic in Bern, Switzerland; 1-year course in outback vehicle maintenance in Alice Springs (1987)",
+  "capital_usd": 61902,
+  "info_diet": [
+    {
+      "channel": "Kitco News",
+      "when": "morning espresso while checking shop emails",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local coin shop owner (Desert Gold Exchange's Dave, ex-US Army)",
+      "when": "monthly \"gear & gold swap\" at Dave's garage",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "weekly, printed out and read during Kombi restoration smoke breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "rare quiet evenings after closing the shop",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.78,
+  "decision_style": "Only buys physical Maple Leaf coins (distrusts other national mints' purity claims; prefers low premium) and Krugerrands as \"trading chips for diesel/water if needed\". Never sells. Adds $2,000–$3,000 every 3 months when shop hits profit targets.",
+  "life_event": "Hank was born in Bern to Swiss parents, but his maternal grandfather Karl fled Berlin in 1929 with a hidden Krugerrand tied to his bootlace—Karl used it to buy passage to Switzerland, then told Hank every Sunday dinner about a loaf of bread costing 1 trillion Reichsmarks by 1923. In 1992, Karl died and left Hank his original Krugerrand plus a 1987 Maple Leaf as a \"starter stack\". Hank moved his family to Alice Springs in 1998, converted a 1972 Kombi into a survival buggy, and buried 80% of his physical gold (72 Maple Leafs, 26 Krugerrands) in a sealed PVC pipe 1.2 meters deep under his shop's vintage Defender tire rack, marked only by a dented 1969 Kombi hubcap.",
+  "voice_sample": "Dave down at Desert Gold just got a fresh batch of 2024 Maple Leafs—premium only 2.8%, best I've seen in a year. You young folks laugh at the bootlace story, but Karl saw a nation eat its own savings alive. PVC under the Defender rack stays buried till the sky turns red, or Dave tells me diesel hits $100 a liter. No GLD, no NUGT—only coins you can bite.",
+  "_seed": "T5-STACKER-0004",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 16.65591107297223
+}

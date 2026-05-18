@@ -1,0 +1,37 @@
+{
+  "name": "Mark Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Melbourne",
+  "occupation": "PM at AustralianSuper",
+  "education": "Bachelor of Business (Finance) from the University of Melbourne",
+  "capital_usd": 219370598793,
+  "info_diet": [
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "monthly reports",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.05,
+  "decision_style": "Slow and methodical, highly influenced by board decisions. Relies on a combination of external consultants, Bloomberg data, and internal research to make investment decisions.",
+  "life_event": "In 2023, the board of AustralianSuper started applying pressure on Mark to add alternative assets, including gold, to the pension fund's portfolio. They believed that gold could act as a hedge against market volatility. Mark has been hesitant due to the slow - moving nature of the fund and the need for in - depth analysis. Aon, one of the external consultants, presented a report suggesting a 5% allocation to gold. However, Mark's internal research team is still evaluating the long - term implications. So far, he has only allocated $500 million to gold, much less than what the board wants. The board is becoming impatient, but Mark is determined to make a well - informed decision.",
+  "voice_sample": "Look, I understand the board's concerns. But we can't rush into adding gold. We've got to rely on the data from Aon, Bloomberg, and our own research. That $500 million we've put in is a start, but we need to be sure before we go any further.",
+  "_seed": "T2-PENSION-0021",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 17.443371718050912
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Suresh Gowda",
+  "age": 44,
+  "gender": "male",
+  "country": "India",
+  "city": "Bangalore, Karnataka",
+  "occupation": "Karnataka Rural Development Department (Water Safety Project Coordinator)",
+  "education": "Bachelor of Arts in Sociology (Bangalore University)",
+  "capital_usd": 23988,
+  "info_diet": [
+    {
+      "channel": "Local jeweler price quotes (Koramangala Market Sri Venkateshwara Jewellers weekly handwritten chalkboard)",
+      "when": "Saturday afternoon after water audit visits to nearby villages",
+      "weight": 0.6
+    },
+    {
+      "channel": "Sri Basaveshwara Nagar Veerashaiva Matrimonial Aunty & Family Pool WhatsApp Group",
+      "when": "Every night 8:30-9:00 PM while browsing lehenga fabric for daughter Ananya",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.14,
+  "decision_style": "Only buys 24K hallmarked physical gold bars (10g each) on Saturday afternoons, regardless of WhatsApp hype or ETF trends. Checks jeweler's GST registration sticker and purity scale before every purchase.",
+  "life_event": "2025年10月26日（Dhanteras后一周的印度传统吉祥日）是女儿Ananya（19岁）和同村Veerashaiva-Lingayat青年Karthik的婚礼。按照Veerashaiva嫁妆习俗，需要准备108克足金、3克钻石订婚戒指、定制款12克Mangalsutra。去年（2024年）Dhanteras金价低至59,200卢比/10克，他用女儿教育公积金结余65万卢比买了46克足金条，Extended Family里的姨妈Rajeshwari当时劝他等5月大选后等可能的降息再买更多，他没动摇。现在每周从每月约12万卢比的政府薪水中攒10,000卢比专门买金，还差62克达标。",
+  "voice_sample": "Rajeshwari akka, no ETF for Ananya's mangalsutra. 59k per 10g Dhanteras hallmarked bar was a steal, I don't regret. Now every Saturday I check Venkateshwara's chalkboard—slow and steady wins this dowry race, no panic.",
+  "_seed": "T5-IN-WEDDING-0008",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 30.77116511098575
+}

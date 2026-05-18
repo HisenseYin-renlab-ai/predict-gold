@@ -1,0 +1,42 @@
+{
+  "name": "Yoshio Tanaka",
+  "age": 59,
+  "gender": "male",
+  "country": "Japan",
+  "city": "London",
+  "occupation": "Senior PM at AIG",
+  "education": "Master's in Finance from the University of Tokyo",
+  "capital_usd": 4803342118,
+  "info_diet": [
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market check",
+      "weight": 0.25
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly portfolio assessment",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "quarterly strategy meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.01,
+  "decision_style": "Slow and methodical asset allocation. Focuses on long - term trends and ignores short - term market fluctuations.",
+  "life_event": "In 2022, the global inflation shock hit hard. Yoshio Tanaka, a senior portfolio manager at AIG in London, noticed the instability in the market. After a series of in - depth analyses using regulatory reports, actuarial models, and internal research, he decided to increase the company's gold allocation. He started with a modest increase of $100 million in early 2023. By the end of 2023, he had gradually raised the gold allocation to a total of $300 million. His colleagues were initially hesitant, but Yoshio trusted his long - term strategy. Despite short - term price dips, he remained calm and stuck to his plan, believing in the long - term value of gold in a volatile market.",
+  "voice_sample": "I've seen many market cycles. This inflation shock is just another one. The slow increase in gold allocation is a long - term move. Short - term dips don't concern me.",
+  "_seed": "T2-INSURANCE-0019",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 13.877964018960483
+}

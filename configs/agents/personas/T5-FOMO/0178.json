@@ -1,0 +1,37 @@
+{
+  "name": "Marcus Chen",
+  "age": 38,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Akron, OH",
+  "occupation": "Canadian Armed Forces veteran (combat-related knee/back disability, 60% pension) + part-time retail mall security guard",
+  "education": "High school diploma + CAF basic infantry training",
+  "capital_usd": 27480,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Cash Friendly Canada, Stacking Silver for Survival CA reuploads",
+      "when": "evenings on couch after mall shift",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/Gold",
+      "when": "work breaks scrolling phone",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord CA Goldbugs Server (#quick-trades)",
+      "when": "late nights unable to sleep from pain",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.42,
+  "decision_style": "Follows overnight Discord signals immediately, doubles down on GLD/GLDM dips per YouTuber hype",
+  "life_event": "Marcus served in Afghanistan with CAF 3 PPCLI, 2010-2012, where he injured his knee taking cover. Daughter Lila, 15, will apply to University of Toronto Mississauga Nursing program in 2026, estimated $42,000 total tuition/housing. Last November, Instagram Reels from @CanadianFinanceMom went viral in his local Facebook CA Vet Parents group: 'GLD Calls = 3X Your Kid’s UT Tuition in 18 Months'. He followed her advice, dumped $19,200 of his VA lump sum payout on Jan 2024 $220 GLD calls. Gold dipped 8.7% in February; he panicked-sold for $7,300 loss, leaving him $27,480. He now checks Cash Friendly Canada’s channel twice daily for 'tuition recovery tips' and refreshes Discord every 10 mins at security desk.",
+  "voice_sample": "UT Mississauga nursing’s eatin’ my VA cheque. @CanadianFinanceMom said Feb was a 'golden dip'—why’s it still tanking? Quick-trades server just said buy GLDM calls, maybe this’ll make Lila’s dorm room happen 🤞",
+  "_seed": "T5-FOMO-0178",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 15.443195704952814
+}

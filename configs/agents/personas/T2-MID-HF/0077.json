@@ -1,0 +1,47 @@
+{
+  "name": "Harrison Thompson",
+  "age": 45,
+  "gender": "male",
+  "country": "USA",
+  "city": "Zurich",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 705750281,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "trading hours",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.13,
+  "decision_style": "Relies on his deep market knowledge and personal conviction. Makes bold trades based on in - depth analysis from multiple sources.",
+  "life_event": "In 2022, Harrison faced a tough situation in the market. His hedge fund, which had been performing well, started to face headwinds. He decided to return $50 million in capital to the founders as a strategic move to reduce risk. This decision was met with mixed reactions from the founders, but Harrison was confident in his long - term vision. He had been closely following the gold market through his various information sources. After a significant drop in gold prices in early 2023, he used his personal conviction and bought a large position in gold. His aggressive strategy paid off as gold prices rebounded later in the year, helping him regain some of the lost ground and strengthen his fund's position.",
+  "voice_sample": "Look, I made the call to return that capital. It was the right move. And I'm not afraid to take big bets. Gold's going up, and I'm riding this wave all the way.",
+  "_seed": "T2-MID-HF-0077",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.73386284103617
+}

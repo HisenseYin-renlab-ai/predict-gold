@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Thompson",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "Deutsche Bank metals (legacy)",
+  "education": "Bachelor's degree in Finance from New York University",
+  "capital_usd": 2291566678,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "end of the day analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.13,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth analysis rather than following the crowd.",
+  "life_event": "In 2023, Ethan's predecessor at Deutsche Bank's metals desk made a series of high - risk bets that went terribly wrong, resulting in a loss of over $100 million. The bank was in a state of turmoil. Ethan, who had been working as a junior trader on the desk, stepped up with a calm and analytical approach. He spent long nights poring over market data and client flow information. His hard work paid off, and in early 2024, he was promoted to head of the desk. He now manages a large portfolio and is determined to rebuild the desk's reputation and profitability. He often reflects on the predecessor's mistakes and uses them as lessons for his own trading strategies.",
+  "voice_sample": "The flow in the gold market today is a bit sluggish. Our inventory levels are stable. I'm keeping a close eye on the bid/ask spread to find opportunities for a good trade.",
+  "_seed": "T2-INVESTMENT-BANK-0048",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.462159730959684
+}

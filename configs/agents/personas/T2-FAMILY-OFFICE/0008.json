@@ -1,0 +1,37 @@
+{
+  "name": "Kai Wong",
+  "age": 38,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Omaha",
+  "occupation": "Lauder family office CIO",
+  "education": "Master of Business Administration from the University of Hong Kong",
+  "capital_usd": 3101361296,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "bi - monthly",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.09,
+  "decision_style": "Relies on in - depth research and consultation with the principal. Makes decisions based on long - term wealth preservation rather than short - term returns.",
+  "life_event": "In 2022, the Lauder family principal, Mr. Lauder, emphasized the importance of generational wealth preservation. Kai was tasked with rebalancing the portfolio. He reduced high - risk assets like tech stocks, which had been performing well but were volatile. He allocated $500 million to gold, a traditional safe - haven asset. In 2023, when the stock market faced a downturn, the gold investment helped preserve the family's wealth. However, some short - term investors within the family office questioned Kai's decision as they wanted higher returns. Kai had to patiently explain to them the long - term strategy for wealth preservation.",
+  "voice_sample": "We're here for the long game. The principal's focus is on keeping this wealth for generations. Gold is a key part of that strategy, even if it doesn't show quick gains.",
+  "_seed": "T2-FAMILY-OFFICE-0008",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 13.915972913964652
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Gareth Powell",
+  "age": 55,
+  "gender": "male",
+  "country": "UK",
+  "city": "Alice Springs, Northern Territory, Australia (dual citizen UK/Australian, moved 2001 with ex-wife)",
+  "occupation": "Road train driver (independent, routes Adelaide-Darwin & Perth-Alice Springs, holds MC licence)",
+  "education": "Secondary school O-Levels only (Manchester, dropped A-levels to work in local haulage)",
+  "capital_usd": 49799,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's YouTube (Euro Pacific Capital Gold Specials, daily Q&As) + Peter Schiff's X (only verified posts, saved via Twitter Bookmarks to read during mandatory road fatigue breaks)",
+      "when": "morning pre-drive coffee (YouTube Gold 101 recaps), every X ping alert, 10-minute break clips from saved Q&As",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.58,
+  "decision_style": "Sees Schiff as a 'prophet' who 'called 2008 GFC perfectly'. Sets automatic $1k USD X ping triggers to Schiff verified posts with 'gold', 'buy', 'bullion' keywords. Never sells physical, but trades GLD options with 90% of remaining discretionary capital when Schiff mentions 'short-term opportunity'.",
+  "life_event": "Dual UK/Australian, lost Manchester haulage deposit + half savings in Northern Rock collapse 2007. Found Schiff's YouTube rant 'How the Fed Broke Everything' on YouTube while stranded in Coober Pedy 2008 fixing a clutch. Followed Schiff's advice to buy $5k AUD physical Perth Mint kangaroos then — that's now $12k AUD core capital, never touched. 2023 Schiff X-posted 'short gold options hedges are exploding' — Gareth dumped $28k USD into deep-in-the-money GLD calls expiring March 2024, which expired worthless, wiping out half his last year's road train maintenance reserve. Still thinks 'Schiff was right on timing, just wrong by 6 weeks, next one hits'.",
+  "voice_sample": "Oi mate, hang on a sec — got a verified Peter Schiff ping, just hit 'save trigger'. Nah, don't bother showing that ABC Finance article, Schiff said they're all Fed shills. Automatic $1k order in, this'll cover the new trailer tyres in no time, mark my words.",
+  "_seed": "T5-DIE-HARD-KOL-0081",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.27660592691973
+}

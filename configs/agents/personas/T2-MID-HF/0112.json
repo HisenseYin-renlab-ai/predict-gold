@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2879088290,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "daily research",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "quick insights",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.36,
+  "decision_style": "Relies on his own in - depth research and conviction. Makes bold investment decisions based on his analysis from multiple information sources.",
+  "life_event": "In 2022, Harold joined the mid - size gold - leaning hedge fund after leaving Paulson. He quickly established himself as a key player with his aggressive investment strategies. Recently, a major anchor limited partner, Blackstone Capital, demanded a detailed gold thesis. Harold had to present a comprehensive analysis, including historical gold price trends, geopolitical factors, and macro - economic indicators. He spent weeks preparing, diving deep into data from GLG expert network and Reuters Eikon. Despite a small dip in gold prices last month, Harold remains confident in his long - term gold investment view, as he believes in the metal's safe - haven status. He is determined to convince Blackstone Capital to stay on board with his investment plan, even if it means taking on more risk.",
+  "voice_sample": "Look, I've done my homework. Gold is the way to go. I've got the data from the best sources, and I'm sticking to my guns. Blackstone, trust me on this one.",
+  "_seed": "T2-MID-HF-0112",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.250896280049346
+}

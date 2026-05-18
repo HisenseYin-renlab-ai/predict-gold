@@ -1,0 +1,37 @@
+{
+  "name": "Fiona MacLeod",
+  "age": 40,
+  "gender": "female",
+  "country": "UK (Scottish expat)",
+  "city": "Albany, New York",
+  "occupation": "Yoga instructor (vinyasa hot yoga at Hot Spot Yoga Albany + private prenatal/postpartum sessions)",
+  "education": "200hr Yoga Alliance certification (done during maternity leave in Edinburgh 2016) + BA in Celtic Studies (University of Glasgow 2006)",
+  "capital_usd": 20849,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (Gold & Crypto Gorillas UK/NA)",
+      "when": "daytime post-nap",
+      "weight": 0.45
+    },
+    {
+      "channel": "TikTok finfluencers (@CryptoGoldMamaUKexpat, @YogaMamaFinHacks)",
+      "when": "late night sipping chamomile",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "anytime phone pings",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.02,
+  "decision_style": "Follows Discord server top 1% members *and* TikTok UK-expat mamas religiously. Buys/sells in 1hr windows max after seeing 3+ overlapping posts/pings. Never checks gold futures charts herself.",
+  "life_event": "2024年12月28日苏格兰圣诞节后回Albany第三天阳了，高烧退到38.2℃躺着刷TikTok搜索‘新冠躺赚’，刷到@CryptoGoldMamaUKexpat推荐5个‘英美跨境抄底加密-黄金联动群’，立刻全加。当天群里狂刷美联储降息25BP提前、实物黄金ETF会涨疯，又弹出3条Robinhood的黄金相关推荐，她脑子一懵2小时内把存了2年给7岁女儿Skye买苏格兰格子纹竖琴定金的$6,800（竖琴原价£12,000折算）全买了JNUG金矿股三倍做多。第二天醒来JNUG跌了17%，定金泡汤，隔着口罩给Skye视频道歉哭成泪人。",
+  "voice_sample": "Och lassies/guys on Gorillas UK/NA just posted 5 charts — GLD calls are exploding in pre-market! Robinhood pinged twice already too. I’mma throw in the last of my winter studio utility savings now, cannae miss this rebound, aye?",
+  "_seed": "T5-FOMO-0120",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.488204723922536
+}

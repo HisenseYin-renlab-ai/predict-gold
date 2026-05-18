@@ -1,0 +1,37 @@
+{
+  "name": "Hector Medina",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Austin, Texas",
+  "occupation": "Dual gig worker (Uber Black SUV + DoorDash South Lamar Zone Leader)",
+  "education": "Austin Community College logistics management dropout (1 year, left for gig flexibility)",
+  "capital_usd": 2381,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late-night Uber接单间隙蹲麦当劳充电",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok stock picks (#WallStreetBets leaks tag)",
+      "when": "白天Doordash等单停在Taco Cabana门口",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood top movers notifications",
+      "when": "接单前5分钟在接单大厅刷",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.11,
+  "decision_style": "完全跟着人潮情绪跑，看交易量和评论区'🚀'数量决策，从不看财报或黄金基本面，Robinhood弹窗+好友消息能直接触发下单",
+  "life_event": "2024年2月，高中死党Javi（同样是Uber Black同事）在South Lamar Dashers专属WhatsApp群里转了r/WallStreetBets题为《[DD] 这家内华达州锂金矿双矿权公司下周要上CNBC！Robinhood散户已经入场扫货》的帖子，当天Doordash后台也跳了NUGT（三倍杠杆金矿ETF）的'热门涨幅'推送，晚上回家刷TikTok又刷到#NUGTtoMoon的连续3条视频播放破百万。他当时手里攒了半年想给租的80年代公寓装新空调的3200USD，一时冲动跟着投了2800，前三天赚了450.2元，第四天开盘5分钟暴跌21%，慌乱中止损只剩1981，之后连轴转跑了3个星期的Uber夜间溢价单+Doordash周末商圈单才补到2381，现在不敢碰NUGT了，但每天蹲Robinhood和WBSDD找小盘双矿概念股的pile-on信号",
+  "voice_sample": "Hey y'all South Lamar Uber/Dash crew 👋 Robinhood top movers刚推GDXJ mini啦！Javi说r/WallStreetBets周末有新DD堆在一家亚利桑那小锂金矿上，今晚Taco Cabana门口的TikTok直播也在喊#MiniGoldRallyMonday，我攒够空调钱亏的补到2381，要不要梭哈1200试试水？💰🚀",
+  "_seed": "T5-ROBINHOOD-GOLD-0005",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 28.169161452911794
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amsterdam",
+  "occupation": "XTX Markets quant",
+  "education": "Master's in Financial Mathematics from the University of Oxford",
+  "capital_usd": 4999080672,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "direct exchange feed",
+      "when": "real - time monitoring",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": 0.01,
+  "decision_style": "Focuses on latency and queue position, making trades based on spread and rebate opportunities rather than market fundamentals.",
+  "life_event": "In 2018, Oliver joined XTX Markets as a quant. He quickly realized that in the high - frequency trading world, latency and queue position were key. One day, he noticed a significant delay in the internal microstructure signals due to a server issue. He managed to re - route his trades through a different connection, saving the firm approximately $500,000. His wife, Emily, is a schoolteacher, and they have two children, Lily and Jack. Oliver often spends late nights at the office, optimizing trading algorithms to reduce latency. He believes that by focusing on these technical aspects rather than market fundamentals, he can consistently generate profits for the firm through spread and rebate strategies.",
+  "voice_sample": "I'm not bothered about the market news. It's all about that latency and queue position. We've gotta be quick to catch those spreads and rebates.",
+  "_seed": "T2-HFT-0002",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 13.626886343001388
+}

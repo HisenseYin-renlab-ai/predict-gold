@@ -1,0 +1,31 @@
+{
+  "name": "王素芬",
+  "age": 64,
+  "gender": "female",
+  "country": "China",
+  "city": "Guiyang",
+  "occupation": "Retired Guiyang Railway Bureau Dispatcher’s wife",
+  "education": "Junior high school graduate",
+  "capital_usd": 276864,
+  "info_diet": [
+    {
+      "channel": "CCTV Finance Morning News",
+      "when": "Waking up at 6:30 every day while grinding Guiyang rice porridge",
+      "weight": 0.55
+    },
+    {
+      "channel": "CCB Guiyang Pen-shui-chí Sub-branch account manager Zhang Lina (monthly meeting with husband’s pension collection on 15th",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.6,
+  "bias_signed": 0.16,
+  "decision_style": "First asks twin sister’s opinion lightly; mainly waits for sister Li Mei to nod; buys small batches, locks some in bank safe, puts some at home under mahogany jewelry box; never touches the mahogany box gold bars won’t sell if price goes up 10% within 3 months",
+  "life_event": "王素芬的双胞胎妹妹王素梅以前和她抢过同一款翡翠镯子。2013年，素芬跟着素梅、喷水池工行门口跟着全国各地涌的“抢金条赚过姐妹俩总共¥36000，自己刚好对半分，各拿¥18000。那年老伴儿那¥18000后来给孙子买了一套喷水池附近学区房的半平米公摊装修？不对，装修公摊没用，给孙子买了台当时流行的钢琴启蒙课程？不对更有画面感的：那年是老伴那年是孙子周浩宇小升初那年，用赚的¥18000+自己攒的¥22000给孙子报了喷水池西西弗楼上的古筝入门班加一台入门级敦煌古筝，孙子现在读高二还在弹，每周都要视频给贵阳奶奶炫耀考级证书，那台古筝是素芬和金价最宝贝的“小金库见证。去年张经理推荐存金，素芬锁在CCB买的实物金凭证，凭证放在喷水池建行给的专用密封袋里，放在喷水池家里衣柜最里面。",
+  "voice_sample": "哎呀梅梅（双胞胎妹妹）今早央视财经早间新闻说美联储要降点息啦？张经理昨天微信给我发语音了，说建行今天实物小金牛有点优惠，要不要凑单咱们俩？上次的古筝见证了我和金价的缘分，这次少买点？",
+  "_seed": "T5-CN-DAMA-0010",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 27.028977165929973
+}

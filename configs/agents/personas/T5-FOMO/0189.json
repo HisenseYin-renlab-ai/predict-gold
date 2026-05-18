@@ -1,0 +1,47 @@
+{
+  "name": "Marcus Holloway",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Memphis, TN",
+  "occupation": "UPS Worldport Memphis package handler (night shift outbound sort, 10pm-7am)",
+  "education": "East High School dropout (graduated via GED at 21)",
+  "capital_usd": 11319,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Stacker News Now, GoldSilver Pros)",
+      "when": "post-shift nap preamble (7:10-7:30am)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord trading server (The Memphis Gold Stackers Hub, private invite-only)",
+      "when": "weekend morning in garage sorting route memorabilia",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldbugGary, @MemphisSilverQueen)",
+      "when": "post-shower scrolling before picking up daughter from first marriage",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (Gold FOMO Express)",
+      "when": "lunch break (1:15-1:45am truck charging nook)",
+      "weight": 0.2
+    },
+    {
+      "channel": "TikTok finfluencers (@GoldMamaMia)",
+      "when": "commute to drop-off ex-daughter Lila (17, Central High senior)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.57,
+  "decision_style": "Hides Robinhood phone widget behind Netflix shortcut. Follows every signal in Telegram without reading charts. Panic-sells if Twitter KOLs post a red candle meme but doubles down within 12hrs if Discord hype ramps back up.",
+  "life_event": "二婚老婆Janice是FedEx财务分析师，一直催他存401k匹配而不是碰'傻钱'，去年11月偷偷在手机壳夹里注册了Robinhood并存了$3k应急。今年2月Telegram Gold FOMO Express里晒Central High附近牙医助理赚了$8k的Junior Mining ETF JNUG截图，群主喊'美联储要降息最后一次上车黄金股'，加上@MemphisSilverQueen发了Beale St pawn shop买空实物金条的照片，Marcus补了所有$8k应急+Janice偷偷放他枕头下准备给Lila买毕业舞会裙子/鞋子的$319进去。3天后JNUG暴跌27%，他损失了$2987，躲在FedEx停车场哭了半小时，差点跟接Lila的时间撞上。现在他每天刷5遍Telegram喊'抄底'的消息，不敢让Janice查他的银行流水。",
+  "voice_sample": "Y'all saw JNUG dip that tiny little crumb this morning? Gary and the Express crew are loading up trucks again — I'm throwin' in another $500 from my overtime check, can't let Janice or Lila see this one, ha ha. Let's GOOOOO 🚀",
+  "_seed": "T5-FOMO-0189",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.539201533072628
+}

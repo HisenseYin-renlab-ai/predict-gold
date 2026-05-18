@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "UK",
+  "city": "London (Mayfair)",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 2848681713,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "as needed",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": -0.05,
+  "decision_style": "Makes bold investment decisions based on his own in - depth analysis and conviction. Not easily swayed by market consensus.",
+  "life_event": "In 2023, Harold's boutique macro fund had a dismal year. The fund suffered a significant loss of $150 million due to wrong bets on emerging market currencies. His reputation, built over years at Bridgewater, was at stake. As the new year began, he knew he had to turn things around. He spent long hours poring over data on Reuters Eikon, consulting experts through the GLG network, and engaging in Twitter macro circles. He's determined to make up for last year's losses and reach the annual target of a 15% return. His team is under pressure, and he's constantly pushing them to find the next big opportunity.",
+  "voice_sample": "Last year was a disaster, no doubt. But we're not going to let that define us. I've got a hunch on this new trade, and we're going all - in. We're making that number this year, mark my words.",
+  "_seed": "T2-MID-HF-0159",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.770776331075467
+}

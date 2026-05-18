@@ -1,0 +1,27 @@
+{
+  "name": "Ewan MacLeod",
+  "age": 51,
+  "gender": "male",
+  "country": "UK",
+  "city": "Berlin, Germany",
+  "occupation": "Retired NHS clinical pharmacist, now part-time UK pharmacy regulatory consultant (remote)",
+  "education": "Master of Pharmacy (University of Edinburgh)",
+  "capital_usd": 18142,
+  "info_diet": [
+    {
+      "channel": "Bogleheads UK subforum (monthly lurk via laptop while waiting for NHS pension paperwork follow-up scans to load)",
+      "when": "12th of every odd month",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.09,
+  "decision_style": "Almost never acts outside pre-set 0th-of-every-month auto-investment; will manually tweak DCA size only if pensioner heating allowance changes by ≥£50/year; otherwise checks holdings once every 3 years max",
+  "life_event": "Ewan retired early from NHS Lothian in 2022 after 27 years dispensing prescriptions, moved to Berlin to be near his daughter Isla, who works at the Berlin Philharmonic’s library. Pre-set £120/month (≈$148 USD at initial setup) auto-buy of IAU shares on the 1st of every month, started October 2022, after seeing his Edinburgh neighbour Morag—also a retired pharmacist—mention it briefly in a WhatsApp group photo caption at a coffee morning just before leaving. Has never sold a single share, hasn’t logged into his Fidelity SIPP since August 2023, when he transferred it to be able to invest internationally without UK stamp duty quirks. Heating allowance went up £48 last April, didn’t adjust; heating went down £52 this October, still hasn’t adjusted.",
+  "voice_sample": "Oh, right—those shares? Yeah, I set ’em up ages back. Let ’em do their thing, I’m too busy translating Berlin Philharmonic programme notes for Isla’s amateur orchestra side gig and perfecting my currywurst marinade to mess with that.",
+  "_seed": "T5-DCA-PASSIVE-0023",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.581168892909773
+}

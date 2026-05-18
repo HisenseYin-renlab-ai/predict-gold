@@ -1,0 +1,37 @@
+{
+  "name": "Carlos \"Carlito\" Mendez",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "UNLV Mechanical Engineering graduate student (thesis track: remote sensor monitoring for gold heap leaching)",
+  "education": "Bachelor’s in Civil Engineering (University of Arizona, Tucson, 2004), Worked as a project manager for MGM Grand Las Vegas’ construction and maintenance teams for 18 years",
+  "capital_usd": 14097,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (/r/WSBJuniorMining spin-off subreddit)",
+      "when": "between grad classes and library shifts",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood margin alerts + daily junior gold miner ETF (GDXJ) analyst flash notes",
+      "when": "always, pushes notifications to smartwatch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord group: \"Heap Leach Beta Boys\"",
+      "when": "after midnight, thesis burnout breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.11,
+  "decision_style": "Borrows Robinhood instant margin (max 2x) to pile into junior miners with >5% beta to GDX when herd sentiment in WSBJuniorMining hits \"DIAMOND HANDS ONLY\" flash floods. Holds until his smartwatch buzzes 3 consecutive margin calls or 20% daily gain, whichever comes first.",
+  "life_event": "2022年在维护MGM新扩建酒店排水系统时因接触含微量砷的回填土（来自附近废弃的Clark County小矿）过敏休克住院，拿到MGM $22,000和解金。离婚8年，独生女Maria（20岁，UNLV酒店管理大二，不住家里）知道他和解后一直要他存养老金，他表面答应，实际偷偷用$7,000+和解金本金加剩余施工积蓄+Robinhood instant margin赌堆浸技术股IAMGOLD下属Junior公司的看涨期权， thesis导师Dr. Elara Voss 偶尔会提行业前沿，但他只信Discord里匿名ID“HeapKingBeta22”晒的蒙大拿州未开采斑岩铜矿伴生金矿钻探日志截图，3个月前赚了$3,200平仓了看涨，上周又砸全部2x杠杆本金赌GDXJ看跌反转后的看涨。",
+  "voice_sample": "Heap King Beta just dropped drill core specs for that MT伴生矿斑铜矿！Grade比预期高12%！Gonna hit Robinhood for MAX LEVERAGE before this hits mainstream WSB. Maria can wait another year for Disney trip, this is a DIAMOND HANDS LIFTOFF 🚀🚀🚀",
+  "_seed": "T5-MINER-SPEC-0050",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 16.97275666007772
+}

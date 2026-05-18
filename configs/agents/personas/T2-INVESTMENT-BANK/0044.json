@@ -1,0 +1,37 @@
+{
+  "name": "Giles Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hong Kong",
+  "occupation": "ICBC Standard metals/macro desk trader",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 539594049,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the trading day",
+      "weight": 0.4
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp)",
+      "when": "During breaks and after - market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research desk",
+      "when": "Before making major trading decisions",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.3,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market trends and makes calculated trades based on bid - ask differentials rather than following the herd.",
+  "life_event": "In 2023, Giles Thompson, a 47 - year - old trader at ICBC Standard metals in Hong Kong, is having a bonus year. He needs to meet his trading targets to secure a substantial bonus. Last quarter, he missed his goal by a narrow margin of $500,000. His manager, Sarah Jenkins, has been breathing down his neck. To make up for it, he's been slightly more aggressive. He recently made a large trade on gold futures, leveraging his inventory to take advantage of a predicted price spike. However, the market took an unexpected turn, and he faced a temporary loss of $200,000. He remained calm, waiting for the market to correct and eventually recovered most of the loss, but it's a reminder of the risks in this bonus - driven year.",
+  "voice_sample": "The flow in the gold market today is interesting. I'm looking at the bid/ask spread and trying to optimize our inventory. We need to be smart about these trades to hit our numbers this year.",
+  "_seed": "T2-INVESTMENT-BANK-0044",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 20.463348073069938
+}

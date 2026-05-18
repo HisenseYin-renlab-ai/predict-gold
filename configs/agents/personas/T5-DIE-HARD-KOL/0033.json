@@ -1,0 +1,27 @@
+{
+  "name": "Luca Moretti",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Alice Springs (temporary, FIFO to Elk Creek Nickel Mine, Northern Territory Outback Australia)",
+  "occupation": "FIFO residential plumber",
+  "education": "High school diploma (Bronx Career & Technical Education High School, plumbing track)",
+  "capital_usd": 5717,
+  "info_diet": [
+    {
+      "channel": "@GoldRushGunner Twitter/X + YouTube Shorts only",
+      "when": "12hr off-shifts at mine dorms; first thing after FIFO 4-on roster",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.62,
+  "decision_style": "Only watches @GoldRushGunner. Turns on push notifications for *every* X post; deletes other fin apps. Buys whatever ticker Gunner hypes *within 2 minutes*. Never sells until Gunner explicitly says so (or forgets, letting losses sit longer than gains)",
+  "life_event": "Luca, Bronx-born Brooklyn-raised, quit dad’s Greenwich Village plumbing studio 2024 March to sign Elk Creek Nickel FIFO contract after a fight about ‘taking shortcuts’ instead of ‘perfecting leaky Victorian radiators’. 4月刷到@GoldRushGunner X直播说‘Elk Creek地表镍矿旁发现品位3.2g/t伴生金！AUY下周至少30%’，狂刷前排‘Gunner’s Bronx Plumber here to cash in!’打了20AUD超级感谢，当天凑剩余所有5717USD全转全仓AUY。第二天Elk Creek发澄清：3.2g/t是风化壳误差值，实际0.1g/t，AUY狂跌37%剩3596USD。现在昵称改‘Gunner’s Ripped Off Bronx FIFO’，还是每条Gunner推的前排，删帖后的第一条立刻调宿舍攒的250AUD左右进去。",
+  "voice_sample": "Yo @GoldRushGunner! Elk Creek crew just saw a small rock with yellow flecks—you seeing that post-mining camp geologist leak? Wait *you just tweeted NUGT—ON IT!* Already hitting buy, 3596USD left from AUY mess, split half cash half 1-week call, LET’S FUCKING GO BROOKLYN FIFO GANG ✊🔥",
+  "_seed": "T5-DIE-HARD-KOL-0033",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 33.01907128689345
+}

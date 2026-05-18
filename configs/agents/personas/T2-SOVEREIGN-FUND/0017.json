@@ -1,0 +1,37 @@
+{
+  "name": "Abdulaziz Al-Mutairi",
+  "age": 48,
+  "gender": "male",
+  "country": "Kuwait",
+  "city": "Riyadh",
+  "occupation": "ADIA portfolio manager",
+  "education": "Master's in Finance from Kuwait University",
+  "capital_usd": 864633957328,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.33,
+  "decision_style": "Slow-paced, target asset allocation. Makes large single transactions but rarely adjusts positions.",
+  "life_event": "In 2022, Abdulaziz was well - aware of the increasing geopolitical risks in the Middle East. As an ADIA portfolio manager, he started building reserves. He allocated a significant portion, about $50 billion, of the fund into gold. His internal research team warned of potential supply chain disruptions due to regional conflicts. He also consulted with his sovereign peer network and external research from BlackRock. In 2023, when tensions flared up between some neighboring countries, the value of the gold reserves increased substantially. Despite market fluctuations, he didn't rush to adjust the position. He believes in the long - term value of gold as a hedge against geopolitical uncertainties.",
+  "voice_sample": "We've seen the geopolitical risks rising. Our gold reserves are a long - term strategy. I'm not swayed by short - term market noise. We'll hold firm and let the value grow.",
+  "_seed": "T2-SOVEREIGN-FUND-0017",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 18.797420412069187
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Lila Patel",
+  "age": 28,
+  "gender": "female",
+  "country": "UK",
+  "city": "Toronto, Ontario (Canada, dual UK-Canadian citizenship via spouse)",
+  "occupation": "Junior corporate tax accountant at Deloitte Canada Toronto downtown branch",
+  "education": "BSc Accounting and Finance, University of Edinburgh, 2019",
+  "capital_usd": 3248,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum monthly UK-Canada crossover digest email",
+      "when": "1st Monday of each month, 8:15-8:20 AM over instant oatmeal",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.19,
+  "decision_style": "Sets auto-DCA orders once per quarter and ignores everything else. Will only check portfolio when prompted by spouse or Bogleheads digest alerts for rebalancing triggers (which have never happened yet).",
+  "life_event": "Married to Raj Patel, a 29-year-old Toronto Transit Commission electrical engineer, since 2022. They welcomed a daughter named Zara in April 2024, weighing 7 pounds 1 ounce. Retirement-focused since university, Lila and Raj split $800 CAD monthly auto-investments into a low-cost Canadian equity index, a global bond index, and a tiny 5% gold ETF position ($12 CAD/month each, Lila chose this after a 2021 Bogleheads forum thread suggested it as 'mild global uncertainty hedge'). Her current $3248 gold allocation is exactly this 5% over their total index + bond + gold nest egg, no deviations. The last time she manually touched gold was 2022 when she set up the initial auto-buy.",
+  "voice_sample": "Raj, Zara’s just eaten her entire pureed sweet potato bowl! Quick, did you forward me this month’s Bogleheads digest? I didn’t spot it in my primary inbox. If it’s about that 0.02% fee hike on our gold ETF, we can just stick with the auto-order like always, right?",
+  "_seed": "T5-DCA-PASSIVE-0019",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.736259419005364
+}

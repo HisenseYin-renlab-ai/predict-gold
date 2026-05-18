@@ -1,0 +1,42 @@
+{
+  "name": "Lena Hartmann",
+  "age": 24,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Bremen DE",
+  "occupation": "Substitute teacher (covering grades 3-8 at Bremerhaven primary & secondary schools, mostly Bremen-Vegesack area)",
+  "education": "Bachelor's degree in Primary Education (University of Bremen, graduated 2023)",
+  "capital_usd": 23707,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@BremenFOMOTraders)",
+      "when": "between lessons in staff room",
+      "weight": 0.4
+    },
+    {
+      "channel": "YouTube gold channels (GoldSilver Central DE)",
+      "when": "commute on tram line 6",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@HerrMetallFan_Bremen)",
+      "when": "lunch break at school canteen",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets (via Reddit app, German flair posts)",
+      "when": "evening in her 1-bedroom apartment near Weser river",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": -0.01,
+  "decision_style": "Swings wildly based on Telegram/Twitter hype; checks apps 7-10 times an hour; puts half of emergency buffer (from parents' leftover rent) into trades",
+  "life_event": "Lena’s parents Hans & Inge died in a 2023 car accident near Stade, leaving €38k (≈$40k USD) life insurance + savings saying ‘Für Deine Zukunft und ein eigenes Haus’ (For your future and a home). In March 2024, Telegram @BremenFOMOTraders admin Lisa posted a 'guaranteed 20% pop' on NUGT calls, so Lena dumped €12k (≈$13k) — 3 months later it tanked 72%, costing her €8.6k (≈$9.3k). She still has the Weser apartment rent money untouched but stares at the call's expirations nightly.",
+  "voice_sample": "Hey @HerrMetallFan_Bremen, did u see the WSB flair post on GLD? Lisa in the group just added 5k calls, I’m putting in another €1.8k… fingers crossed for that house deposit vibe 🙏 Weser trams are so bumpy today but I HAD to check the charts!",
+  "_seed": "T5-FOMO-0217",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.25116143899504
+}

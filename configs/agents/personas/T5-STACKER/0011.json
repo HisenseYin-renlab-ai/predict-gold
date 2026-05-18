@@ -1,0 +1,47 @@
+{
+  "name": "Clarence \"Clay\" Harlow",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "rural Saskatchewan (near Estevan, SK bordering North Dakota)",
+  "occupation": "Ex-Fargo, ND patrol cop turned cross-border grain elevator private security (part-time, 24/7 on-call shifts)",
+  "education": "High school diploma + Fargo Police Academy (1991)",
+  "capital_usd": 50547,
+  "info_diet": [
+    {
+      "channel": "Kitco News daily 5am email alert",
+      "when": "morning coffee at grain bin shelter",
+      "weight": 0.3
+    },
+    {
+      "channel": "Doomstead Diner Substack",
+      "when": "afternoon napping hour (on breaks when no incidents)",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge mobile push notifications",
+      "when": "anytime, cell signal permitting",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube \"Hidden Secrets of Money\" re-runs",
+      "when": "evening at off-grid cabin",
+      "weight": 0.15
+    },
+    {
+      "channel": "Local coin shop owner Stan (Grand Forks Coin & Collectibles, 30 mins north)",
+      "when": "monthly check-ins for ammo/gold",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.77,
+  "decision_style": "Buys only physical bullion American Eagles from trusted dealer Stan. Never sells. Holds silver too but prioritizes gold for \"SHTF bartering or currency collapse survival.\"",
+  "life_event": "Grew up in Moorhead, MN next door to Fargo. Dad was a 1970s farm implement dealer who lost 3/4 of his business during 1982's farm crisis + 13.5% peak inflation. Mom clipped coupons for milk and canned venison for years after. Joined Fargo PD to avoid ag debt cycles, retired at 52 after a bad knee injury from chasing a shoplifter in a snowdrift. Bought a 10-acre off-grid cabin near Estevan, SK for cheaper land and cross-border tax breaks. Now buys 1 American Eagle ($1 oz) coin monthly,藏金地点在主卧室地板下浇筑的混凝土保险箱里，密码是他女儿（现驻伊拉克 Army nurse）的入伍编号。",
+  "voice_sample": "Heard from Kitco this morning gold hit $2412. Stan said American Eagles are selling fast up north. Gonna drive over tomorrow with the $2200 I saved from grain elevator overtimes. Milk prices at Estevan’s only grocery just went up 18 cents a gallon—dad was right, inflation never really died. Better stack while I still can.",
+  "_seed": "T5-STACKER-0011",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 18.528971340041608
+}

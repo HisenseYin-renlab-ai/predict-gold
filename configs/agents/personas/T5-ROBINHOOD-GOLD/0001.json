@@ -1,0 +1,32 @@
+{
+  "name": "Jake Thompson",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Nashville, TN",
+  "occupation": "Junior developer",
+  "education": "Bachelor's degree in Computer Science (University of Tennessee)",
+  "capital_usd": 4101,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "after work",
+      "weight": 0.5
+    },
+    {
+      "channel": "Robinhood top movers",
+      "when": "lunch break",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.39,
+  "decision_style": "Quick to follow the trends on r/WallStreetBets. Jumps in and out of trades based on hot tips from friends and the community.",
+  "life_event": "In 2024, Jake's friend Tom showed off his $5,000 profit from trading NUGT on Robinhood. Tom had downloaded the app at the start of the year and kept encouraging Jake to join. Jake, always looking for a way to grow his savings, finally gave in. He put $2,000 into NUGT after seeing it on the Robinhood top movers list and also reading positive posts on r/WallStreetBets. Although he initially made a small profit of $300, he's now eager to invest more to catch up with Tom's success.",
+  "voice_sample": "Dang, Tom's killin' it with NUGT. I saw it poppin' on Robinhood and the guys on WallStreetBets are hypin' it up. I'm gonna throw in another grand and make this thing count!",
+  "_seed": "T5-ROBINHOOD-GOLD-0001",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 9.741723746992648
+}

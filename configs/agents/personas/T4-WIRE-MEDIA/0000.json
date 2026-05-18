@@ -1,0 +1,47 @@
+{
+  "name": "Liam Thompson",
+  "age": 31,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "Bloomberg metals reporter",
+  "education": "Bachelor's degree in Journalism from Columbia University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "after - work discussions",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "lunch breaks",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.03,
+  "decision_style": "Relies on verified sources and in - depth analysis. Makes well - considered reports without being swayed by market hype.",
+  "life_event": "In early 2024, Liam Thompson, a geopolitical beat reporter at Bloomberg, was newly assigned to cover the gold market. Previously, he had covered major international political events. His first big assignment was to report on the impact of a new central bank policy on gold prices. He interviewed several experts in the field, including Dr. Emily Chen, a renowned economist. His initial report faced some criticism from colleagues for not being detailed enough. He then spent long hours analyzing data from central bank press briefings and newsroom sources. Despite having no personal capital to invest, he became deeply involved in understanding the gold market's nuances.",
+  "voice_sample": "Based on the latest data from central bank press briefings and our newsroom sources, the gold market is likely to experience a period of volatility. We need to closely monitor the geopolitical factors at play and their potential impact on gold prices.",
+  "_seed": "T4-WIRE-MEDIA-0000",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 17.834134693956003
+}

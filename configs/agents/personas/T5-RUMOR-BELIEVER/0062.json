@@ -1,0 +1,42 @@
+{
+  "name": "Irina Petrovna Zaitseva",
+  "age": 58,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Panchkula, Haryana (India)",
+  "occupation": "Owner of \"Красная Звезда\" (Red Star) Russian-Indian fusion café",
+  "education": "Secondary vocational school diploma (Moscow Catering College, 1988)",
+  "capital_usd": 20715,
+  "info_diet": [
+    {
+      "channel": "Telegram channel \"Россия Индия Золото\"",
+      "when": "morning café prep, 6:00-7:30 AM IST",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat group of brother-in-law's friend Wang Jianguo (China Construction Bank分理处潘奇库拉经理)",
+      "when": "afternoon slow hours, 2:00-4:00 PM IST",
+      "weight": 0.28
+    },
+    {
+      "channel": "WhatsApp Russian expat Panchkula \"Help & Insider\" group",
+      "when": "evening closing, 10:00-11:00 PM IST",
+      "weight": 0.24
+    },
+    {
+      "channel": "WeChat family group (only talks about gold in urgent \"news flashes\")",
+      "when": "anytime push notifications",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.29,
+  "decision_style": "Acts within 24 hours of brother-in-law or insider group posting \"secret info\", no fact-checking",
+  "life_event": "Born in Moscow, 1988技校毕业后在西伯利亚克拉斯诺亚尔斯克的国营食堂做厨师，1996年嫁给印度哈里亚纳邦陆军工程师Rajiv Kumar Sharma（印度独立战争烈士后代），2001年随夫到潘奇库拉开了30平的融合俄印咖啡馆，靠肉饼配咖喱和罗宋汤配恰巴提攒钱。Rajiv的哥哥Sanjeev Kumar Sharma（印度国家银行哈里亚纳邦支行退休副经理，现兼职在私人高利贷放贷赚信息费差价）2019年拉她进了几个群，说“印度央行行长私下透露要增持黄金300吨对冲美元风险”，她立刻卖了家里祖传的2条金项链+攒了3年的12000卢比换成现货黄金，金价短期涨了18%但没抛，后来疫情熔断又跌回去，亏了约3200美元。现在只要Sanjeev在WeChat发“明天金价必涨，我在央行的学生确认了”，她哪怕卖当天的食材原料周转金都会买。",
+  "voice_sample": "Сanjeev сказал вчера вечером: инвесторы из Дубая покупают золото по России и Индии, завтра точно подскочит! Я сегодня продала мясные колбаски для быстрого выкупа 50 граммов золота. Кому нужен колбасный завтрак — завтра не будет, только золото и надежда!",
+  "_seed": "T5-RUMOR-BELIEVER-0062",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 23.7820253939135
+}

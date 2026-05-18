@@ -1,0 +1,37 @@
+{
+  "name": "Lena Müller",
+  "age": 24,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Sheffield, UK",
+  "occupation": "Bookkeeper at Northern Groove Vintage Vinyl Co. (independent, 8 part-time staff)",
+  "education": "A-Levels in Maths & Business (Sheffield College, migrated from Hamburg at 17)",
+  "capital_usd": 22414,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Closing Bell Overtime UK)",
+      "when": "Tuesday/Thursday train rides from Sheffield Hallam flat to Ecclesall Road shop",
+      "weight": 0.4
+    },
+    {
+      "channel": "Instagram finance reels (@ukstackershq)",
+      "when": "closing up shop while waiting for the owner to lock vaults",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, vibrate only",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.36,
+  "decision_style": "Checks Robinhood every 45 mins at work, scribbles unposted GLD order drafts in Northern Groove's receipt pads. Follows UK stackers' unboxing reels, likes when someone buys £500 Sovereigns, hates UK finance nerds on Twitter/X who say gold is 'dead'.",
+  "life_event": "Lena's Hamburg childhood best friend Kai moved to Manchester in 2023, opened a tiny walk-in gold/silver bullion shop called GoldKai. In March 2024, Kai tried to hoard Krugerrands after seeing Instagram reels of stackers panicking about Brexit inflation tail risks, overbought £69,000 (≈$87k USD, later settled to Kai telling Lena 'exactly 80k euros equivalent in losses') worth when prices spiked, then prices dropped 11% in 6 weeks, forcing him to sell his car and ask Lena for a £1000 loan. Kai begged Lena to 'test the buy-the-dip waters slowly' with her leftover Berlin flat deposit converted to £17,800 + shop bonus, to help him get his inventory rhythm right. Lena's been eyeing Sovereigns ever since.",
+  "voice_sample": "Oi mate, wait till you see @ukstackershq’s latest unboxing—got 10 brand-new 2024 Sovereigns, mint in capsule, for what? Robinhood just pinged me a GLD dip alert, Northern Groove’s receipts are full of draft buy numbers. Kai said don’t jump in hard, but c’mon, those capsules look dead good.",
+  "_seed": "T5-FOMO-0168",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.709170260000974
+}

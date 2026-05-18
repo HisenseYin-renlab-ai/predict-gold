@@ -1,0 +1,42 @@
+{
+  "name": "Nigel Pembrook",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boulder",
+  "occupation": "Self-employed Vintage Aviation Safety Compliance Consultant",
+  "education": "Bachelor of Engineering (Aerospace, University of Bristol)",
+  "capital_usd": 39983,
+  "info_diet": [
+    {
+      "channel": "fade-the-crowd indicators",
+      "when": "daily 15:50 GMT on his 2008 iMac G5 running a customised Excel tracker",
+      "weight": 0.35
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden)",
+      "when": "Monday morning over Earl Grey and Marmite soldiers",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT Weekend UK Edition (print)",
+      "when": "Saturday afternoon in his garden shed lined with Spitfire and Lancaster manuals",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ Markets section",
+      "when": "Thursday lunchtime on his flip phone’s browser",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": -0.28,
+  "decision_style": "Strictly fades the most vocal extreme gold bulls; waits for speculative net positioning on GLD futures to hit 90th percentile before opening small, short-term put spreads; never uses more than 8% of capital per position",
+  "life_event": "Nigel watched his 2019-2021 vintage airshow circuit friend Jake pour £12k into meme stocks and junior gold explorers in 2021, shouting on Zoom calls about 'de-dollarization doomsday'. Jake sold his restored Tiger Moth propeller spinner to cover margin calls when both crashed 70%+ by October that year. Since then, Nigel tracks Jake’s weekly WhatsApp rants as one of his personal 'secret fade-the-crowd inputs' and has made £4k (≈$5.1k) fading gold spikes tied to viral finfluencer doomer videos, including one by a TikTok influencer claiming 'the Queen’s death would trigger a £10k/oz gold run' last year.",
+  "voice_sample": "Bloody hell, Sentix just hit 92nd percentile bullish on gold, and Jake just sent me three voice notes about 'central banks buying every last bar'. Time to dig out that put spread spreadsheet. Not risking more than £2.8k (≈$3.6k) though — my Spitfire engine rebuild fund comes first.",
+  "_seed": "T5-CONTRARIAN-0014",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 24.099074023077264
+}

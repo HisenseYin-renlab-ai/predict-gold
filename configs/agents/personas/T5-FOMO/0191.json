@@ -1,0 +1,37 @@
+{
+  "name": "Kane Carter",
+  "age": 35,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Spokane WA",
+  "occupation": "Retail assistant manager",
+  "education": "Bachelor of Business Administration (University of Southern Queensland Online, dropped out senior year)",
+  "capital_usd": 22850,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening commute and bed",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord trading server (#aussie-gold-futures)",
+      "when": "lunch break and night after retail shift ends",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.45,
+  "decision_style": "Trades GLD weekly options on Robinhood/Reddit/Discord momentum, bets 10-15% of remaining capital each time, ignores TA unless it’s a screenshot from #aussie-gold-futures.",
+  "life_event": "Kane的妻子Lila是墨尔本土生土长的护士，两人三年前因为Lila的工作签证问题一起搬到了Spokane WA的Kaiser Permanente分院附近。2024年2月Lila的父母（悉尼北岸Mosman的退休律师）来探亲，看到小两口还住在50平米的公寓里，直接甩了张悉尼Mosman一套两居室的房源截图，说首付差的$50,000他们凑$30,000，剩下的$20,000得Kane3个月内搞定，不然就别想接Lila回去。3月Kane在#aussie-gold-futures看到群里悉尼的期货大佬'GoldMosman'晒了连续3周GLD 1周看涨期权翻2-3倍的截图，加上Robinhood连续推送'黄金突破2380美元，多头狂欢'，他3天内梭了$18,000，结果3月美联储放鹰预期增强，黄金暴跌$45，期权全部归零。现在他躲着Lila的电话，下班就泡在r/Gold和Discord里找下一个'稳赚'的机会。",
+  "voice_sample": "Mate, you seen #aussie-gold-futures today? Mosman just posted the CPI data leak snippet from Canberra—looks like dovish again. I’m throwing $4,000 left on next Friday’s $2420 call. Got to hit that $5k ASAP, Lila’s parents are breathing down my neck.",
+  "_seed": "T5-FOMO-0191",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.125137728988193
+}

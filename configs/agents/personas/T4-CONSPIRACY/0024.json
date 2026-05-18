@@ -1,0 +1,38 @@
+{
+  "name": "Maple Vault Watcher",
+  "real_name_redacted": "Jake Marlow",
+  "age": 46,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Anonymous",
+  "occupation": "Anonymous Twitter (ZeroHedge-style) conspiracy account (127k followers; verified blue tick via paid X Premium)",
+  "education": "Red Seal millwright apprentice dropout (2 years at BCIT)",
+  "capital_usd": 99168,
+  "info_diet": [
+    {
+      "channel": "Telegram channels (Gold Collapse Central, Maple Prepper Syndicate)",
+      "when": "2-3 hours daily (midnight - 3 AM)",
+      "weight": 0.45
+    },
+    {
+      "channel": "alternative media (Infowars Canada clips, Max Keiser's Stacked Canada Telegram feed)",
+      "when": "morning coffee, noon meal prep",
+      "weight": 0.35
+    },
+    {
+      "channel": "fellow conspiracy accounts (@VaultLeaksGlobal, @SilverSqueezeCanada)",
+      "when": "always replying/retweeting, deep dives",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.6,
+  "decision_style": "Thinks he has 'insider intuition' from old job; only trusts 'no-glow' sources, ignores mainstream; doubles down on losing thesis with leverage",
+  "life_event": "曾2018-2021年在温哥华岛匿名授权皇家铸币商Silver & Maple Shoppe做兼职仓库助理，碰过交割凭证副本。2024年9月28日刷到VaultLeaksGlobal贴的模糊COMEX伪造照片（虽未证实），当天成了他的置顶签名论点：‘COMEX金库92%是仓库收据套娃，月底前实物挤兑必触发金价破3000 USD/oz’。押注62,000 USD（总资金62.5%）买3倍杠杆COMEX黄金12月到期看涨期权，另花9,000 USD换当地无KYC枫叶银币。老婆Lena冷战三天，偷删了他的VaultLeaks通知。",
+  "voice_sample": "COMEX的仓库条据比我女儿小学画的支票还水！叠了七层套娃谁拆得穿？月底前2800、2900都是开胃菜，3000才是第一站 🦅🍁。别碰银行的纸金，只有本地无KYC的实物才是你的救命稻草！",
+  "_seed": "T4-CONSPIRACY-0024",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 36.09828439995181
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 41,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "Barclays commodities - Investment bank metals/macro desk trader",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 3678973089,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the trading day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "When analyzing client orders",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "Before making major trading decisions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "For real - time market data",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "During breaks to exchange insights",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.1,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on pattern recognition and market analysis rather than emotions.",
+  "life_event": "Oliver Thompson has had a remarkable career in the world of commodities trading. He survived the 2008 financial crisis, where he saw many of his colleagues lose their jobs. During that time, he managed to limit his losses by quickly adjusting his positions. In 2020, when the pandemic hit, he used his pattern - recognition skills to anticipate market movements and made a profit of over $50 million. In 2023, he navigated through a volatile period in the metals market, capitalizing on price differentials. His ability to analyze historical data and spot trends has been crucial to his success. He is respected by his peers for his calm demeanor in the face of market chaos.",
+  "voice_sample": "The flow of orders today is steady. Our inventory levels are balanced. The bid/ask spread looks favorable, and I'm looking to capture some nice spreads here.",
+  "_seed": "T2-INVESTMENT-BANK-0047",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.497192047070712
+}

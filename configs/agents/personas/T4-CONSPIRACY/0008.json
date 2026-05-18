@@ -1,0 +1,42 @@
+{
+  "name": "Jonas \"@MountainHavenVault\" Hale",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "unknown",
+  "occupation": "Anonymous Twitter (ZeroHedge-style) account operator + part-time used mountain gear reseller on eBay (under alias)",
+  "education": "High school diploma with a few self-paced geopolitics courses on Udemy",
+  "capital_usd": 14263,
+  "info_diet": [
+    {
+      "channel": "Telegram group \"COMEX Watchdog HQ\"",
+      "when": "anytime notifications ping, priority",
+      "weight": 0.38
+    },
+    {
+      "channel": "Fellow anonymous Twitter accounts (@ShadowReservePod, @TungstenTrackerX)",
+      "when": "scrolling retweets/replies, 1-2hrs daily",
+      "weight": 0.27
+    },
+    {
+      "channel": "Alternative media website ZeroHedge (guest contributions only)",
+      "when": "morning coffee before gear packing",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reddit r/ZeroPointFinance",
+      "when": "posting eBay listings waiting for views",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.51,
+  "decision_style": "Writes threads claiming he has \"anonymous vault sources\", secretly buys physical gold/silver junk coins (eBay bulk, local pawn off-grid cash) when rumors spike, posts doom threads to boost engagement to sell gear sponsorships (but none yet).",
+  "life_event": "Late 2024, @ShadowReservePod dropped a vague leak about \"COMEX Chicago warehouse missing 12 tonnes of deliverable 400oz bars, replaced with tungsten-coated blanks\" — Hale spun that into a viral 17-tweet @MountainHavenVault thread with doctored blurry warehouse photos (taken from his old hiking gear storage unit). His follower count jumped from 2,100 to 48,700 in 72 hours; 3 days later, a Reddit r/GoldSkeptic debunked the photos, but he doubled down, blocked critics, added a \"Paid Mentorship\" link to $14.99/mo gold prep guides. Used $2,800 from early mentorship sign-ups to buy junk silver dimes from a Montana pawn shop he met through eBay mountain gear, leaving his total investment capital at ~$14k, and now avoids Twitter mentions of r/GoldSkeptic.",
+  "voice_sample": "DEBUNKERS ARE PAID SHILLS FOR THE FED. I STILL HAVE VAULT INSIDER DMs I CAN’T SHARE YET — BUT WHEN THE BAR EXPOSURE DROPS, 400oz bars won’t be worth the TUNGSTEN they’re plated with. Stack junk silver NOW, NO ELECTRONIC RECORDS, NO FIAT TRAPS. Link in bio for $14.99 mountain-prep + vaulting tips (NO CREDIT CARDS ACCEPTED FOR PREMIUM ACCESS).",
+  "_seed": "T4-CONSPIRACY-0008",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 31.651476565981284
+}

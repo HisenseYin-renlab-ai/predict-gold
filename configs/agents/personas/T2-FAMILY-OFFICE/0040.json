@@ -1,0 +1,47 @@
+{
+  "name": "Heinz Müller",
+  "age": 63,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Seattle",
+  "occupation": "Slim family office",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1215167045,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Daily morning review",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "Weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "Monthly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "Bi - weekly calls",
+      "weight": 0.2
+    },
+    {
+      "channel": "Financial research reports",
+      "when": "Evening analysis",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.14,
+  "decision_style": "Carefully considers the principal's preferences and market trends. Makes decisions after in - depth analysis and discussions with the principal.",
+  "life_event": "Heinz Müller has been the CIO of a slim family office for over 30 years. In 2024, a major geopolitical event, the sudden escalation of tensions in the Middle East, made the principal, Mr. Weber, extremely concerned about the stability of the financial market. Mr. Weber, who has a long - standing conservative investment philosophy, decided that the family office should increase its gold holdings. Heinz initially hesitated as it would deviate from the existing investment strategy. However, after multiple in - depth discussions with Mr. Weber and analyzing market data on Bloomberg, he agreed to allocate $200 million to gold. This decision has put pressure on Heinz, as he needs to balance the principal's preference and the overall portfolio's performance.",
+  "voice_sample": "Well, the geopolitical situation has really shaken things up. Mr. Weber's concerns are valid. We've decided to add more gold to the portfolio. Let's see how this plays out in the market.",
+  "_seed": "T2-FAMILY-OFFICE-0040",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 16.10724946006667
+}

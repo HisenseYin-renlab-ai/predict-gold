@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at BNP Wealth",
+  "education": "Master of Business Administration from London School of Economics",
+  "capital_usd": 593826192,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office work",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly client consultations",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "monitoring market during work",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.2,
+  "decision_style": "Relies on internal research and client feedback. Makes cautious and well - considered allocation decisions.",
+  "life_event": "In 2024, Harold's ultra - HNW clients, like Mr. Blackwood with a $75M portfolio and Ms. Chen with $60M, started demanding more gold exposure. Their concerns about market volatility and inflation led them to seek the stability of gold. Harold initially hesitated due to his conservative approach. However, after in - depth internal research and discussions in client meetings, he decided to allocate an additional $25M of his clients' combined funds into gold. This move was met with approval from his clients, and he continues to balance their portfolios carefully to meet their needs while managing risk.",
+  "voice_sample": "Well, the clients' demands are clear. After careful analysis, we've made a measured move into gold. We'll keep a close eye on the market and adjust as needed.",
+  "_seed": "T2-PRIVATE-BANK-0021",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 16.966221372014843
+}

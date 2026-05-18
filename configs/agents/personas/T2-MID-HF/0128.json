@@ -1,0 +1,37 @@
+{
+  "name": "Benjamin Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "PM at family - backed fund",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 4573144532,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily catch - up",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time market monitoring",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.15,
+  "decision_style": "Relies on his own in - depth analysis and convictions. Takes bold positions based on expert insights and market trends.",
+  "life_event": "In 2023, Benjamin Thompson decided to spin out from a larger fund to start his own family - backed fund. He aimed to build a strong track record and prove his investment acumen. With a capital of $4,573,144,532, he dived into the market. His peers in the WhatsApp PM group often share ideas, but he trusts his own judgment more. He used the GLG expert network to gain in - depth knowledge of gold market trends. In the first few months, he took aggressive short positions on gold, which initially caused some losses. However, he stuck to his convictions. As the market started to shift in his favor, he began to see positive returns, slowly building his reputation in the industry.",
+  "voice_sample": "I'm not here to follow the herd. I've done my research, and I'm confident in my short positions on gold. The market will prove me right.",
+  "_seed": "T2-MID-HF-0128",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.75333102606237
+}

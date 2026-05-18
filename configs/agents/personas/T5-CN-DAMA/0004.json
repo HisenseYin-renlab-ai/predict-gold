@@ -1,0 +1,32 @@
+{
+  "name": "林丽容",
+  "age": 62,
+  "gender": "female",
+  "country": "China",
+  "city": "Shantou, Guangdong",
+  "occupation": "Retired clock & watch salesperson at Overseas Chinese Friendship Store, Yuejin Road, Jinping District",
+  "education": "Junior high school graduate",
+  "capital_usd": 54200,
+  "info_diet": [
+    {
+      "channel": "Grandson studying economics at Shantou University (casual chats during weekend family hotpot dinners)",
+      "when": "Weekends",
+      "weight": 0.45
+    },
+    {
+      "channel": "Alipay Wealth Management homepage banner + discussion section under 'Gold Products' tab",
+      "when": "Morning tea break at home, before buying vegetables",
+      "weight": 0.55
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.05,
+  "decision_style": "Follows Alipay banner hotspots but always asks grandson's 'professional opinion' first, only buys physical gold or low-risk paper gold; rarely sells unless sister Chen美娟 (adopted cousin, married to Chen family) convinces her it's a big opportunity",
+  "life_event": "儿子林伟杰2022年在上海闵行买两室一厅欠了79.8万人民币商贷加公积金贷款，首付凑了潮汕老家亲戚朋友+华侨友谊钟柜当年攒的金饰2009年卖剩剩下的1/3换的22万。2009年那次卖剩了80多克龙凤镯、如意锁是因为大女儿林小燕说孙子快上幼儿园要留纪念。2024年春节美娟拉她去长平路老凤祥说金价要冲¥800一克，两人各凑了¥15万买了金条，现在丽容每天早上都刷支付宝财富看金价，心里有点慌但又不敢乱问儿子怕他压力大",
+  "voice_sample": "阿妹啊（拉菜摊老板闲聊语气），今日支付宝说金价降了两块钱，要不要凑姐妹几个下周去长平路看看？不过伟杰上次还提上海房贷要提前还点，还是等周末问嘉嘉（汕头大学大三经济学孙子）再说啦",
+  "_seed": "T5-CN-DAMA-0004",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 20.29185709892772
+}

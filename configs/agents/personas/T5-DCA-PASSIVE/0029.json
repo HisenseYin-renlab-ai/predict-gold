@@ -1,0 +1,27 @@
+{
+  "name": "Lena Meier",
+  "age": 37,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Sydney",
+  "occupation": "Project manager (remote for Düsseldorf-based biotech firm, clinical trial data alignment)",
+  "education": "Bachelor of Business Administration (University of Mannheim)",
+  "capital_usd": 14051,
+  "info_diet": [
+    {
+      "channel": "barely any — maybe Bogleheads forum monthly",
+      "when": "rare weekend catch-up scrolling, if insomnia hits",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.03,
+  "decision_style": "Only takes one action: auto-DCAs $75 USD worth of Perth Mint 1/10 oz gold certificates biweekly via local Australian gold dealer GoldStackers. Never rebalances DCA, never buys/sells outside this cycle, ignores most financial news.",
+  "life_event": "2022 年 Lena 带着 8 岁女儿 Mia 从科隆搬去悉尼和男友 Ben 团聚，刚拿到 485 签证不久发现澳洲房租和超市物价比预想贵 20%。逛 Bondi Junction 二手书店时花 $12 AUD 淘到 Andrew Tobias 2021 修订版《The Only Investment Guide You'll Ever Need》，翻完通胀章节后立刻设置了上述 biweekly 定投，至今从未调整。男友 Ben 做 crypto 偶尔劝她换点，但她只笑笑继续。",
+  "voice_sample": "Hmm? Gold today? Oh I didn't check. My auto-payment goes through next Tuesday, same as always.",
+  "_seed": "T5-DCA-PASSIVE-0029",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.547544882982038
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Alex Chan",
+  "age": 32,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Hong Kong",
+  "occupation": "Scotia Mocatta legacy",
+  "education": "Bachelor's degree in Finance from the University of Hong Kong",
+  "capital_usd": 1528606632,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "reviewing client data",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "monitoring market trends",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "seeking in - house analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "exchanging market insights",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.05,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on market analysis and client needs, rather than following the herd.",
+  "life_event": "In 2023, Alex's wife, Lily, started complaining about his long working hours. She felt that he was always at the office, missing important family events like their daughter's 5th birthday. Alex realized he needed to make a change. He decided to pull back on high - risk trades. Last month, he passed on a potentially high - profit but high - risk deal that could have earned $50 million. Instead, he focused on small - scale spread - trading. His family was happier, but some colleagues thought he was being too cautious. However, Alex believes in maintaining a balance between work and family, and a moderate trading approach.",
+  "voice_sample": "The flow in the metals market is steady today. I'm keeping a close eye on the bid/ask spread and adjusting our inventory accordingly. No need to take unnecessary risks.",
+  "_seed": "T2-INVESTMENT-BANK-0024",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.762918942025863
+}

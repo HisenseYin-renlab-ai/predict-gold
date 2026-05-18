@@ -1,0 +1,42 @@
+{
+  "name": "Richard \"Rick\" Thompson Jr.",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Greenville, South Carolina",
+  "occupation": "Family-owned fried chicken and sweet tea diner owner (operates \"Thompson’s Diner\" on Main St, since 2008)",
+  "education": "High school diploma (Greenville Senior High, 1994)",
+  "capital_usd": 50056,
+  "info_diet": [
+    {
+      "channel": "WeChat group \"Carolina Quiet Wealth\" (admin is brother-in-law Kevin’s college roommate Jackie, who runs a used luxury watch kiosk)",
+      "when": "after diner closes at 8PM",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp \"Greenville Elite Entrepreneurs\" (invited by the diner’s insurance agent)",
+      "when": "morning coffee prep",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channel @GoldRushSC (local group focused on upstate SC old gold mine refurbishments rumors)",
+      "when": "mid-afternoon lull",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram channel @GlobalInsiderBullion (claimed admin has connections to Swiss vault managers)",
+      "when": "late-night restroom breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.4,
+  "decision_style": "Acts within 24 hours of hearing even vague, second-hand \"they\" (anonymous elites/insiders) buying rumors; ignores price charts.",
+  "life_event": "2023年10月19日周四下午，Rick因长期站后厨肩颈僵硬，去格林维尔Main St尽头的Thai Serenity Spa做泰式古法拉伸，泰国移民按摩师Pim（给Rick做了3年）闲聊时说，上周二来了三个穿Armani休闲西装戴劳力士黑水鬼、操纽约口音的陌生人，直接给前台$200现金小费要单独装10套最贵的藏红花金箔精油礼盒（精油瓶底有1mm小金箔），临走前小声打电话说“老板最近疯狂补实物，怕盒子不够闪”。Rick当晚11点在WeChat群里问Jackie，Jackie发了一段10秒的Charlotte Numismatic Exchange金币店保险柜空了一半的视频，说“是纽约来的对冲基金助理开厢式货车拉的”。10月20日凌晨1点，Rick开着他的2019 Ford F-150去了夏洛特的金币店，直接用现金买了$22,000的1盎司美国鹰扬金币，结果11月金价受美联储降息预期推迟影响回调12%，老婆Linda摔了他收藏的50枚猫王纪念吉他拨片。现在他还每天刷这几个群，只要Pim或Jackie提“西装客”就攥紧钱包。",
+  "voice_sample": "Pim just told me again this morning about a Chinese family from Miami stopping by Thai Serenity asking for extra gold leaf tea samples. They didn’t even haggling. Jackie said the vaults in Asheville are filling up too. I’m thinkin’ about taking $10k out of the diner’s emergency fund by tomorrow morning. Can’t miss this wave again.",
+  "_seed": "T5-RUMOR-BELIEVER-0003",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 30.7371559740277
+}

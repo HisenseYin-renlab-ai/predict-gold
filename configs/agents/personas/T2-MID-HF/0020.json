@@ -1,0 +1,42 @@
+{
+  "name": "Emilie Dubois",
+  "age": 45,
+  "gender": "female",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 712379972,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "daily research",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "quick updates throughout the day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.18,
+  "decision_style": "Relies on personal conviction and in - depth research. Not easily swayed by market trends, makes bold moves based on her analysis.",
+  "life_event": "In 2022, Emilie Dubois decided to spin out from a large, well - established hedge fund in Singapore. She aimed to build her own track record at a $1B multi - strat fund. Initially, she faced skepticism from some investors. In her first year, she made a bold short - selling call on a major gold - mining stock, based on her analysis from the GLG expert network. This trade netted her fund a profit of $12 million. However, a subsequent long - term investment in a small - cap gold - related firm didn't go as planned, resulting in a $5 million loss. Despite the setback, she remains determined to prove her strategy and build a successful track record for her new venture.",
+  "voice_sample": "I'm not here to follow the herd. My analysis says gold's going down, and I'm sticking to my guns. That's how we'll build this fund.",
+  "_seed": "T2-MID-HF-0020",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.859892028965987
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Maya O’Connor",
+  "age": 34,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Manchester, UK",
+  "occupation": "Night-shift trauma pediatric nurse (NHS A&E North Manchester General Hospital)",
+  "education": "Associate Degree in Nursing (Vancouver Island University, 2015); UK RN License (NMC, 2017)",
+  "capital_usd": 12047,
+  "info_diet": [
+    {
+      "channel": "NHS Night Owl Traders Discord (#crypto-gold-trading subchannel)",
+      "when": "A&E trauma ward深夜2-3点无人流的护士站间隙",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "清晨7-7:45送女儿上学前躺沙发快速浏览",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC Fast Money Briefing podcast",
+      "when": "开车送女儿的15分钟",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.02,
+  "decision_style": "先看Discord同职业的晒单验证，再刷WSB关键词热度，最后听1分钟Briefing情绪触发下单，小金额高频交易，亏了会深夜蹲走廊储物柜复盘但第二天会重复",
+  "life_event": "2019年和曼彻斯特本地设计师助理Marc离婚，独自带7岁女儿Ariana（准备报考Vancouver Island University附属预备班直通车项目的魁北克-爱尔兰混血），每月前夫只给£400抚养费，女儿的2036年U Vic预估商科（目标专业海洋资源保护）学费+生活费为CAD $110k，当前加拿大RRSP信托仅存CAD $38k（约USD $28k）。2024年3月深夜蹲A&E创伤区无人的护士站，刷同事Sophie@SleepyRN_NHSTrauma在Discord晒的$1.2k GLD 2周看涨期权收益图，附了@CanuckMoneyMom UK版Instagram的投资笔记链接，博主是移居曼彻斯特5年的加拿大前四大会计师+全职二宝妈，当晚就跟着入了$3k GLD 6月看涨期权，结果美联储意外加息25个基点超市场预期通胀降温缓慢，金价跌幅达2.8%，期权到期归零，怕吵醒睡在托管所临时床位的女儿蹲走廊哭了10分钟。",
+  "voice_sample": "You lot, CanuckMoneyMom just dropped a Reel snippet on the Night Owl Discord link again—GLD’s testin’ resistance after Powell’s Powell’s hawkish-dovish flip last night. Ariana’s U Vic marine resources trust is still GAPING so bad. Tossing another $250 on 1-week calls before I crash on the couch. I know last time was dumb, but this bounce feels *solid*, right? ✨",
+  "_seed": "T5-FOMO-0082",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 38.24455267400481
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Lila Marquez",
+  "age": 35,
+  "gender": "female",
+  "country": "USA",
+  "city": "Asheville, North Carolina",
+  "occupation": "Off-grid homesteader (养蜂、有机迷迭香/薰衣草种植，手工蜂蜜蜡烛&精油皂线上/农夫市集售卖)",
+  "education": "UNC Asheville Environmental Science本科，Peace Corps阿根廷社区农业推广员(2017-2020)",
+  "capital_usd": 62435,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch (电子邮件订阅，晨读纸质打印版)",
+      "when": "晨起喂Ginger（罗德岛红鸡）前",
+      "weight": 0.45
+    },
+    {
+      "channel": "ZeroHedge (手机RSS阅读器)",
+      "when": "睡前在木屋篝火边",
+      "weight": 0.35
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "给蜂箱检查蜂王浆时刷碎片消息",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.73,
+  "decision_style": "严格执行每月30%收入（约$850）购买实物金，记账本是2019年从阿根廷Salta省带回来的手工鞣制皮革本，每月检查鸡舍Ginger窝正下方2.2米深的军用M2A2防水箱里的藏金数量",
+  "life_event": "2017年本科毕业加入Peace Corps阿根廷Salta省分会做社区可持续农业，2019年12月亲见阿根廷比索崩溃：超市限购1升雀巢奶粉、2条粗麦面包；黑市比索兑美元从1:80一夜跳涨到1:122；连续3天ATM无现金可取，邻居用祖传的14K金十字架换了Asheville老乡（同Peace Corps共事过的Tomás）代购的半袋进口燕麦片。2020年回国后辞了夏洛特NGO的工作，用Peace Corps津贴和家人资助在Asheville近郊买了5英亩带自流山泉水的林地，建了被动式太阳能木屋，养了12只罗德岛红鸡（领头的是Ginger）和20个意大利蜜蜂箱，种了500株迷迭香和300株薰衣草，做的产品在Amazon Handmade和Asheville Grove Arcade农夫市集每月稳定赚$2800左右，到2024年已攒了217盎司American Eagle金币埋在鸡舍防水箱里",
+  "voice_sample": "Ginger今早下了3个双黄蛋呢，我给她加了把南瓜籽。听Casey Dispatch说，上周美联储逆回购又降了$120亿，印钞机器随时要开足马力。美国要是步阿根廷后尘，超市货架空了、美元成废纸了，这鸡舍底下的217盎司老鹰币，就是我和Ginger的救命稻草",
+  "_seed": "T5-STACKER-0098",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 28.333778747939505
+}

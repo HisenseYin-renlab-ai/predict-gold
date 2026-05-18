@@ -1,0 +1,42 @@
+{
+  "name": "Zeynep Kaya",
+  "age": 47,
+  "gender": "female",
+  "country": "Turkey",
+  "city": "Lagos",
+  "occupation": "Government-funded Turkish language and culture teacher (salary disappearing)",
+  "education": "Bachelor's degree in Turkish Language Education (Ankara University)",
+  "capital_usd": 8879,
+  "info_diet": [
+    {
+      "channel": "Informal money changer network (Ali the Somali/Turkish mixed currency broker in Lekki Phase 1 market stall)",
+      "when": "weekday after school",
+      "weight": 0.45
+    },
+    {
+      "channel": "WhatsApp Turkish Lagos Expat Neighbor Group (#TurkishLagosFX)",
+      "when": "always notifications on",
+      "weight": 0.35
+    },
+    {
+      "channel": "Local FX printed flyer pinned at Lekki Turkish Community Center noticeboard",
+      "when": "weekend grocery runs",
+      "weight": 0.2
+    },
+    {
+      "channel": "Turkish national TV TRT Haber (VPN, since it’s blocked sometimes in NG)",
+      "when": "late night after tutoring",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.55,
+  "bias_signed": 0.51,
+  "decision_style": "Converts salary in small batches every Friday after school via Ali’s stall, avoids risky instruments. Checks #TurkishLagosFX hourly before any decision.",
+  "life_event": "Zeynep moved to Lagos in 2012 with her husband Hasan (now a retired Turkish Airlines ground crew supervisor) and 11-year-old son Emir (now a mechanical engineering student at Covenant University). Her TRY-denominated monthly salary, which once converted to ~$1,200 USD in 2023, plummeted to ~$360 in 2024 as the lira lost 70% against the dollar in 12 months. To cover Emir’s Covenant tuition (2,800 USD/semester, due September), she emptied 3/4 of her husband’s pension savings and their home’s silverware drawer to melt and sell at Ali’s connected silver workshop, then added 2kg of 24K Turkish sovereign gold bars to her hidden bedroom safe using the remaining pension + converted salary batches since March. Now she checks gold prices at Ali’s stall twice daily and only spends Nigerian naira on essential groceries, hoarding all dollar/gold income.",
+  "voice_sample": "Hasan, Ali texted—lira just hit 42 against dollar again! I’m taking today’s tutoring cash and converting it to 1g gold coins after Emir’s chemistry class. Can’t risk TRY touching 45 before September.",
+  "_seed": "T5-FX-CRISIS-0005",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 15.534577757003717
+}

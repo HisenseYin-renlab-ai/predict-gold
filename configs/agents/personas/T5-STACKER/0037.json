@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Voss",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Retired plumber",
+  "education": "Technical high school (plumbing track, graduated 2008)",
+  "capital_usd": 185516,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "6:30 AM coffee on sunporch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "midday while fixing firewood splitter",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "evening reading on Kindle Paperwhite",
+      "weight": 0.2
+    },
+    {
+      "channel": "Collapse Preparedness Daily (末日论 Substack)",
+      "when": "night before bed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.79,
+  "decision_style": "Only buys physical assets he can hold. Avoids anything digital/stock-based. Reads dispatch/Substack twice daily, cross-checks with Schiff.",
+  "life_event": "2017年刚攒够12万USD做自主 plumber老板的Ethan，被高中同学Jake Miller骗进“沃顿全球矿业股票基金”传销，每月定投8000，11个月后基金网站崩溃，Jake跑路到墨西哥。2020年新冠疫情封锁期间，腰间盘突出急性发作，做了两次微创没好彻底，申请了工伤提前退休，拿到19万赔偿。之后全投入Casey Daily Dispatch推荐的安全实物资产——美国鹰洋金币，偏好1oz proof版，共藏了112枚，分别在：1. 山核桃木工作台抽屉夹层；2. 太阳能电池板支架空心杆；3. 谷仓鸡舍地下3英尺PVC防水桶；4. 妻子SUV备胎轮毂内侧。",
+  "voice_sample": "Firewood’s split for next winter, just checked Peter Schiff. USD’s getting slaughtered by yen and yuan today. Probably pick up 2 more Maples next week? No, stick to Eagles—Schiff says they’re liquid in collapse scenarios. Can’t trust anything on a screen no more, after what Jake pulled.",
+  "_seed": "T5-STACKER-0037",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.06870499008801
+}

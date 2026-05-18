@@ -1,0 +1,37 @@
+{
+  "name": "Lucas Müller",
+  "age": 47,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Miami",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master of Business Administration from the University of Zurich",
+  "capital_usd": 3979758393,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.12,
+  "decision_style": "Relies on his own research and conviction. Makes bold investment decisions based on in - depth analysis from Bloomberg and Reuters data.",
+  "life_event": "In 2022, Lucas Müller left Bridgewater to start his own boutique macro fund in Miami. He took with him a capital of $3,979,758,393. His goal is to build a strong track - record. In the first year, he made a significant bet on gold, investing $500 million based on his analysis from the Bloomberg Terminal. However, due to unexpected market volatility, the investment initially faced a loss of $80 million. This setback didn't deter him. He continued to analyze data from Reuters Eikon and attended the Sohn conference, where he got new insights. He adjusted his strategy and gradually recovered most of the losses. Now, he's determined to prove his fund can outperform in the long - run.",
+  "voice_sample": "I'm not here to follow the herd. My analysis shows gold has long - term potential. Yes, we had a bumpy start, but I'm confident in our strategy.",
+  "_seed": "T2-MID-HF-0059",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.254744446021505
+}

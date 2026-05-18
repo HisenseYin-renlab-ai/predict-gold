@@ -1,0 +1,32 @@
+{
+  "name": "Carolyn Meyer",
+  "age": 48,
+  "gender": "female",
+  "country": "USA",
+  "city": "Naperville, Illinois",
+  "occupation": "Top Producer (Coldwell Banker Naperville, 23+ annual single-family sales avg past 5 years)",
+  "education": "Bachelor's degree in Communications (University of Illinois Urbana-Champaign)",
+  "capital_usd": 47537,
+  "info_diet": [
+    {
+      "channel": "WSJ headline glance (WBBM 780 AM drive-to-office 90-second updates)",
+      "when": "weekdays 7:28 AM",
+      "weight": 0.6
+    },
+    {
+      "channel": "Costco app (weekly Friday evening Kirkland Signature and bullion category check)",
+      "when": "after dinner wine",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.45,
+  "bias_signed": 0.4,
+  "decision_style": "Deeply cautious, only trusts \"household brand\" safe assets. Waits for concrete triggers (WSJ inflation mentions, Costco bullion in-stock alerts) before acting.",
+  "life_event": "Married Mark, an Oracle Chicago software project manager, for 21 years; son Tanner, 20, is a Purdue University Finance junior. After watching her suburban Naperville clients panic-sell crypto and meme stocks in 2022 and 2023, Carolyn set aside a portion of her realtor bonuses specifically for uncorrelated, physical assets. On November 17, 2023, her Costco app sent an in-stock alert for 5oz Kirkland Signature 999.9% fine gold bars priced at $12,899 each. She绕到Naperville Downtown的Costco Warehouse排队20分钟买下，回家直接塞进去年Tanner考上大学时Mark升级的Sentry Safe X055防火防盗主卧室壁橱保险箱，至今未动，视为Tanner毕业后创业或首套房的“保底硬通货”。",
+  "voice_sample": "Morning, honey! Just heard the 90-second WSJ on my way to the Coldwell office—gold ticked down $12, might check the Costco app later if I finish showing that Naperville North 4-bed early. Our Kirkland 5oz is just sitting safe, no rush to touch it; that’s Tanner’s real safety net, not Robinhood.",
+  "_seed": "T5-COSTCO-GOLD-0018",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 24.70007942104712
+}

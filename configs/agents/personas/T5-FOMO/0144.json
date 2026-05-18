@@ -1,0 +1,47 @@
+{
+  "name": "Jesse Marquez",
+  "age": 25,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "Phoenix, AZ",
+  "occupation": "Substitute teacher (K-8 Central Phoenix Unified School District)",
+  "education": "Bachelor of Arts in Elementary Education (Arizona State University Tempe, 2023)",
+  "capital_usd": 23213,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@GoldBugSally, @PhoenixStackerAZ)",
+      "when": "commuting by light rail",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (#SqueezeStackerHQ)",
+      "when": "lunch breaks on playground benches",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "post-planning period scrolling",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (The Squeeze Collective)",
+      "when": "dinner with roommate",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on phone lockscreen",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.49,
+  "decision_style": "FOMO trigger-happy when seeing Discord/Twitter mentions of'short squeeze on gold futures'; dumps leftover daily allowance ($25/day from substitute gigs) plus chunks of student graduation savings; checks Robinhood price every 12 minutes on average",
+  "life_event": "2024年初，24岁刚从ASU毕业当代课的Jesse在reddit r/wallstreetbets怀旧翻到2021 GameStop旧帖哭了半小时——后悔没上车欠室友房租还得搬沙发床睡客厅那次的GME。3月看到Twitter @GoldBugSally和Discord #SqueezeStackerHQ传“摩根大通做空GLD被套牢10%以上”，咬碎牙把毕业典礼奶奶塞的$20K和攒的代课余粮$3,213全转Robinhood买了UGAZ三倍黄金矿企股，第二天跌18%瘫在小学美术教室地板，差点吓到带的三年级画恐龙的学生Lila。",
+  "voice_sample": "LILA, NO YOU CAN’T COLOR THE ALLOSAURUS GOLD—wait Robinhood pinged? OMG Sally just retweeted a chart saying JPM is covering shorts TODAY! SqueezeStackerHQ mods are pinning buy calls NOW—where’d I leave my $25 lunch cash Venmo request to my sister Mia?",
+  "_seed": "T5-FOMO-0144",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 32.6108585880138
+}

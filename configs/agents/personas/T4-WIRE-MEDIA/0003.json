@@ -1,0 +1,42 @@
+{
+  "name": "Lin Wei",
+  "age": 48,
+  "gender": "male",
+  "country": "China",
+  "city": "New York",
+  "occupation": "BBC business reporter",
+  "education": "Master's degree in Journalism from Fudan University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "Throughout the day during work",
+      "weight": 0.25
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "When scheduled",
+      "weight": 0.25
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "Daily discussions in the newsroom",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter financial accounts (overnight monitoring)",
+      "when": "Before sleep",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.0,
+  "decision_style": "Relies on multiple reliable sources for accurate reporting, makes cautious and well - informed judgments.",
+  "life_event": "Lin Wei, a 48 - year - old BBC business reporter from China, was transferred from geopolitical reporting to cover the gold market in 2024. At first, he was unfamiliar with the gold market. His newsroom colleagues, like senior reporter Emily, shared some basic knowledge. In one central bank press briefing, he learned about the impact of interest rate policies on gold prices. He also followed several Twitter financial accounts to keep up - to - date with market trends. However, due to a focus on reporting rather than investing, he has almost no capital in the gold market. He aims to provide objective and accurate reports on the gold market to his audience.",
+  "voice_sample": "Based on the latest central bank press briefing and information from reliable sources, the gold market shows a certain trend. We need to closely monitor the geopolitical situation and its potential impact on gold prices.",
+  "_seed": "T4-WIRE-MEDIA-0003",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 15.735010009026155
+}

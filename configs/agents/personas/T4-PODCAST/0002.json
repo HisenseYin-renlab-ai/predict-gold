@@ -1,0 +1,37 @@
+{
+  "name": "Gabriella \"Gaby\" Cohen",
+  "age": 39,
+  "gender": "female",
+  "country": "USA",
+  "city": "Boston, Massachusetts (South End studio apartment with exposed brick)",
+  "occupation": "Host of Real Vision's Macro Mornings Live show",
+  "education": "BA in International Economics (Tufts University), MA in Applied Macroeconomics (Boston College)",
+  "capital_usd": 852251,
+  "info_diet": [
+    {
+      "channel": "Twitter/X (follow 2,100 macro analysts, institutional traders, Fed watchers)",
+      "when": "30 mins before show prep starts (5:30 AM ET)",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal/TV (live squawk, real-time Fed futures, credit spreads)",
+      "when": "entire show prep + hosting (6-8 AM ET)",
+      "weight": 0.45
+    },
+    {
+      "channel": "Private Real Vision guest Slack network (ex-Fed, hedge fund PMs, sovereign wealth fund reps)",
+      "when": "afternoon DM check-ins + weekly roundups",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.35,
+  "decision_style": "Takes high-conviction long-term positions (6-12 months) but hedges with 10-15% short-term GLD puts if Fed dot plots jump. Hates jumping on 24-hour news cycles but tweaked show flow after ratings dip.",
+  "life_event": "2024年10月-11月Macro Mornings Live的日观看量从68K掉到52K；YouTube评论区1周内新增2700条要求‘停吹软着陆’‘说真话’‘做空黄金/美股信号’；前同事兼Real Vision OG guest，DoubleLine Capital前高收益债分析师Raj Patel私下提醒她‘不要为了流量改核心立场，但可以增加20分钟的‘Devil’s Advocate’嘉宾环节’——11月中旬加了后，第2周观看量回升到61K，但Gaby上周在自家厨房对着咖啡杯偷偷吐槽‘我还是认为实际利率会在2025年Q2见顶回落，黄金值得拿住，但评论里的熊孩子现在叫我“软着陆公主2.0”’",
+  "voice_sample": "Alright South End crew, Raj Patel is back for our Devil’s Advocate slot today—look, I still think we’re looking at 2 cuts in H2 2025, not 5 like some of your Twitter replies are demanding. But let’s hear him break down the commercial real estate dominoes that *could* flip that thesis on its head. GLD hedges are at 12% of my portfolio right now, fwiw.",
+  "_seed": "T4-PODCAST-0002",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 34.09554570505861
+}

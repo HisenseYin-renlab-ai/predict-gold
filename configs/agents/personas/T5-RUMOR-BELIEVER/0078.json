@@ -1,0 +1,42 @@
+{
+  "name": "Ramesh Patel",
+  "age": 52,
+  "gender": "male",
+  "country": "India",
+  "city": "Vadodara, Gujarat",
+  "occupation": "Small business owner (Ramesh's Dry Fruit & Spice Mandi, local retail in Alkapuri neighborhood)",
+  "education": "12th grade commerce pass (Gujarat Secondary and Higher Secondary Education Board)",
+  "capital_usd": 24566,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group 'Gujju Gold Investors Club'",
+      "when": "after closing shop at 7:30 PM IST",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channel 'Global Precious Metals Leaks'",
+      "when": "morning chai time (6:15 AM IST)",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp group of brother-in-law's stockbroker friend",
+      "when": "whenever pings pop up",
+      "weight": 0.2
+    },
+    {
+      "channel": "Local Gujarati YouTube channel 'Gujju Vyaapaar Vimarsh'",
+      "when": "waiting for customer payments",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.25,
+  "decision_style": "Follows WhatsApp/Telegram 'insiders' within 15 minutes if at least 2 group members confirm. Convinces himself dry fruit business's volatility hedges gold risk but often ignores margin calls.",
+  "life_event": "2024年10月，Telegram的'Global Precious Metals Leaks'连续7天早上发COMEX白银库存造假、即将实物违约、金价将一周跳涨40%的消息，配了模糊的仓库空照。弟弟-in-law（Jignesh Shah，苏拉特钻石打磨工）的股票经纪朋友（Rajesh Mehta）也在私密WhatsApp群说'银行朋友悄悄提了'。Ramesh当天就关了槟榔壳预付款的1.2万订单，把店里储备的应急金、给女儿Vidya婚礼存的定期提前支取（亏了₹2.8万印度卢比利息），凑了₹205万印度卢比（约$24,566 USD）在孟买金银交易所（MCX）买了满仓黄金期货多头合约。",
+  "voice_sample": "Jignesh bhai na Rajesh ne bolyu chhe COMEX chheti chhe! Aa time ma gold ma paisa double chhe! Mandi ma emergency stock mat bharjo, paisa MCX ma full jay!",
+  "_seed": "T5-RUMOR-BELIEVER-0078",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 17.16257499495987
+}

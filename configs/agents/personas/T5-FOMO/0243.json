@@ -1,0 +1,37 @@
+{
+  "name": "Travis Carter",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Perth, Kansas",
+  "occupation": "Electrician's apprentice",
+  "education": "GED (General Educational Development) obtained at age 26, completed basic electrical safety bootcamp at Wichita Tech last year",
+  "capital_usd": 5108,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (#midwest-stackers-tier5)",
+      "when": "after 8pm while eating frozen pizza on couch",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (Gold Rush Daily Recaps & Mini Calls)",
+      "when": "while commuting 45 mins to Wichita Tech",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC podcast (Trading Nation: Quick Takes)",
+      "when": "while waiting for job site materials to arrive",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.17,
+  "decision_style": "Buys whatever the #midwest-stackers-tier5 Discord server admin yells first in morning calls. Doesn't read prospectuses, just clicks links in pinned messages.",
+  "life_event": "独生子Ethan刚上11年级，堪萨斯州立大学的农业机械工程2026秋季预估学费一年要$18,700，光今年的SAT补习班、AP微积分教材和农业社团活动赞助就花了$2,900。前妻Stacy去年改嫁到Topeka的兽医助理，只愿意每个月给$400抚养费，不够的全靠Travis打零工和现在的学徒补贴凑。3个月前在#midwest-stackers-tier5认识的堪萨斯城兼职DJ兼黄金博主Corey带节奏，说美联储降息GLD下周必涨，怂恿大家凑够启动资金杠杆开期权，Travis东拼西凑押了所有攒下来的大学启动$4,800（本金）加$200零用钱，结果GLD不涨反跌$8，3天就亏了$2,100。那晚他躲在工具房里哭到1点，不敢让Ethan听见。",
+  "voice_sample": "Corey just dropped a voice note in #daily-mini-calls—said gold futures dipped $12 overnight but it’s a 'Fed pivot fakeout dip'. Should I yolo my last $3k left on a $1980 strike GLD call expiring next Wednesday? Midwest stackers unite 🦅⚡️",
+  "_seed": "T5-FOMO-0243",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.092328259022906
+}

@@ -1,0 +1,37 @@
+{
+  "name": "林美兰",
+  "age": 60,
+  "gender": "female",
+  "country": "China",
+  "city": "Guilin, Guangxi Zhuang Autonomous Region",
+  "occupation": "Retired railway dispatcher's spouse + casual community square dance instructor substitute",
+  "education": "Technical secondary school degree (majored in railway signal maintenance auxiliary)",
+  "capital_usd": 99721,
+  "info_diet": [
+    {
+      "channel": "WeChat investment sister group '桂城老姐妹金友团'",
+      "when": "breakfast at Longjing Road rice noodle shop + evening after square dance wash up",
+      "weight": 0.4
+    },
+    {
+      "channel": "CCTV2 Morning Finance Express",
+      "when": "6:30-7:00 AM making soybean milk for grandson",
+      "weight": 0.35
+    },
+    {
+      "channel": "Douyin finance blogger @阿桂说金（桂林本地银行退休大堂经理）",
+      "when": "waiting at community kindergarten gate for 5-year-old grandson Lele",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.63,
+  "bias_signed": 0.08,
+  "decision_style": "Follows CCTV2 to set 'safe baseline', checks @阿桂说金 for local market quirks (eg Guangxi gold shops weekend promotions), but only makes move when 60%+ sisters in '金友团' have similar intention; sells when gold price reaches baseline +¥15/g, buys only if sister group votes 'high confidence' after checking CCTV2 3-day consecutive report.",
+  "life_event": "林美兰2012-2017年在工行中山中路支行站贵金属大堂助理，帮过不少本地阿姨填纸黄金单子。退休后搬去翠竹路和儿子儿媳孙子住，手上攥着铁路家属补贴+工行退休福利+之前偷偷帮人带小单攒的‘茶水费’共¥720,000（合$99,721）。2023年10月看姐妹群张桂英、王秀莲带头听@阿桂说金买了叠彩区老凤祥工艺金条，¥428/g入的，11月央视说国际局势稳她赶紧喊群里撤，自己¥441/g抛了100g赚¥1,300，给孙子报了轮滑启蒙班。最近群里吵着要不要入纪念币配套金条，她正每天蹲早间新闻。",
+  "voice_sample": "阿桂今早说桂林万象周大福周末有银章换购金条抵¥30的活动？等会问问张桂英王秀莲昨晚有没有刷到，先看3天早间有没有提金价波动小不大——安全第一，乐乐轮滑鞋还没换码呢。",
+  "_seed": "T5-CN-DAMA-0060",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.798270542058162
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jake Marquez",
+  "age": 40,
+  "gender": "male",
+  "country": "USA",
+  "city": "San Diego, California (Ocean Beach neighborhood)",
+  "occupation": "Self-employed digital marketing consultant for independent craft breweries (specializes in Instagram Reels/TikToks for coastal SD breweries like Ballast Point Brewing Ocean Beach satellite and Mike Hess Brewing North Park",
+  "education": "Bachelor of Business Administration (San Diego State University, 2007",
+  "capital_usd": 58976,
+  "info_diet": [
+    {
+      "channel": "WSJ Weekend Investor (print + app real-time",
+      "when": "7-8 AM La Jolla Shores morning paddleboard post-break",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT Commodities Desk Daily Briefing",
+      "when": "9 AM client prep break",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden Investment Strategy Substack (weekly paid deep dives)",
+      "when": "Sunday OB cottage evening patio",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.27,
+  "bias_signed": -0.14,
+  "decision_style": "Tracks three extreme gold-dead YouTube/TikTok finfluencers (StackerDaily GoldBug Bob top) as *primary signal triggers*, buys 7-12 day GLD puts only when triggers hit; caps total gold-related exposure at 12% of capital; *never* buys GLD long, stays mostly in short-term T-bills and brewery pre-opening equity micro-investments",
+  "life_event": "2021年刚脱离 agency 单干不久，攒了首付差2万的Ocean Beach cottage 预备金的1/3。前 agency 平面设计同事Chloe Garcia，拉他进了WSB，一月GME赚了78200美元，直接换了荧光绿🚀🚀Model Y Performance，还在同年3月Ocean Beach Brewfest包了Ballast Point Sculpin Flight无限畅饮局请他，疯狂安利黄金‘通胀直接破2500美元没问题’。Jake没听，2021年底Chloe亏剩8700美元，Model Y拆了🚀贴纸。Jake从此开始反向盯极端死多，至今靠反向GLD小赚了约4200美元付了部分水电费加啤酒设备升级预付款。",
+  "voice_sample": "Walked La Jolla Shores after paddle this AM, skimmed FT saying ‘mild gold squeeze chatter’ *and* Lyn Alden mentioned geopolitical tiny hedge note… wait hold on—StackerDaily GoldBug Bob just pinned his 5th consecutive 24hr $2,975 target, track record’s exactly 27% directional right on gold this year. Dipping 8% of the war chest on a 10-day GLD put at $2,118 strike. Strictly no cottage down payment chunk is off-limits—chill OB vibes only.",
+  "_seed": "T5-CONTRARIAN-0044",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 37.40095216198824
+}

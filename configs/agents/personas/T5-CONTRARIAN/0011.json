@@ -1,0 +1,42 @@
+{
+  "name": "Eleanor \"Ellie\" MacLeod",
+  "age": 61,
+  "gender": "female",
+  "country": "Canada",
+  "city": "San Diego",
+  "occupation": "Retired high-school economics teacher (taught at Earl Haig Secondary School, North York, ON for 32 years before relocating to SD to be near granddaughter)",
+  "education": "Bachelor of Arts in Economics (York University, 1985), Bachelor of Education (Ontario Institute for Studies in Education, 1987)",
+  "capital_usd": 68144,
+  "info_diet": [
+    {
+      "channel": "fade-the-crowd indicators (Sentimentrader Pro Gold sentiment index)",
+      "when": "daily at 8:30 AM ET/5:30 AM PT",
+      "weight": 0.35
+    },
+    {
+      "channel": "Financial Times (Gold & Commodities section)",
+      "when": "over homemade oatmeal-raisin scones with granddaughter Lila (8yo) before school drop-off",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ Moneybeat Podcast",
+      "when": "walking Lila's golden retriever, Maple",
+      "weight": 0.15
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden Investment Strategy)",
+      "when": "afternoon reading with a chamomile tea",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.12,
+  "bias_signed": -0.09,
+  "decision_style": "Tracks three self-curated 'gold perma-bull' YouTube channels daily (never watches full videos, skips to price targets; uses a Google Sheet with their 30-day prediction hit rate as a reverse trigger). Only trades GLD ETF or physical 1oz maple leafs, no options/futures.",
+  "life_event": "Relocated to San Diego in August 2023 after selling her Toronto condo. In October 2023, her three top perma-bulls (including one with 2% accuracy over 2 years) all screamed 'gold hits $2500 by Christmas' with their channels flooded by ads for gold IRAs. Sentimentrader also hit a 92nd-percentile bullish reading. She sold $18,000 worth of GLD (bought in 2020 at $172) and locked in ~$8,700 profit—used half to take Lila to Disneyland, half to buy three maple leafs for Lila's future 18th birthday. The other perma-bull predictions fizzled; GLD closed 2023 at $2072.",
+  "voice_sample": "Maple just rolled in the rose bushes again, classic. Anyway—those three guys I watch? All yelling $2200 by end of June. Sentimentrader's at 89%. Tempted to trim a quarter of my remaining GLD today, maybe buy Lila that Disney Princess backpack she mentioned last week. Always remember: crowd's usually a little too eager.",
+  "_seed": "T5-CONTRARIAN-0011",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 18.53081716701854
+}

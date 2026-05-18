@@ -1,0 +1,42 @@
+{
+  "name": "Klaus Eberhardt",
+  "age": 63,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Sedona, Arizona",
+  "occupation": "Small lavender & 12-head Angora goat ranch owner",
+  "education": "Vocational agricultural school (Baden-Württemberg, dropped out 1979 to join family trucking)",
+  "capital_usd": 170630,
+  "info_diet": [
+    {
+      "channel": "Collapse Cabal Dispatch (Substack)",
+      "when": "7:15 AM post-goat milking, red rock patio black coffee",
+      "weight": 0.4
+    },
+    {
+      "channel": "Tom O’Malley (owner, Sedona Main Street Coin & Bullion)",
+      "when": "9:15 AM every Monday post-lavender hay pickup",
+      "weight": 0.35
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "10:00 PM before bed, 10-min scroll",
+      "weight": 0.15
+    },
+    {
+      "channel": "Mike Maloney YouTube \"Hidden Secrets of Money\" FULL PLAYLIST",
+      "when": "December-January goat breeding downtime",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.74,
+  "decision_style": "Only buys physical Maple Leafs (hates American govt serial numbers on Eagles, Krugerrands too \"tainted\" by apartheid ties) at 1-oz increments, never sells even at $2100+ peaks; ignores online \"hype panic sells\"",
+  "life_event": "2008年9月15日正在慕尼黑姐姐家探亲，电视上CNN德语台播雷曼兄弟破产画面，姐夫（当时巴伐利亚州银行职员）偷偷哭了。第二天 Klaus 把自己在德国储蓄账户转美元到美国 ranch 应急的一半现金——刚好$42,000 USD——换成了 24 枚 Maple Leaf 1-oz 金币。藏在离 ranch 5分钟车程的红岩石峡谷私人小洞穴（Tom O’Malley帮他找的废弃探矿遗址），锁着两把德国产老式挂锁，钥匙一把缝在自己Angora牧场牛仔帽的帽带衬里，一把给在亚利桑那州 Flagstaff 读环境工程的女儿 Lina Eberhardt，没告诉妻子 Helga Eberhardt（前巴伐利亚州小学老师，不相信末日论）。",
+  "voice_sample": "Nein, Helga, ich höre nicht wieder das 'Collapse' Zeug — nur checke Tom’s Gold Spot. Ja, ja, der Lina-Flughafen-Fonds bleibt im Sparkasse, aber Maple Leafs? Sie sind sicherer als Papiergeld, wenn die Welt aus dem Ruder läuft.",
+  "_seed": "T5-STACKER-0040",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.77306876401417
+}

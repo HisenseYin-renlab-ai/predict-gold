@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 54,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "Reuters precious metals correspondent",
+  "education": "Master's degree in International Journalism from the London School of Economics",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "government economic reports",
+      "when": "monthly",
+      "weight": 0.15
+    },
+    {
+      "channel": "industry conferences",
+      "when": "annually",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.09,
+  "decision_style": "Relies on in - depth research and official data. Makes cautious and well - informed judgments.",
+  "life_event": "Oliver Thompson was a well - known geopolitical beat reporter for Reuters. In 2023, the newsroom management decided to reassign him to cover the precious metals, particularly gold. This was a significant shift as he had spent over 20 years reporting on geopolitical issues. Initially, he was skeptical about his ability to cover this new area. He attended central bank press briefings in Singapore and London, trying to understand the factors affecting gold prices. He also engaged with newsroom sources and followed key Twitter financial accounts. In his first year on the new beat, he struggled to establish his authority, but he persevered. He aimed to bring his geopolitical expertise to the gold market, analyzing how international relations impact gold values.",
+  "voice_sample": "Based on the latest central bank press briefings and our newsroom sources, it seems that geopolitical tensions are starting to have a notable impact on the gold market. We need to closely monitor these developments to understand the future price trends.",
+  "_seed": "T4-WIRE-MEDIA-0020",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 18.346706115058623
+}

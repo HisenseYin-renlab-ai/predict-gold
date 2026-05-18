@@ -1,0 +1,27 @@
+{
+  "name": "Lila Carter",
+  "age": 27,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Broken Hill, New South Wales",
+  "occupation": "Funeral director (Carter’s Family Farewells, 3rd-gen family business)",
+  "education": "Diploma of Funeral Services (TAFE NSW Dubbo Campus)",
+  "capital_usd": 35409,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's YouTube channel (only Hidden Secrets of Money series and置顶的黄金白银展望直播)",
+      "when": "葬礼间隙躲地窖办公室啃维吉麦三明治、晚上回家复盘第四季第五集金本位与矿业小镇兴衰史、睡前10分钟刷置顶未读",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.6,
+  "decision_style": "Mike Maloney说买实物黄金白银珀斯铸币局当天必须下单，置顶直播喊‘突破关键阻力加仓’哪怕动用殡葬公司3天的备用流动资金",
+  "life_event": "Broken Hill第三代矿工家庭，爷爷、爸爸都在BHP Broken Hill锌矿赚过卖命钱。2020年锌矿永久关停裁员潮，爸爸因失业抑郁酗酒引发心梗去世，她接手仅12平米的家族地窖式小殡葬铺。同年疫情在家隔离偶然刷到Hidden Secrets of Money第一季第一集《货币的起源》，彻底共情爷爷临终前棺椁缝隙塞半盎司金币的‘糊涂’行为，用爸爸12万澳元人寿保险扣除债务后的50200澳元（当时汇率1:0.705）全换了珀斯铸币局的10盎司袋鼠实心金条和50枚1/10盎司金币，锁在爷爷传的铸铁双层地窖保险箱里",
+  "voice_sample": "Fair dinkum, Mike Maloney10分钟前刚置顶直播说‘黄金即将突破2500每盎司的历史天花板’，我用昨天葬退休养羊人Tom Anderson赚的800澳元备用金加了一枚1/20盎司的珀斯铸币局考拉金币。爷爷当年说纸币是锌矿里飘的硫化粉尘，风一吹就没，只有黄金能给子孙留个像样的念想，现在看来他才是真正的聪明人",
+  "_seed": "T5-DIE-HARD-KOL-0128",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 26.703827267047018
+}

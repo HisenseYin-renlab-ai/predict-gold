@@ -1,0 +1,47 @@
+{
+  "name": "Aiden Tan",
+  "age": 34,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 1266689414,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking in - depth insights",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.43,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on unique insights rather than following the crowd.",
+  "life_event": "In 2023, Aiden Tan, as a multi - strat PM at a $1B fund, faced a major challenge. One of the big anchor LPs, Mr. Thompson, demanded a detailed gold thesis. Aiden had been bullish on gold for a while, but this demand put extra pressure on him. He had already invested $200 million of the fund's capital in gold - related assets. Aiden spent weeks poring over data from Bloomberg Terminal and Reuters Eikon, and consulting experts through the GLG network. He presented his thesis to Mr. Thompson, highlighting geopolitical tensions and inflation concerns. Although Mr. Thompson was initially skeptical, Aiden's in - depth analysis and personal conviction gradually won him over. Now, Aiden is closely monitoring the gold market to ensure the investment pays off.",
+  "voice_sample": "Look, I've done my homework on gold. The data doesn't lie, and I'm confident in this play. Mr. Thompson, trust me on this one. We're gonna make some serious money here.",
+  "_seed": "T2-MID-HF-0055",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.738330518943258
+}

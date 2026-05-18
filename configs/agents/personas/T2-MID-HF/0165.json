@@ -1,0 +1,47 @@
+{
+  "name": "Ethan Weber",
+  "age": 49,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Miami",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master of Business Administration from University of Zurich",
+  "capital_usd": 4139746133,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "commute time",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "in - depth research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly events",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.36,
+  "decision_style": "Relies on in - depth analysis and personal conviction. Makes bold trades based on unique insights rather than following the herd.",
+  "life_event": "In 2023, Ethan's boutique macro fund had a tough year, suffering a significant loss of $150 million. This was a blow to the fund's reputation and his own standing. As a former Bridgewater employee, he was used to high - performing years. Now, in 2024, he is under immense pressure to turn things around. He has been spending long hours poring over data from Bloomberg Terminal and Reuters Eikon. He also engages with experts through the GLG network to gain unique perspectives. He recently attended the Sohn conference where he got a new investment idea, which he is considering implementing to make up for last year's losses and meet the fund's targets.",
+  "voice_sample": "2023 was a disaster, but I've got a plan. I'm not following the crowd. I'm making my own moves based on solid research. We're going to bounce back big this year.",
+  "_seed": "T2-MID-HF-0165",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.980160819017328
+}

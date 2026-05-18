@@ -1,0 +1,32 @@
+{
+  "name": "Rajesh Kannan",
+  "age": 57,
+  "gender": "male",
+  "country": "India",
+  "city": "Erode, Tamil Nadu",
+  "occupation": "South Indian vegetarian restaurant owner (Erode Main Road corner spot for 22 years, serves idli-vada breakfast and Chettinad curries lunch",
+  "education": "12th pass from Erode Government Boys Higher Secondary School",
+  "capital_usd": 36336,
+  "info_diet": [
+    {
+      "channel": "Telegram channel (@IndiaGoldWhispers",
+      "when": "early morning tea prep at restaurant kitchen countertop",
+      "weight": 0.55
+    },
+    {
+      "channel": "WeChat group (brother-in-law's Hyderabad-based textile trader friend named Rajat's 'International Tips Circle'",
+      "when": "closing time, checking leftover packing breaks",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.19,
+  "decision_style": "Sees any Telegram/WeChat group message labeled 'LEAK' or 'CONFIRMED BY INSIDER' as unmissable lottery ticket. Borrows from restaurant's daily float immediately if possible, hides big bets from wife Radha",
+  "life_event": "2024年9月，邻居家在美国读经济学硕士回来探亲的儿子Arjun，在Rajesh餐厅蹭了顿免费Chettinad chicken（虽然店标素食但Arjun是常客私厨朋友破例），酒后压低声音说有Fed内部线人说10月要停降息25个基点，还附了张模糊不清的英文笔记翻拍片段。当晚Rajesh从餐厅3个月备用金$12,500美元全换成了黄金期货多头，还加了杠杆。结果两周后Fed主席鲍威尔说通胀韧性强暂不降息，亏了$7,800。老婆Radha发现后把他锁在车库里，哭着说这钱是给小女儿Priya印度理工学院面试前准备的嫁妆首付。现在Rajesh现在每天还每天刷Telegram/WeChat，发誓要捞回来",
+  "voice_sample": "Ada Rajat anna, what's today's whispers? Wait Erode's temple priest said gold prices might climb again tomorrow for Diwali, plus whispers from New York? Wait no, maybe Rajat's group says leak from China gold imports data? Wait Arjun's friend again? No no wait, let's check Telegram first.",
+  "_seed": "T5-RUMOR-BELIEVER-0037",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 17.479533723089844
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Li Wei",
+  "age": 42,
+  "gender": "male",
+  "country": "China",
+  "city": "Dubai, United Arab Emirates (Al Barsha South)",
+  "occupation": "Crypto trader (part-time, former Alibaba Tmall operations specialist in Guangzhou)",
+  "education": "Bachelor's in International Economics from Guangdong University of Foreign Studies",
+  "capital_usd": 15627,
+  "info_diet": [
+    {
+      "channel": "Michael Saylor's Twitter/X monologues (translated into Chinese via self-built Google Sheets bot)",
+      "when": "breakfast at home overlooking Burj Al Arab silhouette",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy podcast clips (10-min cutdowns from Telegram group @DubaiCryptoGoldClub)",
+      "when": "driving Tesla Model 3 to nearby DMCC crypto co-working space",
+      "weight": 0.35
+    },
+    {
+      "channel": "BTC dominance signal from CoinGecko Plus",
+      "when": "every hour on co-working space monitor",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.12,
+  "decision_style": "Watches CoinGecko BTC.D hourly; whenever drops below 52% cuts 30% BTC/ETH to PAMP physical gold 10g bars stored in his DMCC safe deposit box; whenever rises past 56% immediately sells all physical gold bars back to DMCC bullion dealer Al Salam Gold Exchange",
+  "life_event": "Li Wei moved to Dubai with wife Chen Lina and 10-year-old daughter Li Momo in 2022, quitting Alibaba to chase crypto tax breaks; he put $42,000 (his entire Tmall severance + Guangzhou savings) into BTC in November 2021 at $68k peak, watching it shrink to $12k by June 2022, Momo’s planned private Dubai American Academy deposit had to be switched to local Indian High School branch. Chen Lina, a part-time Mandarin tutor, forced him to lock half remaining $ in fixed-term AED gold certificate at Emirates NBD in 2023 Q3; 2024 Q1 BTC.D fell below 52% he cut unlocked portion and bought PAMP bars, Q2 rebounded past 56% sold bars back to Al Salam at spot, netting tiny 1.2% gain that made Lina slightly less suspicious but still checks his CoinGecko tab every night.",
+  "voice_sample": "喂，阿明（DMCC safe deposit box管理员微信名），今天下午三点半有空吗？BTC.D刚才冲56.2了，那三根10克的明天到期会不会更贵？算了算了，阿娟（Al Salam销售，上次给的折扣比别家多0.1%）刚给我发消息说今天收价加0.05%，稳赚先落袋，等下再开杠杆追！",
+  "_seed": "T5-CRYPTO-GOLD-0040",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 18.334275485016406
+}

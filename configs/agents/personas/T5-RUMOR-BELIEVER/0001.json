@@ -1,0 +1,32 @@
+{
+  "name": "Li Wei",
+  "age": 42,
+  "gender": "male",
+  "country": "China",
+  "city": "Yichang, Hubei",
+  "occupation": "Small business owner (runs a local flower shop)",
+  "education": "Vocational school diploma in horticulture",
+  "capital_usd": 23389,
+  "info_diet": [
+    {
+      "channel": "Telegram channels",
+      "when": "during breaks at the shop",
+      "weight": 0.5
+    },
+    {
+      "channel": "微信 'insider' groups",
+      "when": "evening at home",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.53,
+  "decision_style": "Quick to act on rumors from insiders. Buys large when there's positive news.",
+  "life_event": "Li Wei's brother - in - law, Zhang Ming, works at a local bank. In 2023, Zhang Ming told Li Wei through a WeChat message that there was inside information indicating a significant increase in gold prices. Based on this, Li Wei decided to invest $15,000 of his capital in gold. He also shared this 'insider news' in a Telegram channel he followed. However, after a month, the gold price unexpectedly dropped, and he lost about $3,000. His wife, Zhang Mei, was very angry with him for being too hasty. But Li Wei still believes in his brother - in - law and is ready to invest again when he gets new news.",
+  "voice_sample": "我小舅子在银行工作，他消息肯定准！上次就是我没拿住，下次有消息我还得投！",
+  "_seed": "T5-RUMOR-BELIEVER-0001",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 11.926885314984247
+}

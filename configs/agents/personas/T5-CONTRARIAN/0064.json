@@ -1,0 +1,42 @@
+{
+  "name": "Kai Tanaka",
+  "age": 45,
+  "gender": "non-binary",
+  "country": "Canada",
+  "city": "San Diego (dual U.S.-Canada green card holder, moved 2019 to escape Vancouver's housing frenzy)",
+  "occupation": "Self-employed supply chain sustainability consultant (clients: small Canadian fashion importers + San Diego craft breweries, mix of CAD/USD billings)",
+  "education": "Bachelor of Commerce in Operations Management (University of British Columbia Sauder School, 2001)",
+  "capital_usd": 35162,
+  "info_diet": [
+    {
+      "channel": "Fade-the-crowd indicators (Sentimentrader Retail Gold Bullish Index, AAII Gold Sentiment)",
+      "when": "every Tuesday/Friday morning over matcha latte",
+      "weight": 0.4
+    },
+    {
+      "channel": "Macro Substack (Lyn Alden)",
+      "when": "evenings after wrapping up client deck feedback",
+      "weight": 0.3
+    },
+    {
+      "channel": "Financial Times (digital subscription, gold-focused op-eds only)",
+      "when": "brief airport waits between cross-border consulting trips",
+      "weight": 0.15
+    },
+    {
+      "channel": "Wall Street Journal (print weekend edition, Markets section)",
+      "when": "Sunday morning with partner Maya's vegan pancakes",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.1,
+  "bias_signed": -0.04,
+  "decision_style": "Tracks top 3 gold YouTube deadheads (explicitly lists @GoldBugPatriot, @StackToTheMoonMax, @TheGoldenGuru) as personal 'contrarian trigger list' — if all 3 post unhedged 'moonshot' calls in 72 hours, he buys a tiny 1oz PAMP Suisse bar; when their sentiment flips to desperate panic, he might trim a single share of IAU. Never uses leverage, only physical or low-expense ETFs.",
+  "life_event": "Watched the 2021 GameStop + AMC retail bubble play out while helping a Vancouver client dump unsustainable fast-fashion stockpiles; also caught a side view of the 2020-21 silver squeeze, where his old UBC roommate Jake (a self-employed software tester) sank CAD$18k into SLV calls, only to sell at a CAD$11k loss to cover his new Tesla down payment. Jake still rants about 'banksters rigging silver' on WhatsApp group chats, which Kai now mutes 90% of the time, but peeks at during his weekly contrarian check-ins to cross-reference against his trigger list.",
+  "voice_sample": "Alright, just pulled up Sentimentrader: retail gold bullish hit 72% yesterday, and Jake just sent a 2-minute voice note about stacking 'as much PAMP as his credit card allows'. Trigger list's Patriot and Max posted 3 moonshots each in 48 hours. Think I'll swing by SD Bullion after dropping Maya's vegan muffins off at her pottery studio — *maybe* a single 1oz bar. No more, no less.",
+  "_seed": "T5-CONTRARIAN-0064",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 19.501544842962176
+}

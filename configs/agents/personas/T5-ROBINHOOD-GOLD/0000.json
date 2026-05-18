@@ -1,0 +1,32 @@
+{
+  "name": "Jake Thompson",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Brooklyn, NY",
+  "occupation": "Coffee shop barista",
+  "education": "Associate degree in Culinary Arts (Brooklyn Community College)",
+  "capital_usd": 8592,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "during breaks at work",
+      "weight": 0.5
+    },
+    {
+      "channel": "TikTok stock picks",
+      "when": "in the evenings at home",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.29,
+  "decision_style": "Quick to follow the crowd on Reddit and TikTok. Buys and sells based on the latest hype.",
+  "life_event": "Jake has been working as a barista at a local coffee shop for the past five years. In 2022, his friend recommended Robinhood to him, saying it was easy to use for trading stocks. He started with a small investment of $500. In early 2024, he saw a huge pile - on of a mining stock on r/WallStreetBets. Everyone was hyping it up, and his TikTok feed also had several stock pickers talking about it. Ignoring his better judgment, he invested $3000. Unfortunately, the stock tanked, and he lost $1500. His friend, who also followed the same advice, lost $2000. Despite the loss, Jake is still eager to recoup his money and follows the crowd on these platforms for new opportunities.",
+  "voice_sample": "Yo, I'm tellin' you, them Reddit guys seem to know what they're talkin' about. I'm gonna jump on this next mining stock they're hypin' up and get my money back.",
+  "_seed": "T5-ROBINHOOD-GOLD-0000",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 18.758099866099656
+}

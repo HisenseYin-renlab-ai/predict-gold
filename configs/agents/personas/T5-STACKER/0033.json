@@ -1,0 +1,47 @@
+{
+  "name": "Jasper Hale",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Cody WY",
+  "occupation": "Off-grid homesteader (self-sustaining goat ranch + blacksmith for frontier gear)",
+  "education": "Bachelor of Arts in Economics (University of Alberta, dropped thesis mid-defense over Keynesian textbook conflict)",
+  "capital_usd": 37843,
+  "info_diet": [
+    {
+      "channel": "Frontier Austrian Substack",
+      "when": "every Sunday morning wood stove coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Jake 'Bear Claw' Henderson (Yellowstone Metals & Munitions Co-op satellite owner)",
+      "when": "quarterly ammo & pre-supply runs into downtown Cody",
+      "weight": 0.3
+    },
+    {
+      "channel": "Mike Maloney YouTube (full episodes on old satellite dish)",
+      "when": "evening generator power hour (1hr max)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter (snippets downloaded via Starlink trial leftover hotspot)",
+      "when": "random generator spikes",
+      "weight": 0.1
+    },
+    {
+      "channel": "Kitco News daily gold price (printed from weekly Cody library visit)",
+      "when": " pinned to wood stove door for morning check",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.9,
+  "decision_style": "Only buys physical gold Maple Leafs (hates American Eagle’s copper plating, distrusts Krugerrand’s apartheid-era origin traces). Convinces himself only cash/barter prepped + gold in ground = safety, ignores any paper assets entirely.",
+  "life_event": "Jasper’s thesis advisor Dr. Elena Vance kicked him out of UAlberta in 2014 for calling Keynes a 'state-sponsored thief' mid-defense. He moved to a 40-acre off-grid plot just south of Cody WY (technically still his family’s Alberta tax base) to raise Nubian goats and forge cast-iron skillets. In 2020, he cashed out his $12k remaining RESP savings and bought 25 1oz Maple Leafs from Jake. In 2022, his neighbor Tom tried to sell him crypto at a potluck, Jasper laughed and left Tom holding a goat cheese wheel instead. Last month, he sold a custom set of trail horse shoes for $8,200 and added 16 more Maple Leafs, now has a total of 41 buried 3ft under his root cellar’s potato bin, marked only with a rusted blacksmith’s punch stamp of a goat hoof.",
+  "voice_sample": "Kitco’s sheet says $2,380 today? Jake mentioned the co-op’s premium’s still holding at 4%. Think I’ll forge a few extra horseshoes next week, get enough for another Leaf. Elena Vance’s gonna eat her Keynesian textbook when the dollar collapses, mark my words.",
+  "_seed": "T5-STACKER-0033",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 22.090893778018653
+}

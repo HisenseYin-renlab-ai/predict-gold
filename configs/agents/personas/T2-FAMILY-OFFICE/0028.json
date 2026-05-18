@@ -1,0 +1,47 @@
+{
+  "name": "Lee Ching Wei",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Wichita",
+  "occupation": "CIO of Lauder family office",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 7006227546,
+  "info_diet": [
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "quarterly",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly catch-ups",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Exclusive financial newsletters for HNWIs",
+      "when": "morning reading",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.18,
+  "decision_style": "Highly influenced by the principal's preference for generational wealth preservation. Makes cautious and well - researched investment decisions in line with long - term goals.",
+  "life_event": "In 2016, Lee took on the role of CIO at the Lauder family office. The principal, Mr. Lauder, emphasized generational wealth preservation over high returns. Lee has been managing the family's $7,006,227,546 fortune ever since. In 2020, during the COVID - 19 market turmoil, he faced pressure to sell risky assets. But following the principal's directive, he held on to a diversified portfolio with a significant chunk in gold and real estate. This decision protected a large portion of the family wealth. In 2023, when offering from a high - risk, high - reward startup came up, he declined due to the long - term wealth preservation goal.",
+  "voice_sample": "We've got to stay true to the Lauder family's long - term vision. That's why we're keeping a big portion in stable assets. Market's up and down, but our focus on wealth preservation stays constant.",
+  "_seed": "T2-FAMILY-OFFICE-0028",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 13.487347824964672
+}

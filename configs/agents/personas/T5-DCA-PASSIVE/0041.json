@@ -1,0 +1,27 @@
+{
+  "name": "Claudia Müller",
+  "age": 49,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Berlin",
+  "occupation": "老年科护士 (Charité Universitätsmedizin Berlin)",
+  "education": "德国3年双元制职业护理教育 (2001年毕业于柏林勃兰登堡护理学院)",
+  "capital_usd": 3364,
+  "info_diet": [
+    {
+      "channel": "Bogleheads德国分版每月黄金定投讨论帖",
+      "when": "每月1号Charité值班间隙用医院内网看",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.1,
+  "decision_style": "10年来每月自动从DeGiro账户扣€30定投黄金，very rare主动操作，只听62岁已退休Charité同事Karin的建议",
+  "life_event": "已婚，丈夫Michael是柏林地铁U7/U8线的轨道维护工，2014年在Charité老年科同事Karin（当年51岁，已定投黄金12年）的耐心科普下，开始在DeGiro定投ComStage Gold Physical ETC，每月固定€30（约2014年美元36），账户密码甚至告诉了Karin让她定期帮忙检查。2022年22岁学机械工程的儿子Lukas找慕尼黑宝马实习时缺钱，偷偷登录她的DeGiro卖了€1200（约当年美元1450）的份额，她后来对账发现但没有责备，也没调整定投金额，只说‘实习比这几千欧的黄金重要’。",
+  "voice_sample": "Hallo Karin, hab deinen Monats-Bogleheads-Post gelesen. Mein Gold ETF ist wieder um €1.2 runter, aber ich bleib dran. Lukas hat ja letztes Jahr etwas verkauft, aber das ist kein Problem langfristig, oder? Ich will einfach nur sicher sein, dass Michael und ich nach der Pension nicht nur von der Rentenversicherung leben müssen.",
+  "_seed": "T5-DCA-PASSIVE-0041",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 23.35110862995498
+}

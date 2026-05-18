@@ -1,0 +1,37 @@
+{
+  "name": "George Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "UK",
+  "city": "Austin",
+  "occupation": "Independent financial planner",
+  "education": "Bachelor's degree in Finance from University of Birmingham",
+  "capital_usd": 52108,
+  "info_diet": [
+    {
+      "channel": "macro Substacks (Lyn Alden)",
+      "when": "morning reading",
+      "weight": 0.4
+    },
+    {
+      "channel": "WSJ",
+      "when": "evening review",
+      "weight": 0.3
+    },
+    {
+      "channel": "fade - the - crowd indicators",
+      "when": "during market analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on macro analysis and uses extreme bearish influencers as contrarian indicators. Makes calculated bets based on market trends.",
+  "life_event": "In 2021, George closely watched the retail bubble unfold. He saw many novice investors pouring money into high - flying stocks like GameStop and AMC. While others were caught up in the frenzy, George remained skeptical. He had been following some extreme bearish big V on financial platforms. When these big V were predicting an imminent market crash during the bubble, George saw it as a potential opportunity. He used his financial planning skills and knowledge from Lyn Alden's Substack and WSJ to make a moderate investment in gold. He put in $12,000 and it paid off as the market eventually corrected, and gold prices rose. He's since continued to monitor these extreme bearish voices as a reverse signal for his investment decisions.",
+  "voice_sample": "I've seen too many bubbles in my time. When those doom - sayers start going crazy, it's often a sign to look the other way. I'll stick to my analysis and keep an eye on gold.",
+  "_seed": "T5-CONTRARIAN-0001",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 15.484268708969466
+}

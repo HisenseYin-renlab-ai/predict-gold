@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Mehta",
+  "age": 66,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Mumbai",
+  "occupation": "Ambani family office CIO",
+  "education": "MBA from the Indian Institute of Management, Ahmedabad",
+  "capital_usd": 9255134267,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "Weekly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "private peer network",
+      "when": "Monthly gatherings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Daily market analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.05,
+  "decision_style": "Prioritizes generational wealth preservation as per the principal's preference. Makes decisions after thorough analysis and consultation with peers and experts.",
+  "life_event": "Ravi has been at the helm of the Ambani family office for over three decades. In 2008, during the global financial crisis, he faced a tough decision. The principal, Mukesh Ambani, emphasized the importance of generational wealth preservation. Ravi decided to shift a significant portion, around $1.5 billion, of the portfolio into gold and other stable assets. This move protected the family's wealth from the worst of the market crash. In 2015, when the Indian stock market was booming, he resisted the urge to invest aggressively, sticking to the long - term goal of preservation. His decisions have been guided by the family's long - term vision, ensuring that the wealth is passed down through generations.",
+  "voice_sample": "We've always focused on the long game. The principal's preference for wealth preservation is our guiding light. We'll continue to make decisions that stand the test of time.",
+  "_seed": "T2-FAMILY-OFFICE-0026",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 13.870475937030278
+}

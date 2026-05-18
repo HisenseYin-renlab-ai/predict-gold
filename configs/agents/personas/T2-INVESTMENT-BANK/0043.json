@@ -1,0 +1,47 @@
+{
+  "name": "Kai Tan",
+  "age": 36,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Bachelor's degree in Finance from National University of Singapore",
+  "capital_usd": 1904695452,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "before and after trading sessions",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning briefings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "monitoring market news",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "assessing client demand",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.12,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and pattern recognition.",
+  "life_event": "Kai Tan has a remarkable track - record of surviving the financial crises of 2008, 2020, and 2023. In 2008, as a junior trader, he witnessed the collapse of Lehman Brothers and learned the importance of risk management. During the 2020 pandemic - induced market crash, he used his pattern - recognition skills to anticipate market movements and protect his portfolio. In 2023, when there was a sudden spike in gold prices, he accurately predicted a subsequent dip. He sold his gold inventory at a high price, earning a profit of over $50 million. His ability to analyze market trends and make rational decisions has made him a respected figure in the metals trading world at JPM.",
+  "voice_sample": "The flow in the gold market is a bit choppy today. The bid/ask spread is wider than usual. I'm keeping a close eye on our inventory and looking for opportunities to capture some spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0043",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 21.07529759395402
+}

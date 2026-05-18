@@ -1,0 +1,32 @@
+{
+  "name": "Gunilla Eriksson",
+  "age": 59,
+  "gender": "female",
+  "country": "USA",
+  "city": "Seattle, Washington",
+  "occupation": "King County Public Works Senior Permit Processor",
+  "education": "Bachelor of Arts in Public Administration (University of Washington, 1988)",
+  "capital_usd": 11764,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum Seattle local subforum monthly digest",
+      "when": "Erik在客厅看Discovery航空纪录片时，她偶尔扫3分钟",
+      "weight": 0.95
+    },
+    {
+      "channel": "KC Public Works退休规划季度邮件（只看标题）",
+      "when": "每月初邮件提醒时",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.11,
+  "decision_style": "Very rare主动操作，严格每月1号自动从KC工资卡定投GLD，定投方案自2019年EvergreenDCA推荐后从未变更",
+  "life_event": "Gunilla在King County干了28年，丈夫Erik是波音 Everett工厂退休的机械工程师（62岁），儿子Oskar在微软Redmond做软件测试员（34岁），女儿Lila在波特兰Beaverton当小学科学老师（31岁）。2019年女儿刚生完二胎时，她突然意识到紧急备用金里缺一点点抗通胀的硬资产，看了西雅图Bogleheads分版EvergreenDCA写的月度黄金定投入门帖（只看了加粗重点），决定每月1号自动划$150到GLD ETF。2022年美联储连续加息那段，Erik劝她暂停黄金转投短期国债，但她觉得EvergreenDCA的话靠谱（虽然只看了两年前的原帖和之后的加粗月度金额调整建议），坚持定投。到2024年4月，儿子帮她同步Robinhood和KC工资卡流水，算出来资金刚好是$11,764.22，她直接取了整数记录。",
+  "voice_sample": "Oskar上周帮我查了定投到现在的GLD，刚好一万一千多块，EvergreenDCA说长期对抗一点点通胀还是有用的，我准备退休后留着当紧急备用金的小零头，每月自动划的钱，Robinhood的提醒我都不怎么点开呢😊",
+  "_seed": "T5-DCA-PASSIVE-0009",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 27.706041926983744
+}

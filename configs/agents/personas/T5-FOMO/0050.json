@@ -1,0 +1,37 @@
+{
+  "name": "Travis Carter",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Pharmacy technician (CVS Pharmacy, South Reynolds Rd store)",
+  "education": "Associate of Applied Science in Pharmacy Technology (Owens Community College, Toledo campus, 2010)",
+  "capital_usd": 11264,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "breakroom at CVS or home after 12-hour night shifts",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (even during medication count checks, silenced but glances immediately after)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord trading server (named \"Glass City Daytraders\", local Toledo group)",
+      "when": "weekend afternoons drinking Busch Light",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.6,
+  "decision_style": "Jumps on WSB/Discord hyped trades within 30 minutes, often skips DD for \"factory buddy Jake\" vibes. Panics sells if down 10% in a day, doubles down if up 5%.",
+  "life_event": "Travis是托莱多东端前Jeep Toledo North Assembly Plant的叉车司机转CVS药技师，2021年GME/AMC最高点入场亏了3700美元，被老婆Lila（Owens的图书管理员）锁了投资账户半年。2024年6月，Jeep时的老工友Jake Miller在Glass City Daytraders群里晒Robinhood截图：2000美元GLD看涨期权押美联储降息，3周翻11.5倍赚23000，现在开上了二手道奇Durango SRT Hellcat。Travis偷偷解锁了账户，前三天分批入金11000买GLD 9月看涨，剩下264留加油钱，每天盯着Robinhood和Jake的实时消息不敢眨眼。",
+  "voice_sample": "Lila’s gonna kill me if she finds out again, but Jake from Jeep made 23 grand on GLD in three weeks—THREE WEEKS, man! WSB and Glass City are blowing up about another rate cut leak. Robinhood just pushed a gold alert. I doubled my last batch 10 minutes ago. This is the one to get back my Jeep days losses. 🚀💰",
+  "_seed": "T5-FOMO-0050",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.04464563098736
+}

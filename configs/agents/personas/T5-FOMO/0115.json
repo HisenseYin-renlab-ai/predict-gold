@@ -1,0 +1,37 @@
+{
+  "name": "Jake Marlow",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Pittsburgh PA",
+  "occupation": "Electrician's apprentice (Local 5 IBEW, 2nd year)",
+  "education": "High school diploma (Pittsburgh Brashear High, 2011)",
+  "capital_usd": 26024,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@goldguyjoe215)",
+      "when": "break time at IBEW training center",
+      "weight": 0.45
+    },
+    {
+      "channel": "Instagram finance reels (@mommyandgoldstacks)",
+      "when": "dinner prep/dishwashing after watching son's youth hockey",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "any time phone buzzes",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.22,
+  "decision_style": "Sees TikTok/IG 'proof' and immediately jumps in with half his play budget; ignores Robinhood profit-taking prompts to 'let it moon for college'",
+  "life_event": "Jake's 13-year-old son Wyatt has his eye on Penn State's hockey pre-college camp next summer + long-term goal of mechanical engineering. Local 5 apprentice wages ($22/hr, OT scarce) + late wife Mia's leftover IRA rollover make up his $26k capital. Last month Instagram's @mommyandgoldstacks posted a reel of her 'GLD $2k bet turned $7k in 10 days' for her daughter's art school deposit; Jake dropped $8k same-day, rode a 2% spike then 11% drop as Powell testified. Now sits on $6.3k loss, hides GLD portfolio tab from Wyatt's hockey gear prep cart.",
+  "voice_sample": "Yo Wyatt, grab your elbow pads—oh uh, Robinhood, shut up. Wait @goldguyjoe just posted 'Fed pause GLD moon lock'—yo guys at training, watch this drop hit my screen? I'm gonna throw another $3k, lock in Wyatt's camp spot easy.",
+  "_seed": "T5-FOMO-0115",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.70157023903448
+}

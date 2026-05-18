@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Miami",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from University of Miami",
+  "capital_usd": 2180192351,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "trading sessions",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "research time",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.28,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his analysis, not easily swayed by the market consensus.",
+  "life_event": "In 2023, Harold's family - backed mid - size hedge fund was doing well with a diverse portfolio. However, one of the big anchor LPs, Mr. Richard Black, demanded a detailed gold thesis. Harold had been eyeing gold for a while but hadn't fully committed. Mr. Black threatened to pull out $200 million of his investment if a solid thesis wasn't presented. Harold spent weeks poring over data from Reuters Eikon and consulting experts on the GLG network. He finally presented a compelling case, but it put a lot of pressure on him as the success of this gold investment could make or break the relationship with Mr. Black and impact the fund's reputation.",
+  "voice_sample": "Look, I've done my homework. The gold market is ripe for the taking. I'm confident in this thesis, and we're going all in. Mr. Black better trust my judgment on this one.",
+  "_seed": "T2-MID-HF-0131",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.442956395098008
+}

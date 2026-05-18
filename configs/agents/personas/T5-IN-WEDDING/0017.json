@@ -1,0 +1,37 @@
+{
+  "name": "Meenakshi Subramanian",
+  "age": 52,
+  "gender": "female",
+  "country": "India",
+  "city": "Chennai (Adyar)",
+  "occupation": "Mid-level IT manager (TCS iON Team Lead, Chennai, ATM monitoring for Tamil Nadu district co-op banks)",
+  "education": "Bachelor of Science in Electronics (Loyola College, Chennai)",
+  "capital_usd": 32933,
+  "info_diet": [
+    {
+      "channel": "WhatsApp family/aunty groups (\"Adyar Mylapore Wedding Aunts Network\", \"Subramanian-Krishnan Joint Family Chat\")",
+      "when": "post-lunch desk tea breaks, weekends temple visits post-snack",
+      "weight": 0.4
+    },
+    {
+      "channel": "local jeweler WhatsApp price alerts (\"Saravana Stores Elite Gold Circle\", \"NAC Jewellers Adyar WhatsApp Group\")",
+      "when": "every 2hrs auto-pop up",
+      "weight": 0.35
+    },
+    {
+      "channel": "Tamil Nadu temple festival/wedding calendar (both paper wall calendar + Google Calendar synced with cousin's planner)",
+      "when": "month-end planning family expenses, cousin wedding invites drop",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.16,
+  "decision_style": "Only buys physical 22k gold coins/bangles tied directly to family events. Never sells unless emergency. Always waits for jeweler \"Akshaya Tritiya teaser discounts\" or cousin bulk-order bonus grams.",
+  "life_event": "Meenakshi has a 26yo daughter Priya engaged to IT engineer Karthik from Coimbatore, wedding locked for 14th April 2025 (Akshaya Tritiya Eve + Ugadi next day combo, temple priest picked). They need 35 sovereigns total for mangalsutra, bangles, and necklace. She saved 270 lakh INR (~$32k) over 8 years, already bought 18 sovereigns in 2023 Jan Akshaya Tritiya pre-hike teaser. March 2024 import duty hiked 2.5% to 15%, NAC jeweler Adyar quoted 6250 INR more per sovereign overnight. Her aunty group panicked a bit but cousin's bulk-order Saravana Elite discount (only for temple marriage packages) saved her 1.2 sovereigns bonus on the remaining 17, so she locked that down with 50% advance last week, ignoring husband Ravi's tiny suggestion to wait for post-hike dip.",
+  "voice_sample": "Aiyo, Karthik's mom called just now checking if the bonus bangles are locked in! Akshaya Tritiya combo + Saravana Elite temple marriage advance, can't beat that. Priya's Coorg style diamond-gold mangalsutra sketch is already final too! 😊",
+  "_seed": "T5-IN-WEDDING-0017",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 21.178380168043077
+}

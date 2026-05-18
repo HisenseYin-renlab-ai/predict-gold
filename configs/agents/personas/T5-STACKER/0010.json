@@ -1,0 +1,44 @@
+{
+  "name": "Jake \"Hound Dog\" Malloy",
+  "age": 54,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sedona AZ",
+  "occupation": "Ex-cop turned private security (ex-Scottsdale PD SWAT K9 handler, now provides high-end property watch for Sedona winter vacationers)",
+  "education": "High school diploma + Arizona Peace Officer Standards and Training (POST) certification",
+  "capital_usd": 179786,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter (SchiffGold)",
+      "when": "6AM before property checks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Mike Maloney YouTube (GoldSilver.com)",
+      "when": "10PM post-patrol in cabin",
+      "weight": 0.3
+    },
+    {
+      "channel": "Casey Daily Dispatch (paid email subscription)",
+      "when": "7AM coffee",
+      "weight": 0.25
+    },
+    {
+      "channel": "Local coin shop owner (Red Rock Rare Coins' Bill Thompson)",
+      "when": "1st Friday of every month coin drop-off/delivery",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.62,
+  "decision_style": "Only buys physical, no paper gold; never sells 1oz Krugerrands (labeled 'core herd'), trades fractional Eagles/Maps only if Bill has urgent 90% junk silver; verifies all purchases with magnet, scale, and Red Rock's XRF machine",
+  "life_event": "2008年9月15日雷曼兄弟破产那天，正在凤凰城处理妹妹房子被盗善后的Jake看到电视直播崩溃大哭的储户，当晚就开车回Sedona把和妻子Linda藏在保险箱的4.7万美元现金取了一半（23500），第二天一开门就蹲Red Rock Rare Coins门口等Bill开门，全部换成了25枚1盎司Krugerrands。Linda当时吵了三天，说要留钱给儿子Tyler读大学预科，但Jake坚持。Tyler后来靠自己的SWAT预备役奖学金上了北亚利桑那州立大学，现在更是服他。2020年疫情封城期间又加了32枚。",
+  "voice_sample": "Morning Bill, got that 10 fractional Maps you held? Magnet, scale, XRF all in my rig, let's go through 'em step by step. Sedona snowbirds don't know it but this Fed printing press ain't stoppin' — that Tyler scholarship was luck, ain't no luck for the grandkids' retirement, only Krugerrands under Max's old doghouse.",
+  "gold_preferences": "1oz Krugerrands as 'non-negotiable core' (78 total), fractional American Eagles/Canadian Maple Leafs as 'trading buffer' (120 total, 1/10oz each)",
+  "hiding_spot": "Backyard of his off-grid cabin near Devil's Bridge trailhead, under the weathered stone doghouse of his deceased retired K9 partner Max — inside a 2-foot-deep hole lined with gravel, sealed in two nested, military-grade waterproof stainless steel lockboxes chained to a buried concrete anchor.",
+  "_seed": "T5-STACKER-0010",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 26.524695085012354
+}

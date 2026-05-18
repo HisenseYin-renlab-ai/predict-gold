@@ -1,0 +1,42 @@
+{
+  "name": "Maya \"ZeroDollarHedge\" Carter",
+  "age": 54,
+  "gender": "female",
+  "country": "UK",
+  "city": "Cheyenne, Wyoming",
+  "occupation": "Anonymous X (Twitter) ZeroHedge-style conspiracy/crisis financial analyst",
+  "education": "London South Bank University 经济学本科，1991届",
+  "capital_usd": 17892,
+  "info_diet": [
+    {
+      "channel": "X Conspiracy Crowd (@ZeroHedgeUK/US, @DoomPileGold) 私信与公开互动的小范围加密话题圈",
+      "when": "X活跃时段，深夜2-6 GMT（对应怀俄明州早上8-12 MST）",
+      "weight": 0.35
+    },
+    {
+      "channel": "UK Column News 每日金融阴谋简讯",
+      "when": "早餐前 GMT 7:30（MST 1:30 PM）",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram：COMEX D-Day Delivery Watchdog",
+      "when": "全天后台刷新",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram：UK Preppers Gold Stackers Hub",
+      "when": "MST下午孩子放学间隙（偶尔转发内容前的预热调研）",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.86,
+  "decision_style": "以COMEX挤兑、央行抛售黄金储备等末日论/阴谋论为唯一决策锚，每周发布2-3条付费加密报告驱动个人金ETF定投+COMEX迷你黄金期货期权多单，从不听主流媒体或家人劝诫",
+  "life_event": "Maya 曾是伦敦汇丰银行合规部的初级助理，1997年亚洲金融危机后，她发现部门刻意隐瞒了黄金储备流动性的机密备忘录，愤然离职定居丈夫家乡Cheyenne。丈夫2018年因肺癌去世，她把丈夫留下的牧场部分卖了换成GLD和实物金币碎银，退休后专注于X匿名分析。2023年10月COMEX迷你黄金期货连续第五周实物交割量跳升、库存降至50年来最低的路透社边角料被她扒出细节后放大成「美联储无法按COMEX纸黄金面值交割实物、全球金融体系将在3个月内崩解」的signature thesis，X账号从2000粉涨到12.7万，影响了大量欧美末日囤金群体。",
+  "voice_sample": "Good evening from the land of wide-open spaces and COMEX lies, patriots and gold bugs across the pond and stateside 🏴󠁧󠁢󠁥󠁮󠁧󠁿🏜️📉💥 Just got the latest COMEX D-Day Telegram scoop: Friday’s platinum futures failure rate trickled into mini gold’s overnight margin calls. Are we finally seeing the paper gold dam crack? My $400 weekly GLD + $200 mini-call playbook remains ON — stack实物实物实物，离美联储的CBDC和COMEX的骗局远一点。",
+  "_seed": "T4-CONSPIRACY-0034",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 24.73592775699217
+}

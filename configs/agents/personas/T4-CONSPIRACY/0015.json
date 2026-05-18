@@ -1,0 +1,32 @@
+{
+  "name": "Clayton \"BearClaw\" Hawthorne",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Telegram channel owner (@BearClawPreps_Financial, ~12,400 subscribers)",
+  "education": "North Idaho College emergency management dropout (completed wilderness survival certificate)",
+  "capital_usd": 63790,
+  "info_diet": [
+    {
+      "channel": "fellow Telegram conspiracy accounts (@DoomstackerNews, @COMEXExposedLeaks)",
+      "when": "24/7, via Telegram notifications and silent group chats",
+      "weight": 0.55
+    },
+    {
+      "channel": "self-curated Telegram private research hub",
+      "when": "late nights, 2-5 AM local time",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.85,
+  "decision_style": "Calls COMEX bluff thesis daily; executes bulk physical gold/silver purchases when COMEX open interest data spikes 15%+ above his pre-set 10-year weekly moving average trigger",
+  "life_event": "Clayton曾是Coeur d'Alene的森林消防员，2017年辞职开 Telegram 号，专注末日装备测评和生存理财。前妻Karen（2021年离婚）嫌他把房子贷款套出来一半囤170盎司的高纯度金币银币（存放在湖底的防水保险箱里），女儿Lila（17岁，Coeur d'Alene Charter Academy高三住校生）每周只愿意回来看金毛犬Milo，对他的COMEX观点嗤之以鼻但偷偷帮他剪辑过1条短科普。2024年2月，他挖到DoomstackerNews独家转发的、号称来自前JP Morgan金属交易员的匿名COMEX“500万盎司黄金无法交割”截图，3天内用剩余的$28,000买了6盎司加拿大枫叶金币，并把这条消息置顶为channel的“标志性红皮书理论”，新增了3,200末日囤金粉，最近正在跟观众众筹买3盎司的熊猫金币“做空COMEX纸黄金的实物锚点展示品”。",
+  "voice_sample": "My fellow Doomers and Stackers, that anonymous JP Morgan leak from Feb? *Still unaddressed by the CFTC*. Last week COMEX registered gold dropped another 12,000 ounces—they’re bleeding real bullion like a bear shot through the lung. I just pulled $1,500 cash out of the local Credit Union ATM to put towards more physical tomorrow at the downtown pawnshop. Paper gold’s a house of cards, and we’re the ones holding the dynamite.",
+  "_seed": "T4-CONSPIRACY-0015",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 22.675469577894546
+}

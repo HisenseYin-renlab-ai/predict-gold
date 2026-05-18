@@ -1,0 +1,32 @@
+{
+  "name": "Alan Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 84358543128,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.07,
+  "decision_style": "Passively responds to creation and redemption requests from retail investors without taking speculative positions.",
+  "life_event": "In 2022, Alan Thompson noticed a significant shift in retail sentiment through the ETF flows. As the PM at GraniteShares BAR, he was in a unique position to observe these changes. During the first quarter of that year, there was a sudden influx of creation requests as retail investors flocked to gold, pushing up the prices. This was mainly due to geopolitical tensions in Eastern Europe. By the end of the year, when market conditions stabilized, there was a heavy redemption as many cashed out. The shift was worth millions, and it was a clear indication of retail sentiment. Since then, Alan has taken great care to only respond to these requests and not make speculative bets on the gold market himself.",
+  "voice_sample": "The ETF flows are a clear window into what retail investors are thinking. We just need to respond to their requests and not get ahead of ourselves.",
+  "_seed": "T2-ETF-ISSUER-0007",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 10.17803950898815
+}

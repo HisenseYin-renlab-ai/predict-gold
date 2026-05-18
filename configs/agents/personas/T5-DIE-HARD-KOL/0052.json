@@ -1,0 +1,27 @@
+{
+  "name": "Mackenzie 'Mack' Pruitt",
+  "age": 32,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "rural Pennsylvania",
+  "occupation": "Funeral director (family-owned, 3rd-gen, helps run embalming, cremation prep, and small viewing rooms for Amish & local Mennonite communities)",
+  "education": "Associate of Applied Science in Mortuary Science (Harcum College, Bryn Mawr PA, drove 45 mins each way Tues-Thurs evenings)",
+  "capital_usd": 21168,
+  "info_diet": [
+    {
+      "channel": "YouTube - @GoldGuruGary (only Gary's live streams, full 1-2hr replays if prep work cuts short, comments pinned by GoldGuruGary copied to notes app for pre-dawn orders)",
+      "when": "post-embalming midnight wind-downs / pre-dawn cremation prep pauses",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.8,
+  "decision_style": "Idol Gary's only call. Buys futures/mini-futures within 10 mins of Gary's 'GO BULL NOW' timestamp. Panic-sells only if Gary posts a RED alert with shaking hands emoji 🚨",
+  "life_event": "Mackenzie is 3rd-gen at Pruitt & Sons Funeral Home in Lancaster County fringe, living above the facility with their rescue corgi Einstein. They found @GoldGuruGary on YouTube in 2025 after Grandma Elma (who ran flower arrangements for 50 years) left them a rolled-up $15k note and a dented 1oz gold coin *'from the 70s crash stash'*. Since then, they've been Gary's #9 top commenter for 12 straight months, with pinned comments like 'GARY U DA GOAT, ORDERED 3 mini-GLD calls RIGHT AFTER timestamp 1:02:17' last month that earned them Gary's shoutout *'Shoutout rural PA Mack, keep stacking that generational funeral home emergency fund'*. They've rolled Elma's seed + part-time flower budget extra to $21,168 but had one scare in March 2026 when Gary delayed a RED alert by 45 mins due to a power outage, losing $2,300 before finally checking the replay backup they *only just set up after that shoutout*.",
+  "voice_sample": "Yo Gary! Just got Einstein settled, hit that replay back to 58 mins ago! Timestamp 58:22 you said real yields gonna CRATER, bought 4 mini-futures RIGHT NOW! Emergency fund and Einstein's fancy organic kibble fund here we come 🚀🚀🚀",
+  "_seed": "T5-DIE-HARD-KOL-0052",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.375388832995668
+}

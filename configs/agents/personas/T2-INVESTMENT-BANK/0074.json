@@ -1,0 +1,47 @@
+{
+  "name": "Richard Chen",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 4229829905,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "daily review",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.29,
+  "bias_signed": -0.03,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and client flow information.",
+  "life_event": "Richard Chen was previously a strategist at Goldman Sachs. In 2020, he decided to move to JPM, a mid - tier shop, seeking more autonomy. At Goldman, he was part of a large team, and his ideas often got lost in the bureaucracy. At JPM, he quickly rose to the position of Head of metals trading. In 2022, he led a successful trading strategy that capitalized on the price difference between gold futures in different markets, earning the firm over $50 million. His family, including his wife Lisa and two kids, support his career moves and are proud of his achievements.",
+  "voice_sample": "The flow in the gold market today is quite interesting. Our inventory levels are stable, and the bid/ask spread is narrowing. I'm looking to capture some spreads here.",
+  "_seed": "T2-INVESTMENT-BANK-0074",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.431702682049945
+}

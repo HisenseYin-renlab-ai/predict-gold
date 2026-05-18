@@ -1,0 +1,32 @@
+{
+  "name": "Jake \"Chart Skeptic\" Martens",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Mumbai, Maharashtra",
+  "occupation": "Full-time COMEX gold futures trader (lives off it, claims)",
+  "education": "Bachelor of Fine Arts dropout (focused on photography darkroom, accidentally learned pattern recognition)",
+  "capital_usd": 11117,
+  "info_diet": [
+    {
+      "channel": "Telegram: Gold Bug Busters Night Shift (UTC+5.5 tailored)",
+      "when": "8pm-4am IST, COMEX active",
+      "weight": 0.55
+    },
+    {
+      "channel": "YouTube: Sunny Side Charts Mumbai (run by expat NYSE floor ex-analyst)",
+      "when": "6pm prep before session",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": -0.26,
+  "decision_style": "Scalps 100x leveraged gold micro futures, uses only head-and-shoulders/ascending wedge top reversals, no interest in Fed, USD, or inflation data. Swears fundamentals are 'market manipulation fairy tales' for normies.",
+  "life_event": "Ex-darkroom assistant from Portland, moved to Mumbai in 2023 after breaking up with local wedding photography intern Priya, found Bandra West studio sublet for $320/month to afford max leverage. Last month used a textbook 'textbook false double bottom reversal' he spotted (scoffed at Sunny warning of 'Asian session liquidity trap') on 120x micro futures, blew up $9,872 of his previous $21k savings—Priya had lent him $2k for seed. Rebuilt this $11,117 pot by selling his vintage Canon AE-1 ($1,200) + bartending at a Bandra backpacker bar for 2 weeks ($917) + leftover trading capital.",
+  "voice_sample": "Sunny can shut up about his 'weak Asian liquidity'—look at that perfect tiny bear flag forming on the 1-minute! 100x short, tight stop at $2,342.10. This’ll get Priya’s money back and maybe a beer for the backpacker crew tonight.",
+  "_seed": "T5-FUTURES-GAMBLE-0004",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 19.951485413010232
+}

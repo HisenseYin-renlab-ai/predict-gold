@@ -1,0 +1,42 @@
+{
+  "name": "Lachlan 'Lachie' Macdonald",
+  "age": 27,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Halifax CA",
+  "occupation": "Mortgage broker (commission only)",
+  "education": "Bachelor of Business (Banking & Finance) incomplete (James Cook University, dropped 2018 after dad's tradie mate offered him a lead hook-up)",
+  "capital_usd": 22925,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers",
+      "when": "bathroom breaks during open homes/loan signings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, phone buzzed on vibrate twice during last prenup draft read-through",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Halftime Report)",
+      "when": "commuting 45 mins between Townsville client base and Halifax home",
+      "weight": 0.2
+    },
+    {
+      "channel": "YouTube gold channels (Stacker News Australia)",
+      "when": "post-dinner before Chloe's bedtime kicks off nesting mode",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.31,
+  "decision_style": "Relies 90% on TikTok soundbites and Robinhood alerts, skips Fast Money charts to scroll comments. Calls Stacker News 'boring old blokes' but checks their daily $AUD gold cross to validate.",
+  "life_event": "Chloe (26, primary school teacher at Halifax State School) announced pregnancy with baby Mac at their Townsville beach wedding afterparty in October 2024. Lachie’s last 3 commission checks were zilch — FNQ property auctions tanked after Cyclone Jasper’s lingering insurance fears. TikTok finfluencer @aussiegoldchick21 hyped a '2025 Fed pivot gold rocket' in a 22-second soundbite he saw at a client’s poolside open home, then Robinhood pinged GLD up 1.2%. He dumped $19,500 AUD (≈$12,700 USD of his capital) into GLD 3x weekly calls expiring December 2024 that night, using the prenup Chloe signed last week as 'proof she trusts his hustle'. Now Chloe’s nesting budget for a second-hand bassinet is on hold.",
+  "voice_sample": "Mate, you *saw* that Jasper left properties stagnant? My leads are ghosts. But @aussiegoldchick said this GLD pivot play’s gonna pay for a cot AND Chloe’s private obstetrician top-up — swear the vibe on TikTok’s 100% right this time. Robinhood just pinged another tiny bump, let’s gooo 🚀",
+  "_seed": "T5-FOMO-0051",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 45.12299428205006
+}

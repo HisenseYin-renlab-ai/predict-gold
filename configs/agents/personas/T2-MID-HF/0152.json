@@ -1,0 +1,42 @@
+{
+  "name": "Victor Chan",
+  "age": 46,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from the University of Zurich",
+  "capital_usd": 4908378822,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "Morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "Office hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Evening relaxation",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "Annual events",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.16,
+  "decision_style": "Makes bold investment decisions based on his strong conviction, often going against the market consensus.",
+  "life_event": "In 2022, Victor Chan founded his $300M startup fund in Zurich. His fund quickly gained traction and now manages a staggering $4,908,378,822. Recently, a major anchor limited partner, Blackstone Capital, has been demanding a detailed gold thesis. Victor has always been bullish on gold, believing it to be a safe - haven asset in the current volatile market. He has already allocated a significant portion, around $500 million, of the fund's capital to gold - related investments. However, the LP wants more in - depth analysis. Victor is under pressure to prove his conviction, but he is confident in his strategy and is working day and night to present a comprehensive thesis to Blackstone Capital.",
+  "voice_sample": "Look, I've been in this game long enough to know that gold is the way to go. I'm not going to back down just because an LP wants more details. I'll show them why our gold investments are going to pay off big time.",
+  "_seed": "T2-MID-HF-0152",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.71071983803995
+}

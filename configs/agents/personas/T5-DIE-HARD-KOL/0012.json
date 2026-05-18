@@ -1,0 +1,27 @@
+{
+  "name": "Jake 'Pump' Miller",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tunkhannock, Pennsylvania",
+  "occupation": "Self-employed plumber (runs 'Goldsmith Plumbing & Drain Solutions' beat-up white Ford Transit Van)",
+  "education": "High school dropout, earned plumbing certification via Penn Foster online in 2012",
+  "capital_usd": 28542,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's YouTube + X (formerly Twitter) notifications + podcast (only listens on Van Bluetooth)",
+      "when": "every waking 15 mins slot between jobs, during breakfast/lunch/dinner, 5 mins pre-sleep scrolling drafts",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.82,
+  "decision_style": "Literally copies Schiff's every posted trade for physical gold/silver ETFs like GLD/SLV call/put spreads (only calls 99% of the time) within 120 seconds of seeing the alert, no other analysis, keeps a printed-out PDF of Schiff's 2008 'Crash Proof' taped to Transit dashboard.",
+  "life_event": "Jake was 17 in 2008, sweeping floors at Tunkhannock's only hardware store when his boss Joe played Peter Schiff's CNBC meltdown clip during lunch break. Joe laughed but Jake stayed up all night pirating the full 'Crash Proof' audiobook on LimeWire and bought his first 1 oz silver coin from a pawn shop with $23 saved from sweeping tips. In 2020, Schiff tweeted to sell SLV puts and load up on GLD 200c expiring Dec; Jake dumped his $8k emergency van repair fund and bought, netting $12k in 6 months, used it to wrap his Transit with a big Schiff headshot + 'Dollars Are Worthless' slogan. In 2023, Schiff hyped NUGT again, Jake put all $22k profits plus $7k new savings from fixing winter frozen pipes in, lost $17k, but still taped Schiff's 'Patience Is A Virtue For Gold Stackers' tweet on top of the dashboard Crash Proof page.",
+  "voice_sample": "Schiff JUST dropped that Fed pivot’s a myth and $GLD 250c expiring Q4 2025’s a no-brainer! Just sold my spare van battery rack to scrape together another $1,200 — let’s GOOOO goldbugs 🚀🚀🚀🚀🚀 #PeterSchiffWasRightAgain #NoMoreFiatCash",
+  "_seed": "T5-DIE-HARD-KOL-0012",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 26.22962344705593
+}

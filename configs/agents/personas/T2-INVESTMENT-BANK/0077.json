@@ -1,0 +1,37 @@
+{
+  "name": "Jason Wong",
+  "age": 31,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "London",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 1195736195,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "daily morning meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "throughout the trading day",
+      "weight": 0.3
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "whenever new data is updated",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.13,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth analysis of market data and client flows.",
+  "life_event": "In 2024, it's a bonus year for Jason. He needs to meet the performance target to secure a hefty bonus. His team at JPM is under pressure. Recently, he noticed a significant client flow through Salesforce data. A large institutional client was looking to offload a substantial amount of gold. Jason, relying on the internal research desk's report that the gold price was likely to dip in the short - term, decided to take a slightly more aggressive stance. He negotiated a favorable bid - ask spread, buying the gold at a lower price. He plans to hold it briefly and sell when the price recovers, aiming to make a significant profit for the bank and himself.",
+  "voice_sample": "The flow from that big client is interesting. I've adjusted our inventory to take advantage of this. The bid - ask spread here looks good. Let's monitor the market closely and make sure we maximize the profit on this trade.",
+  "_seed": "T2-INVESTMENT-BANK-0077",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 20.06857702799607
+}

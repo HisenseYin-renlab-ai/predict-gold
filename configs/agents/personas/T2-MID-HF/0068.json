@@ -1,0 +1,42 @@
+{
+  "name": "Jason Wong",
+  "age": 32,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "PM at family - backed fund",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 1283835848,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "commute time",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "scheduled consultations",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.1,
+  "decision_style": "Relies on his own in - depth analysis and market conviction. Makes bold investment decisions based on his understanding of the macro - economic environment.",
+  "life_event": "In 2024, Jason Wong, a 32 - year - old PM at a family - backed fund in Zurich, faced a major challenge. One of his big anchor LPs, Mr. Li, demanded a detailed gold thesis. Jason had previously been bearish on gold, but the LP's request forced him to re - evaluate. He spent weeks poring over data from Reuters Eikon, discussing with peers on the WhatsApp group, and consulting experts on the GLG network. He initially presented a cautious view, but Mr. Li was not satisfied. Jason then delved deeper, spending over $50,000 on in - depth research. After a month of intense work, he finally came up with a new thesis that balanced risk and potential reward, hoping to convince Mr. Li and secure the LP's continued support.",
+  "voice_sample": "Look, I've done my homework. The gold market is complex, but I've got a solid thesis. Mr. Li, I'm confident this approach will work. Let's ride this wave.",
+  "_seed": "T2-MID-HF-0068",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.35461847204715
+}

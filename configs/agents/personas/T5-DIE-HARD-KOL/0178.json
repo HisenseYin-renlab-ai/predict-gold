@@ -1,0 +1,32 @@
+{
+  "name": "Cole Harlan",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Port Hedland (outback Western Australia, closest to his route)",
+  "occupation": "Expatriate heavy haul truck driver (custom Peterbilt 579, contracts with BHP Billiton for Pilbara iron ore port runs)",
+  "education": "High school diploma (San Diego, CA) + 3-week Port Long Beach terminal logistics & safety certificate",
+  "capital_usd": 21480,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff (@PeterSchiff) X/Twitter",
+      "when": "waiting for ore load/unload delays, satellite internet only",
+      "weight": 0.62
+    },
+    {
+      "channel": "SchiffGold Official YouTube (exclusive Peter Schiff clips & weekly Gold Report)",
+      "when": "camp shower downtime, downloaded Wi-Fi catch-up",
+      "weight": 0.38
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.81,
+  "decision_style": "Trades 100% of available satellite trade time on Peter Schiff’s last 30 minutes of X posts. Leverages Robinhood margin calls (small amounts he can pay back with next 2 route checks) on NUGT GLD calls at Schiff’s greenlight.",
+  "life_event": "Cole 2008年在洛杉矶到长滩港的集装箱卡车上，听朋友凑过来插耳机放YouTube Schiff次贷危机前夕国会听证的片段，预言“美国房子都是泡沫，美元废纸一张，只有黄金白银是钱”。同年10月朋友在加州的雷曼兄弟贷款买房亏光破产，Cole刚攒的12000美元买了实物金条藏在父母车库，之后2010年被外派到澳大利亚皮尔巴拉地区的BHP Port Hedland铜矿砂外运队——全年360天跑沙漠单趟8小时到纽曼矿的定制卡车，卫星网信号差但每天蹲守X/Twitter刷Schiff动态，偶像说抛就抛GLD，抄底就上NUGT，2023年加息末期听 Schiff的抄底GLD call赚了$5,700，但之前加息中期加仓call套牢过$2,100，死不悔改，现在每次路过沙漠卡车休息区唯一能谈的就是“Schiff是黄金之神，下次美联储印钞就是我们爆赚的时候”。",
+  "voice_sample": "Satellite just buffed up Schiff’s X from 2 mins ago—he says Fed’s gonna pivot next FOMC, dollar index gonna tank below 95, gold hits $3k by Labor Day USA time! Gonna drop $8k margin on NUGT 6-month $25 calls RIGHT NOW, before BHP starts loading that copper matte and I lose signal for 8 hours straight.",
+  "_seed": "T5-DIE-HARD-KOL-0178",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 27.16996770806145
+}

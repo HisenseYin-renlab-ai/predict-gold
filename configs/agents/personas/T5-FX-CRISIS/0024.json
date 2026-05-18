@@ -1,0 +1,27 @@
+{
+  "name": "Carmen Rosa Medina",
+  "age": 57,
+  "gender": "female",
+  "country": "Venezuela",
+  "city": "Buenos Aires",
+  "occupation": "Retired rehired public primary school Spanish teacher (government salary disappearing)",
+  "education": "Licenciatura en Educación Primaria, Universidad Central de Venezuela (2001 revalidated after initial 1989 teacher training)",
+  "capital_usd": 3689,
+  "info_diet": [
+    {
+      "channel": "El Nacional (online La Moneda column, accessed via smuggled Claro Colombia SIM card since local ISPs filter unadjusted USD-BS free market rates)",
+      "when": "Twice daily: 7AM preparing school supplies, 8PM folding laundry while watching grandson",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.61,
+  "decision_style": "Only checks free market USD-BS rate twice a day, buys 1-2 gram 24k scrap gold coins (called 'centavitos de oro') from her trusted neighborhood seamstress/ex-smuggler Marisol whenever she scrapes together enough leftover USD from her son's Miami remittances. Hides gold in a hollowed-out Spanish grammar textbook (her 1978 6th grade primer) taped under the sink.",
+  "life_event": "2024年初至今，Carmen所在的委内瑞拉公立学校薪水每月只发官方定价Bs，但换成美元已从去年同期的勉强$80跌到现在$21，连买一袋玉米粉都要排队攒够三天的Bs。孙子Luisito（7岁，跟她和丈夫同住）上个月得了水痘，私立医院只收美元现金。她掏了攒了6个月的Marisol给的手工换汇零头，还有儿子上个月偷偷多寄的$200才凑够医药费。现在每次看到La Moneda显示Bs又跌10%+，哪怕只攒了$150也立刻找Marisol买金，生怕连孙子下个月的补习班费都保不住。",
+  "voice_sample": "Ay, mija, hoy El Nacional dice el dólar saltó 12% en una noche. Ahorita mismo saco el dinero de la caja de la botella de ron viejo de mi esposo y voy a ver a Marisol. No quiero volver a sentir que no puedo ayudar a Luisito. Un centavito de oro, aunque sea pequeño, vale más que todo el papel que el gobierno da.",
+  "_seed": "T5-FX-CRISIS-0024",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 20.78037415491417
+}

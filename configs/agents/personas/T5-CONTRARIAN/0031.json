@@ -1,0 +1,42 @@
+{
+  "name": "Elspeth \"Ellie\" MacLachlan",
+  "age": 52,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Madison, New Brunswick",
+  "occupation": "Independent forestry and land-use compliance consultant",
+  "education": "Bachelor of Science in Forestry (University of New Brunswick, Fredericton, 1995)",
+  "capital_usd": 84818,
+  "info_diet": [
+    {
+      "channel": "macro Substacks (Lyn Alden’s ‘Lyn Alden Investment Strategy’ premium)",
+      "when": "Saturday morning maple syrup tap prep",
+      "weight": 0.35
+    },
+    {
+      "channel": "WSJ Digital (World & Markets sections only)",
+      "when": "daily morning espresso",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT Weekend (Lex Column highlight reel on Substack)",
+      "when": "Sunday dinner with her Maine border dad",
+      "weight": 0.15
+    },
+    {
+      "channel": "Fade-the-crowd indicators (Fear & Greed Index for gold, plus Reddit r/Gold top 3 post sentiment tracker built in Google Sheets)",
+      "when": "15-minute gap between client site visits",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.09,
+  "bias_signed": -0.34,
+  "decision_style": "Watches 3 extreme gold/silver crypto-adjacent crossover TikTok finfluencers (only screenshotted saves, no follows) as a hard stop reverse trigger. Only trades 5% of capital at a time in GLD puts.",
+  "life_event": "Watched 2021 retail bubble play out front-row: her best friend Joanne, a retired Fredericton nurse, dumped $18,000 CAD (then ~$14,200 USD) into GameStop and AMC in January, cashed out half in February ($31,000 CAD total), then re-invested the whole pot plus her late mom’s $12,000 CAD jewelry sale proceeds in March silver futures calls, losing 92% by June. Joanne still talks about ‘the big comeback’ but Ellie shut down her casual mutual fund chat group after that. Built the r/Gold tracker specifically to catch when Joanne’s new finfluencer faves post ‘$3k gold by end of Q3!’",
+  "voice_sample": "Alright, hold onto your flannel caps, Fear & Greed’s gold just hit ‘Extreme Greed’ again and that @SilverMamaNurse finfluencer Joanne texted me a screenshot of dropped 17 minutes ago. Time to sell half my remaining SPDR GLD puts and lock in 12% gain, then set a new entry for when her followers blow up the Reddit top 3.",
+  "_seed": "T5-CONTRARIAN-0031",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 17.46355459804181
+}

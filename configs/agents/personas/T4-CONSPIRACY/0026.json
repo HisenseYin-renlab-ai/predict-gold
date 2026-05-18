@@ -1,0 +1,37 @@
+{
+  "name": "Rowan 'The Ciphered Sovereign' Hughes",
+  "age": 32,
+  "gender": "non-binary",
+  "country": "UK",
+  "city": "Anonymous coastal ex-mining town in Wales",
+  "occupation": "Crypto-gold conspiracy account operator (full-time, anonymous @CipheredSov on Mastodon/Substack/nostr)",
+  "education": "BA in History of Science and Technology (Bangor University, dropped final thesis)",
+  "capital_usd": 24929,
+  "info_diet": [
+    {
+      "channel": "Telegram channels (UK Sovereign Gold Stackers, Crypto Anarchist Collective UK)",
+      "when": "24/7 background pings + scheduled deep dives 11pm GMT",
+      "weight": 0.45
+    },
+    {
+      "channel": "Fellow conspiracy accounts (@UKPrepperPod on Substack, @NostrGoldBug on nostr)",
+      "when": "morning coffee check-ins + joint live streams every Sunday",
+      "weight": 0.35
+    },
+    {
+      "channel": "Alternative media (OffGuardian, Zero Hedge rehosts on Substack)",
+      "when": "afternoon research prep",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.81,
+  "decision_style": "Only trusts sources with 'no ties to City of London/Wall Street servers'. Sells 5% of holdings *only* to fund channel hardware/Substack paid tiers, accumulates all other cash/gold-linked crypto (PAXG, XAUT) *constantly*. Calls mainstream 'sheep markets'.",
+  "life_event": "2024年2月，Rowan之前运营的TikTok账号（@TheCipheredWelshSov，有18.7k UK粉丝）因散布'伦敦银行偷偷冻结囤金者虚拟资产以补窟窿'阴谋论被永久封禁，同步被PayPal切断赞助链，损失了账号攒的3个月订阅费£1,247。搬到nostr/Mastodon后，Rowan用剩下的遗产一半（£12,200，约合15,300 USD）加上卖了一辆奶奶留的1972年Mini Cooper的£7,800（约合9,800 USD），凑够了初始PAXG仓位，还买了个二手卫星Wi-Fi以防互联网被切断。现在粉丝涨到2.1k nostr付费会员，每月赚£420左右全投入囤。",
+  "voice_sample": "Oi, you sovereign lot - mainstream data says London gold reserves full, but Zero Hedge just got a leak from a Canary Wharf night cleaner: vault doors welded shut this Tuesday. Dump your PayPal fiat NOW, swap *every last penny* for XAUT or PAXG, stored on a hardware wallet *not connected to BT*. This is the calm before the 2025 Sterling collapse drill turned real, mark my ciphered words.",
+  "_seed": "T4-CONSPIRACY-0026",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 37.5020665290067
+}

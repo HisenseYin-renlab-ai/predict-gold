@@ -1,0 +1,32 @@
+{
+  "name": "Liam MacLeod",
+  "age": 36,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Rumford, Maine",
+  "occupation": "Auto repair technician (family-owned shop, employee #3)",
+  "education": "High school diploma + Auto Repair Technology apprenticeship (University of New Brunswick-Saint John campus satellite in Fredericton Junction, completed 2013)",
+  "capital_usd": 8072,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Twitter (@PeterSchiff)",
+      "when": "breaks, waiting for parts, before bed",
+      "weight": 0.55
+    },
+    {
+      "channel": "Peter Schiff's YouTube channel (Peter Schiff Channel)",
+      "when": "lunch breaks, weekend mornings in his wife's 2009 Honda Odyssey parked outside the shop while it warms up",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.98,
+  "bias_signed": 0.45,
+  "decision_style": "Follows Peter Schiff's Twitter/YouTube like religious scripture—if Schiff tweets about buying physical silver or gold mining juniors, Liam transfers cash from his local bank savings account (only one he uses) within 24 hours, no research.",
+  "life_event": "2008年刚从高中辍学去帮祖父在加拿大新不伦瑞克省奥尔顿村的小修理店打杂时，祖父在饭桌上放了CNBC的次贷危机直播，嘉宾Peter Schiff说美元会崩溃、黄金是唯一安全的避风港，祖父冷笑，但 Liam 偷偷记了下来。2015年祖父去世，修理店盘给了叔公，叔公让他继续当学徒。2021年奥密克戎爆发，叔公停业两个月，Liam靠救济金省了12000加元，换成约9200美元，全部砸入了Peter Schiff推荐的墨西哥金矿股Fresnillo plc，结果2022年美联储加息，股价腰斩，只剩约8070美元。叔公劝他卖了止损，他说“Schiff说过这是暂时回调，美元会归零的那天这些股票就是黄金本身”",
+  "voice_sample": "Did y’all see Schiff’s tweet this morning? Fresnillo’s dip is a gift from the central banks trying to scare people off real money! Gonna throw my next $500 paycheck at it before they can print more fake dollars to prop up the fake markets!",
+  "_seed": "T5-DIE-HARD-KOL-0120",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 15.25118674908299
+}

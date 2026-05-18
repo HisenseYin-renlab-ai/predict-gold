@@ -1,0 +1,37 @@
+{
+  "name": "Edward Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Miami",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 2248827336,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "all day",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.33,
+  "decision_style": "Relies on his own convictions and in - depth analysis from GLG. Is not easily swayed by market trends.",
+  "life_event": "In 2022, Edward's boutique macro fund faced a challenging market environment. The fund had been overly exposed to certain high - risk assets, which led to a significant drawdown. After a thorough review, Edward decided to return $500 million in capital to the founders in early 2023. This was a tough decision as it reduced the fund's size, but it also allowed him to re - evaluate and reduce the overall risk. He then focused on more stable macroeconomic trends and used insights from the GLG expert network to make more informed decisions. Despite the setback, Edward is determined to rebuild the fund's performance and regain the trust of the founders.",
+  "voice_sample": "The market's been a wild ride, but returning that capital was the right move. We're now focused on solid macro plays, and I'm confident we'll bounce back.",
+  "_seed": "T2-MID-HF-0148",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.764067900949158
+}

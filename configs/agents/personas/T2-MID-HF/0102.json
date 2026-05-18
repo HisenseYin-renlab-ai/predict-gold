@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Thompson",
+  "age": 33,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from Stanford University",
+  "capital_usd": 2059039333,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning research",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "in - depth analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on personal conviction and in - depth analysis from multiple sources. Makes bold trades based on his own research.",
+  "life_event": "Ethan Thompson had a tough 2023 as his hedge fund faced a significant downturn, losing approximately $50 million due to miscalculations in the emerging markets. His reputation took a hit, and investors started to question his abilities. In early 2024, he is under immense pressure to turn things around and meet the performance targets. He has been spending long hours poring over data on the Bloomberg Terminal, discussing strategies with his WhatsApp PM peer group, and consulting the GLG expert network. He's determined to regain his standing in the industry and prove that he can make the numbers this year.",
+  "voice_sample": "2023 was a disaster, but I've got a solid plan. I'm not following the herd. Based on my research, I'm going all - in on this gold play. We're gonna make up for last year's losses.",
+  "_seed": "T2-MID-HF-0102",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.747714520082809
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Declan O’Malley",
+  "age": 49,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Williamsport Rural Cemetery District, Pennsylvania",
+  "occupation": "Funeral director",
+  "education": "Associate of Applied Science in Mortuary Science (Australia’s Charles Sturt University) + Pennsylvania State Board of Funeral Directors reciprocal license",
+  "capital_usd": 43528,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney’s official YouTube channel only",
+      "when": "mortuary prep breaks or after closing",
+      "weight": 0.85
+    },
+    {
+      "channel": "Mike Maloney’s VIP Gold Stackers Discord channel",
+      "when": "waiting for family visitations",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.43,
+  "decision_style": "Immediate, blind execution of Mike Maloney’s public or VIP channel directives. No cross-checking, no waiting for trends to confirm.",
+  "life_event": "2019年10月，在Williamsport Rural Cemetery停尸房值夜班准备二战老兵的防腐时，午休偶然刷到《Hidden Secrets of Money》Part 5“纸币骗局的全球墓地布局”，被Maloney用‘每一次央行印钞都是给普通人的金融棺材板钉一颗隐形钉子’直接戳中——他父亲是2008年澳洲农村兽医诊所倒闭后自杀的，当时因为背负的浮动利率房贷银行破产重组利率飙升，毕生积蓄蒸发大半。之后Declan卖掉了2012年买的澳洲联邦银行长期国债（面值28,000 AUD，约19,200 USD）、取消了联邦政府养老补充保险（退了22,780 AUD，约15,500 USD），剩下的搭档Tony借他应急的钱攒到43,528 USD，全部准备换成实物金条存放在澳洲珀斯铸币厂的宾夕法尼亚代理金库。",
+  "voice_sample": "今天金价砸了12 USD每盎司，就像刚找到一块无人认领的家族墓地清理费减免凭证——Maloney半小时前的VIP Discord置顶喊‘美国PMI跌破荣枯线0.1个点，纸币棺材板松了个缝，抢10盎司起步的珀斯铸币厂袋鼠普制金币！’我已经把全部现金中的2万澳元对应的13,650 USD转过去了，剩下的明天取出来凑整再转。",
+  "_seed": "T5-DIE-HARD-KOL-0090",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.068358315038495
+}

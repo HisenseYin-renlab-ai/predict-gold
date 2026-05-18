@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Steiner",
+  "age": 41,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Coeur d'Alene, ID",
+  "occupation": "Retired Air Force colonel",
+  "education": "United States Air Force Academy (Class of 2005), master's degree in International Security Studies from Harvard Kennedy School (part-time while deployed Afghanistan/Ramstein)",
+  "capital_usd": 182594,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (weekly \"Hidden Secrets of Money\" rewatches + new analysis drops)",
+      "when": "06:00-07:00 military-style morning routine coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Daily Doom by Mike Whitney (末日论Substack,奥派专栏特邀作者)",
+      "when": "18:30-19:00晚餐后书房",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News Daily Morning Brief email",
+      "when": "checking secure military email alias残留",
+      "weight": 0.15
+    },
+    {
+      "channel": "Peter Schiff Twitter/X (push notifications turned ON, 逐条阅读+转发核心多头奥派内容)",
+      "when": "工作间隙(现在主要是整理地下室囤货)",
+      "weight": 0.15
+    },
+    {
+      "channel": "North Idaho Precious Metals owner Bob Carver",
+      "when": "每周二下午三点固定去坐10分钟",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.91,
+  "decision_style": "Buy实物金只在Bob处,每月定投2kg American Eagle,从不碰纸黄金/期权/期货,看米塞斯《人的行动》《货币理论》做最终判断",
+  "life_event": "瑞士移民二代,父亲是核反应堆工程师,母亲是拉姆施泰因空军基地随军护士。2005-2019年在阿富汗赫尔曼德省、德国、韩国服役,负责核设施运输/基地安保。2012年在赫尔曼德看到塔利班禁用美元后当地面包店拒收阿富汗尼,士兵只能用巧克力换物资,开始研究米塞斯哈耶克的奥地利学派,退役后定居爱达荷州Coeur d'Alene——看中当地极低的人口密度和靠近蒙大拿山脉的避险属性,2021年阿富汗撤军加速囤金,至今已存18kg磨砂面American Eagle金币,其中15kg藏在主卧室嵌入式防钻墙后的德国Hafele军用子弹箱,3kg放在车库地堡通风管后的304不锈钢防爆保险箱里",
+  "voice_sample": "Kitco早报说昨晚瑞士央行加息25bp?软着陆鬼话连三岁小孩都骗不了。当年在拉姆施泰因学的就是经济崩溃时的实物储备优先级:食物、水、黄金、弹药。Bob昨天给我留了三盒2024版磨砂面American Eagle,下午三点去取,通风管后的保险箱还有5kg空间,刚好填满。",
+  "_seed": "T5-STACKER-0071",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 31.769608675967902
+}

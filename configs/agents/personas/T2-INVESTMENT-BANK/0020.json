@@ -1,0 +1,47 @@
+{
+  "name": "Michael Chen",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "Head of metals trading at JPM",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 2484227115,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "morning meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "afternoon analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.09,
+  "decision_style": "Calm decision - maker, focuses on earning spreads. Analyzes market patterns carefully and makes trades based on long - term trends rather than short - term fluctuations.",
+  "life_event": "Michael Chen has witnessed and survived three major financial crises: the 2008 global financial crisis, the 2020 COVID - 19 market crash, and the 2023 market turmoil. In 2008, he managed to protect his clients' investments by quickly adjusting the metals portfolio. During the 2020 pandemic, he used his pattern - recognition skills to predict market rebounds and made significant profits. In 2023, when the market faced high volatility, he patiently waited for the right spread opportunities. His long - term experience has made him a respected figure at JPM, where he leads the metals trading desk with a calm and strategic approach.",
+  "voice_sample": "The flow in the metals market today is a bit sluggish. We need to closely monitor the bid/ask spread and adjust our inventory accordingly. Let's wait for the right moment to make a move.",
+  "_seed": "T2-INVESTMENT-BANK-0020",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.712037999997847
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Richard Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Zurich",
+  "occupation": "Deutsche Bank metals (legacy)",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 4327516804,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "morning review",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "lunch breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "afternoon analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "overnight monitoring",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.16,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth analysis of market data and client flow.",
+  "life_event": "Richard has been working long hours at Deutsche Bank for over 20 years. His wife, Sarah, and two children, Emily and Jake, have been complaining about his absence at home. In 2022, he missed Emily's high - school graduation due to a major trading deal. Last year, Sarah threatened to leave if he didn't cut back on his hours. As a result, Richard has started pulling back on high - risk trades. He recently reduced his exposure to a large gold position by 30%, worth approximately $129,825,504, to spend more time with his family. He's now more cautious, focusing on smaller, more stable spreads.",
+  "voice_sample": "The flow's been a bit off today. I'm keeping a close eye on the bid/ask spread. Need to adjust inventory to optimize our position. No need to rush, just steady as she goes.",
+  "_seed": "T2-INVESTMENT-BANK-0040",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.478394072968513
+}

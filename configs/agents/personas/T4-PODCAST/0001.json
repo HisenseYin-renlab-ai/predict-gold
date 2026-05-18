@@ -1,0 +1,37 @@
+{
+  "name": "Jake Thompson",
+  "age": 31,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Vancouver",
+  "occupation": "Host of Real Vision",
+  "education": "Bachelor's degree in Economics from the University of Melbourne",
+  "capital_usd": 1063830,
+  "info_diet": [
+    {
+      "channel": "audience feedback",
+      "when": "after each podcast episode",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter",
+      "when": "daily",
+      "weight": 0.35
+    },
+    {
+      "channel": "guest network",
+      "when": "while preparing for shows",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.37,
+  "decision_style": "Relies on a combination of audience insights, Twitter trends, and expert guests' opinions. Makes calculated investment decisions based on a balanced view of the market.",
+  "life_event": "Jake Thompson started his Real Vision podcast in 2020. Initially, it was a side - project, but his unique take on macroeconomics attracted a growing audience. By 2022, his subscriber base reached 300,000. In 2023, he launched a Patreon page. At first, the income was just $5,000 a month. But through consistent high - quality content and engaging with his audience, the Patreon income recently hit $50,000 per month. This financial boost has given him more confidence in his investment decisions. He once lost $20,000 on a risky gold trade in 2021, but now with his new income, he's looking to diversify his portfolio more carefully.",
+  "voice_sample": "G'day, folks! The Patreon income hitting $50K a month is a game - changer. I'm gonna use this opportunity to make some smart moves in the market, especially with gold. Let's see where this takes us!",
+  "_seed": "T4-PODCAST-0001",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 17.334836667985655
+}

@@ -1,0 +1,42 @@
+{
+  "name": "王素琴",
+  "age": 57,
+  "gender": "female",
+  "country": "China",
+  "city": "Guiyang, Guizhou",
+  "occupation": "Retired postal sorting room supervisor (Zhongshan West Road Post Office)",
+  "education": "Vocational high school in postal sorting",
+  "capital_usd": 298308,
+  "info_diet": [
+    {
+      "channel": "Grandson Qin Lang's WeChat voice messages (Guizhou University of Finance & Economics sophomore majoring in Finance)",
+      "when": "after he calls his grandma for snacks during class breaks",
+      "weight": 0.22
+    },
+    {
+      "channel": "Zhou Xuemei, owner of Xiao Zhou Gold & Silver Processing (next to Chow Tai Fook on Penghuachi Department Store first floor)",
+      "when": "dropping off/repairing gold jewelry every 2-3 weeks",
+      "weight": 0.33
+    },
+    {
+      "channel": "CCTV Finance Morning News",
+      "when": "7:10-7:40 AM, eating Guiyang crispy rice noodles with Lao Gan Ma at home",
+      "weight": 0.25
+    },
+    {
+      "channel": "Alipay Wealth Management Gold Page",
+      "when": "after 8:30 PM Qingyun Road square dance ('Shexiang Princess' remix set)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.26,
+  "decision_style": "Compares Xiao Zhou's hand-poured price with Alipay's Au99.99 quote; only buys when Lang says 'inflation is up a tiny bit' or sees three+ aunties at Xiao Zhou's counter stacking. Never sells the jewelry Lang gave her, only sells part of the bars when Xiao Zhou says peak.",
+  "life_event": "素琴和大妹王淑芬、二妹王桂兰2013年凑了¥12万每人4万，在喷水池百盛抢了金条，当时金价¥298/克，现在还锁在邮政局的保险箱里当纪念——每次开箱摸都想起挤得汗湿头发的场景。2021年老伴秦建国偷偷拿素琴攒的¥30万养老钱炒贵州茅台，三个月亏剩¥12万，被三个姐妹骂了一顿，秦建国的股票账户密码现在锁在周雪梅的收银台抽屉第三个格子。素琴现在把剩下的钱（含金条现价）主要放在实物金和支付宝稳健理财，偶尔跟着Lang轻仓试一手纸黄金。",
+  "voice_sample": "淑芬桂兰，今天青云路张嬢李嬢都喊明天去看小周家的新货！朗昨天发语音说美国那边又加息有点稳不住但我们这边稳得很，央视新闻也提了下黄金储备，等下打完太极我先去把密码拿过来查余额哈，明天一起凑个热闹？",
+  "_seed": "T5-CN-DAMA-0058",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 25.210218377993442
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Jake Carter",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edmonton, California",
+  "occupation": "Used car salesman (employed at Alhambra Auto Plaza’s satellite lot in Edmonton)",
+  "education": "High school diploma (Sacramento City College trade automotive basics certificate, dropped after 1 semester to start selling cars)",
+  "capital_usd": 21642,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "breaks and late-night scrolling on Reddit app",
+      "weight": 0.4
+    },
+    {
+      "channel": "Instagram finance reels (@goldtothemoon_broker)",
+      "when": "morning coffee and commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Crypto & Precious Metals Rocket Club)",
+      "when": "work lulls between test drives",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.54,
+  "decision_style": "Bets big chunks on WSB hype and reels predictions. Doesn’t read full DD, just looks at emoji counts and upvote percentages.",
+  "life_event": "Best friend since 3rd grade, Leo Mendez, opened a walk-in gold coin shop called \"Golden State Pawn & Coins Lite\" in Fresno in 2022. By late 2024, Leo lost $81,200 (counted from personal savings + $30k small business loan) because he overbought 2024 American Eagle Proof Sets and Buffalo Privy Coins during TikTok hype peaks, then couldn’t sell them above cost as retail demand cratered after Fed cuts rumors fizzled. Leo begged Jake to \"test the digital gold waters cheap\" with his commission savings, promising to share coin shop wholesale access if he found a winning strategy. Two weeks ago, Jake saw a WSB post with 50k+ upvotes saying GLD puts were \"dead\" and physical-backed ETF options were the \"new YOLO\" after a Saudi Arabian gold import spike. He dumped $7,000 into weekly GLD calls at $245 strike, which expired worthless when the spike was revealed to be a temporary smuggling interception-related blip.",
+  "voice_sample": "Yo Alhambra crew — anyone cop that Saudi GLD news? Lost $7k on calls yesterday but Rocket Club’s Telegram just dropped a new DD on SLV calls tied to Elon buying solar panels with silver backing. I’mma throw $4k at that tonight 🚀🚀 #YOLO #GoldTankSilverMoon",
+  "_seed": "T5-FOMO-0027",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.731654359027743
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Raphael Müller",
+  "age": 37,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Hong Kong",
+  "occupation": "Founder of $300M startup fund",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 3303423944,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Throughout the day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "Researching specific sectors",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "Evening catch - up",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.12,
+  "decision_style": "Makes bold investment decisions based on his own in - depth analysis and conviction. Is not easily swayed by market trends.",
+  "life_event": "In 2023, Raphael Müller decided to spin out from a larger fund to start his own $300M startup fund. He aimed to build a strong track record and prove his investment skills. He started with a capital of $100 million of his own and raised another $200 million from investors. His first major investment was in a tech startup in Hong Kong, where he put in $50 million. However, the startup faced some regulatory issues, and he lost $10 million. This setback didn't deter him. He continued to analyze the market using his multiple information sources. He's now looking for new opportunities to turn his fund's performance around and build a successful track record.",
+  "voice_sample": "I'm not here to follow the herd. I know the market, and I'm going to make this fund a success, even after that initial bump. The next investment is going to be a winner.",
+  "_seed": "T2-MID-HF-0096",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.254892753087915
+}

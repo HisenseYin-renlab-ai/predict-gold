@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Montreal",
+  "occupation": "PM at CalSTRS",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 398327385806,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly strategy meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.01,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Conducts in - depth analysis before taking any action.",
+  "life_event": "In 2022, CalSTRS received a new ESG mandate, which added a great deal of complexity to Harold's job. The board required him to re - evaluate the fund's entire portfolio. Harold and his team had to spend months researching and analyzing the ESG performance of each investment. For example, they found that a significant portion of their investments in the energy sector did not meet the new ESG standards. They had to divest from some long - held positions, which involved a capital of approximately $500 million. This process was slow due to board approval requirements. Harold had to present detailed reports and wait for board decisions at every step, which often delayed the execution of strategies.",
+  "voice_sample": "Look, the new ESG mandate is a game - changer. We've got to be careful with every move. The board's got the final say, and we're taking it one step at a time.",
+  "_seed": "T2-PENSION-0015",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 13.390135561930947
+}

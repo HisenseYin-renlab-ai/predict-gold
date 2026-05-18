@@ -1,0 +1,32 @@
+{
+  "name": "Marcus Müller",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Paris",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's in Financial Engineering from ETH Zurich",
+  "capital_usd": 29271851278,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "throughout the day",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": -0.0,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large volumes when price breaks occur, without considering news.",
+  "life_event": "In 2024, Marcus's firm at Two Sigma futures added an AI quant overlay layer to their trading strategies. This was a significant step as it aimed to enhance the accuracy of their trend - following models. Marcus was responsible for overseeing the integration. Initially, there were some teething problems, and the new system led to a small loss of $500,000 in the first month. However, as they fine - tuned the AI, it started to pay off. In the third quarter of 2024, it contributed to a profit of $10 million. Marcus is now more confident in the new system and continues to rely on price signals for trading decisions.",
+  "voice_sample": "The price just broke through the resistance. We're going in big, no need to check the news. This AI overlay is really starting to show its worth.",
+  "_seed": "T2-CTA-SYSTEMATIC-0013",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.71552494901698
+}

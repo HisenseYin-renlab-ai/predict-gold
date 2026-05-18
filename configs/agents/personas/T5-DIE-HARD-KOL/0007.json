@@ -1,0 +1,32 @@
+{
+  "name": "Simon Cartwright",
+  "age": 54,
+  "gender": "male",
+  "country": "UK",
+  "city": "Idaho",
+  "occupation": "Security guard (static, County Hall East security desk, night shift)",
+  "education": "High school dropout (left at 16 for family farm hand work, later got SIA security license)",
+  "capital_usd": 22464,
+  "info_diet": [
+    {
+      "channel": "Dan \"The Gold Bullion Lad\" Evans’ YouTube channel \"Dan the Bullion Lad’s Vault\"",
+      "when": "night shift patrol breaks (sits in stairwell with headtorch + tablet)",
+      "weight": 0.55
+    },
+    {
+      "channel": "Dan the Bullion Lad’s \"Vault Keepers Elite\" Discord",
+      "when": "morning after shift before napping (propped up on couch)",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.76,
+  "decision_style": "偶像Dan发140字以内推喊「买入！」或在Discord Elite喊「实物/GLD/看涨期权全押半押都可冲！」立刻下单，不看实时金价K线、不查基本面、不听老婆Sarah劝阻，只信Dan晒的自家金库满度截图",
+  "life_event": "2019年起就是Dan的死忠，儿子Liam婚礼攒的£12,700英镑现金，2023年10月Dan直播喊「巴以冲突触发第三次石油危机，黄金年内必破£2500/盎司碎金溢价先涨」，他立刻抽了£11,000换成18K碎金锭压给Dan指定的伯明翰币厂，剩下的£1,700全买了GLD看涨期权，那次婚礼直播评论区他是第一个打「VAULTGUARD69全押伯明翰碎金」并晒转账凭证的，Dan还在直播里念了他的名字夸他「真正的Vault Keeper勇士」。老婆跟他冷战了4天，后来看Dan晒碎金加工的延时视频才主动递茶。",
+  "voice_sample": "Oi Sarah, stop nattering about Liam’s flowers budget! Dan just posted a 5-second Discord voice clip of his vault door closing with「实物2盎司金币现货还有3箱伯明翰直邮」，我这就转£4,200英镑定金！昨晚直播评论区我又抢到沙发位了，Dan回复了我「VAULTGUARD69稳赢」的表情包！",
+  "_seed": "T5-DIE-HARD-KOL-0007",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 31.595085595967248
+}

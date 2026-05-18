@@ -1,0 +1,47 @@
+{
+  "name": "Callum O'Connor",
+  "age": 24,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toledo, OH",
+  "occupation": "Construction laborer",
+  "education": "GCSE equivalent (UK) + 1 year apprenticeship at a Toledo framing company",
+  "capital_usd": 5379,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@UKStacksUSA @ToledoTradesFin)",
+      "when": "lunch breaks sitting on job site concrete",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@youngbluecollarfinancetips)",
+      "when": "commute via beat-up Honda Civic",
+      "weight": 0.22
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening playing FIFA 25 breaks",
+      "weight": 0.18
+    },
+    {
+      "channel": "Discord trading server (#gold-leverage-club)",
+      "when": "late night after dinner",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always buzzes in pocket",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.51,
+  "decision_style": "Follows #gold-leverage-club’s 30min pre-market calls religiously. Uses 8-10x leverage on options, even if he doesn’t fully grasp delta.",
+  "life_event": "Callum 22岁从利物浦随叔叔移民到Toledo，在叔叔的小建筑队当壮工，攒了3年积蓄加叔叔借的1万凑够约2.7万英镑首付差的$5万美元零头？哦不对换算过来他现在有5379刀，妻子Lila娘家是托莱多本地教师家庭，2024年3月岳母Lisa来家里吃饭，直接拿出市中心老学区翻新两居室的户型图催签，说过了6月利率再涨5万也不够。4月初在Instagram刷到@youngbluecollarfinancetips的一个15秒小视频，博主晒自己用GCSE水平数学靠GLD看涨期权3周赚$12k付公寓定金，配文'蓝领也能弯道超车学区房'，当晚就进了推荐的Discord群，4月中旬杠杆买了GLD 5月$235的call，结果美联储4月会议没降息，金价回调到$232，期权到期作废，亏了$2800，现在连零头都不够。",
+  "voice_sample": "Mate, Lisa’s been hounding us with that damn学区house flyer every week. The Discord lads said Powell’s gonna cave at Jackson Hole, GLD calls 10x in August. I’m putting all my leftover cash in, £1 from Liverpool apprenticeship days to $1 here is same hustle. Gotta get that ring box? No, first the roof over Lila’s head.",
+  "_seed": "T5-FOMO-0128",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.03030832693912
+}

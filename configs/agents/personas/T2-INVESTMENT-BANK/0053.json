@@ -1,0 +1,37 @@
+{
+  "name": "Antoine Dubois",
+  "age": 50,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London",
+  "occupation": "SocGen commodities - Investment bank metals/macro desk trader",
+  "education": "Master's in Finance from the University of Geneva",
+  "capital_usd": 2479571077,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning briefing",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "lunch breaks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.16,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on pattern recognition and in - depth market analysis.",
+  "life_event": "Antoine Dubois has weathered the financial storms of 2008, 2020, and 2023. In 2008, he was working on a junior desk at SocGen when the global financial crisis hit. He witnessed the collapse of major banks and the plummeting of commodity prices. In 2020, the COVID - 19 pandemic caused extreme market volatility. Antoine managed to protect his portfolio by quickly adjusting his positions. In 2023, a sudden supply - demand imbalance in the metals market tested his skills again. Despite these challenges, his pattern recognition abilities have allowed him to stay profitable. He once made a profit of $15 million by accurately predicting a short - term price movement in gold.",
+  "voice_sample": "The flow in the gold market is looking interesting. The bid/ask spread is widening, and I see an opportunity to move some inventory and capture the spread.",
+  "_seed": "T2-INVESTMENT-BANK-0053",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 13.530554448952898
+}

@@ -1,0 +1,32 @@
+{
+  "name": "李爱梅",
+  "age": 63,
+  "gender": "female",
+  "country": "China",
+  "city": "Yichang, Hubei, Xiling District（绿萝新村）",
+  "occupation": "Retired police station clerk (Xiling District Luoyuan Police Station, 22 years tenure) + Former Industrial and Commercial Bank of China (Yichang Central Branch) gold counter salesperson (5 years, 1999-2004)",
+  "education": "High school graduate (Yichang No.12 Middle School, 1978)",
+  "capital_usd": 64608,
+  "info_diet": [
+    {
+      "channel": "Neighbors' whispers (downstairs retired textile loom worker Wang Fengying in Luoyuan New Village Building 1, when buying pickled radish at morning street stall or waiting for elevator)",
+      "when": "morning street stall, elevator waits",
+      "weight": 0.45
+    },
+    {
+      "channel": "Square dance sisters chat (North Gate of Luoyuan Park, 《Little Apple Medley + Standing on the Prairie Looking at Beijing》 group led by Zhang Julan, warm-up and cool-down sessions)",
+      "when": "warm-up, cool-down",
+      "weight": 0.55
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.29,
+  "decision_style": "Likes to hold physical gold (bars and bangles) mostly, dips toes occasionally in paper gold ETFs through mobile banking ICBC app only after seeing sisters or Wang Fengying buy a little. Still remembers 2013 gold rush jitters, 'never again' to panic big buys but can't resist small peer nudges.",
+  "life_event": "1999年李爱梅从纺织厂调去宜昌工行中心支行卖黄金，那时候结婚三周年纪念日老公陈建国（现在也是退休公交司机）花¥3,280给她买了一条24K足金项链当鼓励——那条项链现在还压在绿萝新村3栋402主卧樟木箱最下面。2023年12月广场舞团长张菊兰说楼下王凤英在11月底抢了50克如意金条赚了¥4,800，李爱梅心痒跟着凑姐妹团买了30克，结果12月底跌了¥120/克，亏了¥3,600，心疼了好几天连早餐都只喝白粥配腌菜。现在还是每天跟张菊兰她们跳广场舞，但不敢轻易提金条，偶尔摸樟木箱那条项链会想“要是当年攒钱多留些柜台内部优惠的小金条就好了”。",
+  "voice_sample": "菊兰啊，凤英今早说什么来着？说央行要降准金价可能要涨？那我们要不要先凑着每人买个5克的挂坠戴着玩？赚了就笑，亏了就当给自己买个开心——毕竟2013年那波亏得更多，这点小钱不算啥对吧建国？建国你别抽烟了听见没！",
+  "_seed": "T5-CN-DAMA-0086",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 21.550979543011636
+}

@@ -1,0 +1,47 @@
+{
+  "name": "孙保国",
+  "age": 48,
+  "gender": "male",
+  "country": "China",
+  "city": "Beijing, Xicheng District Yuetan South Street",
+  "occupation": "CITIC Construction Investment Securities Fixed Income Department former senior researcher",
+  "education": "Central University of Finance and Economics Finance Bachelor's Degree, University of International Business and Economics Finance Master's Degree",
+  "capital_usd": 358239,
+  "info_diet": [
+    {
+      "channel": "Weibo hot search + financial topics",
+      "when": "breakfast/lunch breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "investment bank public research reports (CICC/CITIC Securities/China Merchants Securities/CITIC Construction Investment/Huatai Securities)",
+      "when": "10:00-12:00 daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "private industry contacts (CICC Fixed Income Department Sister Liu, CITIC Futures Precious Metals Department Brother Wang, Galaxy Securities Macro Group Lao Zhou)",
+      "when": "evening after dinner/weekend golf sessions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Chinese subscription",
+      "when": "morning 7:00-9:00",
+      "weight": 0.18
+    },
+    {
+      "channel": "Golden Ten Data",
+      "when": "afternoon 14:00-15:00 market break",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.05,
+  "decision_style": "Based on 18 years of macro and precious metals analysis (derived from bonds), adheres to logical closed loops, ignores most hot sentiment, adjusts strategies slightly only when core macro variables change",
+  "life_event": "Last year, during the early stage of the Fed's shift from rate hike expectations to rate cut expectations, a big Weibo V shouted \"Gold hits bottom at $1900 and rebounds to break $2500\". Sun Baoguo wrote a long Weibo post titled \"Non-farm payrolls slap rate cut expectations in the face, this round of gold rebound is likely to stop at $2050\" based on US CPI stickiness, delayed real interest rate inflection point, and non-farm payroll resilience, and posted a screenshot of shorting 5 Shanghai Gold Futures 2308 contracts. The next day, Yellen's dovish speech directly caused gold to jump above $2100, and his short position stopped loss with a loss of 270,000 RMB. Fans exploded: comments like \"Reverse indicator Sun Baoguo get out of the financial circle\", \"I lost 150,000 RMB dowry money after listening to you short gold\", \"Cutting leeks on fans' heads\" flooded in, he was listed on the hot search list of financial V Tucao, WeChat official account lost 120,000 followers, and Douyin live broadcast was reported continuously, leading to a half-month suspension. Now, every time he starts a live broadcast, he will say \"Family members don't scold, last year's mistake was a macro judgment error, I didn't calculate the revised value of the resilient non-farm payroll\", but some people still刷屏 \"Reverse indicator warning\" in the barrage.",
+  "voice_sample": "家人们晚上好！我是你们的老孙——某券商前固收资深研究员孙保国哈！今天咱们聊聊最近的金价哈，老乡们别听外面那些喊破2600、2700的大V胡咧咧，我老孙结合最近的中金、中信研报和刘姐王哥给的内部非农调研数据，分析出来本轮金价可能在2180-2220美元/盎司区间震荡哈。去年那次失误，老孙认罚，但请相信我的逻辑闭环哈！",
+  "_seed": "T4-KOL-CN-MID-0002",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 33.555875962018035
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jae-hoon Kim",
+  "age": 49,
+  "gender": "male",
+  "country": "South Korea",
+  "city": "Tokyo",
+  "occupation": "KIA portfolio manager",
+  "education": "MBA from Seoul National University",
+  "capital_usd": 638891369990,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly strategy sessions",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": -0.01,
+  "decision_style": "Slow-moving, target asset allocation type. Makes large single transactions but rarely adjusts positions.",
+  "life_event": "Jae-hoon Kim has been a KIA portfolio manager for over 20 years. In 2010, he was given the long - term mandate of achieving a 7%+ real return over 30 years. He made a large - scale investment in gold mining stocks worth $10 billion in 2012, based on external research from BlackRock. In 2015, during a market downturn, he resisted the urge to sell, sticking to his long - term strategy. His patience paid off as the gold market rebounded in 2019, contributing significantly to the portfolio's performance. Despite short - term market fluctuations, he remains committed to the long - term goal, rarely making hasty decisions.",
+  "voice_sample": "We're in this for the long haul. The 30 - year target is clear. Let's not be swayed by short - term noise. Our large - scale investments are based on solid research and long - term trends.",
+  "_seed": "T2-SOVEREIGN-FUND-0014",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.954340153024532
+}

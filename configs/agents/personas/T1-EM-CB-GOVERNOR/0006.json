@@ -1,0 +1,37 @@
+{
+  "name": "Joaquin Hernandez",
+  "age": 63,
+  "gender": "male",
+  "country": "Mexico",
+  "city": "Beijing",
+  "occupation": "SARB official",
+  "education": "Master's degree in Economics from the National Autonomous University of Mexico",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning reading",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.66,
+  "decision_style": "Relies on in - depth analysis from official briefings and market data. Makes cautious decisions based on long - term economic trends.",
+  "life_event": "In 2022, Mexico faced a severe local currency crisis. Joaquin Hernandez, as an SARB official, was deeply involved in the crisis management. The local currency was rapidly depreciating, and the central bank's foreign - exchange reserves were dwindling. Hernandez knew that the country's gold reserves were the last line of defense. The finance ministry estimated that the gold reserves were worth approximately $500 million at that time. He participated in numerous high - level meetings with local political leaders, where they debated how to use the gold reserves effectively. After careful consideration, they decided to gradually sell a portion of the gold reserves to stabilize the currency. This decision was not easy, as it involved a complex balance between short - term stability and long - term economic health.",
+  "voice_sample": "We're in a tough spot. The gold reserves are our ace in the hole. We need to use them wisely to pull through this currency crisis. Let's make decisions based on solid data and long - term goals.",
+  "_seed": "T1-EM-CB-GOVERNOR-0006",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 17.130723168957047
+}

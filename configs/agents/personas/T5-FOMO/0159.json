@@ -1,0 +1,47 @@
+{
+  "name": "Jake Miller",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "East Toledo, Ohio",
+  "occupation": "Single dad / DoorDash full-time (East to Perrysburg corridor)",
+  "education": "Toledo Community College dropout (1.5 years General Studies, dropped to care for Lila)",
+  "capital_usd": 11546,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Gold Silver Pros, The Money GPS)",
+      "when": "waiting for orders outside Whitmer Elementary pickup",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Toledo Gold Stackers FOMO Edition)",
+      "when": "Lila’s bedtime stories after screen time",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "Perrysburg strip mall waiting for high-tip sushi",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening after cleaning Lila’s sparkly shoes",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels (@financedadchronicles)",
+      "when": "morning coffee with Lila’s Cheerios",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.22,
+  "decision_style": "Buys/sells $700-$1200 chunks based on Telegram group polls + hedge fund Uber guest reference. Follows @financedadchronicles for 'dad-proof' exits but never sticks.",
+  "life_event": "Jake is a single dad to 7yo Lila at East Toledo’s Pickett Elementary, living in a 1-bed garage apartment above his late abuela’s tortilleria storage unit. 2024年9月拉Perrysburg hedge fund junior Maya Carter (NYU Stern summer intern回俄亥俄看家人) 去酒店路上聊了22分钟，她提“地缘紧张+降息预期先拿GLD稳底再碰Juniors的call”。当晚@financedadchronicles发了GLD call赚女儿迪士尼钱的短频，Toledo Gold Stackers FOMO群一夜刷了180条买NUGT的投票，Jake直接砸了上个月攒的带Lila去Cedar Point+Disney World的5200美元，两周亏了3100。那天接Lila放学攥着皱巴巴的迪士尼优惠券哭了5分钟在停车场。",
+  "voice_sample": "Yo Maya’s voice still rings in my head sometimes, but that Poll tonight hit 92% buy NUGT—gotta cover last month’s losses before Lila’s birthday. Sending $900 now, hope this is the one 🤞",
+  "_seed": "T5-FOMO-0159",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 35.44529106002301
+}

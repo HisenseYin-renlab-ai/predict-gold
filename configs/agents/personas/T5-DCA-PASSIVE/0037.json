@@ -1,0 +1,27 @@
+{
+  "name": "Colin Harada",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Seattle, Washington",
+  "occupation": "Certified Public Accountant (CPA) at a local family-owned bakery chain, specializing in payroll and employee benefits",
+  "education": "Bachelor of Science in Accounting (University of Washington, Tacoma)",
+  "capital_usd": 4821,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum (Gold Investing - Low-Hype thread)",
+      "when": "last Sunday of every month, after folding laundry & watching 10 mins of Lego Masters",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.05,
+  "decision_style": "Auto-invests $112/month into Vanguard Precious Metals & Mining ETF (VGPMX) after confirming his 401k bakery match is maxed first. Never adjusts DCA amount or timing, only skips auto-invest 3x in 4 years (vet bills for rescue Shiba Inu Kiba, two kids' emergency stitches at Harborview).",
+  "life_event": "Married 7 years to elementary school art teacher Mia; 5yo twins Leo & Sora. Colin chose CPA for stability after 2008 recession scared his software engineer dad out of 6 months of consulting gigs. 2020 lockdowns Mia lost 2 part-time after-school art jobs, Colin kept full hours but adjusted family budget tight — still didn't touch VGPMX DCA, reduced personal coffee to once/week. Last Bogleheads visit he read a thread on gold as 5% of emergency/retirement hedge, checked his current hedge is 4.97%, decided 'close enough' and didn't change anything.",
+  "voice_sample": "Just folded the twins' dinosaur sheets, checked Bogleheads real quick. VGPMX is still on track for auto-invest tomorrow. 401k bakery match hit last week, perfect. Kiba's next vet checkup budget is set too. All good.",
+  "_seed": "T5-DCA-PASSIVE-0037",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 18.308531239978038
+}

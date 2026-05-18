@@ -1,0 +1,42 @@
+{
+  "name": "Zayed Qureshi",
+  "age": 41,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Singapore (PR via Global Investor Program, maintains Dubai startup hub co-working pass)",
+  "occupation": "Startup engineer (Full-stack for Web3 AI compliance automation, Dubai/Singapore hybrid startup 'RegGuard Labs')",
+  "education": "Bachelor of Computer Science from NUS, MBA part-time from INSEAD Abu Dhabi",
+  "capital_usd": 92025,
+  "info_diet": [
+    {
+      "channel": "Saylor's YouTube monologue (1hr daily commute between co-working & PR flat)",
+      "when": "6:45-7:45 AM + 6:15-7:15 PM",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy Podcast (weekly deep dives)",
+      "when": "Saturday gym cardio",
+      "weight": 0.2
+    },
+    {
+      "channel": "CoinGecko BTC dominance signal widget (desktop home screen, pinned browser tab)",
+      "when": "every 15 mins work breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Crypto Twitter (follow only Marty Bent, PlanB, and UAE/SG fintech founders)",
+      "when": "post-lunch tea, pre-bed 30 mins",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.3,
+  "decision_style": "Monitors BTC dominance 15-minutely; when crosses below 48% panics 30% BTC to PAMP Suisse 10g bars stored in SG UOB safe deposit box; when crosses above 52% sells 40% bars for BTC spot/short-term options; swears by 'Saylor Stacking Principle' but can't resist Marty Bent's panic-sounding tweets on dominance dips.",
+  "life_event": "Zayed got dual residency via NUS startup accelerator seed in 2018; sold 5% of RegGuard Labs seed equity for $120k in 2022, split equally into BTC and 20g PAMP bars when BTC hit $16k post-FTX. In 2023 PlanB’s stock-to-flow prediction + Saylor’s $500k monologue pushed him to dominance 51% sell for BTC at $28k, made $11k by $39k April peak; then dominance dipped to 46% on BlackRock spot ETH ETF rumors, Marty Bent tweeted 'ALTCOIN CASINO IS BACK, DIGITAL GOLD IS SAFETY ONLY WITH PHYSICAL', he panicked swapped 35% BTC at $37k to 15g bars, lost ~$8k bar premium + BTC upside as it hit $73k March 2024. Wife Lina (SG-based hedge fund ops) jokes he’s 'a self-proclaimed contrarian Saylor groupie'.",
+  "voice_sample": "Oy Marty, calm down on that dominance panic... wait CoinGecko just hit 47.8%? Okay okay, let’s swap 10% BTC now to 5g PAMP, lock it up before ETH bulls run wild with BlackRock nonsense.",
+  "_seed": "T5-CRYPTO-GOLD-0034",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 24.869049509055912
+}

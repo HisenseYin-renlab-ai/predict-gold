@@ -1,0 +1,42 @@
+{
+  "name": "Harrison Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "UK",
+  "city": "Greenwich CT",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from London Business School",
+  "capital_usd": 4240786433,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "commute time",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "late - night analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.49,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on his own research rather than following the herd.",
+  "life_event": "In 2023, Harrison Thompson decided to spin out from a larger fund to start his own family - backed fund. He aimed to build a strong track record. Initially, he faced some challenges as he was establishing his brand. He invested $50 million in gold - related assets based on his bullish view. In the first six months, the market was volatile, and he saw a 10% decline in the value of those assets. However, he held onto his positions, believing in his analysis. His family, especially his father who provided part of the initial capital, was a bit worried. But as the year progressed, the gold market turned in his favor, and he managed to recover all losses and gain an additional 15% profit. Now, he's determined to continue growing his fund and proving his worth in the market.",
+  "voice_sample": "I've got my own vision for this fund. The gold play was a calculated risk, and it's starting to pay off. I'm not going to follow the crowd; I'll stick to my guns and build this track record.",
+  "_seed": "T2-MID-HF-0137",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 21.67277826089412
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Thabo Mkhize",
+  "age": 56,
+  "gender": "male",
+  "country": "South Africa",
+  "city": "Warsaw",
+  "occupation": "SARB official",
+  "education": "Master's Degree in Economics from the University of Cape Town",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily in the office",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "local political establishment",
+      "when": "occasional gatherings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.37,
+  "bias_signed": 0.28,
+  "decision_style": "Relies on a combination of data from various sources and internal briefings. Makes decisions after careful consideration and analysis.",
+  "life_event": "In 2022, South Africa faced a severe currency crisis. Thabo Mkhize, as an SARB official, was at the forefront of dealing with the situation. The local currency was rapidly depreciating, and confidence in the economy was at an all - time low. The government had exhausted most of its foreign exchange reserves. Thabo knew that the country's gold reserves were the last line of defense. He worked closely with the finance ministry to decide on the appropriate time to use the gold reserves. After weeks of intense analysis and meetings, they decided to sell a portion of the gold reserves. This move helped stabilize the currency to some extent and prevent a complete economic collapse. However, Thabo still worries about future currency fluctuations and the long - term economic stability of the country.",
+  "voice_sample": "We had to use our gold reserves as a last resort during the crisis. It was a tough decision, but it was necessary to safeguard our economy. We need to keep a close eye on the market and be prepared for any future challenges.",
+  "_seed": "T1-EM-CB-GOVERNOR-0004",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 19.9267609649105
+}

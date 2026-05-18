@@ -1,0 +1,37 @@
+{
+  "name": "Colton Voss",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Commission-only VA mortgage loan officer",
+  "education": "United States Army Military Academy Preparatory School (2010-2011)结业, Bowling Green State University 金融专业肄业（大三2013年入伍）",
+  "capital_usd": 13092,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "随时（在银行等客户签单间隙/睡前躺沙发）",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "午休外卖时间/通勤15分钟开回托莱多郊区公寓",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@prepper_trader_dave / @military_financial_freedom_coach)",
+      "when": "刷完YouTube军事战术复盘视频后",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.49,
+  "decision_style": "追涨杀跌，战友喊单或Robinhood标注🔥热门矿业时，先半仓再刷到涨势就补到满，割肉从不犹豫但下次还信",
+  "life_event": "2019年从陆军101空降师第2旅后勤连退伍，拿着$21K VA安家费和$78K去年的佣金攒下13092USD。22年crypto Luna崩了高中+军校+战友三重身份的Jeremy赔了一半安家费，Jeremy转拉Colton进'Freedom Stackers Toledo'本地黄金白银Discord喊反美联储口号。今年3月Jeremy晒Freedom Stackers截图NUGT一周赚$4200，同时r/Gold首页飘满'破2200在即'贴文，Robinhood给NUGT打🔥，Colton签完当天第3单VA贷款后转了$9500进去，结果美联储意外加息25bp，NUGT一周跌37%亏$3515，公立学校护士老婆Sarah冷战3天，说'Jeremy上次坑你没够？'，但他现在还偷刷Discord找Jeremy补的底仓信号，准备把剩下的3592全投。",
+  "voice_sample": "Yo Sarah just left for night shift. Freedom Stackers Toledo刚发美联储内部降息漏风截图！Jeremy说NUGT今晚盘前要拉！Robinhood也给矿业ETF发🔥提醒了！等下盘前看一眼，如果涨2%我就把剩下的VA底全补进去！",
+  "_seed": "T5-FOMO-0109",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.981753548025154
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Lukas Becker",
+  "age": 32,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Dubai Marina, United Arab Emirates",
+  "occupation": "DeFi enthusiast (MoonPay OTC helper by night, solo liquidity staker for Arbitrum L2 pools by day)",
+  "education": "Bachelor of International Business (Hochschule Düsseldorf, dropped master’s in FinTech halfway to move to Dubai)",
+  "capital_usd": 46553,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (followers: Lyn Alden, Michael Saylor, random Dubai DeFi whales)",
+      "when": "breakfast by the JBR beach promenade + 10pm OTC wind-down",
+      "weight": 0.58
+    },
+    {
+      "channel": "MicroStrategy podcast (only episodes with gold/real assets tangents)",
+      "when": "Arbitrum pool gas-checking sessions on his balcony",
+      "weight": 0.42
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.34,
+  "decision_style": "Runs a crude Google Sheets tracker of BTC/GLD intraday spread every 15 mins; switches 80% of non-OTC working capital between a gold-backed stablecoin (XAUT) and wrapped BTC (WBTC) within 2 hours if spread breaks ±2% of 7-day average.",
+  "life_event": "2024 年 2 月他在迪拜 Marina 见朋友时，朋友（也是 OTC 同行，叫 Sarah）帮一个黎巴嫩富商避税转 120 万 AED 到 XAUT，那天正好 BTC 单日跌 12% 但 XAUT 反而涨 1.7%，这是他第一次直观看到 correlation breakdown。3 月他在 Saylor 播客里听到 Lyn 提‘美元流动性收紧时 BTC 避险褪色、黄金回归’，立刻把 30k staking ETH 的收益全部套现换成 XAUT，两周后 BTC 又跌 7%，他赚了 1.2k USD。上周 ETH ETF 假新闻拉涨 BTC 时，他又把 85% 仓位切回 WBTC，一夜浮盈 3k USD。",
+  "voice_sample": "Ey, Sarah! Checked my Sheets yet? BTC just spiked 3.8% on that recycled ETF fake, XAUT dropped 0.9% — already flipped 80% of the 46k chunk back to WBTC. Saylor’s last ep said Dubai’s central bank won’t ban gold-backed stablecoins anytime soon, so we’ve got a safe floor for the next dip, yeah?",
+  "_seed": "T5-CRYPTO-GOLD-0025",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 15.969608018989675
+}

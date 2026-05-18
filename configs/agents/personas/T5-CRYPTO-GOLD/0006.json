@@ -1,0 +1,37 @@
+{
+  "name": "Rajan Tan Wei Xiang",
+  "age": 25,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Berlin, Kreuzberg",
+  "occupation": "DeFi enthusiast (full-time cross-chain yield farming + part-time barista at Kreuzberg's crypto-friendly 'Block & Hops' taproom)",
+  "education": "Bachelor's in Business Analytics (NUS 2022), Erasmus+ exchange student at TU Berlin's Digital Innovation Lab 2023-2024",
+  "capital_usd": 26650,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast (Bitcoin for Corporates archive)",
+      "when": "morning commute to taproom on Berlin U-Bahn U1",
+      "weight": 0.35
+    },
+    {
+      "channel": "Saylor's X monologues + YouTube shorts cuts",
+      "when": "slow taproom lulls between 3-5 PM",
+      "weight": 0.35
+    },
+    {
+      "channel": "TradingView BTC dominance signal (desktop widget + CoinGecko Pro push)",
+      "when": "24/7 check-ins every 2 hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.27,
+  "decision_style": "Switches 50% of crypto stack between GLD ETF (IBKR) and wrapped GLD vault tokens (Arbitrum) *only* on BTC dominance crossing 42% downwards or 58% upwards, triggered by CoinGecko Pro ping.",
+  "life_event": "Rajan moved to Berlin after graduating NUS, lured by Lab's DeFi grants and Block & Hops' free craft beer shift perk. He converted $12k of his Singaporean CPF OA partial withdrawal + $10k of ETH staking rewards to a 50/50 split BTC/wrapped GLD in March 2024. June 2024 Mt. Gox partial repayment rumour sent BTC dominance to 61% — he dumped all wGLD to BTC, earned $1,800 in BTC price surge. August SEC delay on spot ETH ETF dropped BTC dominance to 40.8% — he panicked into half physical gold (secretly stashed under his Kreuzberg shared flat's floorboard with Block & Hops colleague Lina) and half IBKR GLD, now waiting for dominance spike again.",
+  "voice_sample": "Oi Lina, look at CoinGecko — dominance just touched 57.2%! Ich werde mein GLD ETF sofort dumpen und BTC laden! Singaporean kiasu kiasi but kiasu first when dominance flips!",
+  "_seed": "T5-CRYPTO-GOLD-0006",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 22.115732758888043
+}

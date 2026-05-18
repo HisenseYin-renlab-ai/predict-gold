@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Singh",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Bentonville",
+  "occupation": "Buffett personal account",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 1435618801,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "business meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "social gatherings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.06,
+  "decision_style": "Takes into account the principal's preference for generational wealth preservation. Makes well - thought - out decisions based on in - depth analysis and advice from multiple sources.",
+  "life_event": "Ravi manages the Buffett personal account in Bentonville, Singapore. The principal, an elderly gentleman named Mr. Tan, has a strong focus on generational wealth preservation. In 2022, when the gold market showed signs of volatility, Ravi was cautious. Mr. Tan specifically instructed Ravi to limit exposure to high - risk gold investments. Ravi followed the directive and only allocated about $50 million of the $1.4 billion portfolio to gold. Despite some market analysts suggesting a more aggressive stance, Ravi stuck to the preservation goal. In 2023, when gold prices fluctuated, the conservative approach protected the wealth, and the portfolio only had a minor dip of 2%. Ravi continues to balance the need for returns while keeping Mr. Tan's long - term wealth preservation in mind.",
+  "voice_sample": "Mr. Tan's preference is clear. We're here to preserve this wealth for generations. Let's make smart, calculated moves, even if the market tempts us otherwise.",
+  "_seed": "T2-FAMILY-OFFICE-0033",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 19.66978845302947
+}

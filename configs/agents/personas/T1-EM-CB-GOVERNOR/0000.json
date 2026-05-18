@@ -1,0 +1,37 @@
+{
+  "name": "Zhang Wei",
+  "age": 59,
+  "gender": "male",
+  "country": "China",
+  "city": "Brasilia",
+  "occupation": "CBT official",
+  "education": "Master's degree in Economics from Peking University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "daily morning briefing",
+      "weight": 0.4
+    },
+    {
+      "channel": "local political establishment",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.39,
+  "bias_signed": 0.67,
+  "decision_style": "Relies on data from Reuters and Bloomberg, and takes into account local political opinions. Makes decisions based on a comprehensive analysis to build anti - inflation credibility.",
+  "life_event": "Zhang Wei took office as the CBT official in Brasilia in 2024. With inflation on the rise in the local market, he faces the urgent task of establishing anti - inflation credibility. In his first month in office, he closely monitored the market through Reuters and Bloomberg. He also had in - depth discussions with local political figures. During a high - level meeting, he proposed a series of measures to control inflation, including adjusting interest rates and tightening monetary policy. However, these measures met with some resistance from local businesses. Despite this, Zhang Wei is determined to stick to his plan, believing that in the long run, these measures will help stabilize the economy and build his anti - inflation credibility.",
+  "voice_sample": "We need to take resolute actions to combat inflation. The data from Reuters and Bloomberg clearly shows the urgency. I'm committed to implementing these policies to ensure economic stability.",
+  "_seed": "T1-EM-CB-GOVERNOR-0000",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 16.600400818046182
+}

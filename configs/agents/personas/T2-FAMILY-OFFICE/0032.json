@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 43,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Shenzhen",
+  "occupation": "Tencent founder office CIO",
+  "education": "Master of Business Administration from University of Zurich",
+  "capital_usd": 8369582923,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly calls",
+      "weight": 0.2
+    },
+    {
+      "channel": "Exclusive investment briefings",
+      "when": "bi - monthly sessions",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.22,
+  "decision_style": "Guided by the founder's preferences, conducts in - depth research before making decisions.",
+  "life_event": "In 2022, the founder of Tencent's family office, Mr. Zhang, started to become increasingly conspiracy - minded. He believed that there was a global financial conspiracy against tech companies. This led to a significant shift in investment strategy. Lukas, as the CIO, had to follow these new preferences. For example, Mr. Zhang insisted on reducing the office's investment in certain large - cap tech stocks and increasing exposure to gold, believing it to be a safe - haven asset. As a result, they sold off approximately $500 million worth of tech stocks and invested around $300 million in gold. This decision was met with some internal resistance, but Lukas had to balance the founder's wishes with the overall portfolio performance. ",
+  "voice_sample": "Well, the founder has his views, and we've got to adapt. The gold investment might seem a bit out - of - the - box, but we'll make it work for the portfolio.",
+  "_seed": "T2-FAMILY-OFFICE-0032",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 16.891819445998408
+}

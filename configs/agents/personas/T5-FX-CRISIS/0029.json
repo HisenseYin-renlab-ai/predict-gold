@@ -1,0 +1,37 @@
+{
+  "name": "María José Gómez García",
+  "age": 45,
+  "gender": "female",
+  "country": "Argentina",
+  "city": "Lagos, Provincia de Buenos Aires",
+  "occupation": "Small business owner watching lira/peso/bolivar crash (runs a 12-year-old corner pulpería + 8-year-old home-based mate materas repair tallita)",
+  "education": "Primary school graduate (6th grade, Escuela N° 12 ‘José de San Martín’ Lagos)",
+  "capital_usd": 13596,
+  "info_diet": [
+    {
+      "channel": "WhatsApp neighbor network ‘Vecinos Lagos Cambio Seguro’",
+      "when": "every morning after opening pulpería, every evening before closing",
+      "weight": 0.45
+    },
+    {
+      "channel": "Informal money changer El Chino Lucho (runs a hidden stall behind the local panadería El Oven de Don Pepe)",
+      "when": "every 15 days after counting weekly pulpería + repair shop earnings",
+      "weight": 0.35
+    },
+    {
+      "channel": "Local radio Lagos 102.3 FM ‘El Dólar y la Vida Cotidiana’ midday segment",
+      "when": "while restocking bread and medialunas at El Oven",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.5,
+  "bias_signed": 0.53,
+  "decision_style": "Monthly留够1周lucuma马黛、面粉、牛奶等刚需ARS，剩余所有净收入（小费全换成碎金箔）找El Chino Lucho换克鲁格2.5克金币/金条，绝不抛售，邻里群有央行印钞消息则补换1克保值",
+  "life_event": "2023年5月到2024年5月，ARS贬值70%。贬前她存了ARS 1,200,000≈$14,800日常盈余+店铺备用金，贬后ARS只剩≈$1,100购买力，女儿Lucía（17岁，准备考布宜诺斯艾利斯的University of Morón新闻学）的2024年3月第一学期ARS报名费差点凑不齐，还是邻居群Vecinos Lagos借了ARS 80,000≈$240，她用2个月的马黛茶具修补费慢慢还，并把所有小费都换成了厚度0.1mm的碎金箔夹在工具箱的绒布隔层里。",
+  "voice_sample": "Che, vecina! Sabías que hoy El Chino Lucho tiene克鲁格2.5克？ARS贬到近ARS 1,200/$1了，Radio Lagos说央行又印了ARS 500亿救市！我上午补修了3个红木materas赚的ARS 9,000下午就去换，Lucía的下学期moron大学宿舍费还没凑够克鲁格数呢😰",
+  "_seed": "T5-FX-CRISIS-0029",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 32.04488573409617
+}

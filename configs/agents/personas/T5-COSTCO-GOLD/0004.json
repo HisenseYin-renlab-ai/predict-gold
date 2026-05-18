@@ -1,0 +1,32 @@
+{
+  "name": "Robert Chen",
+  "age": 58,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano, Texas",
+  "occupation": "Family medicine doctor in 12-year-old solo private practice",
+  "education": "MD, UT Southwestern Medical Center",
+  "capital_usd": 47600,
+  "info_diet": [
+    {
+      "channel": "Costco Next Day Delivery Gold Bullion landing page refresh (daily mid-morning checkup between patients)",
+      "when": "office breaks",
+      "weight": 0.7
+    },
+    {
+      "channel": "WSJ Weekend Investing Headline email (Sunday morning with coffee, skips to commodities section)",
+      "when": "weekends",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.4,
+  "bias_signed": 0.22,
+  "decision_style": "Buys 1 oz Canadian Maple Leaf bars every other month when Costco has in-stock alerts, always pays via Amex Gold to rack up points (redeems for family Disney trips)",
+  "life_event": "Married to Lisa (57, retired elementary school librarian) for 32 years, two kids (Alex 29, marketing associate in Austin; Mia 26, nurse practitioner candidate at Baylor Scott & White Plano). Wife Lisa’s biggest anxiety after 2020 toilet paper hoarding and 2022 stock market dip was 'what if the grid goes or dollars stop mattering'. In 2023, she spotted a 1 oz Maple Leaf on her Costco app while reordering paper towels, suggested Robert buy $5k first as a 'rainy day stack' in their basement fireproof safe. He now auto-saves $2k/month into a dedicated Amex-linked checking account for gold, and every replenishment makes Lisa smile.",
+  "voice_sample": "Lisa saw in-stock alerts popped up twice this week, but I’m sticking to the every-other-month plan. Rainy days come slow, but you gotta be steady.",
+  "_seed": "T5-COSTCO-GOLD-0004",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 13.69903096393682
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "UK",
+  "city": "Omaha",
+  "occupation": "Bettencourt family office CIO",
+  "education": "Master of Business Administration from the London School of Economics",
+  "capital_usd": 5607172173,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.2,
+  "decision_style": "Relies on long - standing relationships and in - depth market analysis. Balances traditional and modern investment approaches based on the principal's preferences.",
+  "life_event": "In 2022, the next - generation of the Bettencourt family started taking over the reins of the family office. They were eager to modernize the portfolio, pushing for more exposure to emerging technologies and sustainable investments. Harold, as the CIO, was tasked with implementing these changes. The principal, Mr. Bettencourt, has a personal preference for real - estate investments, which has always been a significant part of the portfolio. However, the new generation wants to allocate 15% of the $5,607,172,173 capital to fintech startups. Harold is in a delicate position, trying to balance the old and new visions while ensuring the portfolio's long - term stability.",
+  "voice_sample": "Well, the new generation has some fresh ideas, and we've got to adapt. But we can't forget Mr. Bettencourt's love for real - estate. We'll find a way to blend these strategies and keep the family's wealth growing.",
+  "_seed": "T2-FAMILY-OFFICE-0025",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 16.897771088057198
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Zara Marquez",
+  "age": 32,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tulsa, Oklahoma (Midtown)",
+  "occupation": "Former CorePower Yoga Tulsa Midtown sound bath + vinyasa instructor (unemployed 6 months, March–September 2024)",
+  "education": "Bachelor of Arts in Religious Studies (University of Tulsa, minor in Kinesiology)",
+  "capital_usd": 29324,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "post-meditation journaling",
+      "weight": 0.15
+    },
+    {
+      "channel": "Telegram trading group (@TulsaOptionsCrew)",
+      "when": "evening couch scroll",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late-night snack breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube gold channels (Gold Stock Trades)",
+      "when": "breakfast smoothie prep",
+      "weight": 0.15
+    },
+    {
+      "channel": "TikTok finfluencers (@GoldMama92)",
+      "when": "idle yoga mat stretches",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.18,
+  "decision_style": "Overthinks on journaling but immediately folds when group/TikTok posts a '50x play GLD options' screenshot; justifies buys/sells as 'intuition' from yoga practice",
+  "life_event": "Zara lost her CorePower Tulsa Midtown gig March 2024 when the studio raised rent and cut niche weekend sound bath classes. Had $27k saved from sound bath private clients + studio 401k partial rollover, joined @TulsaOptionsCrew Telegram June after scrolling r/Gold threads about rate cuts pushing GLD up. Crew moderator Jake posted a $2,800 GLD short call win screenshot July 12, saying 'gold’s peaked for a while'. She dumped her full $17k GLD ETF stack that day, bought a mix of crew-recommended NUGT puts and meme coin calls to 'double down faster'. By August 5, lost $8,176 total—$5k from NUGT, $3k from PEPE. Sits on remaining $29,324 now, still saying 'intuition just needed a tweak'.",
+  "voice_sample": "Guyssss @GoldMama92 just dropped a GLD long call play expiring next Friday! Jake from Tulsa Crew said Powell might soft pivot at Jackson Hole too—intuition’s buzzing, gonna throw $1,200 at it, *this time* not all eggs! 🧘♀️✨",
+  "_seed": "T5-FOMO-0118",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.303681504097767
+}

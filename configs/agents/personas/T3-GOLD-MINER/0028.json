@@ -1,0 +1,32 @@
+{
+  "name": "Thabo Mkhize",
+  "age": 49,
+  "gender": "male",
+  "country": "South Africa",
+  "city": "Denver",
+  "occupation": "CFO at Gold Fields",
+  "education": "MBA from the University of Cape Town",
+  "capital_usd": 12311791209,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning commute",
+      "weight": 0.5
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": -0.13,
+  "decision_style": "Relies on in - depth data analysis and long - term market trends. Prefers hedging to minimize risks.",
+  "life_event": "In 2022, an activist shareholder, Mr. Peter van der Berg, started pushing for a significant capital return at Gold Fields. Thabo, as the CFO, was in a tough spot. The company had about $500 million in excess cash at that time. Thabo believed in maintaining a strong financial position for future projects. He decided to mainly hedge the future gold production, creating a structural sell - off to protect against price drops. Despite Mr. van der Berg's pressure, Thabo stuck to his conservative approach. In 2023, when the gold market faced a minor slump, the hedging strategy saved the company around $150 million, validating Thabo's decision - making.",
+  "voice_sample": "We've got to be prudent. That activist may want quick returns, but I'm focused on long - term stability. Our hedging strategy is key to weathering market storms.",
+  "_seed": "T3-GOLD-MINER-0028",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 16.355453780968674
+}

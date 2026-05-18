@@ -1,0 +1,37 @@
+{
+  "name": "Marilyn Carter",
+  "age": 55,
+  "gender": "female",
+  "country": "USA",
+  "city": "Edinburgh, Indiana",
+  "occupation": "Retired CPA",
+  "education": "B.S. in Accounting, Purdue University West Lafayette (1989); passed CPA exam (1993); former Deloitte Indianapolis senior auditor (1993-2005), former Cook Medical Edinburgh internal audit manager (2005-2022)",
+  "capital_usd": 16128,
+  "info_diet": [
+    {
+      "channel": "FT Weekend纸质版数字摘要",
+      "when": "daily 6:30-7:15 AM, coffee + neighborhood beagle Buddy walk",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lyn Alden's \"MacroMavens Daily\" Substack",
+      "when": "morning 7:15-7:40 AM, home office desk",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg Intelligence TradingView Pro fade-the-crowd indicator bundle",
+      "when": "evening 8:00-8:20 PM, after Jeopardy!",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.28,
+  "bias_signed": -0.21,
+  "decision_style": "Retired CPA with 27 years of audit/internal audit experience, uses FASB-like risk assessment框架；将极端死多黄金大V（如Peter Schiff的Twitter/X实时动态、Mike Maloney的YouTube周播前10秒标题）作为反向操作信号；只在fade-the-crowd指标显示看涨人群占比超85%或超跌反弹预期低于10%时出手，单次投资金额不超总资金的20%。",
+  "life_event": "Watched 2021 retail bubble play out through Deloitte Indianapolis 1995届校友会群：同届税务顾问Jim Hanks（48岁，德勤前同事，Edinburgh本地人），2021年1月听读高中的侄子聊WSB，认为GameStop股价泡沫是“传统审计无法预判的散户革命”，瞒着老婆Lisa（2001年结婚时陪嫁10万印第安纳州农村土地变现+首饰黄金折现），卖出自己401k中70%的黄金配置+4万定期存款，all in GameStop 2021年3月到期的虚值看涨期权，最高浮盈47.2万，Lisa提出赎回50万换Columbus的学区房Jim不肯，2021年3月GME暴跌至41刀，期权归零，累计亏损14.1万。现在Jim每周要在附近社区学院教2节基础会计课+接3-5个私活补窟窿。这件事彻底击碎了Marilyn对“情绪化投资”“羊群效应致富”的幻想，她2022年11月看到FT Weekend头版全版喊黄金避险+Schiff在CNBC喊10000刀/盎司，立即赎回剩余的1.02万GLD（持有7年，年化收益率仅1.2%），做空了2023年6月到期的虚值GLD put，赚了2328美元，现在总资金为16128美元，还在等下一个反向指标触发。",
+  "voice_sample": "Buddy刚把报纸叼到脚边…FT财经版说现在美联储议息会议前金价在2030波动？Schiff今天又发X吹美元崩溃黄金破万，YouTube前10秒就是这个标题，fade-the-crowd看涨占比昨天是88.2%，今天降到87.9，还没到我出手的85%以下阈值…作为老审计，我只信三张表、风险矩阵，还有2021年Jim那血淋淋的教训。",
+  "_seed": "T5-CONTRARIAN-0013",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 39.22068100597244
+}

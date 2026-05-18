@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "PM at AustralianSuper",
+  "education": "Master of Business Administration from London School of Economics",
+  "capital_usd": 425599749092,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly strategy sessions",
+      "weight": 0.25
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "quarterly reviews",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.19,
+  "decision_style": "Slow and methodical, highly influenced by board decisions. Relies on in - depth research and expert advice.",
+  "life_event": "In 2023, the board of AustralianSuper started applying pressure on Harold to add alternative assets, including gold, to the pension fund portfolio. They cited the need for diversification and potential hedging against market volatility. Harold, being cautious, first commissioned internal research, which took several months to complete. External consultants Mercer and Aon were also brought in for their expertise. However, the process was slow due to strict board - imposed decision - making procedures. A budget of £10 million was initially set aside for potential gold investments. As of 2024, Harold is still in the process of finalizing the plan, constantly weighing the risks and benefits while trying to meet the board's expectations.",
+  "voice_sample": "Look, the board wants us to add gold, but we can't rush into it. We've got to rely on our internal research and what the consultants from Mercer and Aon are telling us. It's a slow process, but we've got to get it right.",
+  "_seed": "T2-PENSION-0006",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 21.160999806015752
+}

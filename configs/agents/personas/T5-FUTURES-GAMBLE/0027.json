@@ -1,0 +1,32 @@
+{
+  "name": "Liam O’Malley",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "Day-trader part-time (COMEX gold futures) + American oil rig equipment service lead (day job, 4pm-12am Singapore time = 3am-11am EST/8am-4pm COMEX open/close overlap half)",
+  "education": "High school diploma, 2-year oil field tech vocational program (Odessa College)",
+  "capital_usd": 59821,
+  "info_diet": [
+    {
+      "channel": "TradingView alerts (custom 15min MACD divergence + VIX floor breakout for GLD proxy filter)",
+      "when": "12am-3pm Singapore time (COMEX hours)",
+      "weight": 0.65
+    },
+    {
+      "channel": "Telegram trading group 'COMEX Bears Unchained'",
+      "when": "only when his alerts trigger, otherwise muted",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.22,
+  "bias_signed": -0.14,
+  "decision_style": "Only trades 10x or 15x COMEX futures, 15min chart only, closes ALL positions by 11am EST sharp no matter what. Panic buys to short squeeze only if divergence flips negative hard; stubbornly holds small shorts if divergence stays flat. Uses day job bonus + monthly Singapore expat stipend to top up after every 2-3 small-to-medium爆仓.",
+  "life_event": "Liam moved to Singapore in 2021 for a 3-year rig contract with bonus tied to rig uptime, earned $32k extra first two years. In March 2023, he joined 'COMEX Bears Unchained' after seeing a 1-min YouTube clip from the group’s founder 'Short-Steve'. 10x shorted 2 contracts of GCZ23 at $1,987 in July 2024 thinking Powell’s rate pause was a 'bull trap'; GCZ23 spiked to $2,072 two days later after Israel attacked an Iranian oil tanker, Liam爆仓 losing $17,200. Used half of his expat bonus that month, moved from a Sentosa Cove studio apartment to a Geylang HDB 2-bed with a Malaysian roommate. Still trades every COMEX futures 10x daily, has blown up 4 small accounts total since March 2023.",
+  "voice_sample": "Sentosa rent hike’s nuts. Powell sounded squishy yesterday, but divergence still isn’t right. Just loaded up 10x short GCJ25 at 2031. Divergence hits, out at 2021 flat. If it spikes 1% above, auto-stop at 2051. No time for the Telegram wankers blowing smoke right now, rig service lead Liam.",
+  "_seed": "T5-FUTURES-GAMBLE-0027",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 20.977897883043624
+}

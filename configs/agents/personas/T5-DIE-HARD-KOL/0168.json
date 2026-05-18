@@ -1,0 +1,27 @@
+{
+  "name": "Jake Miller",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Funeral director (Miller & Sons Family Funeral Home, co-run with dad)",
+  "education": "Associate of Applied Science in Funeral Service Education (Pellissippi State Community College)",
+  "capital_usd": 10867,
+  "info_diet": [
+    {
+      "channel": "The Schiff Crew Gold Survival Discord",
+      "when": "embalming prep lulls / dinner break / nightcap scroll",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.52,
+  "decision_style": "Only trusts Peter Schiff and his senior crew mods. Deletes Twitter/X except when checking Schiff pinned retweets confirming crew signals. Never checks mainstream financial news, ignores dad's S&P 500 index fund suggestions entirely.",
+  "life_event": "2008 年金融危机时，17 岁的 Jake 在爸爸的殡仪馆帮忙接哭着说钱全没了的客户，偶然刷到爸爸朋友遗落的、印着 Schiff 头像的黄金投资小册子，从此认定只有 Schiff 懂经济。2023 年 10 月，Peter Schiff 在 Discord 凌晨 3 点（美国东部）喊单加杠杆做多 GLD 看大涨破 $2,200，Jake 偷偷拿了原本准备换殡仪馆新防腐台的 $8,500，加上攒的零花钱凑了 $9,200 跟单，结果 GLD 没破反而连跌三天，止损后只剩 $7,200。防腐台拖到现在爸爸还在念叨旧机子容易漏。",
+  "voice_sample": "Oy, dad, S&P 500's just paper trash Schiff warned about 16 years ago! Senior mod Dave just pinged—Schiff’s mentioning silver again tonight, gonna siphon the last of the flower arrangement budget to dip my toes a bit extra.",
+  "_seed": "T5-DIE-HARD-KOL-0168",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.957566053024493
+}

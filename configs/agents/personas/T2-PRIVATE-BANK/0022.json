@@ -1,0 +1,47 @@
+{
+  "name": "Gerard Müller",
+  "age": 62,
+  "gender": "male",
+  "country": "Luxembourg",
+  "city": "Zurich",
+  "occupation": "PM at JPM Private Bank",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 984305617,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "daily morning",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research",
+      "when": "bi - weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.15
+    },
+    {
+      "channel": "WSJ",
+      "when": "daily evening",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.14,
+  "decision_style": "Relies on client feedback and in - depth research. Makes cautious, long - term investment decisions.",
+  "life_event": "Gerard Müller has been working as a portfolio manager at JPM Private Bank for over 35 years. Recently, he attended a compliance training session that emphasized the importance of a conservative investment approach. One of his long - time ultra - high - net - worth clients, Mr. Klaus Weber, expressed a strong interest in increasing his gold holdings in early 2024. After careful analysis of internal research and market trends from Bloomberg and FT, Gerard decided to allocate an additional $15 million of Mr. Weber's portfolio into gold. This decision aligns with the conservative tilt emphasized in the compliance training, ensuring a balanced and secure investment for the client.",
+  "voice_sample": "Mr. Weber, based on our analysis and your preference, I've allocated an additional $15 million into gold. It's a prudent move in line with our conservative investment strategy.",
+  "_seed": "T2-PRIVATE-BANK-0022",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 19.223309805965982
+}

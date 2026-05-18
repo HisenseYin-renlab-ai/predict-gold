@@ -1,0 +1,37 @@
+{
+  "name": "Gavin Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Amsterdam",
+  "occupation": "PM at CalPERS",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 486428551009,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "quarterly strategy reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.03,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on comprehensive data and expert opinions.",
+  "life_event": "In 2022, Gavin noticed that CalPERS' underfunded ratio was steadily worsening. The board was worried about achieving absolute returns to cover the shortfall. He presented a detailed report to the board, highlighting the need for strategic investment in gold. However, due to the board's cautious nature, the decision - making process was slow. By 2023, the underfunded ratio had reached a critical level of 25%. Mercer consultants advised a 5% allocation to gold, but it took another six months for the board to approve. In the meantime, the pension fund missed out on potential gains as gold prices started to rise. Gavin is now under pressure to make up for lost time and ensure the fund's long - term stability.",
+  "voice_sample": "Look, I've been pushing for this gold investment for ages. The board's been dragging their feet, but we can't afford to miss out on these opportunities any longer. We need to act now to fix this underfunded mess.",
+  "_seed": "T2-PENSION-0031",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.65095013496466
+}

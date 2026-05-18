@@ -1,0 +1,37 @@
+{
+  "name": "Modupeola Adebayo-Okafor",
+  "age": 61,
+  "gender": "female",
+  "country": "Nigeria",
+  "city": "Lagos (Surulere Old Coker Estate)",
+  "occupation": "Home Economics teacher (retiring in 2 weeks from Federal Government Girls College Surulere Annex, 5 months of FG salaries unpaid)",
+  "education": "Nigerian Certificate in Education (NCE), Home Economics, Lagos State College of Education Ijanikin (1983)",
+  "capital_usd": 7040,
+  "info_diet": [
+    {
+      "channel": "WhatsApp (Surulere Old Coker Estate Mums & Dads + FGGC Annex Retiree Prep Group)",
+      "when": "morning tea & evening dinner prep",
+      "weight": 0.4
+    },
+    {
+      "channel": "Daily Trust Lagos FX Watch (paper version from Alade Market road-side stall)",
+      "when": "every Monday/Wednesday/Friday morning",
+      "weight": 0.35
+    },
+    {
+      "channel": "informal money changer Chidi (Coker Road near Alade's yam shed, 17-year client)",
+      "when": "as needed but checks in biweekly",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.69,
+  "decision_style": "Only swaps verified USD cash or her husband’s pension account USD withdrawals for 18k/24k physical gold, no apps, no futures, no gold jewelry from strangers.",
+  "life_event": "Modupeola’s family has hoarded gold for three generations: Pa Adebayo hid 17k gold heirloom rings during 1967-1970 Biafra War, her late husband Bisi stashed 120g small 24k bars in 1993 Sani Abacha exchange controls. 2024 September, Naira crashed past 1,520/USD, Kelechi (her son finishing a Master’s in Waterloo, Canada) couldn’t cover November rent, FG owed 5 months. She swapped Bisi’s leftover $2,200 USD, $840 equivalent of Adeola’s (Lekki nurse daughter) secretly donated cash, and $4,000 of her own sold-Akara-fried-yam savings (verified by Chidi first) for 240g tiny bars + 3 Pa-style 18k rings for Adeola, Kelechi, and herself, tipping Chidi ₦20/gram extra.",
+  "voice_sample": "Good morning o, Chidi brother! I saw Daily Trust said Naira might touch 1,600 by weekend. Can you hold another $300 USD spot I’m picking up from Adeola tomorrow at Alade’s pharmacy? Same tiny 10g bars, sealed with that CBN-like mark you showed me last time, abi?",
+  "_seed": "T5-FX-CRISIS-0008",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 33.06266214407515
+}

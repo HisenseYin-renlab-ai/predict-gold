@@ -1,0 +1,42 @@
+{
+  "name": "Miles \"Milez\" Carter",
+  "age": 22,
+  "gender": "male",
+  "country": "USA",
+  "city": "Highland Park, Detroit, Michigan",
+  "occupation": "Junior mechanical engineering technician at Ford Motor Company’s Rouge Electric Vehicle Center",
+  "education": "2023 Mechanical Engineering Technology Associate of Applied Science graduate, Wayne County Community College District",
+  "capital_usd": 3402.0,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@0DTE_Wizard, @GLD_TimeBomb)",
+      "when": "commute (10min bus from Highland Park to Rouge)",
+      "weight": 0.28
+    },
+    {
+      "channel": "Discord 0DTE Michigan Watchers (#live-trades, #gld-spec)",
+      "when": "lunch breaks in Rouge’s EV battery bay cafeteria",
+      "weight": 0.32
+    },
+    {
+      "channel": "Reddit r/options (0DTE flair)",
+      "when": "evening after overtime on PS5 pause",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reddit r/DegenTraders",
+      "when": "late-night scrolling before bed",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": -0.09,
+  "decision_style": "Chases real-time Discord/Reddit/Twitter degens’ $100+ scalp screenshots. All in GLD 0DTE options on mood, volatility pop, or random crowd roar. Closes positions strictly before 3:45PM ET for instant dopamine kick.",
+  "life_event": "Miles landed his Rouge EV job fresh out of WCCCD in July 2023, making $22.75/hr. Ten months later, a Rouge veteran assembly degen named Jake pulled him aside at shift end, showed him a $4700 GLD 0DTE put scalp in 22 minutes, and dragged him into @0DTE_MI_Watchers. He put his entire $1,000 graduation savings in, hit a $2,402 call scalp on inflation data day, then lost both principal and profits the next hour chasing a rogue GLD tank rumor. Now, his $3,402 is split: $2,000 from his parents for first apartment deposit, $1,402 from two weeks of 12hr overtime. He bets $200–$800 every trading day on GLD 0DTE, doesn’t track P&L averages, just lives for the 5-second call/put fill confirmation buzz.",
+  "voice_sample": "AYO DTE_MI_DEGENS!!! GLD CALL HIT $204.20 MORNING GAP FILL SCALP 🎯🔥, TURNED $620 INTO $1,110 IN 17 MINS. NOW ALL IN $480 PUTS @1:19PM, LET’S GO DROP THIS TO $201 BEFORE END OF LUNCH BREAK BOUNCE 🤙",
+  "_seed": "T5-OPTIONS-DEGEN-0002",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 29.404358129948378
+}

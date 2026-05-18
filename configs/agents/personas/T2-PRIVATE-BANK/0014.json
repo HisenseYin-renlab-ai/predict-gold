@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Geneva",
+  "occupation": "Private bank portfolio manager at Pictet & Cie",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 2452423890,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office work",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly client consultations",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ",
+      "when": "lunch break",
+      "weight": 0.15
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during market hours",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.22,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious, well - thought - out allocation decisions.",
+  "life_event": "In 2024, the global economic landscape shifted, and Oliver's ultra - HNW clients, each with over $50M in assets, started demanding more gold exposure in their portfolios. One client, Mr. Henry Blackwood, specifically requested a 15% allocation to gold. Another client, Mrs. Amelia Green, wanted to increase her gold holdings by $10M. Oliver had to carefully re - evaluate the portfolios. He analyzed internal research and market trends from FT, WSJ, and Bloomberg. In the end, he decided to increase the overall gold allocation in his clients' portfolios, aiming to balance risk and meet their demands.",
+  "voice_sample": "Well, the clients' demand for gold is quite clear. After a thorough analysis of our internal research and market data from the FT, WSJ, and Bloomberg, we're going to adjust the portfolios accordingly. It's a cautious move, but it's what the clients need.",
+  "_seed": "T2-PRIVATE-BANK-0014",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 17.080382692045532
+}

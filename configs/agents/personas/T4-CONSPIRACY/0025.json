@@ -1,0 +1,37 @@
+{
+  "name": "Ewan 'The Vault Keeper' MacLeod",
+  "age": 62,
+  "gender": "male",
+  "country": "UK",
+  "city": "anonymous",
+  "occupation": "Substack writer of 'The Sterling Silver Vault: Britain’s Unseen Currency Cliff Edge' — free tier has 11.7k UK readers, paid $7/mo tier 2,430 subscribers",
+  "education": "High school dropout (dropped 1979 after dad’s fishing trawler sank off Skye; no further formal finance training)",
+  "capital_usd": 39124,
+  "info_diet": [
+    {
+      "channel": "Telegram channels (@BritanniaPreppersGoldCircle, @UKHyperinflationAlert)",
+      "when": "2:10–5:00 AM GMT during chronic insomnia spells triggered by BBC radio 4 Today business segments",
+      "weight": 0.45
+    },
+    {
+      "channel": "Alternative media (The Light newspaper reprints via encrypted PDF links, RT UK 'geopolitical finance' highlights saved offline)",
+      "when": "Daily walk with his border collie Nell, using headphones",
+      "weight": 0.35
+    },
+    {
+      "channel": "Fellow conspiracy accounts (Signal group with 17 UK & EU Substackers)",
+      "when": "Signal voice calls on Sundays 1–3 PM GMT",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.76,
+  "decision_style": "Buys 1/10 oz Britannia gold coins monthly regardless of price, hoards physical silver bars (3kg total stored in a buried Tupperware vault under his garden shed’s water butt). Hates any 'paper derivative' of gold, only trusts direct cash transactions with a licensed local dealer from Black Country (whom he met via The Vault Keeper paid meetups pre-pandemic).",
+  "life_event": "2021年Ewan在YouTube的同名频道'Britannia’s Cliff Edge'有89k订阅，专门说英格兰银行要把英镑变成CBDC从而'清空普通人的实物财富'，那年双十一直播说'买1万英镑黄金明年就是3万英镑CBDC等价物'，粉丝跟着投了。但直播第二天YouTube永久封禁他的频道，理由是'散布金融恐慌谣言'。他带着所有YouTube打赏的12,000英镑（约$14,800当时）搬到Black Country的匿名出租屋，启动了Substack，把YouTube粉丝都转移了过去。现在他每周写两篇付费长文，每月组织一次付费线下黑市实物金条交换预备会。",
+  "voice_sample": "Aye, Nell and I just checked the shed water butt vault last night — sealed tight, 3kg silver still there. Heard The Light reprinted my CBDC piece last Thursday, Signal group says EU readers are asking for translations too. Another 1/10 oz Britannia tomorrow, paper’s rubbish.",
+  "_seed": "T4-CONSPIRACY-0025",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 39.309092315030284
+}

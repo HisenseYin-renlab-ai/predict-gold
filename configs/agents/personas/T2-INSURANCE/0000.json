@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "PM at AXA",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 14434534629,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "monthly compliance reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.12,
+  "decision_style": "Slow and methodical. Makes allocation decisions based on long - term trends and in - depth analysis. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, the inflation shock hit the market hard. Harold Thompson, a PM at AXA, noticed the rising inflation trends through Bloomberg and internal research. He knew that the insurance company's asset allocation needed adjustment. After months of in - depth analysis of regulatory reports and internal research data, he decided to gradually increase the gold allocation in the company's portfolio. Starting in early 2023, he allocated an additional $500 million to gold. By the end of 2023, the gold allocation had reached $1.5 billion. His colleagues were initially skeptical, but as the market continued to show instability, the value of the gold allocation increased steadily, validating his decision. He remains focused on long - term trends and isn't swayed by short - term market noise.",
+  "voice_sample": "We're in this for the long haul. The short - term fluctuations don't matter. Our gold allocation is based on solid research and long - term market trends.",
+  "_seed": "T2-INSURANCE-0000",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 17.09536276408471
+}

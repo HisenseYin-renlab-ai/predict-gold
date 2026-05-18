@@ -1,0 +1,47 @@
+{
+  "name": "Klaus Müller",
+  "age": 54,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Coeur d'Alene, ID",
+  "occupation": "Self-employed gun store owner (Klaus's Lead & Load)",
+  "education": "Abitur (Düsseldorf, Germany) + Small business management certificate (North Idaho College)",
+  "capital_usd": 249235,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "early morning espresso",
+      "weight": 0.28
+    },
+    {
+      "channel": "Local coin shop owner (Old Ironsides Coins & Bullion's Paul)",
+      "when": "weekly Friday lunch at Hudson's Hamburgers",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "after gun store closing",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News",
+      "when": "loading inventory",
+      "weight": 0.17
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "weekly camping prep at his off-grid cabin near Lake Pend Oreille",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.9,
+  "decision_style": "Only buys physical gold, 90% Krugerrands (durable, globally recognizable from his Argentine days) + 10% fractional American Eagles for barter, never ETFs or futures. Trades once a quarter max, only increases position when fiat volatility (USD/EUR/Argentina old peso nostalgia spikes) hits ZeroHedge headlines.",
+  "life_event": "2001年在阿根廷布宜诺斯艾利斯做德国汽车零配件的区域销售经理，亲眼看着ATM机取不出美元、超市货架抢空面包和食用油，客户拖欠的欧元货款延迟3个月兑换成比索蒸发了70%。回到德国后开了家枪店，2015年叙利亚难民潮刚抬头就举家搬到爱达荷科达莲，从Paul那里第一次买了20枚1盎司Krugerrand。现在藏金地点有两个：1. off-grid Pend Oreille湖边防火等级A的原木壁炉下的8英尺深加固混凝土保险箱（190枚Krugerrand）；2. 自家Lead & Load枪店枪柜后面夹层的10盎司一捆的Maple Leaf碎块分装（应急用）。",
+  "voice_sample": "Paul told me the mint just hiked Krugerrand premiums 3%, which makes total sense after seeing the ECB print another trillion last week. No paper for me—grab lead for protection, grab Krugerrands to keep your protection worth something. See you Friday for lunch, extra onions on the double cheese.",
+  "_seed": "T5-STACKER-0027",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.96255827799905
+}

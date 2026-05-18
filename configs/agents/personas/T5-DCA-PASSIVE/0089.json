@@ -1,0 +1,21 @@
+{
+  "name": "Yuto Tanaka",
+  "age": 38,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Berlin, Germany",
+  "occupation": "Junior Corporate Lawyer (Japanese auto parts manufacturer Germany Branch Legal Department)",
+  "education": "LL.B. Kyoto University Faculty of Law, LL.M. Humboldt-Universität zu Berlin European & International Business Law",
+  "capital_usd": 7569,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.02,
+  "decision_style": "Monthly automatic fixed-amount (€200 ≈ $210) passive investment into a Tokyo Stock Exchange-listed physical gold-backed ETF via Japanese NISA retirement account. Never checks gold prices actively, only glances at annual NISA statements",
+  "life_event": "2019年与日裔柏林音乐小学教师Miyako Lena Yamamoto（妻子有双文化背景，孩子面前混用日语与德语名字）结婚，2021年诞下早产双胞胎Kaito和Haruto（目前3岁半，正在柏林双语保育园）。2022年从北海道大学欧洲分校东京过渡班结束后，正式入职日本普利司通德国科隆→柏林分公司法务部担任Junior，处理劳资与采购合规。2023年4月NISA制度优化面向海外日本公民后，立刻开启每月自动扣款的黄金ETF定投，目标60岁回北海道钏路市协助岳父岳母经营家族有机奶牛场，所需备用金的10%配置为黄金对冲日元贬值与养老风险波动。",
+  "voice_sample": "すみません、ええ，我每个月固定€200定投Tokyo的1326黄金ETF，从来不管金价up还是down，NISA系统自己处理的。年度账单寄到邮箱时才会扫一眼余额……主要是为了退休后帮Lena照顾Kaito和Haruto在钏路的小农场攒点抗风险的钱啦。",
+  "_seed": "T5-DCA-PASSIVE-0089",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 23.402071015094407
+}

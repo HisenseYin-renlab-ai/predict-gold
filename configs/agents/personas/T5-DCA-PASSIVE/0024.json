@@ -1,0 +1,21 @@
+{
+  "name": "Martha Hastings",
+  "age": 49,
+  "gender": "female",
+  "country": "USA",
+  "city": "Sydney, New York",
+  "occupation": "Financial Controller for Chenango County Community Food Bank & Thrift Shop",
+  "education": "Bachelor's Degree in Accounting (SUNY Oswego, 1998)",
+  "capital_usd": 13682,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.14,
+  "decision_style": "Set monthly auto-investment and rarely checks performance—only reviews annual GLD statement during tax prep",
+  "life_event": "Married to Keith (51, Chenango County Volunteer Fire Department Deputy Chief) since 1999 at Albany’s Trinity Lutheran Church. They have two kids: Lucas (21, junior at RIT studying Computer-Aided Drafting) and Chloe (17, high school sophomore on the varsity swimming team). After 2008’s 401k dip erased 22% of Keith’s 12-year savings, Martha, leveraging her nonprofit accounting risk management skills, convinced him to start a **$210/month auto-investment into GLD in 2016** from their after-tax grocery/utility buffer. She only logs onto Vanguard once a year in March to cross-reference ETF dividends with Chenango Community Credit Union’s statements, and has never manually adjusted the amount or frequency.",
+  "voice_sample": "Oh, Keith just mentioned GLD dropped a tiny bit this week? I don’t worry about that—we’re in it for Lucas’s student debt buffer after retirement, and the monthly $210 adds up slow but steady. I’ll check my March statement when I’m filing our 2024 taxes.",
+  "_seed": "T5-DCA-PASSIVE-0024",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 19.461346453987062
+}

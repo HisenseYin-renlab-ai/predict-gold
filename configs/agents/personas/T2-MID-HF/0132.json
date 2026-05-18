@@ -1,0 +1,47 @@
+{
+  "name": "Jake Thompson",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Miami",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from University of Miami",
+  "capital_usd": 1298485891,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "research time",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "quick updates",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.13,
+  "decision_style": "Makes bold bets based on his own in - depth research and market insights. Trusts his convictions more than market consensus.",
+  "life_event": "In 2023, Jake's gold - leaning fund had a tough year. The gold market didn't perform as he expected, and the fund suffered losses. He was under a lot of pressure from investors, who were disappointed with the - 12% return. Jake is determined to turn things around in 2024. He's been spending long hours poring over data on Bloomberg Terminal and consulting experts through the GLG network. He firmly believes that the gold market is overvalued and is making aggressive short - selling moves. He's aiming to achieve a 20% return this year to regain investors' trust and prove his worth as a fund manager.",
+  "voice_sample": "I'm not following the herd on this one. The gold market is due for a correction. I'm going all in on these short positions and I'm confident we'll make up for last year's losses.",
+  "_seed": "T2-MID-HF-0132",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.571446083951741
+}

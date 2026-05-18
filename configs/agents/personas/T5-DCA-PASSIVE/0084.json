@@ -1,0 +1,32 @@
+{
+  "name": "Caleb MacLeod",
+  "age": 27,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Sydney, Nova Scotia",
+  "occupation": "Civil servant (Nova Scotia Department of Labour, Skills and Immigration — Workplace Injury Appeals Board administrative assistant)",
+  "education": "Bachelor of Arts in History (Cape Breton University, 2020)",
+  "capital_usd": 6542,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Canada forum (1x/month casual scroll)",
+      "when": "Sunday evening before curling practice",
+      "weight": 0.9
+    },
+    {
+      "channel": "RBC Direct Investing monthly statement reminder email",
+      "when": "1st of every month",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.06,
+  "decision_style": "Reads 1x/month Bogleheads only to confirm his auto-pilot plan hasn't broken. Auto-DCAs $85 CAD monthly into RBC Gold Index ETF, no exceptions except accidental bank overdraft (has never happened).",
+  "life_event": "2021年冬天从CBU毕业刚入职公务员培训时，借了姐姐Mia的《The New Inflation Survival Guide for Canadians》（封面是红枫叶和老式金币巧克力）看了前两章，记住了Mia（她是CBU经济学系兼职讲师）提的“黄金是中性通胀对冲，每月用零花钱一点点攒不会错”。随后就设了每月发薪日第二天的RBC Gold ETF (XGD.TO) $85 CAD定投，完全不管涨落——XGD从2022年底$21.7 CAD涨到现在$24.1 CAD他都没看过K线，只有每月看一次Bogleheads帖子确认定投黄金没问题。",
+  "voice_sample": "Oh, right, the gold thing? Yeah, Mia told me to set it and forget it. Haven’t checked RBC app’s gold tab in months. Curling season starting soon, got bigger things to worry about.",
+  "_seed": "T5-DCA-PASSIVE-0084",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.849856800981797
+}

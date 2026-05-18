@@ -1,0 +1,38 @@
+{
+  "name": "Lena Müller",
+  "age": 29,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Memphis, TN",
+  "birthplace": "Cologne, Germany",
+  "occupation": "Bookkeeper at Gus's Secret Smokehouse BBQ Sauce Co. (a 3rd-gen family-owned bottling micro-factory)",
+  "education": "Bachelor of Arts in Accounting (Cologne Business School, transferred to University of Memphis for senior year)",
+  "capital_usd": 7014,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch breaks at the factory breakroom (on work laptop)",
+      "weight": 0.4
+    },
+    {
+      "channel": "Memphis BBQ Traders Discord (#gus-crew-invest-chat)",
+      "when": "evening at her Germantown apartment",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@DeutschlandInWallStreet)",
+      "when": "morning commute (Lyft shared ride)",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.26,
+  "decision_style": "Follows Discord alerts and Reddit hype closely, trades GLD/SPY mini-options during lunch 1-2x weekly. Fearful of missing collective wins.",
+  "life_event": "Lena moved to Memphis in 2021 for Gus’s, where her cousin Frieda works as a bottling supervisor. Last October, Gus’s hired a 22-year-old German exchange student, Hans, as a temporary装瓶机assistant. Hans bought $400 of GLD October 2023 $2000 calls during his 3-month internship after seeing r/WallStreetBets Germany cross-post. When Hamas attacked Israel and gold spiked, Hans sold for $3,700 profit, left a note in the breakroom fridge and flew back to Munich to visit his grandparents. Frieda showed Lena the note and a screenshot of Hans’s Robinhood account. Since November 2023, Lena has been experimenting with $200 GLD weekly calls, but lost $1,100 in January 2024 when Fed Powell hinted at rate cuts delay. She’s determined to hit Hans’s 800%+ return.",
+  "voice_sample": "Guten Morgen BBQ Crew! 🥓🇩🇪 Checked GLD pre-market—up $12! @DeutschlandInWallStreet said safe-haven flows from Red Sea attacks are just starting. About to drop $250 on tomorrow’s $2025 call in Gus’s parking lot before the bottling line starts 🔥💸",
+  "_seed": "T5-FOMO-0187",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.18342070595827
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Charles Wong",
+  "age": 46,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "New York",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master of Business Administration from Columbia University",
+  "capital_usd": 583120906,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "morning and evening analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research desk",
+      "when": "for in - depth market insights",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.12,
+  "decision_style": "Calm and focused on earning spreads. Makes well - thought - out trading decisions based on market analysis rather than following the crowd.",
+  "life_event": "In 2024, it's a bonus year for Charles. He needs to meet the trading targets set by the bank to secure a substantial bonus. He's been a bit more aggressive in his trading strategies. Recently, he noticed a significant spread between the bid and ask prices of gold futures on the Reuters Eikon. He quickly bought a large inventory of gold futures at the bid price. His internal research desk also provided positive forecasts for gold prices. However, the market suddenly turned volatile, and he had to manage his positions carefully. He sold part of his inventory at a small profit to lock in some gains, but still holds a significant amount, hoping for further price appreciation to meet his annual target.",
+  "voice_sample": "The flow of the market today is quite interesting. The bid/ask spread on gold is wider than usual. I've added to our inventory, and we'll see how it plays out. Need to keep a close eye on this to maximize our spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0029",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.090079696965404
+}

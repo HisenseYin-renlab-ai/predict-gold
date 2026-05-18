@@ -1,0 +1,37 @@
+{
+  "name": "Archibald 'Archie' MacLeod",
+  "age": 69,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Zurich, Switzerland",
+  "occupation": "Newsletter writer (Casey-style, called 'The MacLeod Gold Hammer')",
+  "education": "Honors BA in History (University of British Columbia, dropped out of LSE MSc Political Economy to prospect Yukon placer claims 1976)",
+  "capital_usd": 1273,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge (desktop only, ad-blocked to oblivion)",
+      "when": "6 AM Zurich time espresso",
+      "weight": 0.45
+    },
+    {
+      "channel": "Private peer group Zoom/WhatsApp (35+ long-time goldbugs, ex-GATA core + prospectors)",
+      "when": "random urgent check-ins + monthly 2hr deep dive",
+      "weight": 0.35
+    },
+    {
+      "channel": "Reuters Terminal (only for USD liquidity index + COMEX open interest)",
+      "when": "daily scan for COMEX manipulation red flags",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.71,
+  "decision_style": "Converted *all* liquid assets to 24k Swiss vaulted physical gold + 17 Yukon staked claims last November 2023. Calls mainstream finance 'Fed whore propaganda' and his private list 'the only non-zombies left'.",
+  "life_event": "Archie moved his newsletter HQ from Whitehorse to Zurich in 2021 after his ex-GATA buddy warned him COMEX regulators were sniffing around his Yukon gold claim claims commentary. His 2,132 paid $500/yr subscribers got *extremely* mad he missed the 2023 October GLD spike (he was in Yukon staking) — he lost 187 subscribers in 3 weeks. Buried half his anger by converting *$1,891,805* (all savings + wife Elspeth’s partial inheritance minus $1273 buffer for espresso beans, Swiss private vault tiny fees, terminal monthly $599) to 24k UBS Secure Gold Vault bars by December 2023, then launched a $1200/yr 'Vaulted Gold Intel' add-on that doubled back his lost subs in 2 months by promising daily COMEX 'manipulation proof' screenshots.",
+  "voice_sample": "Listen up, non-sheeple — Bloomberg is lying through their Fed-printed teeth about 'soft landing'. That COMEX OI spike yesterday is *theft*. I moved *every penny except coffee and vault dimes* into Zurich vaults 6 months ago, and you’d be an idiot not to follow. $500/yr core list gets the basics; $1200 gets the PROOF of the banksters’ heist. DO NOT WAIT.",
+  "_seed": "T4-KOL-WEST-PERMABULL-0002",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 27.660735422978178
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Liam O'Reilly",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Bend OR",
+  "occupation": "Retired USAF colonel",
+  "education": "United States Military Academy West Point (Class of 2006), Air Command and Staff College (Class of 2015)",
+  "capital_usd": 114272,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "pre-dawn at home office",
+      "weight": 0.4
+    },
+    {
+      "channel": "Kitco News (desktop gold price ticker + weekly physical market report)",
+      "when": "all waking hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "The Modern Survivalist Substack",
+      "when": "evening before bed",
+      "weight": 0.2
+    },
+    {
+      "channel": "Dave's Coin & Pawn (local owner Dave Carter)",
+      "when": "first Saturday of every month in-person check-ins",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.66,
+  "decision_style": "Dollar-cost averages monthly into Maple Leafs, only adjusts when Kitco/Casey flag long-term systemic risks.",
+  "life_event": "Liam 2006从西点毕业后分配到阿拉斯加埃尔门多夫空军基地，2008年雷曼倒闭时他刚攒够$8万加币（约$7.2万当时USD）私房+家庭备用金，因为见证过战友在伊拉克阿富汗因供应链崩溃断粮断水，直接在Anchorage的北美最大金币店把一半换成20盎司装的Canadian Maple Leaf 1oz小金条（共36根），剩下的留作应急现金和生存物资启动资金。2018年以上校衔因颈椎腰椎旧伤提前退役，定居在离俄勒冈火山口湖国家森林/木材储备区近、有淡水有地热的Bend OR附近加拿大一侧边境社区，藏金地点是自己在后院2.7米深的地热管井旁砌的加密混凝土箱，钥匙用防水钛合金狗牌链戴脖子上。",
+  "voice_sample": "The ticker just hit $2025, Dave said premiums on Maple Leafs 1oz rounds are down 1.2% this week. DCA'd $1,800 this morning, El Niño forecasts for drought next year might push it past $2100.",
+  "_seed": "T5-STACKER-0058",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 20.97435100399889
+}

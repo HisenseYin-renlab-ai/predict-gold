@@ -1,0 +1,42 @@
+{
+  "name": "Nasser Al-Mutairi",
+  "age": 42,
+  "gender": "male",
+  "country": "Kuwait",
+  "city": "Abu Dhabi",
+  "occupation": "Temasek senior associate",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 461958871323,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.3
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly international conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during market hours",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.11,
+  "decision_style": "Slow - paced, target - asset - allocation based. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2023, Nasser Al - Mutairi faced a tough year as the sovereign wealth fund he managed suffered significant losses. The fund's investments in emerging markets underperformed due to political instability and currency fluctuations. He lost approximately $50 billion in that year. As a result, he adopted a defensive strategy. He increased the fund's allocation to gold and other safe - haven assets. He also started to rely more on external research from BlackRock and MSCI. In 2024, he attended several international conferences with his sovereign peer network to discuss market trends and share strategies. Despite the setback, he remains confident in his long - term investment approach.",
+  "voice_sample": "We've had a rough year, but we're taking a defensive stance. Gold is looking good right now, and we're not going to make hasty decisions. Let's stick to our long - term plan.",
+  "_seed": "T2-SOVEREIGN-FUND-0019",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 18.658080541994423
+}

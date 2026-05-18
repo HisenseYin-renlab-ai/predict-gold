@@ -1,0 +1,27 @@
+{
+  "name": "Vikram Rathore",
+  "age": 47,
+  "gender": "male",
+  "country": "India",
+  "city": "Lucknow, Uttar Pradesh",
+  "occupation": "Senior pediatrician at Chowk Community Health Center (CHC)",
+  "education": "MBBS from King George's Medical University (KGMU) Lucknow",
+  "capital_usd": 23042,
+  "info_diet": [
+    {
+      "channel": "Lucknow-based Pandit ji's printed Shubh Vivah Muhurat calendar (kept on clinic desk drawer & fridge door)",
+      "when": "Daily morning tea, weekly Tuesday puja planning",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.5,
+  "bias_signed": 0.15,
+  "decision_style": "Only buys physical 22k hallmarked gold from family jeweler 'Lala Ramji & Sons Jewelers' at Chowk Bazaar. Follows muhurat calendar strictly, avoids any 'bad days' for transactions, never trades derivatives.",
+  "life_event": "Vikram's eldest daughter, Ananya (22, doing B.Ed from Isabella Thoburn College), is getting married in March 2025 per Pandit ji's calendar. In 2022, his younger sister Meera’s wedding gold was bought at ₹48,000 per 10g, and Ananya was promised at least 500g (22k nose pin, bangles set, mangalsutra with 10g gold locket, and 100g coins for Meera-style trousseau backup) by then. Now gold is ₹72,500 per 10g, but he refuses to borrow, saves ₹35,000 monthly from his ₹1.2 lakh CHC salary plus ₹10k from part-time evening clinic at his house in Aliganj. Last month, he missed the 'Akshaya Tritiya' peak hallmarked footfall day due to a pediatric emergency at CHC, bought 20g next week on 'Ganga Dussehra' muhurat instead, even though Lala ji quoted a ₹200 per 10g premium for the special slot.",
+  "voice_sample": "Namaste Lala ji, kya kal ke 'Vivah Panchami' ke liye 30g hallmarked bangles ka slot reserve kar diya hai? Ananya ki shaadi ke liye 280g abhi tak hai, 220g aur chahiye, March se pehle muhurat ke din hi lena hai, koi jyada premium bhi chala jayega, lekin badha nahi.",
+  "_seed": "T5-IN-WEDDING-0028",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 19.268082972965203
+}

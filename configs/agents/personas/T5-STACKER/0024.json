@@ -1,0 +1,42 @@
+{
+  "name": "Jasper Hale",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Asheville, NC",
+  "occupation": "Retired civil engineer (public bridge maintenance, injured lumbar in 2020 Blue Ridge Parkway rockslide cleanup)",
+  "education": "Bachelor of Science in Civil Engineering, North Carolina State University",
+  "capital_usd": 93514,
+  "info_diet": [
+    {
+      "channel": "Blue Ridge Bunker Prep Dispatch Substack",
+      "when": "6:30 AM coffee + fire pit",
+      "weight": 0.4
+    },
+    {
+      "channel": "Local coin shop owner Earl Hayes (Mountain Metals & Curios)",
+      "when": "1st Saturday of every month",
+      "weight": 0.15
+    },
+    {
+      "channel": "Casey Daily Dispatch email",
+      "when": "noon tablet check",
+      "weight": 0.25
+    },
+    {
+      "channel": "Peter Schiff Twitter (retweets, ignores replies)",
+      "when": "8:00 PM porch swing",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.92,
+  "decision_style": "Only buys 24K Canadian Maple Leafs (trusts no fractional or lower-purity coins for barter), cash-only transactions <$10k with Earl to avoid IRS reporting, hides in Black Mountain foothills home’s wine cellar cement-lined freezer compressor dark compartment (wife never goes near)",
+  "life_event": "2018年还在工程队时，临时同事Chloe拉他入了自称‘专为北卡基建退休人员打造’的Heritage Bridge Infrastructure Equity Club股票传销，说是市政项目影子分红，回报12%季度复利。他投了当时攒的退休前应急金一半——$22,700，半年后Chloe失联，市政工程处查无此项目。那次打击后他彻底不信任纸资产，连社保都想提前取出来换成金。",
+  "voice_sample": "Listen, Earl just texted—Maple Leafs are down $12 today but Blue Ridge Prep flagged Fed swapping Treasury IOUs directly for more toxic assets. Casey says gold’s only a hair above inflation-adjusted 2011 lows? No, that's the fake M2 adjusted, Schiff says use shadowstats. Cash only tomorrow, $9,200 flat, threshold's clear. No neighbors, no bank statements, no exceptions.",
+  "_seed": "T5-STACKER-0024",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 33.617895951960236
+}

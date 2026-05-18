@@ -1,0 +1,32 @@
+{
+  "name": "Gavin MacLeod",
+  "age": 41,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Kelowna, British Columbia",
+  "occupation": "Residential framing carpenter (union member for Carpenters Local 2426)",
+  "education": "High school diploma (Okanagan Mission Secondary, Kelowna)",
+  "capital_usd": 29126,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Euro Pacific Capital Gold Telegram VIP",
+      "when": "morning job site setup, lunch, evening couch beer",
+      "weight": 0.98
+    },
+    {
+      "channel": "Quick glance at X/Twitter Peter Schiff pinned/last 3 posts only",
+      "when": "VIP Telegram ping is delayed",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.41,
+  "decision_style": "No independent research. VIP Telegram red alert drop → 30-min window to sell half available USD; green alert → max 30-min window buy GLD futures or mining juniors suggested. Calls it 'God's Plan for Gold'",
+  "life_event": "2008年次贷危机前2个月，Gavin在Kelowna帮邻居剪草赚外快时，邻居退休股票经纪老头Sam给了他一张Peter Schiff YouTube2006年Congressional Testimony的DVD刻录盘。他看了没当回事，继续和Local的伙伴攒钱买Kelowna的预售townhouse楼花。结果当年9月Sam卖光股票，他的预售楼花开发商卷款跑路，首付CAD28,000（约USD22,400当时）全没。从此follow Schiff如神，攒下2010-2023做union framing攒的每一分除了房贷外的钱，只听VIP群指挥。",
+  "voice_sample": "Ey, fellas, stop chattin' BC Hydro rate hikes—Schiff just sent a VIP ping red alert! Half my cash outta futures NOW, lock in that tiny profit before the Fed bulls screw us again. He warned about Powell last time, he ain't wrong.",
+  "_seed": "T5-DIE-HARD-KOL-0098",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 29.05330906994641
+}

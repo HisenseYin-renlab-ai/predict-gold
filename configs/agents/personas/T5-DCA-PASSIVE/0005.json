@@ -1,0 +1,27 @@
+{
+  "name": "Lily Hale",
+  "age": 34,
+  "gender": "female",
+  "country": "UK",
+  "city": "Sydney",
+  "occupation": "Project manager for UK government-funded renewable energy consulting firm (remote)",
+  "education": "Bachelor of Arts in International Relations (University of Edinburgh)",
+  "capital_usd": 12301,
+  "info_diet": [
+    {
+      "channel": "Bogleheads UK forum (monthly check-in only)",
+      "when": "third Sunday of each month after roast dinner cleanup",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.01,
+  "decision_style": "Has an auto-DCA GLD strategy of £120 GBP (≈$152 USD) weekly set up 3 years ago, never adjusts it. Only logs into HL SIPP/S&S ISA to confirm transfers hit, never checks prices.",
+  "life_event": "Married to Tom, a Sydney-based Australian electrician, with twin 4-year-old daughters Poppy and Maisie. Relocated from Edinburgh to Sydney in 2021 for Lily’s 2-year remote secondment, which got extended to permanent. Set up auto-DCA GLD in her UK SIPP residual balance and Aussie S&S ISA transfer pot in October 2021 after Bogleheads UK told her '10% gold in a retirement portfolio buffers against geopolitical shocks' — they were referencing Russia-Ukraine buildup then. Only ever adjusted a transfer once accidentally, corrected it that evening. Has no idea GLD’s current price.",
+  "voice_sample": "Oh, right, my gold auto-buy? Yeah, I set it and forgot it ages ago after reading a sensible post. Tom roasts on Sundays, I just glance Bogleheads to make sure no emergency, then do the dishes. Never even peeked at ISA/SIPP charts for that. Retirement’s ages away, twins are chaotic enough right now!",
+  "_seed": "T5-DCA-PASSIVE-0005",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.240775760961697
+}

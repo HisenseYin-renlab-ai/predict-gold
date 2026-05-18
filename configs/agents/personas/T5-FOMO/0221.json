@@ -1,0 +1,37 @@
+{
+  "name": "Jake Henderson",
+  "age": 26,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Birmingham AL",
+  "occupation": "Self-employed mobile hairdresser servicing Hoover/Alabaster suburbs and Birmingham AL LGBTQ+ scene",
+  "education": "TAFE NSW Cert III in Hairdressing (2019)",
+  "capital_usd": 6276,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "10pm after closing expat salon bookings",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/Gold",
+      "when": "waiting for clients in his beat-up 2018 Toyota Camry Hybrid",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube (Gold Silver Pros & Stacker Noah)",
+      "when": "15-minute lunch breaks folding cutting capes",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.29,
+  "decision_style": "Scrolls WSB for 2+ hours nightly, hits 'max safe' on GLD or SLV call spreads within 10 mins of a viral 'Precious Metals Squeeze Imminent' thread, deletes order history before his wife checks",
+  "life_event": "Jake moved from Newcastle, NSW to Birmingham AL in 2023 to marry his second wife Chloe, a UAB pediatric oncology nurse with a $45k emergency fund and a Fidelity Roth IRA that's up 12% since 2021. Chloe forbids him from 'gambling' their joint savings, so Jake scraped together tips ($4276) + leftover money from selling his NSW surfboard ($2000) to open a secret Robinhood in May 2024. That same month, r/WallStreetBets blew up a thread titled 'GLD 250c by July — Fed bluffing hard' from u/SilverSqueezeKing99, and Jake dumped $5800 of his savings into 3-month GLD calls, keeping only $476 for gas. By July 1, he'd lost $4,122, cried in his Camry at a Hoover Walmart parking lot, and lied to Chloe that his surfboard sale money 'went to new salon shears and barbering tools' from Sally Beauty Supply. He still checks WSB every night.",
+  "voice_sample": "Oi, check r/Gold's front page right now mate! Noah just put out a video about 'Chinese central bank buying spree' hitting 12-year highs — reckon I can claw back some of that shears-money lie? Gonna throw $300 on a GLD call quick before Chloe logs into my laptop to stream Bluey with her niece visiting!",
+  "_seed": "T5-FOMO-0221",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.04868353996426
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Chloe Chen",
+  "age": 27,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Manchester, UK",
+  "occupation": "Night-shift pediatric nurse (Manchester Royal Infirmary)",
+  "education": "Bachelor of Nursing (University of Melbourne, deferred 1 yr to backpack Europe then settled Manchester)",
+  "capital_usd": 25698,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (GoldCryptoHype Daily)",
+      "when": "post-shift 8am-11am scrolling",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube gold channels (GoldSilver Pros)",
+      "when": "night shift snack breaks (12:30am, 3:15am)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, muted except night shift on-call lulls",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/WallStreetBets Gold Mega Threads",
+      "when": "post-shift Reddit deep dive",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGordon)",
+      "when": "morning commute back from hospital tram",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.48,
+  "decision_style": "Posts screenshots of Telegram alerts/trades in WhatsApp nursing night shift gossip group for validation before acting. Panic-buys if Gordon tweets a 'moon emoji + Fed pivot leak hint', panic-sells at 5% drop but regrets it immediately.",
+  "life_event": "Chloe moved to Manchester 2 years ago, lives with a flatmate barista Mia in a terraced house in Fallowfield. Mid-January 2025 (UK winter wave) got Omicron BA.7.2 variant, took 10 days paid sick leave from ward 24 where she works with leukemia kids. Bored and feverish scrolling TikTok crypto clips linked her to 5 Telegram GoldCrypto cross-hype groups. One admin 'CryptoKev_Gold' claimed he had a 'private Fed contact leaking March pivot' and posted a fake screenshot of a GLD $3,200 target by April. Mia also joined a smaller nursing fin group and bought JNUG too. Chloe put $12,000 USD of her nursing relocation bonus + 1 year's worth of overtime savings (saved for Melbourne parents' 30th anniversary trip to Japan) into JNUG call options expiring April 18th, 2025.",
+  "voice_sample": "Oi Mia check CryptoKev’s last tweet! Gordon retweeted him! Fed leak hints are DEFINITELY legit, our Japan trip is gonna get upgraded to first class if this GLD/JNUG moon lands 🤩🌕✨ Wait wait why’s it dipping 2% already… panic? No no, Kev says buy the dip RIGHT NOW!",
+  "_seed": "T5-FOMO-0170",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.448736082063988
+}

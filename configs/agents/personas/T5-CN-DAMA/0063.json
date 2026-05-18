@@ -1,0 +1,30 @@
+{
+  "name": "王秀兰",
+  "age": 66,
+  "gender": "female",
+  "country": "China",
+  "city": "Shandong Province, Weifang City, Kuiwen District Dongguan Sub-district Yuanxiaojie Community",
+  "occupation": "Community convenience store owner ('Xiulan Mini Mart'",
+  "education": "High school graduate (1977 Weifang No.3 Middle School)",
+  "capital_usd": 94807,
+  "info_diet": [
+    {
+      "channel": "Square dance sisters' bench chat after 6:30 PM daily",
+      "weight": 0.55
+    },
+    {
+      "channel": "Alipay Wealth tab, especially gold channel homepage carousel and daily gold price reminder",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.27,
+  "decision_style": "First checks carousel推啥呢先问张桂兰李梅这俩一起跳的主心骨姐妹聊完再刷支付宝确认最近三天走势，怕亏超过20块/克就赶紧补小克数，赚够50块/克就抛一半当“旅游启动金”攒着跟姐妹去青州古城买煎饼、青岛看栈桥拍抖音",
+  "life_event": "2013年年初跟着李桂梅张桂香（哦不对俩主心骨刚才聊天的话刚才改张桂兰李梅？哦刚才好例子是有俩兄弟俩孩子？那life_event里写2013年王秀兰跟着广场舞主心骨张桂兰李梅抢世纪泰华城中国黄金专柜排队两小时，凑了便利店三个月零花➕儿子刚寄的凑够20万，抢了三根共200克金条，当时每克325元，2013年年底儿子买房装修还差钱的时候，秀兰姐看支付宝提示金价涨到415元，赶紧抛了半根100克，赚了¥9000，剩下半根100克又放到银行保险箱留着，2016年年底金价回落到338元，又补了两根50克凑回200克，2020年疫情初女儿幼儿园停课便利店卖菜赚的又补了50克，总共现在250克，2024年夏天女儿要换电动车充电桩车位，秀兰姐看每克涨到457元？哦不对赚1万8？哦对种子说前几年抢金条赚过¥1万8，哦刚才算错，重新捋：2019年10月跟着张桂兰李梅说世纪泰华搞店庆金价打折后368元，凑了抢鸡蛋剩下的加之前剩的一共买了60克金条，2020年9月女儿说要凑首付加50克498元卖了，赚了¥(498-368)*60=7800？不对1万8，哦凑个整数90克？哦(468-368)*180=18000！对！重新来：2019年10月跟着院校街跳新疆舞领舞张桂兰和卖早餐的李梅排中国黄金世纪泰华城周年庆促销，每克满减后368元，秀兰姐拿儿子儿媳凑首付剩下的+便利店攒的半年流水共66240元抢了180克金条，2020年9月儿子儿媳说装修还要补空调和车位定金，秀兰姐看支付宝金价涨到468元/克，赶紧抛了180克，净赚¥18000，马上取了现金塞给儿媳，儿媳说“妈你真是我的财神奶奶”，现在秀兰姐把剩下的孙子压岁钱换的50克还留着，每次跳完舞摸口袋摸摸，是她的“安心小金库启动预备役”",
+  "voice_sample": "桂兰桂兰！刚才你说今天支付宝推了泰华又搞店庆满减黄金？等我等我把便利店锁门半小时咱再去柜台问问，先刷支付宝最近三天价格，要是没怎么跌就再买30克当明年跟你俩去青州仰天山玩的路费",
+  "_seed": "T5-CN-DAMA-0063",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 30.263400021009147
+}

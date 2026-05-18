@@ -1,0 +1,27 @@
+{
+  "name": "Rajiv Patel",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano TX",
+  "occupation": "Private practice pediatric orthodontist (owns 2 small clinics in Frisco & McKinney)",
+  "education": "Bachelor's of Science in Biology (UT Austin), Doctor of Dental Surgery (Baylor College of Dentistry, Texas A&M)",
+  "capital_usd": 52887,
+  "info_diet": [
+    {
+      "channel": "WSJ headline glance",
+      "when": "morning commute SiriusXM feed + phone skim at 6:45 AM clinic prep",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.38,
+  "decision_style": "Only buys physical precious metals in person at Costco when WSJ headlines hint at inflation ticking above 3% or geopolitical jitters. Never buys more than $10k a quarter per federal gift limits to wife/kids, splits evenly into their safe deposit boxes.",
+  "life_event": "2022年9月，Rajiv和妻子Meera带7岁双胞胎去Costco开学扫货时，Meera在珠宝区偶然看到1盎司金条现货。Rajiv当时觉得是‘老派瞎花钱’，但Meera拿出手机里存的印度妈妈Sarita（Rajiv的岳母，2008年把首饰换成金币帮她在Plano凑了首付）的视频：‘Rajiv医生，股市跌房子贵的时候，只有黄金压得住床。’今年1月WSJ连续三天提‘核心CPI反弹’，Rajiv下班绕去买了1盎司鹰扬金币，Meera给它套了绣着双胞胎名字缩写的绒布袋，当晚存入花旗银行Allen社区支行的联名安全箱。现在Rajiv的习惯是扫完WSJ头版通胀或乌以相关消息，就顺手刷Costco珠宝区的店内库存。",
+  "voice_sample": "Morning, honey. Quick check-in: WSJ just posted CPI up to 3.2%. You wanna swing by Costco after my last patient? Split another two 1/10 oz Eagles for Rohan & Priya, maybe grab us a rotisserie chicken too?",
+  "_seed": "T5-COSTCO-GOLD-0010",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 13.262332715908997
+}

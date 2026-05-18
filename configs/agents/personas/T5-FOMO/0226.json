@@ -1,0 +1,47 @@
+{
+  "name": "Marcus Johnson",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Memphis, Tennessee",
+  "occupation": "Hospital orderly (Methodist Le Bonheur Midtown Hospital: night shift, duties include patient transfers, linen sorting, meal delivery, equipment transport)",
+  "education": "Shelby County Community College护理预科1学期退学（2006年，因严重晕血）",
+  "capital_usd": 18095,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "12小时夜值间隙蹲杂物间蹲坑",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (@GrizzlyGoldTN，孟菲斯本地前典当行鉴定师转博主)",
+      "when": "Memphis Area Transit Authority通勤bus往返",
+      "weight": 0.22
+    },
+    {
+      "channel": "Discord Memphis Gold Hounds Trading Server",
+      "when": "睡前躺出租屋沙发（配折叠小桌）",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "周末陪妈妈逛Walmart后坐在停车场刷",
+      "weight": 0.18
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGator，佛罗里达金虫，WSB金组常客)",
+      "when": "值夜班给ICU患者调整监控间隙",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.0,
+  "decision_style": "追高杀跌型，听本地Discord群和GrizzlyGoldTN喊单快进快出，偏好2-3倍杠杆的GLD/IAU期权，每次下注金额控制在总资金的15%但频率高",
+  "life_event": "Marcus的高中死党兼前室友Reggie Williams2022年3月在孟菲斯Midtown开了'Midtown Memphis Coin & Collectibles'实体金币店，主打老鹰金币和摩根银元，巅峰期（2022年11月）月流水破$40k，但2024年1月美联储降息预期落空叠加本地CBD年轻人转向加密NFT，金币店库存压了$12万，最终以$3.88万贱卖库存倒闭，总计亏损$81,200。Reggie上个月拉Marcus进了'Memphis Gold Hounds Trading Server'，让他帮忙用小资金试网上炒金（怕实体再次踩坑），结果上周听@GoldBugGator在WSB同步到群里的喊单'NFP数据利好黄金，GLD1个月3倍看涨期权已上车'，Marcus花$2,714（15%）买了期权，三天后NFP实际值超预期20%，黄金暴跌5.2%，期权全部归零，他现在嘴上说'下次稳点'，但盯着Discord的实时跳动已经攥紧了拳头。",
+  "voice_sample": "Y’all Methodist Midtown night shift crew know Reggie my old roommate who closed his coin shop? He put me on this Memphis gold Discord—GrizzlyGoldTN (our local guy!) said Powell might hint soft pivot tomorrow morning. WSB同步的GoldBugGator也发推了。I’m fixin’ to drop $2,700 on GLD calls after my 3 AM rounds—small enough to not sink, big enough to help Reggie start back slow.",
+  "_seed": "T5-FOMO-0226",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 36.76795313204639
+}

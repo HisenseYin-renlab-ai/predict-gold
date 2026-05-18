@@ -1,0 +1,47 @@
+{
+  "name": "Jaxson Miller",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edmonton CA",
+  "occupation": "Licensed residential/commercial plumber",
+  "education": "Apprenticeship graduate (local trade school in Spokane, Washington before moving to Edmonton for higher pay)",
+  "capital_usd": 20392,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@goldstackerbro, @crypto2commodity)",
+      "when": "commute, coffee breaks, waiting for pipe glue to dry",
+      "weight": 0.32
+    },
+    {
+      "channel": "Instagram finance reels (@goldtradingforbluecollar)",
+      "when": "evening dinner scroll",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold Reddit community",
+      "when": "after plumbing jobs on phone in truck bed",
+      "weight": 0.18
+    },
+    {
+      "channel": "Telegram trading group (Gold Rush Daily Triggers)",
+      "when": "always push notifications",
+      "weight": 0.16
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiffDailySnippets, @WallStreetSilver)",
+      "when": "weekend lazy scroll",
+      "weight": 0.14
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": -0.09,
+  "decision_style": "Buys/sells small GLD shares or call/put spreads immediately after 2+ sources post conflicting high-alert gold takes, reasoning \"hedging against both outcomes\"",
+  "life_event": "2023年10月继承了住在亚利桑那州Tucson的爷爷John的2条1盎司的纯度99.9%的2005版American Eagle金条，爷爷手写便签说'黄金是工人阶级最后的堡垒，不要碰花哨的东西'。但Jaxson在TikTok@goldstackerbro那里看到'实物黄金过时，GLD期权杠杆翻10倍'，结合Gold Rush Daily Telegram群组里晒单一晚赚$1200的截图，2024年1月一次性把爷爷以外存的$18700（加上爷爷卖第一条金币凑的生活费剩下的一点零散）砸了15手GLD 2周后到期的$230/$240牛市价差期权，结果美联储公布就业数据超预期加息预期升温，GLD跌至$228，期权全部归零，亏了$12950。现在他留着爷爷另一条金条不敢动，嘴上说'再也不碰期权'，但还是每天刷5个信息源蹲反转信号。",
+  "voice_sample": "Man, @goldstackerbro just dropped a 60-second on gold breaking $2500 by May… Gold Rush Telegram just pinged too. Should I load up 5 more spread calls? Wait last time killed my plumbing savings 😬 but this time the KOLs all agree!",
+  "_seed": "T5-FOMO-0091",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.46503128495533
+}

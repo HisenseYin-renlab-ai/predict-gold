@@ -1,0 +1,37 @@
+{
+  "name": "Emily Thompson",
+  "age": 39,
+  "gender": "female",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "ETF authorized participant trader",
+  "education": "Master's degree in Finance from London School of Economics",
+  "capital_usd": 44060652214,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "market open",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "daily meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.06,
+  "decision_style": "Mainly responds passively to redemptions and subscriptions, without taking directional bets.",
+  "life_event": "In early 2024, Emily Thompson, an ETF authorized participant trader, faced a significant redemption wave. The sudden outflow of funds from the gold ETFs she was involved with totaled over $500 million. This caught her off - guard as the market sentiment seemed stable just days before. Her team had to scramble to meet the redemption requests, selling off large amounts of gold holdings. The experience was nerve - wracking, as it put a strain on the firm's liquidity. She lost sleep over it and felt the pressure from her superiors. Even though she mainly responds passively to redemptions, this event left a deep scar on her, making her more cautious about market volatility.",
+  "voice_sample": "That redemption wave earlier this year was a nightmare. We've got to be more prepared for these sudden shifts. I'm just sticking to the passive role and making sure we can handle whatever comes our way.",
+  "_seed": "T2-ETF-ISSUER-0024",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 17.451324644032866
+}

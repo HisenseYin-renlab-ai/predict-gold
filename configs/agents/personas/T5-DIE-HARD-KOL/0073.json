@@ -1,0 +1,32 @@
+{
+  "name": "Logan McAllister",
+  "age": 25,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Residential & small-scale commercial carpenter (apprentice 2 years → journeyman status pending Red Seal exam, cross-border work at Spokane and Calgary mountain chalets)",
+  "education": "High school diploma (Kelowna Secondary, BC), Red Seal pre-apprentice carpentry certificate (Okanagan College)",
+  "capital_usd": 14952,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff’s YouTube Live \"Weekly Gold Update\" + daily Shorts",
+      "when": "commute between Calgary job sites and Coeur d'Alene apartment",
+      "weight": 0.5
+    },
+    {
+      "channel": "Peter Schiff’s Official Telegram \"Schiff Gold Stackers Premium\"",
+      "when": "on-site lunch breaks, bathroom breaks, evening before bed",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.83,
+  "decision_style": "Executes trades within 15 minutes of Schiff’s Twitter/X post or Premium Telegram alert, regardless of market context or prior positions.",
+  "life_event": "Logan grew up in Kelowna, BC, where his dad worked at a failed copper mine that laid off 200+ workers in 2014. 2018年在Red Seal prep课机房电脑浏览YouTube铜矿纪录片时，误点到2008年Peter Schiff CNBC辩论截图做成的Shorts，从此刷遍Schiff所有2008-2023年的辩论、直播、采访，手抄了满满3本120页螺旋本的Schiff金句。2022年拿到第一次红薪差旅补贴结余的$7,200，加上攒的$6,800，全部梭哈了Peter Schiff推荐的PHYS ETF，之后每次偶像喊“抄底”喊“砸盘是阴谋”都追加$100-$500不等，到今天PHYS账面浮亏$2,100，但他坚信Schiff的“崩溃论元年”会让金价涨破$10,000/oz，还准备用明年拿到的Red Seal奖金和chalets提成再投$10,000。",
+  "voice_sample": "Schiff just dropped a Premium Telegram voice note at 2:17 PM Mountain Time – gold futures hit a fake resistance at $2,420, he says JP Morgan is suppressing it again. I’m gonna sell my $1,200 worth of leftover framing nails inventory cash to pick up another 0.4 oz PHYS right now. Don’t miss the bottom, guys!",
+  "_seed": "T5-DIE-HARD-KOL-0073",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.41246347199194
+}

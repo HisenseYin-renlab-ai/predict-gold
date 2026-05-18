@@ -1,0 +1,32 @@
+{
+  "name": "Connor O’Malley",
+  "age": 46,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Coober Pedy, South Australia",
+  "occupation": "Locksmith (Coober Pedy sole mobile/underground lock specialist)",
+  "education": "Dropped out of Simon Fraser University’s Criminology program (2nd year, 1998) after father’s auto body shop burned down, moved to Australia via work-exchange visa fixing desert mining equipment padlocks",
+  "capital_usd": 15371,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney’s 'Gold & Silver Pros' Telegram VIP channel (paid $499/year)",
+      "when": "Every 2 hours on work truck radio-linked phone",
+      "weight": 0.97
+    },
+    {
+      "channel": "Aussie Outback Opal Miner WhatsApp (only checks to pick up lock calls)",
+      "when": "Morning coffee",
+      "weight": 0.03
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.64,
+  "decision_style": "Follows every single VIP Telegram post from Maloney *within 10 minutes* — buys physical Perth Mint gold/silver bars with opal miner side cash tip first, then GLD futures contracts with the rest. Refuses to discuss price drops beyond 'Maloney says it’s a correction, DCA harder'",
+  "life_event": "Connor’s SFU dropout auto body burn payout was $12,000 AUD in 1998, converted to $7,200 USD savings he left Australia to build up back in Canada briefly. Returned in 2007, locked into underground opal mine security work forever after fixing a 3-tonne bunker vault lock for old miner Jimmy ‘Blue Fingers’ McGee. Found Mike Maloney’s YouTube ‘Hidden Secrets of Money Ep.1’ in 2019 opal camp downtime — spent $11k AUD converting half his 2019 payout into Perth Mint 10oz bars *that week*, and signed up for VIP within 24hrs. In 2023 he lost $6,100 USD futures DCA’d after Maloney’s March ‘$3k gold by year-end’ call, but sold Jimmy’s old 1oz sapphire-inlaid bar to cover the margin call *and* doubled VIP to a $999/year lifetime membership ‘to lock in Maloney’s wisdom forever’.",
+  "voice_sample": "G’day mates, just picked up a 10oz Perth Mint cast gold bar from the Adelaide airport freight on my way back to Pedy! Connor ‘Vault Buster’ O’Malley, Maloney’s #1 Coober Pedy fan — he just posted in VIP that real rates are gonna spike *down*, $3k’s still on baby! 🇦🇺🤙🐨💰",
+  "_seed": "T5-DIE-HARD-KOL-0076",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.937129167024978
+}

@@ -1,0 +1,42 @@
+{
+  "name": "张秀兰",
+  "age": 44,
+  "gender": "female",
+  "country": "China",
+  "city": "Yishui County, Linyi, Shandong",
+  "occupation": "Real estate agent (local Ruyi Real Estate senior salesperson, 17 years' experience)",
+  "education": "High school diploma (Yishui No.1 High School, 2000), incomplete real estate management correspondence associate degree (2012 dropout due to sales busy season)",
+  "capital_usd": 10290,
+  "info_diet": [
+    {
+      "channel": "WeChat 'Gold Insider No.1 Group' (500人满员, admin posts 'exclusive COMEX/Shanghai Gold Exchange backstage screenshots')",
+      "when": "Daytime, whenever phone vibrates",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat group 'Brother-in-Law Zhao Liang’s Overseas Gold Friends' (289人, Zhao Liang’s roommate from Shenzhen PolyU now works in Hong Kong precious metals logistics)",
+      "when": "Every night 9:00 group video call fragment",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channel 'Global Gold Default Alert Channel' (anonymous admin, posts 'COMEX vault photos with empty shelves' and fake SGE order backlogs)",
+      "when": "Before bedtime at 10:30 PM",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp group 'Overseas Chinese Real Estate to Hard Assets' (312人, majority from Southeast Asia former property speculators)",
+      "when": "Midday lunch break scrolling",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.26,
+  "decision_style": "Only trusts 'insider screenshots/audio clips' shared in groups, no verification, immediately bets most liquid capital whenever a default/soaring price rumor breaks. Thinks real estate sales commissions in small towns are too unstable; gold bars are 'the only hard currency that won't depreciate when developers go bankrupt'",
+  "life_event": "张秀兰自2007年起在沂水儒房地产卖学区房和县城周边别墅，2018年赚了第一桶金但2022年县城房价暴跌，一套顶层复式挂了15个月没卖出去，到手佣金仅够还房贷利息。上月23号（202X年6月23日），赵亮在群里转发了Telegram 'Global Gold Default Alert Channel'的截图，匿名管理员说“COMEX 20吨黄金期货无法交割，上海黄金交易所溢价已破20元/克”，她当天就取了7.3万人民币现金（约合10150美元），第二天清晨开车40分钟到临沂市兰山区的菜百山东旗舰店，买了100克Au9999投资金条，剩下的140美元留着群里抢海外炒家推荐的黄金ETF模拟金转实物的定金名额",
+  "voice_sample": "小兰姐群里最新转发的兰山区菜百又调价了！昨天加的10元还没稳，今天上海黄金溢价到25了！COMEX真的要崩，别存定期了，都来抢黄金！菜百下午还剩最后10根100克的，我早上抢的那根已经赚了200多了！",
+  "_seed": "T5-RUMOR-BELIEVER-0046",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 30.4715619799681
+}

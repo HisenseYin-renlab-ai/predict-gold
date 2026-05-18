@@ -1,0 +1,37 @@
+{
+  "name": "Janine 'J9' Tan",
+  "age": 42,
+  "gender": "female",
+  "country": "Singapore",
+  "city": "Berlin, Neukölln",
+  "occupation": "DeFi enthusiast (part-time freelance Mandarin crypto consultant for expat Chinese DAOs, no formal dev/design work)",
+  "education": "Bachelor's in Southeast Asian Studies (Nanyang Technological University, 2004; took a free Coursera 'Crypto Fundamentals' in 2016 for fun)",
+  "capital_usd": 29197,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast (The Bitcoin Standard author segments excluded, likes Michael Saylor's 'gold as an alt BTC but unleveraged' takes)",
+      "when": "10k morning jogs along Tempelhofer Feld",
+      "weight": 0.35
+    },
+    {
+      "channel": "Crypto Twitter (follows 12 gold-tagged NFT flippers + 8 BTC maxis who occasionally bash gold but pivot briefly)",
+      "when": "lunch breaks at Kreuzberg hole-in-the-wall kopi tiam 'Kopi Ada'",
+      "weight": 0.35
+    },
+    {
+      "channel": "TradingView embedded BTC dominance signal widget (pinned to browser tab, refreshes every 2 mins)",
+      "when": "always",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.28,
+  "decision_style": "BTC dominance hits >56 → dumps physical 999.9 Singapore Mint gold coins (stored in Berlin Schöneberg safe deposit box #17-4) into WBTC via MetaMask, buys 2x GLD calls; BTC dominance <50 → sells WBTC and short calls, buys more mint coins marked with SG Merlion.",
+  "life_event": "Janine, Singaporean expat in Berlin since 2018 teaching SEA food pop-ups on weekends (part time since 2021 pivot to crypto consulting), bought 1.2 BTC for $18,200 total in 2017 via her old Singaporean OCBC credit card-linked exchange (now closed). Held through 2018 bear market eating instant laksa for 3 months straight, rode to 2021 peak, sold 0.9 BTC for $54,300, bought 32 oz of 999.9 SG Mint Merlion coins plus $8k of GLD calls expiring December 2022. Calls expired worthless, coins stayed; since then, has flipped between gold and BTC 11 times total, netting ~$1,200 on a $3,500 safe deposit box rental and fees already.",
+  "voice_sample": "Wah kopi today extra bitter sia! Just saw BTC.dom spike past 56 at 8:47 Berlin time. Schöneberg safe opens at 10, I'mma haul 8 oz coins over to the local fiat-gold-WBTC kiosk run by that Vietnamese guy Hieu near Checkpoint Charlie. GLD 2x calls—let's go, J9 doesn't waste runs!",
+  "_seed": "T5-CRYPTO-GOLD-0017",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 18.63006865407806
+}

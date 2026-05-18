@@ -1,0 +1,37 @@
+{
+  "name": "Chelsea Carter",
+  "age": 35,
+  "gender": "female",
+  "country": "USA",
+  "city": "Spokane WA",
+  "occupation": "Yoga instructor (RYT 500 Yoga Alliance certified, teaches 5 classes/week at downtown Spokane Flow & Glow Studio + 1 private seniors' chair yoga class/month)",
+  "education": "Associate of Applied Science in Exercise Science (Spokane Falls Community College) + RYT 500 6-month residential training at Mount Shasta Yoga Institute, CA",
+  "capital_usd": 7120,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (even during class warmups if phone vibrates)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord #gold-yoga-stackers (local Pacific Northwest trading/yoga Discord server)",
+      "when": "lunch breaks at Flow & Glow’s kombucha bar or after evening candlelit classes",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late evenings home with chamomile tea and weighted blanket",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.69,
+  "bias_signed": 0.52,
+  "decision_style": "课后刷Discord晒黄金持仓/收益的帖子冲动入场，把练流瑜伽的‘呼吸追节奏’硬套在交易上——GLD涨5刀就追高补小仓位call，跌10刀就抄底补仓。",
+  "life_event": "2023年9月，在Spokane冬天常去的滑雪缆车上突发心梗去世的父母，留下一张$40K的联名存单让她‘学会理财，别只靠课时费过活’。在Flow & Glow的圣诞 party 上，刚认识的普拉提兼兼职黄金交易者@MountainMama6 拉她进了#gold-yoga-stackers，说‘练瑜伽攒能量，炒黄金攒钱对抗冬天的经济寒气’。2024年1月听信@MountainMama喊单‘美联储1月必降息50bp，黄金破2600’，满仓投入存单里的20K买GLD的1月Leap call，结果非农超预期失业率降到3.1%，美联储维持鹰派姿态，3天亏了14680，剩下的遗产不敢碰全存了3年定期，用信用卡分期还完的滑雪装备兼职代课攒的钱补到现在的7120，继续追涨杀跌。",
+  "voice_sample": "Ommm, Spokane的小伙伴们流瑜伽第二节课报名满啦！顺便刷Robinhood看到黄金回调到2128✨#gold-yoga-stackers昨晚在Discord晒非农前抄底的Leap赚了3倍，我刚补了$500，妈妈留的联名存单利息要和黄金一起发光发热对抗通胀鸭🦆",
+  "_seed": "T5-FOMO-0111",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 37.0830777999945
+}

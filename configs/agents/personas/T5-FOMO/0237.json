@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Martinez",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Auto mechanic (full-time at Tony’s Local Auto Repair, 18 years)",
+  "education": "Associate of Applied Science in Automotive Technology (Owens Community College, Toledo, 2008)",
+  "capital_usd": 11491,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "afternoon snack breaks, evening post-shift on couch",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube Gold Bug University",
+      "when": "lunch breaks at the shop’s breakroom TV",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late-night bathroom scrolls",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC Jim Cramer Squawk Pod",
+      "when": "30-minute commute to/from work",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.58,
+  "decision_style": "Trusts WSB memes + real-life blue-collar peer success more than charts. Trades GLD options without understanding Greeks.",
+  "life_event": "Jesse从小跟着父亲修旧车，攒了点钱，但一直想赚‘快钱’换辆全新的Ford F-150 Lightning。2024年2月，同街区Tony’s Local Auto Repair隔壁的Toledo Assembly Complex（Jeep Toledo工厂）的白人工友Chad（39岁，之前和他一起钓鱼的），晒朋友圈说自己用$2000买的3月到期GLD 2200看涨期权，因为美联储鸽派降息预期一周翻了8倍，赚了$14,000，直接提了辆二手的道奇RAM TRX。Chad还在车间午餐时拉他进了个Jeep/Ford工人的WX群，群里天天疯传Chad的截图和Cramer在podcast里喊‘黄金是避风港中的战斗机’的片段。他心痒难耐，3月初直接用了$4200买了4月到期GLD 2250看涨期权，结果3月中旬ADP就业超预期，美联储推迟降息，GLD暴跌到2180，期权价值只剩$780，那天晚上在Tony’s后面的仓库抽烟抽了半盒，对自己说‘下次要赌更大的？不对，下次要听群里的最新消息’。",
+  "voice_sample": "Man, Chad from Jeep Assembly Complex Ford群昨天发的GLD 2280 call又涨了！Cramer今天Podcast还说非农数据要‘爆冷利好黄金’，我TM要不要把剩下的$7200全梭哈进去？老子要和Chad一样开TRX去莫米河（Maumee River）钓鲈鱼！",
+  "_seed": "T5-FOMO-0237",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.54643216205295
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Jiawei Tan",
+  "age": 33,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Singapore",
+  "occupation": "FX/metals trader at HSBC bullion",
+  "education": "Master's degree in Finance from the National University of Singapore",
+  "capital_usd": 2614009171,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "market open and close",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.07,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and internal research.",
+  "life_event": "Jiawei Tan has been working as an FX/metals trader at HSBC bullion for 8 years. In 2022, he made a significant profit of $50 million from a well - timed gold trade. However, his long hours at work have been taking a toll on his family life. His wife, Mei Ling, has been constantly complaining about his absence during important family events like their daughter's 5th birthday in 2023. As a result, Jiawei has decided to pull back on high - risk trades. He used to handle large positions, but now he's more cautious, focusing on smaller, more stable spreads. He recently reduced his exposure to volatile metals by 30% to spend more time with his family.",
+  "voice_sample": "The flow in the gold market today is steady. Our inventory is in good shape. I'm looking at the bid/ask spread and planning to make a small trade to capture the spread.",
+  "_seed": "T2-INVESTMENT-BANK-0030",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 15.96836236701347
+}

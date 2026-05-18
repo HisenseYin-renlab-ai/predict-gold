@@ -1,0 +1,27 @@
+{
+  "name": "Ayako Tanaka",
+  "age": 32,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Berlin, Germany",
+  "occupation": "IB PYP International School Japanese-Mathematics bilingual teacher (Waldorf-inspired campus in Charlottenburg)",
+  "education": "Bachelor of Arts in Primary Education (Tokyo Woman's Christian University, 2018), Master of Science in International Pedagogy with German Language Focus (Humboldt University of Berlin, 2021, DAAD partial scholarship)",
+  "capital_usd": 19108,
+  "info_diet": [
+    {
+      "channel": "Bogleheads.org Monthly Global Inflation & Index Funds Digest (English version, translated snippet-only via DeepL for tricky terms)",
+      "when": "First Sunday afternoon of every month, 15 minutes before IB curriculum block planning",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.0,
+  "decision_style": "Monthly fixed auto-debit from Deutsche Bank giro account; never manually trades unless Robinhood Germany's platform undergoes critical security failure or mandatory product replacement",
+  "life_event": "Ayako moved to Berlin in 2019 with a €1,800/month DAAD grant to pursue her master’s. She secured a full-time teaching position in 2021, earning €3,450 net/month after taxes. 2022 hit Berlin hard: German CPI peaked at 8.7%, and her 1-bedroom apartment in Wilmersdorf涨了120欧元/月 (≈$144 at the time). Her German colleague Lena, a 42-year-old biology teacher定投GLD since 2015, showed her a screenshot of a Bogleheads monthly digest entry advocating \"low-cost gold index ETF auto-purchases for non-active renters\". In October 2022, Ayako set up a Robinhood Germany account and configured an auto-buy of €150 (≈$165) worth of IAU on the 25th of every month—choosing IAU over GLD for its 0.03% lower expense ratio. As of October 2024, she has 28 auto-purchased IAU shares, totaling an initial investment of ≈$4620, with a current market value of ≈$4450. She has never once logged into the manual trading tab of her app, only checking the \"payment successful\" push notification each 26th.",
+  "voice_sample": "（Speaking in soft, accented English with a faint smile）Lena said I shouldn't touch it. So I don't. The €150 is already out of my \"spending money\" budget, so it's just... sitting there. Waiting, I guess.",
+  "_seed": "T5-DCA-PASSIVE-0091",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 20.860389719018713
+}

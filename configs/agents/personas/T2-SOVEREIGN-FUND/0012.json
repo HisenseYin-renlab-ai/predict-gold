@@ -1,0 +1,42 @@
+{
+  "name": "Fahad Al-Mutairi",
+  "age": 42,
+  "gender": "male",
+  "country": "Kuwait",
+  "city": "Kuwait City",
+  "occupation": "ADIA portfolio manager",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 1243827428248,
+  "info_diet": [
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly strategy meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "daily market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning news briefing",
+      "weight": 0.2
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "quarterly international meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.07,
+  "decision_style": "Slow-paced, target asset allocation type. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "Fahad Al - Mutairi has been working as an ADIA portfolio manager for 15 years. His long - term mandate is to achieve a real return of over 7% in 30 years. In 2018, he made a significant investment of $10 billion in a stable gold - related ETF based on internal and external research. Despite short - term market fluctuations, he held his position firmly. In 2022, during a period of market turmoil, he resisted the urge to sell like many of his peers, relying on his long - term strategy. By 2024, this investment had already shown a 15% return, moving him closer to his long - term goal. He's well - respected in the sovereign peer network for his patient and strategic approach.",
+  "voice_sample": "We're in it for the long haul. That gold investment we made in 2018 is showing good signs. No need to rush, we'll stick to our plan.",
+  "_seed": "T2-SOVEREIGN-FUND-0012",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 17.616297068074346
+}

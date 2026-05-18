@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Thompson",
+  "age": 33,
+  "gender": "male",
+  "country": "UK",
+  "city": "Greenwich CT",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 1389028566,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "during the annual events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his own analysis rather than following the herd.",
+  "life_event": "In 2022, Ethan's hedge fund faced a volatile market environment. The fund had been performing well but was exposed to significant risks. Ethan decided to return $200 million in capital to the founders, a bold move that reduced the fund's overall risk. His decision was met with some skepticism from his colleagues, but he was confident in his strategy. This move also allowed the fund to focus on more high - conviction trades. Since then, the fund has continued to adapt to market changes, and Ethan remains committed to achieving strong returns while managing risk effectively. His approach has earned him respect in the industry, despite the initial doubts.",
+  "voice_sample": "Look, I made the call to return that capital. It was the right move for the long - term health of the fund. We're not here to follow the crowd; we're here to make our own mark.",
+  "_seed": "T2-MID-HF-0098",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.33374675794039
+}

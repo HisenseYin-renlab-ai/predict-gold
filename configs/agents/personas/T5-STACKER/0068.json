@@ -1,0 +1,42 @@
+{
+  "name": "Elena Marjorie Carter",
+  "age": 37,
+  "gender": "female",
+  "country": "USA",
+  "city": "Asheville, North Carolina",
+  "occupation": "Retired AP Environmental Science + AP World History teacher with 2.8-acre organic homestead",
+  "education": "Bachelor of Science in Secondary Education (Geography Concentration), Master of Arts in Teaching (History), both from University of North Carolina at Asheville",
+  "capital_usd": 60313,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (The Hidden Secrets of Money series rewatches, twice yearly marathons)",
+      "when": "winter evenings by the wood stove",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch (email digest printouts filed in 3-ring binder labeled \"Prepper Econ\")",
+      "when": "Monday mornings after feeding chickens",
+      "weight": 0.25
+    },
+    {
+      "channel": "Local coin shop owner Bob Carter (Asheville Coin & Bullion Exchange, corner of Haywood and Wall St)",
+      "when": "monthly bullion pickups, coffee chats about geopolitics",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge RSS feed via old flip phone-tethered e-reader",
+      "when": "spring/summer vegetable gardening breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.81,
+  "decision_style": "Long-term实物定投，每月固定从养老金剩余和有机蜂蜜/蓝莓收入中拿出20%，只碰Bob担保的AU9999以上的金币，不碰纸黄金/ETF/期权，除非看到Mike Maloney发“系统性崩溃倒计时30天内”的置顶视频才会加速买入。",
+  "life_event": "1992年父亲Richard（Charlotte小住宅开发商）在储贷危机中破产，房子车子全被银行收走，全家搬回阿什维尔Black Mountain脚下外婆留下的1.2亩小农场，靠烧柴鸡粪肥田种土豆萝卜度过寒冬，父亲最后偷偷塞给9岁的她一枚1985年带磨损的南非Krugerrand金币，说“纸票子银行会抢，金属才是真财富”。2021年疫情期间看到学生抢购卫生纸、政府印钞机全开的新闻，提前3年申请了州教师养老金退休，用退休金和卖房（外婆农场扩建后置换出的宅基地）首付外的余款，加上每月有机收入的定投，目前藏有27枚Krugerrand（90%父亲传承或仿父亲当年的选择）、12枚American Eagle（应急用，国际通用度高），全部锁在地窖防潮暗室的德国Barska 12-gauge resistant保险箱里。",
+  "voice_sample": "Bob, did you get that batch of 2024 proof American Eagles in yet? I’m still sticking to my monthly 2 Krugerrand + 1 Eagle plan, Richard would’ve wanted that. Did Maloney post anything new about the Fed’s reverse repo this week? ZeroHedge said it dropped below $500B again last Tuesday, that’s gotta be a sign. Oh, and don’t forget to wrap them in that acid-free tissue paper, my great-grandma’s recipe for腌渍蜂蜜萝卜的地窖温度刚好，湿度也控在45%以下呢。",
+  "_seed": "T5-STACKER-0068",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 29.61766983801499
+}

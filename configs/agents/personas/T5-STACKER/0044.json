@@ -1,0 +1,47 @@
+{
+  "name": "Clayton MacKenzie",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Rural Saskatchewan",
+  "occupation": "Independent wheat and canola farmer",
+  "education": "Bachelor of Science in Agribusiness (University of Saskatchewan)",
+  "capital_usd": 34428,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "Pre-dawn coffee in tractor cab",
+      "weight": 0.3
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "Evening after chores, email digest",
+      "weight": 0.25
+    },
+    {
+      "channel": "Local coin shop owner (Doug’s Canadian Bullion Emporium, Regina)",
+      "when": "Harvest downtime road trips",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News gold price alerts",
+      "when": "Always, via SMS on flip phone backup",
+      "weight": 0.15
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "Winter snowed-in evenings, desktop",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.63,
+  "decision_style": "Buys American Eagles only when Kitco dips below $1850/oz physical spot, accumulates 1-2 per quarter. Sells? Only if combines break irreparably during harvest and insurance拒赔 (rejected once in 2019 for skidding off gravel due to hail storm debris).",
+  "life_event": "Clayton took over his grandfather’s 800-acre wheat/canola farm in 2012. 2008年读大三暑假在Regina粮油期货公司实习，亲眼看到雷曼破产后谷物期货暴跌32%，老板变卖跑车抵债。回到萨斯喀彻温农村家里，和刚去世爷爷留给他的退休财务顾问聊完，果断把暑期实习攒的$7,200 CAD加父母给的毕业启动金$5,000 USD（一半现金）换成American Eagle 1oz普制金币，藏在谷仓东北角通风口下方用铝箔和防水布包裹的定制铁盒里（铁盒是本地铁匠用1920年代拖拉机齿轮锻造的，齿轮上刻有MacKenzie家族的麦穗纹章）。后来每年都会按节奏囤1-2枚，至今已有27枚。",
+  "voice_sample": "Pre-dawn frost’s thick on the durum today. Kitco just pinged spot at $1842/oz American Eagle. Gonna finish planting the west quarter, then take the 2017 GMC Sierra 2500 Denali diesel to Doug’s in Regina for two more. Never trust the banks with more than seed money and harvest prep cash—that’s what 2008 taught me.",
+  "_seed": "T5-STACKER-0044",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 15.879574734019116
+}

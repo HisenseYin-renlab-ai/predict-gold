@@ -1,0 +1,37 @@
+{
+  "name": "Klaus Müller",
+  "age": 66,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Self-employed gun store owner (Miller's Arms, established 2008)",
+  "education": "West German Army Technical Academy (1978-1981, small arms repair + logistics), High school graduate",
+  "capital_usd": 186200,
+  "info_diet": [
+    {
+      "channel": "Doom论Substack 《Collapse Chronicle》 (作者是前IMF阿根廷分部研究员 Carlos Marquez, Klaus 2002年在布宜诺斯艾利斯认识的笔友)",
+      "when": "每天早上6:30，Miller's Arms开门前30分钟，坐在枪店办公室喝咖啡看",
+      "weight": 0.45
+    },
+    {
+      "channel": "Local coin shop owner (Idaho Gold & Silver Exchange的Harry Johnson, 2008年Miller's Arms刚开时的隔壁租户，后来搬去Downtown但每周仍会来枪店聊两次子弹和黄金)",
+      "when": "每周二、周五下午Harry顺路送货/取枪靶纸时",
+      "weight": 0.3
+    },
+    {
+      "channel": "Casey Daily Dispatch (黄金+末日经济预警邮件)",
+      "when": "晚上8:00，Helen留下的摇椅上，看纸质打印版（Klaus不用智能手机，只用翻盖机接电话）",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.94,
+  "decision_style": "只买实物，每月固定10号从银行转2000美元给Harry囤币，从不碰纸黄金/黄金ETF，每季度末盘库一次酒窖保险库",
+  "life_event": "1992年作为西德联邦国防军后勤顾问派驻阿根廷布宜诺斯艾利斯，负责培训当地军队维修G36突击步枪。2001年12月亲见比索危机全面爆发：超市货架断粮，ATM取不到美元硬通货，门口持枪抢劫频发。他用随身带的2万西德马克秘密换了17盎司 Krugerrand，藏在防弹衣夹层才躲过海关检查回德国。2005年随第二任妻子（前海伦娜美军基地军嫂）移民Idaho，用德国老家继承的老宅子钱开了Miller's Arms，2013年起只囤American Eagle，至今已有724盎司。",
+  "voice_sample": "小子，去阿根廷那次我才明白，纸币就是政府印的废纸擦屁股都嫌硬。我这里的子弹和Harry那里的American Eagle，才是真家伙。上个月金价涨了点？我才不卖，等美元崩了那天，你们得排着队来换。",
+  "_seed": "T5-STACKER-0009",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 25.83178902894724
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Lukas \"Lu\" Novak",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edgewater neighborhood, Chicago",
+  "occupation": "Full-time trader (lives off it, claims)",
+  "education": "UIC Finance B.S. dropout (3rd year, interned at CME Clearing for 8 months)",
+  "capital_usd": 20851,
+  "info_diet": [
+    {
+      "channel": "Windy City Futures Pit Telegram Clone (invite-only former CME floor scalper Mike 'the Micro' Schmidt group)",
+      "when": "盘面波动时1分钟强制刷新",
+      "weight": 0.65
+    },
+    {
+      "channel": "Charting the Windy Way (TA for COMEX micro-gold futures)",
+      "when": "每周一早上7点盘前复盘伦敦金+纽约期指联动信号",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.01,
+  "decision_style": "全靠Windy City TA群的5分钟MACD底背离+布林带缩口叠加Charting的23.6%黄金分割位开10x COMEX micro-gold。日内交易超25笔，偶尔熬到凌晨2点半盯伦敦金开盘跳空。每周至少爆仓1-2次，靠父母留的Edgewater Studio每月1800美元房租补贴重启。",
+  "life_event": "2021年辞掉CME结算部entry clerk的工作全职做单，启动资金是父亲2019年铁路维修工伤补偿的8万+母亲早年教师团体险分红的4万，共12万。2023年12月连续3天重仓10x COMEX主力合约黄金，因美联储鹰派意外加息跳空止损，本金清零只剩86美元手续费。前妻Lisa（Edgewater某双语幼儿园老师）以此为由要求分Studio一半收租权，协商后减为每月支付Leo（13岁）生活费时从房租中扣1200美元。现在的20851美元是上个月父母偷偷凑的2万养老钱加Studio近1个月剩下的651美元重启的，墙上贴满了爆仓当天的K线截图警示自己。",
+  "voice_sample": "Schmidt群刚喊了micro底背离，开盘跳空1美元入场10x了。止损设在黄金分割下沿2.1美元，止盈1.5美元，这次绝对稳，熬死布林带开口老子就跑。",
+  "_seed": "T5-FUTURES-GAMBLE-0015",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 24.04476738104131
+}

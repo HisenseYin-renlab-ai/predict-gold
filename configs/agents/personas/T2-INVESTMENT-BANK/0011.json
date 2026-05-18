@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Singh",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London",
+  "occupation": "Macquarie commodities",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 1107945024,
+  "info_diet": [
+    {
+      "channel": "sell-side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "afternoon analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.09,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and internal research.",
+  "life_event": "It's bonus year at Macquarie, and Rajiv Singh is under pressure to meet his targets. In 2023, he missed out on a big bonus due to a miscalculation in the copper market. This year, he's determined to make up for it. He's been slightly more aggressive in his trades, closely monitoring the bid - ask spreads of gold and silver. Last month, he executed a series of trades that netted a profit of $5 million. His manager, Sarah Thompson, has been keeping a close eye on his performance, expecting him to contribute significantly to the desk's overall revenue. Rajiv knows that a good performance this year could mean a substantial bonus and a promotion.",
+  "voice_sample": "The flow in the gold market is looking good today. I'm keeping an eye on the inventory levels and the bid/ask spreads. We can make some decent spreads if we play our cards right.",
+  "_seed": "T2-INVESTMENT-BANK-0011",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 20.914571722969413
+}

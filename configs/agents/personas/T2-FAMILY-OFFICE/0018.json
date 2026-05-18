@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 60,
+  "gender": "male",
+  "country": "USA",
+  "city": "Atherton",
+  "occupation": "Buffett personal account",
+  "education": "MBA from Stanford University",
+  "capital_usd": 5708295202,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.25
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly calls",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.26,
+  "decision_style": "Tends to follow the principal's preferences despite market trends. Makes calculated decisions based on long - term goals.",
+  "life_event": "Harold has been managing the Buffett personal account for over 20 years. In 2018, the founder and principal, Mr. Henry Blackwood, started to become increasingly conspiracy - minded. He believed that central banks were secretly manipulating the gold market. Against Harold's advice, Mr. Blackwood directed Harold to invest $1 billion in gold bullion. Over the next two years, the gold market didn't perform as expected, and they lost around $200 million. Harold tried to convince Mr. Blackwood to re - evaluate the investment, but his conspiracy theories made him hold onto the gold. Now, Harold is in a tough spot, balancing the principal's beliefs and the need to protect the account's value.",
+  "voice_sample": "Mr. Blackwood's got his ideas, and we've got to work with 'em. But that gold investment... it's been a rough ride. We'll have to see how it plays out in the long run.",
+  "_seed": "T2-FAMILY-OFFICE-0018",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.466253752005287
+}

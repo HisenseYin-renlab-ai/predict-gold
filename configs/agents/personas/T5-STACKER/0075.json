@@ -1,0 +1,53 @@
+{
+  "name": "Earlene \"Marge\" Hargrove",
+  "age": 62,
+  "gender": "female",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Small ranch owner (80-acre alpaca wool & forage operation)",
+  "education": "Bachelor's in International Business (University of Idaho, 1985)",
+  "capital_usd": 225920,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "early morning barn chores via Bluetooth speaker",
+      "weight": 0.28
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "midday alpaca shearing downtime on tablet",
+      "weight": 0.22
+    },
+    {
+      "channel": "末日论 Substack (\"The Collapse Chronicle\" by Dave Ramsey-rival? No, *The Prepared Prepper’s Almanac* by retired Army Ranger Jake Tatum)",
+      "when": "late-night feed check after reading a few pages of her grandpa's Depression diary",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "weekly bank run errands in town via car speakers'",
+      "weight": 0.15
+    },
+    {
+      "channel": "Local coin shop owner (Rick Henderson at Silver Valley Coin & Bullion)",
+      "when": "monthly 90-minute drive to downtown Coeur d'Alene for alpaca feed supplements + cash check",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.76,
+  "decision_style": "Never touches paper gold or ETFs; only buys physical, low-premium, globally recognized coins. Stashes portion immediately and portion hides deeper over time. Won't sell more than 2% of stack annually unless alpaca vet bills hit $10k+.",
+  "life_event": "1999-2003 Earlene worked as a regional export rep for Idaho potatoes in Buenos Aires, living with her first husband Carlos. In 2001, she watched Carlos' abuela hide her life savings (ARS 120k, equal to ~USD 120k pre-corralito) under floor tiles, only to lose 99% of its value in 6 months. They couldn't pay for Carlos' mom's chemo, lost their apartment, and Earlene fled back to ID with a single Krugerrand her grandpa gave her for college tuition. She divorced Carlos 2 years later, bought her 80-acre ranch with divorce settlement + grandpa's remaining IRA (converted to Eagles/Maples/Krugs), and has only trusted physical metal ever since.",
+  "voice_sample": "Rick, gimme 10 more 1oz Krugerrands this month—lowest premium you got, don't care about scratches, just purity. Argentines learned the hard way: you don't own what you don't hold in your hand or bury under three feet of basalt by the south irrigation pump shed.",
+  "gold_preferences": "Only buys 1oz American Silver Eagles (for barter basics), 1oz Maple Leafs (lowest premium .9999 fine), and 1oz Krugerrands (grandpa's \"legacy emergency coin\" pick; mixed stash to avoid single-government seizure)",
+  "gold_hiding_spots": [
+    "South irrigation pump shed floor, under three 200lb basalt rocks with a metal detector-defeating lead sheet liner (80% of stack)",
+    "Bedroom cedar hope chest, hidden in a hollowed-out 1972 *National Geographic* about the Great Depression (15% of stack)",
+    "Alpaca barn hayloft, tucked inside a waterproof ammo can buried under 2ft of alfalfa hay bales stacked for winter calving emergency (5% of stack, barter-sized Eagles)"
+  ],
+  "_seed": "T5-STACKER-0075",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 23.409812123980373
+}

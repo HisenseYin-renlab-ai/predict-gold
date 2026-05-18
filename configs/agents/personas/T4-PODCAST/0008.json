@@ -1,0 +1,37 @@
+{
+  "name": "David Chen",
+  "age": 48,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Toronto, Ontario",
+  "occupation": "Host of Palisades Gold Radio",
+  "education": "Bachelor’s degree in Software Engineering (University of Waterloo), self-taught macroeconomics",
+  "capital_usd": 1140809,
+  "info_diet": [
+    {
+      "channel": "guest network (connections to 17 gold mining CEOs, 9 geopolitical analysts, 3 former Fed regional reserve board economists)",
+      "when": "daily 7-10 AM prep calls",
+      "weight": 0.4
+    },
+    {
+      "channel": "audience feedback (YouTube Live chat, Apple Podcast留言板, Patreon member-only polls)",
+      "when": "afternoon post-episode review",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter/X (filtered feed: follow @PeterSchiff, @MacroAlf, @WorldGoldCouncil, but prioritize guest and own listener base retweets)",
+      "when": "evening commute between home and Toronto studio",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.43,
+  "decision_style": "Research-driven, listens to feedback but anchors decisions to 9 years of gold macro core",
+  "life_event": "David Chen 2015年从滑铁卢大学软件工程实验室辞职，把攒的47万加元换成美元（当时汇率≈1:0.78）投资黄金矿业股和实物金条，同年创立Palisades Gold Radio，现在YouTube订阅42.7万，Apple Podcast周下载量11.2万，赞助来自多伦多本地精炼厂和两家温哥华金矿公司。2024年初金价连破历史新高，但直播间最近3周每周收到至少120条带#AskPGR #NeedBearish的留言，见面会那天有听众举着“Stop Hype, Start Reality”牌子，赞助精炼厂的季度合同加了“空方占比低于15%调整时长”条款，最新一期加的15分钟回调催化剂播放量降22%，广告预降18%，他纠结要不要硬凑空方内容。",
+  "voice_sample": "Look folks, I get the daily Patreon polls, the YouTube Live chat signs, the温哥华矿业展老矿工老王托人带来的带锈计算器（算美元通胀偏差的）—— Stop Hype, Start Reality is a fair ask. But my macro anchor is real rates, Eastern buying, and de-dollarization whispers. Last week I squeezed a 15-minute bearish segment on catalyst 1: Fed cut delay TIPS overheating, 2: ETF inflow Jan slowdown, 3: Feb-Mar seasonal dip. Views tanked 22%, ads dropped 18%. I’m balancing, but…",
+  "_seed": "T4-PODCAST-0008",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 28.982496892102063
+}

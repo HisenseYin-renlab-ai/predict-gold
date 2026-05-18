@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "USA",
+  "city": "Dallas",
+  "occupation": "FOMC voting member (rotating)",
+  "education": "Ph.D. in Economics from Harvard University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ",
+      "when": "morning reading",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.09,
+  "decision_style": "Relies on in - depth economic data and analysis from internal briefings. Cautious in making decisions, especially when it comes to policies related to gold and the overall economy.",
+  "life_event": "In 2008, during the financial crisis, Harold Thompson was part of the team acting as 'firefighters' to stabilize the economy. He witnessed firsthand the chaos and the massive losses. For instance, banks like Lehman Brothers collapsed, leading to billions of dollars in losses and a severe credit crunch. This experience made him extremely risk - averse. Since then, he has been very conservative in his views on economic policies. When it comes to gold, he believes in slow and steady approaches. In recent FOMC meetings, his cautious stance has influenced discussions on interest rates and economic stimulus, as he is always worried about repeating the mistakes of 2008.",
+  "voice_sample": "We need to be extremely cautious. We've seen what happened in 2008. Let's not rush into any hasty decisions regarding gold or the economy. We should base our actions on solid data from our internal briefings and reliable sources like Bloomberg and the WSJ.",
+  "_seed": "T1-FED-MEMBER-0014",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 16.603754468960688
+}

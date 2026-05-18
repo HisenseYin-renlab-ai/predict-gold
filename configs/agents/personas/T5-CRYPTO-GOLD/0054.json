@@ -1,0 +1,42 @@
+{
+  "name": "Aisha Al-Mansoori",
+  "age": 29,
+  "gender": "female",
+  "country": "UAE",
+  "city": "Singapore",
+  "occupation": "Ethereum staker (solo validator node operator)",
+  "education": "Bachelor of Computer Science (National University of Singapore, 2017)",
+  "capital_usd": 82096,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (follow list: @saylor, @VitalikButerin, @PeterSchiffForPresident, @Bitcoin_Dominance)",
+      "when": "6:00-7:00 AM coffee commute, 8:00-9:00 PM post-node maintenance review",
+      "weight": 0.45
+    },
+    {
+      "channel": "MicroStrategy podcast (The Crypto Conversation with Michael Saylor)",
+      "when": "Weekends 10:00-11:00 AM home office",
+      "weight": 0.35
+    },
+    {
+      "channel": "BTC dominance signal bot (Telegram channel connected to CoinGecko API)",
+      "when": "Push notifications triggered at ±2% daily BTC dominance change",
+      "weight": 0.2
+    },
+    {
+      "channel": "Binance Earn staking dashboard",
+      "when": "Weekly Wednesdays 9:30 PM portfolio allocation audit",
+      "weight": 0.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.17,
+  "decision_style": "Data-driven but emotional pivoter: triggers moves to BTC at ≥3% daily dominance jump OR gold at ≥1.5% BTC daily dip. Validates via Saylor’s long-term narratives and dominance stats.",
+  "life_event": "Aisha grew up in Abu Dhabi but moved to Singapore for CS undergrad in 2013. Bought 0.8 BTC on Binance Singapore in December 2017 ($17,200 total) using internship savings and gift money from her father, a Dubai oilfield services manager. Rode the crypto bull to 2021 peak, sold all BTC at $57,800 (net profit $32,000) when Peter SchiffForPresident’s tweet thread about inflationary fiat vs. physical gold went viral during her node maintenance snack break. Converted $42,000 to physical gold bars stored in Singapore’s BullionStar vault, kept $35,000 as ETH staking collateral, $5,096 as cash buffer. Now checks dominance signal 5x daily and watches Saylor religiously; BTC dip to 43% dominance last October triggered a $10,000 gold-to-BTC swap that earned $3,500 in a week.",
+  "voice_sample": "Dominance just hit 44.2% daily jump from 43.7% — time to swap 1kg of vaulted gold for BTC. Saylor’s latest podcast said digital gold will eat physical’s lunch long-term. Pivot locked in.",
+  "_seed": "T5-CRYPTO-GOLD-0054",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 17.158013041014783
+}

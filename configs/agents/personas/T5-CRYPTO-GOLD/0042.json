@@ -1,0 +1,42 @@
+{
+  "name": "Omar Al-Farsi",
+  "age": 29,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Dubai",
+  "occupation": "Startup engineer (blockchain infrastructure startup in DIFC)",
+  "education": "Bachelor of Computer Science (American University in Dubai), Master of Computing (Blockchain Track, National University of Singapore)",
+  "capital_usd": 90423,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (follow list curated with 70% Bitcoin maximalists, 30% gold bugs with blockchain ties)",
+      "when": "commuting via Dubai Metro Red Line from Jumeirah Lake Towers to DIFC",
+      "weight": 0.4
+    },
+    {
+      "channel": "MicroStrategy podcast (Saylor’s episodes on ‘Bitcoin as digital gold’s perfect complement)",
+      "when": "lunch breaks at DIFC Gate Avenue food court",
+      "weight": 0.25
+    },
+    {
+      "channel": "Saylor’s solo X monologues (filtered via Telegram bot for ‘gold adjacent’ keywords)",
+      "when": "evening gym sessions at home apartment complex in JLT",
+      "weight": 0.2
+    },
+    {
+      "channel": "BTC dominance signal (CoinGecko API alert on Slack #trading-signals for his startup’s internal private group of engineer traders)",
+      "when": "always on work laptop and personal phone",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.11,
+  "decision_style": "Uses BTC dominance as hard pivot trigger: <50% → 30% weekly DCA into physical gold bars from Dubai Gold & Commodities Exchange vault; >52% → 30% weekly DCA into MicroStrategy shares via eToro UAE",
+  "life_event": "2017年从新加坡国立大学毕业回国，在汇丰银行迪拜分行实习时用三个月实习工资（约1.2万迪拉姆折3270美元）全买了BTC，单价约8000美元，2020年疫情居家办公时涨到4万美元没抛，2021年11月BTC破6.9万美元时，通过DGCX把全部BTC（约4.087个）换成了存放在沙迦Freezone黄金仓库的AU9999标准1kg金条（当时金价约1800美元/盎司，总价值约58100美元），剩下的利润现金留在账户。2023年10月BTC破35000时，用25%的黄金（250g）换成MSTR，现在金价和BTC价都波动时，每周严格看CoinGecko的API Slack alert调整比例。",
+  "voice_sample": "Did you guys get the Slack alert? BTC dominance just hit 51.8, almost my trigger. Tomorrow after JLT gym, I’m logging into DGCX to swap 20g of gold for MSTR. Let’s see if this rally breaks the 2024 halving expectations.",
+  "_seed": "T5-CRYPTO-GOLD-0042",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 17.728449509013444
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ivan Petrov",
+  "age": 52,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Melbourne",
+  "occupation": "Treasurer at Newmont",
+  "education": "Master of Business Administration from Moscow State University",
+  "capital_usd": 26735391020,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly events",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.09,
+  "decision_style": "Relies on in - depth financial analysis and market trends. Prefers long - term strategies and is cautious about sudden market changes.",
+  "life_event": "In 2022, Ivan Petrov, as the treasurer of Newmont, faced a tough situation. The all - in sustaining cost (AISC) of the company's gold mining operations was under significant pressure. The cost of labor, equipment, and energy had been rising steadily. To maintain profitability, higher gold prices were desperately needed. He led a team to conduct a detailed cost - benefit analysis. They found that if the gold price didn't increase by at least 15% in the next year, the company's profit margins would shrink significantly. As a result, he implemented a hedging strategy to sell future gold production. This involved selling large amounts of gold futures contracts, creating a structural sell - off in the market. In 2023, the strategy seemed to be working, but he still kept a close eye on the market to ensure the company's financial stability.",
+  "voice_sample": "The AISC is squeezing our margins. We need higher prices. Our hedging strategy is in place, but we've got to stay vigilant and adapt to any market changes.",
+  "_seed": "T3-GOLD-MINER-0029",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 18.25547840294894
+}

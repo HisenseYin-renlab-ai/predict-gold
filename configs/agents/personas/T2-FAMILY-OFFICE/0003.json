@@ -1,0 +1,42 @@
+{
+  "name": "Henry Wong",
+  "age": 59,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Wichita",
+  "occupation": "Tencent founder office",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 5036086637,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "bi - weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.11,
+  "decision_style": "Highly influenced by the principal's preferences. Analyzes information from various sources but defers to the principal's final call.",
+  "life_event": "In 2024, a significant geopolitical event occurred that made the principal of the Tencent founder office extremely concerned about market stability. The principal, Mr. Li, has always had a long - term view on asset allocation. After the event, he specifically instructed Henry to increase the office's gold holdings. Henry had to quickly adjust the investment portfolio. Previously, gold only accounted for about 5% of the total assets. Now, Mr. Li wants it to reach 15%. Henry spent weeks negotiating with PE/HF GP relationships and attending ultra - HNW industry events to find the best gold investment opportunities. He also closely monitored Bloomberg for real - time market data. This change in strategy could potentially impact the overall performance of the office's investment portfolio, and Henry is under pressure to execute it flawlessly.",
+  "voice_sample": "The principal's wish is our command. We've got to make this gold investment work. I'm looking at all the data from Bloomberg and getting insights from our PE/HF GP relationships. Let's ensure we meet Mr. Li's expectations.",
+  "_seed": "T2-FAMILY-OFFICE-0003",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 21.60807333700359
+}

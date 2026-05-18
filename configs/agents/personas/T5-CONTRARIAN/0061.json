@@ -1,0 +1,42 @@
+{
+  "name": "Carol Ann \"C.A.\" Huber",
+  "age": 61,
+  "gender": "female",
+  "country": "USA",
+  "city": "Madison, Wisconsin",
+  "occupation": "Self-employed organic-to-conventional agricultural transition consultant",
+  "education": "University of Wisconsin-Madison dropout (1983, left after 3 years of agronomy to work on her family's dairy outside Platteville)",
+  "capital_usd": 32620,
+  "info_diet": [
+    {
+      "channel": "Financial Times (FT Weekend, Gold Market Insider digest only)",
+      "when": "Sunday brunch, before church volunteer shifts at food pantry garden",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden Macro Substack",
+      "when": "Tuesday/Thursday evenings, after reviewing dairy transition plans",
+      "weight": 0.25
+    },
+    {
+      "channel": "fade-the-crowd Fear & Greed for Precious Metals (self-added weighting tweaks to skew contrarian)",
+      "when": "7:00 AM sharp daily, while making coffee with oat milk from her last organic clients",
+      "weight": 0.2
+    },
+    {
+      "channel": "The Wall Street Journal (Matt Levine newsletter for macro framing, only skips to Peter Schiff clips in Markets Live Chat transcripts for triggers)",
+      "when": "9:30 AM daily, between Zoom kickoffs",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": -0.23,
+  "decision_style": "Reads Schiff transcripts until he starts ranting hyperinflation to open a tiny short position on GLD futures (10 contracts max, 10% of capital ceiling), only closes when fear-greed drops below 15 *contrarian reverse threshold*. Stops paying attention to Substacks when Schiff's volume spikes too much.",
+  "life_event": "C.A.自学索罗斯反身性是2008年家庭农场卖不出去有机草料、被迫转型差点破产那段时间——她在威斯康星州立图书馆蹲了3周啃完索罗斯的《金融炼金术》手写笔记复印本。2023年7月，她看WSJ Markets Live里Peter Schiff连续5天刷屏“黄金要破$2500/oz冲$3000年底稳了”，当天按10%天花板开了9手GLD微空，持仓37天，赚了$2,874，刚好给孙子孙女报了麦迪逊大学农业夏校的早鸟票。",
+  "voice_sample": "Peter Schiff’s Markets Live posts are lit up again today about that Fed pivot whisper from Kansas City—guess who’s topping off 1 more GLD micro-contract? Reflexivity don’t care about how loud the gold bugs yell, folks. Gotta be careful though, keep it under that 10% line my Platteville farm accountant neighbor Dave hammered into me back in ’09.",
+  "_seed": "T5-CONTRARIAN-0061",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 21.665506676887162
+}

@@ -1,0 +1,32 @@
+{
+  "name": "赵秀莲",
+  "age": 56,
+  "gender": "female",
+  "country": "China",
+  "city": "Tangshan, Hebei",
+  "occupation": "Retired primary school Chinese teacher (formerly at Lubei District No.2 Experimental Primary School)",
+  "education": "Associate degree in Chinese Language and Literature (Tangshan Teachers' College for Advanced Studies, 1992)",
+  "capital_usd": 269433,
+  "info_diet": [
+    {
+      "channel": "Square dance sisters chat (WeChat group 'Lubei Phoenix Park Morning Star Group')",
+      "when": "7:30-8:00 AM warm-up/post-dance at snack stand",
+      "weight": 0.55
+    },
+    {
+      "channel": "Douyin finance blogger (@河北李姐聊养老钱)",
+      "when": "12:30-1:00 PM lunch break scrolling",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.18,
+  "decision_style": "Every decision has to pass '群聊初审+李姐视频确认'两道关，买实物金条只去建国路老凤祥银楼总店，绝不碰纸黄金或期权，每次买100克整数倍。",
+  "life_event": "赵秀莲2015年刚退休时跟风买过5万股票型基金，半年亏了2万1，发誓再也碰'纸上富贵'。去年群里跳领舞的张桂兰买了唐山建国路周大福足金首饰后赚差价换了一辆宝马X1低配，实际落袋利润是12万8——赵秀莲还记得那天张桂兰开新车绕凤凰广场三圈，给每个姐妹塞了稻香村桃酥。李姐去年12月反复说2024黄金'稳中有升，养老钱压箱底首选实物'，秀莲今年3月试探性买了200克建国路老凤祥。",
+  "voice_sample": "桂兰昨天又在群里晒金价截图说每克赚了80多！赶紧刷李姐，等她今晚发的养老配置建议，确认没问题下周再攒100克预算？老凤祥总店张经理说最近预约金条的人多，得提前排队捏。",
+  "_seed": "T5-CN-DAMA-0071",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 12.966009456897154
+}

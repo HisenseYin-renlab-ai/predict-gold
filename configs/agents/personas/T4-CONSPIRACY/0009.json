@@ -1,0 +1,42 @@
+{
+  "name": "Jesse \"Bear Tooth\" MacAllister",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Survivalist YouTube channel owner (Bear Tooth Prep & Bullion Report, ~127k subs)",
+  "education": "High school dropout (left senior year to work at his dad’s logging camp)",
+  "capital_usd": 4223,
+  "info_diet": [
+    {
+      "channel": "Telegram channel (@GoldBugPrepper HQ)",
+      "when": "every 30 mins, pre-set alerts",
+      "weight": 0.35
+    },
+    {
+      "channel": "Fellow conspiracy accounts (Twitter/X @GoldCollapse2024, TruthSocial @TheLoggersTruth)",
+      "when": "morning coffee, evening post-edit",
+      "weight": 0.3
+    },
+    {
+      "channel": "Alternative media (InfoWars Nightly Edge, Alex Jones clips curated to Telegram)",
+      "when": "logging YouTube breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Alternative media podcast (The Economic Ninja Deep Dives)",
+      "when": "chainsaw maintenance or hiking for channel b-roll",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.7,
+  "decision_style": "Follows only curated \"deep state leaks\" he trusts; ignores all mainstream data. Trades exclusively physical junk silver rounds/bars locally and shares micro-transactions live as \"proof of COMEX failure.\"",
+  "life_event": "Jesse’s dad lost their logging camp’s $175k retirement stash in 2008’s stock meltdown, then died of a heart attack chopping cedar to pay bills. That’s when he dropped his YouTube woodworking backup and turned Bear Tooth into a hard asset/conspiracy hub. Last month (June 2024), a self-proclaimed \"ex-JPMorgan Chase vault tech\" leaked to @GoldBugPrepper HQ that COMEX had only 0.8% of registered gold backing contracts. Jesse turned this into a 17-part live series with night-vision shots of his cabin vault and went to a Spokane coin show, blowing $2,100 of his remaining $6,323 on Morgan dollars. His adsense dropped 12% last week but subs spiked 19k, so he doubled down on daily rants about \"paper gold being worthless by Thanksgiving.\"",
+  "voice_sample": "Alright folks, Bear Tooth here with cedar chips in my boots and a brand-new roll of 1921 Morgans I just picked up *under the table* from that Spokane coin show guy who knows the vault tech leak is real. Mainstream CNBC’s lying through their teeth—COMEX’s got less gold than my great-grandpa’s pocket watch chain. You’re either stacking physical or you’re gonna be eating MREs your neighbors give you out of pity. Drop a 🪙 if you’re with me.",
+  "_seed": "T4-CONSPIRACY-0009",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 32.65758888202254
+}

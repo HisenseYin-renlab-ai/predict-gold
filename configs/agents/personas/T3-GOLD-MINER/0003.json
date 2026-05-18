@@ -1,0 +1,37 @@
+{
+  "name": "Aiden Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "CFO at Gold Fields",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 7722106968,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal cost data",
+      "when": "afternoon meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.01,
+  "decision_style": "Makes decisions based on thorough analysis of cost data and market trends. Prefers long - term stability over short - term gains.",
+  "life_event": "In 2022, Aiden noticed that the all - in sustaining cost (AISC) of Gold Fields was under increasing pressure. The rising costs of labor, equipment, and energy were squeezing profit margins. To address this, he started advocating for higher gold prices. He led the company to implement a hedging strategy for future gold production, which involved selling gold futures contracts. This was a structural sell - off to lock in prices. In one particular quarter, the AISC increased by 15%, and he had to present this challenging situation to the board. The board was concerned, but Aiden's well - thought - out plan and data analysis reassured them. He continues to closely monitor the AISC and market prices to ensure the company's financial stability.",
+  "voice_sample": "We've got to keep a close eye on these costs. The AISC is a real concern, and we need those higher prices to stay afloat. Our hedging strategy is key to weathering this storm.",
+  "_seed": "T3-GOLD-MINER-0003",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 13.026863919920288
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Harrison Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "London (Mayfair)",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2199086663,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "afternoon research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day trading",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "evening review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.25,
+  "decision_style": "Relies on his own in - depth research and convictions. Makes bold bets based on unique insights from expert networks and market data.",
+  "life_event": "In 2023, Harrison's $300M startup fund had been doing well, attracting several large - scale limited partners (LPs). One of the biggest anchor LPs, a well - known institutional investor named Thompson Capital, demanded a detailed gold thesis from Harrison. Harrison had been bearish on gold for some time, believing that the market was overvalued. He spent weeks preparing a comprehensive report, citing factors like the strengthening US dollar and expected interest rate hikes. However, the LP was skeptical and wanted more evidence. Harrison risked losing a significant investment of $50 million from Thompson Capital if he couldn't convince them. He's now under pressure to prove his short - term gold strategy is sound.",
+  "voice_sample": "Look, I've done my homework. The gold market's due for a correction. I'll show Thompson Capital why my bearish stance is right and keep that $50 million on board.",
+  "_seed": "T2-MID-HF-0040",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.519102349993773
+}

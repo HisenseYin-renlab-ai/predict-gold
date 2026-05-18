@@ -1,0 +1,32 @@
+{
+  "name": "Jeff Miller",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano, Texas",
+  "occupation": "Franchisee owner of Applebee's Neighborhood Grill & Bar (Park Central Plano location)",
+  "education": "University of Texas at Arlington (UTA) College of Business Administration肄业 (2001-2004), 后随叔叔学习Applebee's特许经营运营",
+  "capital_usd": 16423,
+  "info_diet": [
+    {
+      "channel": "Neighbor Tom mentioned at 2021 Park Central West Subdivision July 4th BBQ",
+      "when": "social gatherings,每年烧烤季聊2-3次",
+      "weight": 0.4
+    },
+    {
+      "channel": "Costco Wholesale Plano Park Central app (实时金价/会员折扣/本地库存推送)",
+      "when": "每日餐厅午休或睡前",
+      "weight": 0.6
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.3,
+  "decision_style": "稳健攒钱型，等Costco推出会员专属1%-2%折扣或金条断货补仓时再一次性购买，每次买入量控制在季度纯利的30%-40%",
+  "life_event": "2018年接下叔叔退休转让的Park Central Applebee's，近五年因Plano家庭消费稳定，年纯利约$11万。2021年7月4日小区West BBQ时，住同栋联排的退休IT经理Tom拿出2020年疫情期间Costco抢的1盎司美国鹰洋炫耀，称封控时这硬通货能换邻居家的鸡蛋牛奶。当晚兼职餐厅出纳的UT Dallas会计本科妻子Lisa查了app，金价$1872/盎司，说“咱们每季度纯利扣$800，备点硬货放主卧保险箱，万一再来极端天气封控（2021年2月德州大停电餐厅停了10天）或者美元又跌能救急”。到2024年6月，Jeff正好攒够$16423，Costco会员日每盎司减$50，他计划买8条鹰洋，剩下的1847留作下周进货番茄酱和冷冻鸡翅",
+  "voice_sample": "Lisa，你刷Costco Park Central的app了吗？今天凌晨推送会员日鹰洋金条有库存啦，每盎司1822块。我算了算这个季度攒的钱，刚好买8条，剩下的1800多补点货就行。大停电那次Tom那硬货真顶用，咱们温和攒点，心里稳当。",
+  "_seed": "T5-COSTCO-GOLD-0014",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 31.093158520990983
+}

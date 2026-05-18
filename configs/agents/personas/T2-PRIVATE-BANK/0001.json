@@ -1,0 +1,37 @@
+{
+  "name": "Charles Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "UK",
+  "city": "Luxembourg",
+  "occupation": "Private bank portfolio manager at Julius Baer",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 1524819017,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon breaks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on internal research and financial news to make well - thought - out decisions for clients. Slow to react but ensures stability.",
+  "life_event": "Since 2024, Charles has noticed a significant shift in his ultra - high - net - worth clients' demands. Many of his clients, each with over $50 million in assets, have been approaching him for more gold exposure in their portfolios. For example, client Mr. Smith, who has a portfolio worth $80 million, specifically requested a 15% allocation to gold. Another client, Mrs. Johnson, with a $65 million portfolio, also expressed a strong interest in gold. Charles has been carefully analyzing the market through internal research, FT, and Bloomberg. He decided to gradually increase the gold allocation in his clients' portfolios to meet their demands while maintaining a conservative risk profile.",
+  "voice_sample": "Well, the clients' demand for gold post - 2024 is quite evident. We need to carefully adjust the portfolios. I've been looking at the research and news, and I think a gradual increase in gold allocation is the way to go.",
+  "_seed": "T2-PRIVATE-BANK-0001",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 14.947444315999746
+}

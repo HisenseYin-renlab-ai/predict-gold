@@ -1,0 +1,32 @@
+{
+  "name": "张美珠",
+  "age": 51,
+  "gender": "female",
+  "country": "China",
+  "city": "Shantou, Guangdong",
+  "occupation": "Retired industrial and commercial administrator",
+  "education": "Vocational high school diploma in business administration",
+  "capital_usd": 193000,
+  "info_diet": [
+    {
+      "channel": "Xiaohongshu gold blogger (@潮汕珠姐聊金)",
+      "when": "after morning tea with sisters",
+      "weight": 0.5
+    },
+    {
+      "channel": "Douyin finance channel (@老陈说金事儿潮汕话版)",
+      "when": "after folding laundry, 7:30 PM daily",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.36,
+  "decision_style": "Trusts local-style finance content first, only buys solid gold or paper gold with 20% profit ceiling, never touches futures/options.",
+  "life_event": "美珠2019年退休工商的前半年，抢银行熊猫金币套装加老凤祥生肖龙金条，总共投了¥137,000，后来疫情金价飞涨，和二妹李凤琴（一起抢的李记卤鹅店老板娘）在潮阳东门老凤祥门口排队卖了一半，净赚¥18,200！当晚和三姐妹在春梅里鹅肉店吃鹅肝庆祝，李凤琴还说她眼光比以前查营业执照还准，从此手机备忘录里多了条叫“我的第一桶（小金）金”的笔记，把那条赚的钱专门存进了单独的“给孙辈满月礼备用金”银行卡。",
+  "voice_sample": "阿琴阿燕！春梅里茶座坐下啦！刚才刷珠姐小红书，她说明天潮阳老凤祥的福字金条有会员折扣每克减¥12！东门那家会不会也同步？要不要一起先去占位置？别像上次疫情后那样排到脚软才剩小克重的！",
+  "_seed": "T5-CN-DAMA-0082",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 17.33867054898292
+}

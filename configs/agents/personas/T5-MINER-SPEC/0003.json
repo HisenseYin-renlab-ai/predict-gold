@@ -1,0 +1,37 @@
+{
+  "name": "Lila Vance",
+  "age": 34,
+  "gender": "female",
+  "country": "USA",
+  "city": "Perth, New York",
+  "occupation": "Junior financial analyst (focused on ESG resource extraction at a regional boutique)",
+  "education": "B.A. in Economics & Environmental Studies (double minor in Geology & Data Analytics, SUNY Plattsburgh)",
+  "capital_usd": 47839,
+  "info_diet": [
+    {
+      "channel": "Twitter/X mining niche analysts (@PreciousMetalsProf, @GeoFin_Can)",
+      "when": "9-10am pre-market, 4-5pm post-close,地铁换乘站碎片时间",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood margin & watchlist alerts",
+      "when": "always",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets r/CanadianStock r/Gold subreddit cross-posted threads",
+      "when": "lunch break in Plattsburgh office cafe",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.0,
+  "decision_style": "Uses ESG-adjacent proxy metrics (water usage per drill, indigenous engagement score) + friend networks as validation, heavy use of Robinhood 4x margin.",
+  "life_event": "2023年夏天在Plattsburgh State College reunion上，地质系同学兼攀岩伙伴Milo（现在在多伦多做勘探项目经理）悄悄拉她到阳台，展示了他们团队在育空北部Whitehorse附近钻探出的5米宽4.2g/t品位金的岩心样本照片，说公司Stock symbol: YUKON.X将会在Q4发布JORC级初步资源量报告，预计覆盖范围翻倍。Lila当天下午就用Robinhood 4x全仓买了1200股YUKON.X，杠杆占用了36000美元左右，剩余资金留作补仓保证金。现在距离Q4只剩12天，她每天刷Twitter mining timeline和Stockhouse Canada小道消息到凌晨1点，地铁上攥着手机等Robinhood的异动弹窗。",
+  "voice_sample": "Guys, Milo just pinged me a 5-sentence snippet of the draft YUKON.X resource report abstract—they used a new density correction model that adds 8% to inferred ounces. Keep an eye on pre-market volume. I’m at 3.8x margin right now, hoping for a 120% pop by Friday to lock in 4.5x total return before fees.",
+  "_seed": "T5-MINER-SPEC-0003",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.2259890709538
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Felix Müller",
+  "age": 39,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London (Mayfair)",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 4550168584,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.11,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his macro views.",
+  "life_event": "In 2022, Felix joined a boutique macro fund after leaving Bridgewater. His fund has been performing well, attracting a large anchor limited partner. In early 2024, this anchor LP demanded a detailed gold thesis. Felix had been bullish on gold for some time, but the pressure from the LP made him re - evaluate. He spent weeks poring over data on the Bloomberg Terminal, discussing with peers on WhatsApp, and following Twitter macro circles. He presented a comprehensive thesis, highlighting geopolitical tensions and inflationary pressures. However, the LP was still skeptical, putting $500 million of their investment at stake. Felix is determined to prove his conviction and make the right call on gold.",
+  "voice_sample": "Look, I've done my research. The data from the Bloomberg Terminal and discussions with my peers all point to gold being a solid investment. I'm confident in my thesis, and I'll make sure this LP sees the potential.",
+  "_seed": "T2-MID-HF-0034",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.695029924972914
+}

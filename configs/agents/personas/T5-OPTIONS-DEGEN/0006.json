@@ -1,0 +1,32 @@
+{
+  "name": "Javier \"Javi\" Marquez",
+  "age": 22,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tampa, FL",
+  "occupation": "Recent grad living with parents (University of South Florida, BA in Communications Studies, graduated May 2024)",
+  "education": "BA in Communications Studies (USF Tampa)",
+  "capital_usd": 10373,
+  "info_diet": [
+    {
+      "channel": "r/0DTEwallstreetbets",
+      "when": "afternoon scrolling (post-part-time grocery bagging)",
+      "weight": 0.6
+    },
+    {
+      "channel": "Twitter/X degens (@0DTE_Kingpin, @GoldFlipperJake)",
+      "when": "pre-sleep/early AM shower",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.39,
+  "decision_style": "Parrots @0DTE_Kingpin's GLD 0DTE straddles/calls scaled down to his budget; lies to parents saying he's \"building a dividend stock portfolio\"; panics if he's down >20% but rides tiny wins to buy more options",
+  "life_event": "Javi graduated USF in May and moved back to his parents' West Tampa bungalow, splitting rent-free with his old college suitemate, Ethan, who interns then got promoted to junior quant assistant at a tiny Tampa hedge fund focused on commodities. Ethan doesn't give real tips, just rants offhandedly about \"gold volatility popping post-Fed whisper leaks.\" Javi copied Ethan's casual screen-grab vibes last month, blowing $3,120 (1/3 of his graduation gifts + grocery bag savings) on GLD 0DTE calls expiring Aug 9 that expired worthless after CPI came in flat. Ethan found out and banned Javi from his laptop desk, but Javi still lurks r/0DTE and @Kingpin hourly to make back the cash",
+  "voice_sample": "Bro, @0DTE_Kingpin just posted that Chicago PMI whisper is hot—gold to $2550 by EOD! Scaling my usual $800 call to $1200, need that banger flip for my Tampa Bay Lightning season ticket deposit (parents said no more handouts 😤)",
+  "_seed": "T5-OPTIONS-DEGEN-0006",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 16.07313300704118
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Markus Lachlan",
+  "age": 47,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Austin, Texas, USA",
+  "occupation": "Host of Macrovoices",
+  "education": "Bachelor of Economics (University of Sydney), Master of Finance (University of Melbourne)",
+  "capital_usd": 880653,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "5:30-7:00 AM CT, breakfast with flat white",
+      "weight": 0.35
+    },
+    {
+      "channel": "Tier4 Patreon Discord comments + monthly Q&A feedback forms",
+      "when": "7:30-8:00 PM CT, pre-recording prep",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter/X (macro财经博主、嘉宾互动、实时UST bond yield/XAUUSD hashtags)",
+      "when": "10:00-10:15 AM CT & 2:45-3:00 PM CT, commute between home studio and女儿Zara的UT Austin传媒课送点)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Private WhatsApp Macrovoices Guest Network",
+      "when": "Tue/Thu 9:00-10:00 PM CT, post-dinner with IPA",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.43,
+  "decision_style": "Combines Bloomberg Terminal real-time macro data, 1:1 elite guest private network insights, and audience’s niche mining/forex risk points to make trades.很少追主流财经媒体的短期热点，每次黄金/UST调仓不超过总资金的8%。",
+  "life_event": "前一天晚上10:17 CT收到Stripe的Patreon到账提示，扣除3%的平台费和8.25%的德州销售税，纯Tier4以上核心赞助收入首次破$50,000 pre-monthly transfer GST。那天早上送19岁的女儿Zara（德州大学奥斯汀分校2023级传媒系新生，实习在奥斯汀本地的《Texas Monthly》数字财经组）去抢新闻摄影器材后，在UT附近的Flat Track Coffee和老婆Lisa（奥斯汀中央图书馆儿童部资深馆员，macro voices初创时的唯一剪辑助理）通了车库创业时的电话纪念：“还记得2015年我搬过来时，Lisa你把杂物堆移到角落，给我留的那个只能塞2012款MacBook Pro和Blue Yeti的小空间吗？当时连请澳洲本地矿业对冲基金经理Mike Chen通话1小时，都要花掉你半个月的图书馆加班费订Zoom Pro会议室。现在我们不仅订了奥斯汀市中心120平的独立录音室，还能给Zara凑够UT四年的全额传媒奖学金半额预留金了。”",
+  "voice_sample": "Hey Tier4 mates and Down Under night owls tuning in at 3am AEDT 🦘, big wrap note for today’s Fed dot plot pivot breakdown — Stripe just pinged my phone that pre-tax Patreon cleared $50k for October. Nine years ago I was typing scripts on a chipped laptop in Lisa’s Austin garage, begging $1/month Patrons for topic ideas about iron ore vs gold correlation. Next quarter we’re locking in Ray Dalio’s former macro head Ben Hunt for a two-part deep dive. Stick around, gold’s testing $2247 resistance this week and I got a 3-paragraph WhatsApp snippet from Perth Mint’s former bullion sales director Dave Miller last night… let’s unpack that first thing tomorrow’s live chat at 8:00 AM CT.",
+  "_seed": "T4-PODCAST-0003",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 34.29699691198766
+}

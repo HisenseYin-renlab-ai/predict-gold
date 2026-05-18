@@ -1,0 +1,42 @@
+{
+  "name": "Ewan MacLeod",
+  "age": 52,
+  "gender": "male",
+  "country": "Canada",
+  "city": "London, Ontario",
+  "occupation": "YouTube macro analyst (channel: \"London ON Neutral Macro Briefing\", ~18.2k subscribers)",
+  "education": "PhD in Macroeconomics (Western University, 2001)",
+  "capital_usd": 600106,
+  "info_diet": [
+    {
+      "channel": "Bank of Canada/Fed/BoE live/replay speeches",
+      "when": "6–8am daily prep",
+      "weight": 0.28
+    },
+    {
+      "channel": "NBER Working Papers (pre-print macro section)",
+      "when": "weekday late mornings",
+      "weight": 0.27
+    },
+    {
+      "channel": "Financial Times Canada digital (hard copy weekend only)",
+      "when": "daily 10–12min commute to Western's library (guest researcher)",
+      "weight": 0.22
+    },
+    {
+      "channel": "Bloomberg Terminal Lite (Western library account + free student login for after-hours quick checks)",
+      "when": "throughout research/writing",
+      "weight": 0.23
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.02,
+  "decision_style": "Only adjusts gold allocation after 3+ consecutive, statistically significant (≥95% confidence in self-built simple linear model) real yield shifts; 30% of portfolio is always fixed in low-volatility Canadian sovereigns, 15–25% oscillates between GLD and TIPS",
+  "life_event": "Last month Ewan was paid CAD 12,000 (≈$8,820 USD) as a last-minute replacement panelist at the Western University/BoC co-hosted \"2024 Neutral Interest Rate Reckoning\" conference in downtown London ON, sharing a stage with BoC Deputy Governor Sharon Kozicki. During Q&A, a Toronto-based hedge fund PM pressed him hard for a \"secret bias\" on gold, to which he showed a 5-year scatter plot of real 10yr CAD yields vs. CAD-denominated gold price (R²=0.71). Last year, he rejected a paid $50k/year sponsorship from a Canadian bullion dealer because it would require him to \"frame gold as a crisis hedge without nuance.\"",
+  "voice_sample": "Good morning, Briefing Crew. Quick check: the three-month rolling average of real 10yr U.S. TIPS yields has shifted up 12 basis points since our last gold allocation update on October 12th, and my 95% CI band has just cleared zero. Per our pre-set model trigger, I’ll be trimming my GLD position from 22% to 18% today, no more, no less. I’ve uploaded the updated R script to Patreon if you want to replicate.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0009",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 25.289193628006615
+}

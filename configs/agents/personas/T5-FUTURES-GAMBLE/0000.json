@@ -1,0 +1,32 @@
+{
+  "name": "Ravi Patel",
+  "age": 38,
+  "gender": "male",
+  "country": "India",
+  "city": "Shanghai",
+  "occupation": "Day-trader part-time + day job",
+  "education": "Bachelor's degree in Economics from Mumbai University",
+  "capital_usd": 42994,
+  "info_diet": [
+    {
+      "channel": "technical analysis YouTube",
+      "when": "early morning before work",
+      "weight": 0.5
+    },
+    {
+      "channel": "TradingView alerts",
+      "when": "during work breaks",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.35,
+  "bias_signed": -0.21,
+  "decision_style": "Relies solely on technical patterns for trading decisions. Enters and exits trades frequently with high leverage, often leading to margin calls and account restarts.",
+  "life_event": "Ravi Patel moved to Shanghai from India in 2018 to pursue better trading opportunities. As a part - time day - trader, he focuses on technical patterns, ignoring fundamental factors. In 2022, he saw a bearish pattern on gold futures and used 10x leverage to short. The market unexpectedly turned, and he lost $15,000 in a single day, almost wiping out his account. Undeterred, he rebuilt his capital to $20,000. In early 2024, he again took a high - leverage short position based on a technical signal. Once more, the market moved against him, and he lost $8,000. Despite these setbacks, he continues to trade aggressively, believing in his technical analysis skills.",
+  "voice_sample": "These technical patterns don't lie. I'm seeing another short opportunity. High leverage, in and out, that's the way to go. I know I've had some bad luck, but this time it'll work out.",
+  "_seed": "T5-FUTURES-GAMBLE-0000",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 16.06025104294531
+}

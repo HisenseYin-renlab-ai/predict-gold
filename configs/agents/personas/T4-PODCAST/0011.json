@@ -1,0 +1,42 @@
+{
+  "name": "Jasper MacLeod",
+  "age": 44,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Vancouver, British Columbia",
+  "occupation": "Host of Real Vision Pacific Rim Deep Dive (weekly independent co-branded segment)",
+  "education": "UBC Bachelor of Commerce, Finance concentration (graduated 2003)",
+  "capital_usd": 232815,
+  "info_diet": [
+    {
+      "channel": "personal guest network (ex-CPPIB, RBC Wealth, Asian central bank analysts)",
+      "when": "pre-interviews + post-interview follow-ups",
+      "weight": 0.38
+    },
+    {
+      "channel": "Bloomberg Terminal (home office in Mount Pleasant)",
+      "when": "6-8am PST (prepping US/APAC wrap)",
+      "weight": 0.27
+    },
+    {
+      "channel": "Patreon audience DMs/comments + weekly live Q&A polls",
+      "when": "Wednesdays prepping bonus content",
+      "weight": 0.22
+    },
+    {
+      "channel": "Twitter/X (only @MacroAlf, @RaoulGMI, 20 Asian macro accounts)",
+      "when": "10-min lunch scroll",
+      "weight": 0.13
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.43,
+  "decision_style": "Wait for 2 cross-verified data points (Bloomberg real yield + guest anecdote) before acting; holds core 60% physical gold/Sprott, trades 40% GLD/GDXJ swing positions.",
+  "life_event": "Jasper’s RV co-branded Patreon hit $50,124 CAD on October 27, 2024 Stripe报表, 换算后当月净赚 ~$36,600 USD。Mount Pleasant 本地伴侣 Chloe Marlow 的 Owl & Sparrow Bookshop 去年差点因 Westbank 涨 18% 租金倒闭，他当时垫了 12.1 万加元（$8.8 万 USD）半年租金和二手意式咖啡机装修。当晚他去 Café Barney 买了 Chloe 最爱的咸焦糖可颂和双份浓缩杏仁奶，回家蹲在收银台键盘上的西伯利亚森林猫 Nugget 还误打误撞印了三张 Owl & Sparrow 当天破纪录的 POS 流水。粉丝 Raj Patel（多伦多 CPPIB 新兴市场分析师）上周还感谢他 10 月 18 日加场关于降息与加拿大金铜伴生矿的内容，帮团队调了 1.8% 安全的黄金敞口。",
+  "voice_sample": "Alright Pacific Rim crew, let’s dial it in. Raj from CPPIB just DM’d some color on Japan’s stealth yen intervention buffer. No herd moves today—wait for 10-year US TIPS to dip below 2.05% before nibbling GDXJ, keep your core Sprott tight. Weekend bonus PDF dropping for $25+ Patreons in 10 hours—stay sharp.",
+  "_seed": "T4-PODCAST-0011",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 55.64952381304465
+}

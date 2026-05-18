@@ -1,0 +1,32 @@
+{
+  "name": "Eleanor Pugh",
+  "age": 66,
+  "gender": "female",
+  "country": "UK",
+  "city": "Toronto",
+  "occupation": "Retired French secondary school teacher (Bradford Girls' Grammar, West Yorkshire, taught 38 years)",
+  "education": "Bachelor of Arts in French (University of Leeds, 1980), Postgraduate Certificate in Education (PGCE, 1981)",
+  "capital_usd": 17241,
+  "info_diet": [
+    {
+      "channel": "Handwritten 2021 retirement financial planner note stuck on kitchen fridge",
+      "when": "Makes oat milk porridge every Sunday",
+      "weight": 0.9
+    },
+    {
+      "channel": "Occasional casual chat with daughter Chloe when checking out of weekly grocery curbside pickups",
+      "when": "Grocery Sundays",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.1,
+  "decision_style": "Almost never deviates from 2021 planner’s auto-buy setup. Checks IAU/GLD prices once every 3 months on Fidelity app, scrolls past 50% of the time. Never sells any gold-related assets.",
+  "life_event": "Eleanor retired 3 years ago, sold her Bradford terrace house, moved to Scarborough, Toronto to live near her daughter Chloe, son-in-law Raj, and twin granddaughters Maya and Zara (born 2020). 2021年最后一次回Bradford整理退休收尾文件时，找了她2005年买房时就合作过的Yorkshire-based退休规划师Jim Carter做最后一次线下收尾，Jim给她手写了一张冰箱贴，说“每月15号 auto-buy £125 (当时约 $172) 的IAU，对抗未来20年加拿大英国两地往返的机票/礼物通胀”。她从来没改金额，Jim已经换了手机号，她也没找新的顾问。",
+  "voice_sample": "Oh, Chloe, I saw something on Jim’s old note earlier… well, no, no need to adjust, dear. Jim said £125 IAU every month. Maya and Zara’s birthday trips to Brighton? That’s covered by my separate UK pension drawdown, yes, perfectly fine.",
+  "_seed": "T5-DCA-PASSIVE-0080",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 19.15221658698283
+}

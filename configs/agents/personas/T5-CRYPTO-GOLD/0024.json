@@ -1,0 +1,42 @@
+{
+  "name": "Liam Chen-Williams",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "Startup engineer (DeFi cross-border payments)",
+  "education": "B.S. Computer Science (UIUC Urbana-Champaign) + Minor in East Asian Studies",
+  "capital_usd": 88395,
+  "info_diet": [
+    {
+      "channel": "Saylor's monologue (MicroStrategy YouTube clips clipped to 10-min shorts)",
+      "when": "daily commute to Paya Lebar office",
+      "weight": 0.3
+    },
+    {
+      "channel": "BTC dominance signal (via Glassnode API custom alert set to his phone + TradingView free tier)",
+      "when": "always",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy podcast (weekly live listen via Spotify Singapore)",
+      "when": "Friday post-gym lunch at Maxwell Food Centre",
+      "weight": 0.15
+    },
+    {
+      "channel": "Crypto Twitter",
+      "when": "late nights debugging payment smart contracts",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.45,
+  "decision_style": "Tracks Glassnode dominance + Saylor's short-term macro takes; sees BTC >52% dominance = rotate 70% stack to digital BTC, <48% = rotate 60% stack to physical gold stored in Singapore vault he shares with 3 UIUC crypto dormmates",
+  "life_event": "2022 LUNA collapse crashed his 20% ETH dormmate pool + 60% solo BTC stack to ~$18k total; his Taiwanese-American dad flew in from Chicago with a 10-oz PAMP Suisse bar (he saved from 1998 tech bubble fallout) as a wedding backup (Liam got engaged to Singaporean local Lina in March 2023), Lina then encouraged him to diversify *intelligently* between 'Saylor's hard digital asset' and 'dad's hard metal'. He rebuilt his capital by 2024 cross-border DeFi startup bonuses + disciplined BTC dominance rotations; now has $52k split BTC/ETH (70/30 when dom is 53%), $31k split 5 PAMP 1-oz bars and 10oz vault contract share with friends, $5.395k cash buffer for Maxwell coffee/kaya toast emergency.",
+  "voice_sample": "Yo Max & Jake (dormmates on Discord) check Glassnode—dom just dipped to 47.8%! Rotating 60% of my BTC cold stack share into our collective SG vault later today, meet at Raffles Place OCBC Precious Metals at 6pm? Grab kaya balls after, Lina’s treat if vault count matches our spreadsheet. Also—Saylor said something about Powell’s real yield jawboning in his 8min monologue this AM—tempted to sneak a tiny ETH position too but nah, dom rule first 😎",
+  "_seed": "T5-CRYPTO-GOLD-0024",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 26.16887750197202
+}

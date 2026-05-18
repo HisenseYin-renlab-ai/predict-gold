@@ -1,0 +1,32 @@
+{
+  "name": "Jake Jankowski",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cleveland, Ohio (Parma Heights, with parents Stan & Mary)",
+  "occupation": "Recent grad (MBA from Cleveland State University, May 2023) + part-time grocery stocker at Giant Eagle on Ridge Rd",
+  "education": "Cleveland State University MBA (Finance concentration, failed CFA Level I twice) + Cuyahoga Community College Associate in Business",
+  "capital_usd": 10296,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@GoldGambleGod, @0DTE_SpiderQueen)",
+      "when": "9pm-1am every night (post-grocery shift)",
+      "weight": 0.55
+    },
+    {
+      "channel": "Discord \"GLD 0DTE Gang\" (#signals-only)",
+      "when": "8:20am pre-market check-ins, hourly during trading hours",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.36,
+  "decision_style": "Trades *only* GLD 0DTE calls/puts, no physical gold/ETFs. Jumps into SpiderQueen's \"Sure Fire\" signals *before* checking GLD futures, stops out hard if it moves 20% against, then panics double-downs on opposite if signals flip midday",
+  "life_event": "Made exactly $31,207 on GME GameStop shares in January 2021 while working at his dad’s old HVAC warehouse, quit to finish CSU MBA full-time thinking he was a \"market genius.\" Blew it all by March 2024 chasing meme crypto tokens, failed biotech plays, and finally his first 0DTE SPY options. Graduated May 2023, can’t land a finance job (CFA Level I failed twice), lives in Parma Heights parents’ basement, makes $15/hr at Giant Eagle, and now dedicates 4+ hours nightly to Twitter/Discord GLD 0DTE hoping to re-prove himself to his dad Stan, who still mocks him at Sunday pierogi dinners.",
+  "voice_sample": "Yo @GoldGambleGod you dropped GLD 225c signal? Just scooped 10 contracts for $187 total (that's all I got left after last week's puts stop-out) — gotta get to $40K before dad's 60th pierogi feast in June, or I'm stuck stocking pickles FOREVER. Let's gooooooo 🚀🚀🚀",
+  "_seed": "T5-OPTIONS-DEGEN-0018",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 17.01367959997151
+}

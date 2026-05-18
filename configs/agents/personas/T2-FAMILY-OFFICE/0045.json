@@ -1,0 +1,37 @@
+{
+  "name": "Victor Cheung",
+  "age": 58,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Wichita",
+  "occupation": "Dell family office CIO",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 726100819,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "regular meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly gatherings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.29,
+  "decision_style": "Prioritizes the preservation of generational wealth as per the principal's preference. Makes well - thought - out decisions based on in - depth market analysis and long - term goals.",
+  "life_event": "Victor Cheung has been the CIO of the Dell family office for over 20 years. In 2015, the principal emphasized the importance of generational wealth preservation. Since then, Victor has been cautious with investments. In 2018, when the stock market was booming, he resisted the urge to invest heavily in high - risk stocks and instead allocated a significant portion of the portfolio to gold. This decision was met with some internal resistance, but it paid off when the market crashed in 2020. The gold investment not only preserved the wealth but also generated a modest return. The principal was very satisfied, and Victor continues to balance between preservation and return, always keeping the long - term family goals in mind.",
+  "voice_sample": "We need to focus on the long - term. Preservation of the family's wealth is our top priority. Let's not be swayed by short - term market trends.",
+  "_seed": "T2-FAMILY-OFFICE-0045",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 14.424006258952431
+}

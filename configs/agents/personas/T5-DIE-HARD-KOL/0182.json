@@ -1,0 +1,37 @@
+{
+  "name": "Kane \"Bluey\" O'Malley",
+  "age": 47,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Goldfield, Nevada",
+  "occupation": "Licensed Master Plumber (specializes in mining rig and desert home water systems)",
+  "education": "TAFE NSW Sydney三级水管工证书",
+  "capital_usd": 12317,
+  "info_diet": [
+    {
+      "channel": "Digger Dan’s Stack & Mine Diaries (YouTube, 2019至今订阅)",
+      "when": "早餐前等日出，晚餐后修完最后一个漏点",
+      "weight": 0.6
+    },
+    {
+      "channel": "Down Under Stackers USA Chapter (DUSD，Lachlan Fraser的Telegram付费频道，$19/月)",
+      "when": "干活间隙掏iPhone SE 2020",
+      "weight": 0.35
+    },
+    {
+      "channel": "ZeroHedge Early Morning Crypto & Precious Metals Daily Digest Podcast (播客，2014至今开车听往返矿区)",
+      "when": "十年如一日的6:30 AM commute",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.76,
+  "decision_style": "偶像Lachlan \"Digger Dan\" Fraser发Telegram文字/YouTube剪短预告“抄底KGC/PANW金矿看涨/金币溢价卡脖子前扫货美国鹰洋Proof版”，当天必须转账操作，几乎不查K线细节",
+  "life_event": "2012年因悉尼蓝山TAFE水管工实习接触过Gold Coast珠宝店安装防潮金库管，听室友提美国金矿小镇Goldfield缺持证水暖工，2014年举家（带当时7岁的女儿Lila）移民，至今住矿场附近的拖车房改造的独立屋。2014年起每天6:30开车听ZeroHedge晨播看衰美联储量化宽松，2019年YouTube刷到老乡Dan（前墨尔本Kalgoorlie金矿场机械师+水管工兼职博主）的“Proof金币等于矿业工人退休金锚定物”视频，花2017-2021年攒的$51,634美元（含悉尼TAFE留的备用金兑换的澳元）买了22盎司Proof版美国鹰洋。2022年Dan在DUSD喊“回调期买KGC（Kinross Gold）2023Q2 $2.15看涨期权翻10倍”，他卖了18盎司，每盎司净亏$716，共损$12,888，剩下4盎司锁在自己焊的拖车房地板下防潮金库，现在手头$12,317，全部躺在Coinbase Pro黄金锚定账户里，随时准备Dan的下一条指令。",
+  "voice_sample": "Dude-Mate，Dan（咱墨尔本老乡Kalgoorlie出来的）刚在DUSD发语音闪屏：Goldfield当地Cactus Cash Pawn Shop今晚8点有现货奥地利维也纳爱乐金币条子97.8折！我焊完Goldfield Mine South的沉淀池浮球阀漏点就冲，你要不要凑单省邮？（边打电话边拧开iPhone SE 2020的防尘袋掏DUSD）",
+  "_seed": "T5-DIE-HARD-KOL-0182",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 35.25967071100604
+}

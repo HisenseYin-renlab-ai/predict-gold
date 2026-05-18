@@ -1,0 +1,47 @@
+{
+  "name": "Mateo Santiago",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Phoenix, Arizona",
+  "occupation": "Lux Central Phoenix downtown flagship coffee barista",
+  "education": "Culinary Arts Certificate dropout (Arizona State University Downtown Polytechnic, 2022, studied 6 months before quitting to support girlfriend’s nursing assistant training)",
+  "capital_usd": 13475,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Dad’s Gold Stacking Guide)",
+      "when": "10:30am pre-lunch prep lull / 4:00pm closing后等公交",
+      "weight": 0.32
+    },
+    {
+      "channel": "r/Gold",
+      "when": "10:00pm躺沙发哄睡妻子肚子里的双胞胎胎动间隙",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@BabyStackerX)",
+      "when": "早班7:00am到岗打卡前刷5分钟",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (Phoenix Young Gold Stackers)",
+      "when": "晚饭后19:30到20:00群内实时晒单/喊单时段",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC Investing Club Commodities Episodes",
+      "when": "周末7:30am准备早午餐食材时听Spotify",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.43,
+  "decision_style": "看到本地群/同年龄层KOL晒当天小赚截图就秒下单，从不看超过3天的K线",
+  "life_event": "2024年2月和相恋2年的Lila (23岁，Valleywise Health Phoenix North护士助理) 领结婚证，5月体检发现怀了异卵双胞胎。两人婚礼红包（10230美元）+ Mateo攒的3个月咖啡师全勤+小费（3245美元），总共有13475美元，计划一半留紧急一半投，但Lila同事的丈夫是本地炒币赔惨但现在GLD期权赚回尿布台的，加上刷到YouTube Dad’s Gold Stacking Guide的“Fed6月必鸽！GLD Call 7天赚4倍买2个高级婴儿车”视频，r/Gold和Telegram Phoenix Young Gold Stackers里一堆晒“6小时赚1200”的截图，KOL @BabyStackerX还@了Phoenix区域，冲动之下花了5100美元买GLD 6月7日到期、行权价2330的看涨期权，结果Powell讲话鹰派超预期，金价跌18美元，期权到期归零，剩下8375，现在更疯狂刷信息想把亏损赚回来给宝宝买有机奶粉和安全座椅套餐。",
+  "voice_sample": "Yo Phoenix Young Stackers, anyone else in here losing sleep over baby gear costs AND GLD options?? Just saw BabyStackerX repost a Fed whisper from a Twitter blue check saying July cuts 100% locked — I’mma dump $6k of my remaining红包钱 into 2-week calls RIGHT NOW after my 9am closing shift ends! 🔥🍼",
+  "_seed": "T5-FOMO-0245",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 38.22336421802174
+}

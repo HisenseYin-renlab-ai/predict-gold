@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Munich",
+  "occupation": "Senior PM at AIG",
+  "education": "Master's in Finance from Harvard University",
+  "capital_usd": 34405755723,
+  "info_diet": [
+    {
+      "channel": "actuarial models",
+      "when": "during daily analysis",
+      "weight": 0.5
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.02,
+  "decision_style": "Slow and methodical, makes allocation decisions based on long - term data and risk assessment. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, the inflation shock hit the market hard. Harold, a senior PM at AIG, closely monitored the situation using actuarial models and regulatory reports. After months of in - depth analysis, he decided to increase the gold allocation in the company's portfolio. He allocated an additional $500 million to gold in early 2023. His colleagues were initially skeptical, but Harold was confident in his decision. Despite short - term price fluctuations, he remained calm. Over the next year, the gold investment started to show positive returns, validating his long - term strategy. Harold continues to manage the large portfolio with a focus on long - term stability.",
+  "voice_sample": "We're in it for the long haul. Short - term ups and downs don't matter. The data from actuarial models and regulatory reports tell us gold is a solid long - term investment.",
+  "_seed": "T2-INSURANCE-0004",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 15.914062552968971
+}

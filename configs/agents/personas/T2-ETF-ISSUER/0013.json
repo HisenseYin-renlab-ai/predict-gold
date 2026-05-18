@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago",
+  "occupation": "PM at SPDR Gold Shares (GLD)",
+  "education": "MBA from University of Chicago Booth School of Business",
+  "capital_usd": 36947422275,
+  "info_diet": [
+    {
+      "channel": "internal trading desk",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning and evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "market open and close",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "all day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.04,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In early 2024, Harold faced a significant redemption wave at SPDR Gold Shares. The sudden surge in redemptions caught him off - guard. He had to quickly coordinate with the internal trading desk to manage the large - scale outflow. Approximately $500 million worth of shares were redeemed in just a week. This event left a deep mark on him. His team worked around the clock to ensure the smooth operation of the fund. The experience made him more cautious. He now pays closer attention to market signals from Reuters and Bloomberg, constantly monitoring for any signs of another redemption wave.",
+  "voice_sample": "We've got to be on top of these redemptions. That last wave was a real headache. Let's keep an eye on those signals from the trading desk and the news sources.",
+  "_seed": "T2-ETF-ISSUER-0013",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 16.059012725017965
+}

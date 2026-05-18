@@ -1,0 +1,32 @@
+{
+  "name": "Owen Mackenzie",
+  "age": 38,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Amarillo, Texas Panhandle（注：持加拿大永久居留卡移居3年）",
+  "occupation": "Residential framing carpenter (freelance crew leader for local Amarillo home builders)",
+  "education": "Canadian Red Seal Carpentry Apprenticeship (5年，卡尔加里完成)",
+  "capital_usd": 34035,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney Official Telegram Supergroup",
+      "when": "起床、午休、收工蹲卡车抽烟",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney Hidden Secrets of Money 1-9重看YouTube专辑",
+      "when": "深夜11点到1点老婆孩子睡后",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.66,
+  "decision_style": "偶像Mike Maloney的推特/电报群只要喊加仓减仓，10分钟内 Robinhood/Shopify Vault买实金股或者买德州本地金店的 Krugerrand",
+  "life_event": "2021年10月陪移民到卡尔加里的表弟看YouTube打发疫情隔离时间，刷到Hidden Secrets of Money第4集Hidden Taxes of Inflation，当天晚上把攒了12年的$18,750加元转成$14,200美元买了GLD，之后跟着Maloney的群先后在2022年初俄乌冲突喊破$3000前加仓$8,500美元到NUGT，2023年美联储暂停加息喊黄金牛市重启再加仓$11,335美元到Vault的加拿大枫叶金币，现在他手里的所有现金储备只剩$5,000加元应急，老婆Lisa（Amarillo本地护士）为此吵架3次，但他坚信MM说的‘法币体系崩溃后，只有黄金是终极救生艇’",
+  "voice_sample": "伙计们，Maloney刚刚在电报发了最新的白银黄金比值图，比值接近80，发了3个🚀🚀🚀，我要把明天Lisa发的$2,200加班工资全部换成 Vault的银条，等比值回归20-1，我就能在Amarillo买半块宅基地建工作室了！！！",
+  "_seed": "T5-DIE-HARD-KOL-0184",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.287180239101872
+}

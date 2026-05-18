@@ -1,0 +1,48 @@
+{
+  "name": "Arthur \"Mack\" MacIntyre",
+  "age": 54,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Coeur d'Alene ID",
+  "occupation": "Retired Royal Canadian Air Force colonel",
+  "education": "Bachelor of Science in Aeronautical Engineering (Royal Military College of Canada)",
+  "capital_usd": 231842,
+  "info_diet": [
+    {
+      "channel": "Local coin shop (Silverton Coin Exchange owner Gary Carter)",
+      "when": "Wednesday afternoons post-shearing chores",
+      "weight": 0.25
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "late-night barn office after checking llama security cameras",
+      "weight": 0.22
+    },
+    {
+      "channel": "Casey Daily Dispatch email",
+      "when": "Friday mornings over homemade maple syrup oatmeal",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter (old BlackBerry KEY2 only, no Instagram/TikTok)",
+      "when": "Saturday/Sunday coffee breaks",
+      "weight": 0.18
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "Thursday PMs for macro roundups",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.34,
+  "bias_signed": 0.85,
+  "decision_style": "Only buys Maple Leaf 1oz coins from Gary (prefers Canadian sovereign, distrusts US Mint paper certificates/scams), no ETFs/stocks/options. Stashes increments quarterly.",
+  "life_event": "2017年被皇家军事学院同窗好友Frank Riley拉进一家'未来太空采矿黄金股'传销，投了$72,000——差不多他攒的一半预备役补助和儿子Tommy当年大学启动基金的备用金。三个月后Frank失联，儿子贷款补了缺口，老婆Sheila气得搬回温哥华住了8个月。退休后搬去Coeur d'Alene（爱达荷二手湖畔木屋农场，免加国部分财产税）养3只羊驼看门。",
+  "life_event_addendum": "藏金偏好：全部999.9纯Maple Leaf 1oz金币（已收217枚）。藏金地点：1. 农场南侧废弃军用弹药箱（埋在羊驼围栏外3棵大松树围成的三角形中心，地下4英尺，盖着羊驼粪便混合土）；2. 湖边木屋厨房老式铸铁炉的可拆卸火砖隔层（17枚应急用）。",
+  "voice_sample": "Maple Leaf，就Maple Leaf，Gary每枚都验三遍，他预备役伞兵出身，不会搞花样。周四ZeroHedge说美联储又要印钞救银行？等下周三先去Silverton探探Gary的底，不着急但也不能拖太久。",
+  "_seed": "T5-STACKER-0019",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 30.802581492927857
+}

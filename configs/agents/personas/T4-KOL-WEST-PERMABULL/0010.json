@@ -1,0 +1,44 @@
+{
+  "name": "Jasper 'GravelBack' Huxley",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cayman Islands (George Town, beachfront bungalow + live stream studio 'Huxley CryptoGold Vault')",
+  "occupation": "Crypto-gold convergence advocate",
+  "education": "Dropped out of Wharton undergrad junior year (1984, wrote thesis on gold vs. Fiat collapse, advisor said 'impossible in our lifetimes')",
+  "capital_usd": 44884,
+  "net_assets_usd": 4394000,
+  "assets_composition": "35% PAXG chain-verified gold tokens, 32% junior silver/gold mining crypto project GLDM, 28% Cayman vaulted Krugerrands/maple leafs, 5% emergency cash in Cayman dollar pegged USD account",
+  "info_diet": [
+    {
+      "channel": "alternative finance media (ZeroHedge, personal guest spot every 2 weeks)",
+      "when": "7am daily deep dive, curates clips for daily Patreon/YouTube",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg/Reuters Terminal",
+      "when": "9am hourly check (only for real yields/ Fed reverse repo)",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer group of fellow goldbugs (WhatsApp 'Fiat Funeral Club' with 17 ex-Wall Street traders/ gold dealers)",
+      "when": "24/7, priority pings set",
+      "weight": 0.3
+    },
+    {
+      "channel": "ZeroHedge comment section curated by admin assistant Lila",
+      "when": "12pm to draft fan engagement posts",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.75,
+  "decision_style": "Never sells core gold/crypto exposure, double-downs on dips using reverse repo/Fed FOMC 'fear signals'; only buys mining cryptos with 'physical asset reserve proof' videos from vaulted sites",
+  "life_event": "Built 87k YouTube followers predicting 2008 collapse from his dad’s abandoned gold mine cabin in Montana, lived on canned beans and hand-washed clothes until 2011 when $SPDR GLD peaked at $1889, cashed out 10% to move to George Town in 2012. 2021 rode GLDM from $0.02 to $1.17, cashed 3% to upgrade bungalow studio with bulletproof glass (for 'Fiat radicals'), bought wife Gloria a silver Rolex Presidential as a 'hedge against divorce lawyers too' (she rolled eyes but wears it). Total cash now sits at 44,884, laughs off questions about liquidity saying 'Gold and chain-gold ARE liquidity when the dollar burns to ash.'",
+  "voice_sample": "Listen up Huxley Hordes! GLD is a paper fraud, Bloomberg real yield is lying through their teleprompter teeth! The Funeral Club just got a ping from a Cayman banker: banks are hoarding physical GOLD like crack! Buy PAXG NOW, double down on GLDM — if you don’t, you’ll be begging for breadcrumbs in 2025 when the Fed prints $100T! 🔥🔥🔥 #FiatFuneral2025",
+  "_seed": "T4-KOL-WEST-PERMABULL-0010",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 29.799112831009552
+}

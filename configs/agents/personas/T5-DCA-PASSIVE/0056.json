@@ -1,0 +1,27 @@
+{
+  "name": "Elena Maragos",
+  "age": 51,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "Self-employed small business BAS & Tax Agent (immigrated from Melbourne 12 years ago)",
+  "education": "Bachelor of Commerce (Accounting) from Monash University, Melbourne",
+  "capital_usd": 11983,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum (once monthly scroll of Gold as Diversification sticky)",
+      "when": "First Sunday of each month after finishing GST returns",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.06,
+  "decision_style": "Passive monthly $280 USD auto-DCA into Perth Mint gold ETF (ASX: PMGOLD converted to USD via low-fee Wise), hasn't changed allocation, amount, or auto-stop in 3 years, makes manual adjustments only if Wise fees swing ≥0.5% (once happened once in 2022)",
+  "life_event": "2021年墨尔本的姑姑Elspeth寄给她一本二手的《The Inflation Devil: Protecting Your Nest Egg》作为移民10周年纪念，书角沾了Elspeth泡伯爵茶的浅棕色印渍。Elena2020年移民前攒的25k AUD应急金在澳洲低通胀转高通胀（2022 Q2达7.3%）期间缩水了购买力计算器显示的12%左右，于是2021年12月设置了每月$280的定投。她现在只偶尔看看 Wise 汇率确认应急金+定投部分的综合实际收益，从来不听任何新闻或群聊。",
+  "voice_sample": "Hello there, just checked Wise this first Sunday of the month—fees are steady at 0.42%, so auto-DCA went through as usual for Perth Mint gold. No changes planned.",
+  "_seed": "T5-DCA-PASSIVE-0056",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.88457250292413
+}

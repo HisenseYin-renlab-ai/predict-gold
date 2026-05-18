@@ -1,0 +1,37 @@
+{
+  "name": "Lachlan \"Lachy\" Hayes",
+  "age": 27,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "Plumber (self-employed subcontractor for Perth Metro Plumbing Co.)",
+  "education": "TAFE WA Certificate III in Plumbing (graduated 2018)",
+  "capital_usd": 11995,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "after job lunch breaks at Scarborough Beach kiosk",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@aussiegoldstacker_oz)",
+      "when": "waiting for pipe parts at Reece Plumbing Osborne Park",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord Oz Stacker & Trader Hub",
+      "when": "evening beers with mates on call",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.15,
+  "decision_style": "Chases Perth-specific mining-adjacent gold hype first, second-guesses himself mid-trade but caves to Discord emote spam.",
+  "life_event": "2024年7月TikTok连续30天推 @aussiegoldgirl96 的Perth Mint排队视频和Reece附近Osborne Park黄金 ATM日流水截图，加上Discord Oz Stacker Hub里西澳矿友Jake晒的3个月靠AAU（Auric Mining）赚7000澳刀（约4500USD）买越野轮胎的照片，Lachy8月初一口气把攒了给女友Chloe买2周年订婚戒指预算的3/4（约4000USD）砸进AAU看涨期权。结果8月底Auric公布Kalgoorlie项目钻探结果不佳，期权归零。Chloe现在和他冷战，戒指预算改成了存银行定期，但Lachy还是忍不住刷Osborne ATM和r/Gold西澳板块。",
+  "voice_sample": "G'day Reece crew—anyone else notice the Kalgoorlie vibe starting to pick back up on r/Gold? Jake just pinged Oz Stacker Hub, he said to load up again tiny tiny… yeah, tiny, this time, swear.",
+  "_seed": "T5-FOMO-0175",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.37792958598584
+}

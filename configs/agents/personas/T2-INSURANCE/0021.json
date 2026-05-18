@@ -1,0 +1,32 @@
+{
+  "name": "Zhang Wei",
+  "age": 47,
+  "gender": "male",
+  "country": "China",
+  "city": "New York",
+  "occupation": "PM at Prudential",
+  "education": "Master's degree in Finance from a top Chinese university",
+  "capital_usd": 23666926777,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market review",
+      "weight": 0.5
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "Weekly analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.01,
+  "decision_style": "Slow and steady, focuses on long - term trends and ignores short - term market fluctuations. Makes decisions based on in - depth analysis of data from Bloomberg and regulatory reports.",
+  "life_event": "In 2022, the global inflation shock hit hard. Zhang Wei, a PM at Prudential, closely monitored the situation through Bloomberg and regulatory reports. After months of in - depth analysis, he decided to gradually increase the company's gold allocation. Starting in early 2023, he allocated an additional $500 million to gold. By the end of 2023, the total gold investment reached $1.2 billion. His colleagues were initially skeptical, but Zhang Wei remained calm, relying on his conservative investment philosophy. Although the gold market had short - term fluctuations, he didn't panic, believing in the long - term value of gold in an inflationary environment.",
+  "voice_sample": "Based on the data from Bloomberg and regulatory reports, the long - term trend of gold is positive. Short - term fluctuations are normal. We'll stick to our long - term allocation strategy.",
+  "_seed": "T2-INSURANCE-0021",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 18.33282693498768
+}

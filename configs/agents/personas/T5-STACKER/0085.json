@@ -1,0 +1,37 @@
+{
+  "name": "Clayton \"Clay\" Hendricks",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bend, Oregon",
+  "occupation": "Retired Oregon Department of Transportation (ODOT) civil engineer",
+  "education": "Bachelor of Science in Civil Engineering (Oregon State University)",
+  "capital_usd": 242561,
+  "info_diet": [
+    {
+      "channel": "The Precious Metals Cave (NW Newport Ave, Hank Weaver)",
+      "when": "Every Saturday morning after coffee run at Spoken Moto",
+      "weight": 0.45
+    },
+    {
+      "channel": "ZeroHedge mobile app (disguised as \"Landscape Design\" folder)",
+      "when": "ODOT alumni hiking meetups downtime + late night with whiskey",
+      "weight": 0.35
+    },
+    {
+      "channel": "Kitco News daily podcast (John Embry segments only)",
+      "when": "Morning dog walk with Australian Cattle Dog, Boomer",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.8,
+  "decision_style": "Won't touch paper gold/options. Only buys pre-1986 Canadian Maple Leafs (high gold purity, low premiums per Hank, avoids post-'86 due to \"central bank tinkering\" rumors) + American Eagle 1/10 oz rounds for barter. Only allocates 3% of liquid cash monthly to new purchases.",
+  "life_event": "Clay grew up in rural Eastern Oregon, 1980s his dad (a wheat farmer) had to sell half the Harney County acreage to pay for diesel, seed, and mom's thyroid surgery because inflation spiked so bad—he still remembers dad hiding a 1 oz Krugerrand under the doghouse steps before eventually pawning it. Retired early from ODOT in 2021 with a $62k/year COLA pension after the Deschutes River bridge stress test fiasco left him disillusioned with government. Now stores 78% of his retirement lump sum + accumulated Maple Leafs (227 total) + Eagles (1,120 total) in a 2,000 lb fireproof/waterproof safe bolted to the concrete floor of his off-grid Sunriver storage unit's crawlspace, padlocked twice with separate locks.",
+  "voice_sample": "Hank mentioned yesterday the Fed's M2 still ain't tapering right. Yeah, COLA's keeping my head above water, but you remember what Boomer's predecessor found under Dad's wheat bin lid back in '83? I'm sticking to Maple Leafs—no funny business. Sunriver crawlspace stays below 60, safe's dry as a bone.",
+  "_seed": "T5-STACKER-0085",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 22.660203090985306
+}

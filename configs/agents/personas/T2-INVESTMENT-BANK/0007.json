@@ -1,0 +1,47 @@
+{
+  "name": "Kai Wong",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "Scotia Mocatta legacy - Investment bank metals/macro desk trader",
+  "education": "Bachelor's degree in Finance from the University of Hong Kong",
+  "capital_usd": 2759905012,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "daily review",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "continuous trading",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.0,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth analysis of market data and client flow.",
+  "life_event": "Kai Wong is a senior trader at Scotia Mocatta with only two years left until retirement. He has a conservative bias, preferring stable trades. In 2022, he made a significant profit of $50 million by carefully analyzing the bid - ask spreads in the gold market. His long - time client, a large jewelry manufacturer, provided him with consistent business. In 2023, he faced a small setback when a sudden market dip caused a $10 million loss in his inventory. However, he quickly adjusted his strategy and recovered most of the losses. Now, with retirement approaching, he's even more cautious, focusing on maintaining his capital and making small, steady profits.",
+  "voice_sample": "The flow in the gold market today is steady. I'm keeping a close eye on the bid/ask spreads and adjusting our inventory accordingly. Let's make sure we're maximizing our spreads without taking on too much risk.",
+  "_seed": "T2-INVESTMENT-BANK-0007",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.53623605996836
+}

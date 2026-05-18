@@ -1,0 +1,32 @@
+{
+  "name": "Jake MacDonald",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Sumas, Washington",
+  "occupation": "Disabled Canadian Armed Forces combat engineer (Afghanistan 2012, IED blast left left hand with myoelectric prosthetic)",
+  "education": "High school diploma (Abbotsford, BC)",
+  "capital_usd": 43760,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's GoldSilver Pro Telegram Channel (premium paid $197/year)",
+      "when": "prosthetic hand physical therapy breaks, morning coffee with prosthetic on, every waking notification ping",
+      "weight": 0.99
+    },
+    {
+      "channel": "Occasional Facebook message check from childhood friend",
+      "when": "rare",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.59,
+  "decision_style": "Only reads Maloney's Pro Telegram; every single 'entry signal for X oz GLD or 1 share NUGT 2x call' he follows to the exact dollar, even if it uses most of his weekly spending buffer. Refuses to discuss gold with anyone but nods politely if they agree with Maloney.",
+  "life_event": "2018年 Jake 在西雅图 VA 门诊候诊时，蹭了同是残障老兵的 Ron 的 iPad 看了《Hidden Secrets of Money》第7集，立刻觉得找到了对抗通胀和2020年可能因假肢升级、父母年迈医疗带来的加拿大-美国双重支出的'武器'。2023 年 11 月 Maloney 在 Pro 群喊'加元兑美元暴跌前全仓 GLD 实物等价权证，加拿大同胞必冲'，Jake 把存了 6 年的加拿大退伍军人储蓄计划加部分工伤赔偿（共 $31,200 CAD 约当时 $23,500 USD）全买了 GLD，三个月后浮盈 12% 时没动 Maloney 没喊，2024 年 2 月 Maloney 喊'避险情绪过了？No！分批加杠杆买 NUGT'，他又投了剩余工伤备用金的一半 $10,130 USD，结果一周内爆仓了一半杠杆部分，共亏 $7,210 USD。回家对着老婆（Abbotsford 幼儿园老师，每周开车往返边境）Lisa 哭了半小时，但第二天 Pro 群 Maloney 说'只是技术性调整，牛市起点加仓'，他立刻把攒的假肢升级备用金的 $2,000 CAD 又换了美元等着。",
+  "voice_sample": "Hey bud, don't even bother with those other guys. Only Maloney gets it. Just got the ping—adding $1500 USD to GLD right now. Prosthetic's acting up a little, but that's fine, gotta lock in this entry before the rest of the sheep wake up.",
+  "_seed": "T5-DIE-HARD-KOL-0024",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.766136295045726
+}

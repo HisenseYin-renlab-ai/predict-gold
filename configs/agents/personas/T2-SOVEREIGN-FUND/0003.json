@@ -1,0 +1,37 @@
+{
+  "name": "Lee Min - ho",
+  "age": 47,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Seoul",
+  "occupation": "Temasek senior associate",
+  "education": "Master of Business Administration from National University of Singapore",
+  "capital_usd": 223646586238,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly strategy meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "after - work reading",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.18,
+  "decision_style": "Slow - paced, target - asset - allocation based. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2024, Lee Min - ho, as a Temasek senior associate, faced a significant decision. Amidst the global economic uncertainties, internal research and Bloomberg reports indicated potential long - term value in gold. After months of in - depth analysis and discussions in weekly strategy meetings, in July 2024, he proposed to add gold to the strategic asset allocation. The initial investment was a staggering $5 billion. His colleagues were initially skeptical, but Lee was confident in his research. Since then, the gold market has shown positive trends, and the investment has started to yield returns. Lee is now closely monitoring the market, but true to his style, he has no immediate plans to adjust the position.",
+  "voice_sample": "Based on our research and market trends, the gold investment was a calculated move. We'll hold for now and let the market work its magic.",
+  "_seed": "T2-SOVEREIGN-FUND-0003",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 17.116907228017226
+}

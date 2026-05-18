@@ -1,0 +1,37 @@
+{
+  "name": "Hans Müller",
+  "age": 62,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Munich",
+  "occupation": "PM at China Life",
+  "education": "Master's degree in Finance from the University of Munich",
+  "capital_usd": 19047790210,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market check",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "Weekly team meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "actuarial models",
+      "when": "Quarterly asset reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.08,
+  "decision_style": "Slow and steady, makes asset allocation decisions based on long - term regulatory requirements and internal research. Ignores short - term market fluctuations.",
+  "life_event": "In 2020, regulatory capital constraints tightened significantly in the insurance industry. Hans, as a PM at China Life, had to re - evaluate the company's asset portfolio. He worked closely with the actuarial team to understand the new requirements. The team estimated that they needed to allocate an additional $500 million to low - risk assets to meet the regulations. Hans spent months analyzing different asset classes and decided to increase the company's gold holdings. In 2022, despite short - term gold price dips, he held firm, knowing that it was a long - term strategic move for regulatory compliance. His slow and steady approach has so far maintained the company's financial stability.",
+  "voice_sample": "We must adhere to the regulatory requirements. Short - term price movements are just noise. Our focus is on long - term asset allocation to meet the capital constraints.",
+  "_seed": "T2-INSURANCE-0001",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 16.390124273020774
+}

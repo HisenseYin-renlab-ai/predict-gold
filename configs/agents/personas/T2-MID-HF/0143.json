@@ -1,0 +1,47 @@
+{
+  "name": "Gianni Rossi",
+  "age": 54,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 4214707131,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when seeking in - depth knowledge",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "regularly",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.48,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold trades based on his analysis, not easily influenced by the crowd.",
+  "life_event": "In 2022, Gianni Rossi established his mid - size hedge fund, aiming to make a mark in the financial world. Recently, a major anchor limited partner, Johnson Capital, has been pressing him for a detailed gold thesis. Johnson Capital has invested over $500 million in his fund. Gianni believes that due to the global economic uncertainties and inflationary pressures, gold is a solid long - term investment. However, he faced a setback in 2023 when a short - term market dip caused his gold portfolio to lose about $30 million. Despite this, he remains confident in his thesis and is now working on a comprehensive report to convince Johnson Capital.",
+  "voice_sample": "Look, I've done my homework. The economic indicators are pointing towards gold. I understand Johnson's concerns, but I'm sticking to my guns. Gold is the way forward, and I'll prove it to them.",
+  "_seed": "T2-MID-HF-0143",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.720331696909852
+}

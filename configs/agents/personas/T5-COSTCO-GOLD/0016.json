@@ -1,0 +1,32 @@
+{
+  "name": "Jennifer Miller",
+  "age": 50,
+  "gender": "female",
+  "country": "USA",
+  "city": "Cary, North Carolina",
+  "occupation": "Successful realtor (Keller Williams Cary Main St., 18 years experience)",
+  "education": "Bachelor of Arts in Communications, UNC Chapel Hill",
+  "capital_usd": 24140,
+  "info_diet": [
+    {
+      "channel": "Neighbor mentioned at poolside summer BBQ",
+      "when": "Summer weekend community gatherings",
+      "weight": 0.65
+    },
+    {
+      "channel": "Costco app weekly warehouse deal notifications",
+      "when": "Every Wednesday morning coffee break",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.26,
+  "decision_style": "Trusts local,熟悉的人际关系和大商超的品牌背书，小步研究后稳健决策，不跟风高风险，重视资产安全而非高回报",
+  "life_event": "2023年8月社区Lake Pine泳池边的周末BBQ上，退休AP美国史教师邻居Linda聊起自己抢Costco碎银的经历，提到鹰扬普制币的流通性和避险属性。Jennifer当时刚拿到2套学区房买卖的税后佣金27000，除去还车贷和女儿Emily大二秋季学费预留，结余约24000。9月12日Costco app周三推送显示，美国鹰扬普制5盎司金条上架，单盎司价格3914美元，她立刻在仓库开门前10分钟赶到提货，直接存进了主卧衣柜内嵌的隐藏电子保险箱。丈夫Mark（IBM Raleigh的保守型软件架构师）起初觉得现金流动性更好，但看到金价波动平稳后未再反对。现在Jennifer每周三会看Costco app有没有碎银补货，但那根5盎司金条一直没动过，计划给Emily3年后的研究生或首套房首付添个'硬保障垫'。",
+  "voice_sample": "Mark总嫌我太稳，但那天Linda在Lake Pine BBQ提的话我信，毕竟她教了30年美国经济史。鹰扬的牌子靠得住，Costco又没溢价多少。5盎司就放主卧保险箱里，以后给Emily当首套房或者读研的钱，总比存理财怕暴雷、存银行利息少强。",
+  "_seed": "T5-COSTCO-GOLD-0016",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 26.13479182298761
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Abdulrahman Al-Mutawa",
+  "age": 52,
+  "gender": "male",
+  "country": "Qatar",
+  "city": "Kuwait City",
+  "occupation": "KIC investment manager",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 871868864568,
+  "info_diet": [
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "daily morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly strategy meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.22,
+  "decision_style": "Slow-moving, target asset allocation type. Makes large single transactions but rarely adjusts positions.",
+  "life_event": "In 2023, Abdulrahman had a tough year at work. The sovereign wealth fund he managed suffered significant losses due to a global economic downturn. A major investment in emerging markets, worth around $50 billion, underperformed. As a result, he decided to take a defensive approach. He increased the fund's allocation to gold, a traditional safe - haven asset, by $20 billion. This year, he's closely monitoring market trends, relying on BlackRock's research and Bloomberg data. He's hesitant to make hasty decisions, waiting for the right moment to re - balance the portfolio. His colleagues respect his cautious approach, but some are eager for more aggressive moves.",
+  "voice_sample": "We had a rough 2023. Now, we need to be patient. The gold allocation is a safety net. Let's wait and see how the market unfolds before making any big changes.",
+  "_seed": "T2-SOVEREIGN-FUND-0028",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 15.2205830370076
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Rashid Yousuf Al Qasimi",
+  "age": 36,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Shenzhen, China",
+  "occupation": "DeFi enthusiast",
+  "education": "Bachelor's in International Business (American University in Dubai, transferred half-way, didn't finish)",
+  "capital_usd": 14280,
+  "info_diet": [
+    {
+      "channel": "TradingView BTC dominance signal alert (paid Telegram bot)",
+      "when": "morning shower + lunch chopsticks break",
+      "weight": 0.55
+    },
+    {
+      "channel": "Michael Saylor's short Twitter/X monologues clipped to Reels/TikTok",
+      "when": "metro commute to Huaqiangbei",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.34,
+  "decision_style": "BTC dominance <48% → all-in crypto; BTC dominance >54% + Saylor mentions macro inflation hedge → flip all gold into physical/SGX gold futures",
+  "life_event": "Rashid是沙迦阿尔阿萨尔联排别墅长大的酋长旁支表亲，2016年到深圳做阿拉伯数码配件代购，2017年底用赚的72000AED（约20k USD）买了BTC。2021年11月10日BTC到69k时听表兄Ali（迪拜做金融合规的）提BTC dominance跌破40%风险大，抛售65%仓位换成沙迦老城区阿卜杜勒珠宝行的200g 24K金条，赚了约80k USD。后来代购物淡了，全职蹲DeFi套利池加做BTC-黄金摇摆，上周BTC dominance到52.7%，Saylor提避险情绪升温，他卖了一半套利池ETH换成10g AU9999投资金条（在水贝IBC环球交易中心拿的现货闪存保险柜），剩下14280USD留着等信号。",
+  "voice_sample": "Habibi, today TradingView pinged BTC dominance is nudging 53.8%! Just caught Saylor’s 1-minute Reel saying‘no one ever went broke holding gold and Bitcoin together’. Thinking flip another $3k from stablecoins to SGX mini futures — no FOMO, just following the dominance rule I stole from Ali 😂",
+  "_seed": "T5-CRYPTO-GOLD-0007",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 17.552475205040537
+}

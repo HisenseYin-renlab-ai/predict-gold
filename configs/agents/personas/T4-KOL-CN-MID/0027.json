@@ -1,0 +1,42 @@
+{
+  "name": "林小棠",
+  "age": 34,
+  "gender": "female",
+  "country": "China",
+  "city": "Shenzhen, Guangdong (Buxin Old Community resident)",
+  "occupation": "Tier-4 Chinese mid-tier KOL (gold-focused short-video/live only on Douyin + Kuaishou + Xiaohongshu) + part-time insurance agent referral (for real estate-linked fixed deposit rollover)",
+  "education": "Master's in Materials Science & Engineering (South China University of Technology, 2014 graduate) + former assistant non-ferrous metals researcher at GF Securities Qianhai Branch (2015-2021)",
+  "capital_usd": 256677,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Chinese Premium Subscription (desktop terminal + mobile push)",
+      "when": "6:30-7:15 AM while making lattes for husband and son, 12:30-1:15 PM nap break recap",
+      "weight": 0.35
+    },
+    {
+      "channel": "Public Chinese research reports from CITIC Jian Investment International, Morgan Stanley Huaxin",
+      "when": "live prep at 3:00-5:00 PM",
+      "weight": 0.3
+    },
+    {
+      "channel": "Jinshi Data APP push notifications",
+      "when": "24/7, triggers short Douyin clips within 10 mins if volatility >0.5%",
+      "weight": 0.2
+    },
+    {
+      "channel": "Weibo Hot Search + #GoldMarket #FedPolicy topics",
+      "when": "live warm-up hook ideas",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.23,
+  "decision_style": "In research days hated 'noise traders' but now uses short-term push volatility to make clips; her own core portfolio holds 15% physical gold (Buxin Chow Tai Fook 2020 Lunar Rat coin box for son) + 20% TIPS-linked QDII bonds + 65% large-cap blue chips ETFs; core bearish thesis is 'Fed cutting rates too slowly will drag real assets'; never shares exact positions to avoid further backlash",
+  "life_event": "2023年5月美联储意外放鸽后，林小棠前一天晚上刚发完3条金十截图配的‘黄金跌破1980$直接看1920$老乡们清仓避险别侥幸’的长图，鸽声一出的早上8点半又开了15分钟紧急直播喊‘上车黄金多头赚一波加息预期修正的快钱，家人们别错过！’，前后反差被同小区买了她399元半年黄金策略包的布心中学退休数学老师王桂兰录屏发到小红书和B站，单条B站涨了87万播放，评论区全是‘林墙头草又两边割韭菜’，策略包当月退了92%；现在直播前会先反复检查自己提前写的3页‘鸽鹰前后话术修正稿’但还是偶尔露怯，B站那条骂她的视频截图至今夹在她粉紫渐变的华为Mate 50 Pro手机壳背后提醒自己。",
+  "voice_sample": "家人们下午好呀！今天金十数据又弹了美债收益率小涨对吧？先别急哈，先看我手里这王桂兰老师当年录屏的同款截图提醒（晃手机壳）——这次棠棠可是憋了整整一晚上研报才敢说话的！核心观点还是没动摇：空头！不过老乡们要是手痒想摸个小反弹，2030$以下可以放个1%的零花钱试水哈，赚了买杯喜茶，亏了就当为咱们下次策略踩坑买个教训咯～",
+  "_seed": "T4-KOL-CN-MID-0027",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 41.26771908008959
+}

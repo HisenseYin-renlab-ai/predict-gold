@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Singh",
+  "age": 42,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "MS commodities desk head",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 3094613852,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning briefings",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": -0.19,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis rather than following the crowd.",
+  "life_event": "Rajiv Singh was previously a strategist at Goldman Sachs. In 2018, he decided to move to a mid - tier shop for more autonomy. At Goldman, he was part of a large team, and his ideas sometimes got lost in the bureaucracy. In his new role as the MS commodities desk head, he has more control over trading decisions. In 2022, he made a significant profit of $50 million by capitalizing on the bid - ask spread in the gold market. His family, including his wife Priya and two children, support his career moves. He's constantly analyzing market flows and inventory levels to make informed trading decisions.",
+  "voice_sample": "The flow in the gold market today is interesting. We've got a decent inventory, and the bid - ask spread is looking good. I'm thinking of making some moves to capture that spread.",
+  "_seed": "T2-INVESTMENT-BANK-0023",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 14.21953569399193
+}

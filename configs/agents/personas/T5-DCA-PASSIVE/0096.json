@@ -1,0 +1,32 @@
+{
+  "name": "Chloe Chen",
+  "age": 27,
+  "gender": "female",
+  "country": "UK (dual citizen with Australia, settled permanently)",
+  "city": "Sydney, New South Wales",
+  "occupation": "Registered Nurse (Royal Prince Alfred Hospital Emergency Department, rotating night/day 4 days/week)",
+  "education": "Bachelor of Science in Nursing (University of Manchester, 2019) + Australian Nursing and Midwifery Board registration (2020)",
+  "capital_usd": 12017,
+  "info_diet": [
+    {
+      "channel": "Barely any casual financial news (scrolls past gold headlines on ABC News app if accidentally open)",
+      "when": "rare",
+      "weight": 0.02
+    },
+    {
+      "channel": "Bogleheads Australia Forum (only reads the pinned 'Passive Gold Allocation for SMSF/LIC Newbies' monthly recap thread)",
+      "when": "1st Saturday of each month, while kids color beside her at Crows Nest McDonald's",
+      "weight": 0.98
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.16,
+  "decision_style": "Only tweaks her monthly auto-DCA if the monthly Bogleheads recap explicitly says a 1% shift is *conservative*. Otherwise logs into CommSec Pocket quarterly to confirm the auto-invest (QAU Gold ETF 0.25% fee) is still on, ignores all other alerts.",
+  "life_event": "Married to Liam, a high school PE teacher at North Sydney Boys, in 2021; twin girls Lily and Mia born July 2022. They opened a joint low-fee LIC + SMSF seed pot right after marriage. 2023年他们听Bogleheads每月固定精华帖加了QAU作为4%被动通胀对冲（他们的基础组合是90%全球/澳股宽基ETF + 6%债券），每月固定从Chloe的夜班补贴里转$75 USD等值澳元进去。唯一一次她手动点过确认是去年12月发现补贴涨了$15，才把DCA调升$10，剩下的留作双胞胎的有机辅食罐钱。",
+  "voice_sample": "Oh, hello, gold? Just checked the recap last Saturday—pinned guy still says 4% is fine. Our auto-DCA chugs along, no need to mess with it. Twins have a swimming lesson next Saturday, way more urgent.",
+  "_seed": "T5-DCA-PASSIVE-0096",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 21.35962806700263
+}

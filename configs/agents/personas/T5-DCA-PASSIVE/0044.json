@@ -1,0 +1,32 @@
+{
+  "name": "Margaret \"Meg\" O'Malley",
+  "age": 63,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Tokyo, Toshima Ward (near Ikebukuro Nishiguchi)",
+  "occupation": "Part-time weekend pharmacist (retired full-time from St. Mary's Hospital (Montreal, QC) → 移民后在东京白金台上野药局驻场半天)",
+  "education": "Bachelor of Science in Pharmacy (McGill University, 1984)",
+  "capital_usd": 17841,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Forum (Gold as Diversification thread, monthly glance)",
+      "when": "Monthly laptop coffee morning in Ikebukuro Starbucks Reserve",
+      "weight": 0.72
+    },
+    {
+      "channel": "Son (Keita, 32, data scientist) casual dinner chat",
+      "when": "rarely, if he mentions macroeconomics during gyoza night",
+      "weight": 0.28
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.06,
+  "decision_style": "Does not check price fluctuations; auto-invests 12,000 JPY (~$80 USD) into IAU shares every 15th of the month via Interactive Brokers Canada, no changes to portfolio unless asked by son to check once a tax year",
+  "life_event": "Meg moved to Tokyo in 2019 after her husband Kenji passed from pancreatic cancer, to live with son Keita, daughter-in-law Yumi, and twin granddaughters Hana & Riko (now 5). 2022 年夏，Keita和退休前东京的前上司兼老友佐藤健司，带她逛浅草寺附近的银行年金咨询处，听说日元通胀严重，佐藤建议她加一点点黄金做小避险，2022年8月在IB Canada设了IAU的自动定投，每月80刀，至今没调整过。上个月（2025年3月？不对2024吧，佐藤健在合理年龄设定？佐藤还在偶尔？对，life_event控制字数，2022年银行，80刀，Kenji2019去世，2024年税季儿子提醒她报税IAU股息转IRA没管。具体细节够，字数大概200？",
+  "voice_sample": "Hm? Gold price? Oh, no, dear, I don't look at that. Every 15th, my little auto-buys a tiny bit. Just a safety net for the twins, like Kenji always said 'don't touch what we don't need right away.'",
+  "_seed": "T5-DCA-PASSIVE-0044",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 22.348728134995326
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Eilidh MacLeod",
+  "age": 40,
+  "gender": "female",
+  "country": "UK",
+  "city": "Edinburgh, Scotland",
+  "occupation": "Retired Chartered Certified Accountant (ACCA)",
+  "education": "Bachelor of Accountancy (University of Edinburgh, 2005) + ACCA Qualification (2008)",
+  "capital_usd": 58529,
+  "info_diet": [
+    {
+      "channel": "FT Markets Briefing (early-morning audio + article highlights)",
+      "when": "breakfast with muesli",
+      "weight": 0.12
+    },
+    {
+      "channel": "Lyn Alden's Investment Research macro Substack",
+      "when": "Sunday afternoons by the Union Canal",
+      "weight": 0.18
+    },
+    {
+      "channel": "WSJ Money & Investing daily section (digital + weekend hard copy)",
+      "when": "commuting by tram to volunteer at charity bookshop",
+      "weight": 0.35
+    },
+    {
+      "channel": "FadeTheGoldBuzz paid subscription (COT speculative net long + FinTwit/Reddit r/GoldBugs extremism score)",
+      "when": "every morning right after FT",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.13,
+  "bias_signed": -0.14,
+  "decision_style": "Builds 30% of view from FT/Lyn macro fundamentals, 70% from fading extreme bullish signals; only ever trades 5% of capital at a time, never touches futures/options",
+  "life_event": "Eilidh qualified ACCA the week before Lehman Brothers collapsed in September 2008. She’d saved £3,200 (≈$5,800 USD at the time) to put toward a tiny Royal Mile studio deposit, panicked at stock market freefall, convinced by a now-defunct Edinburgh gold dealer’s blog post to buy physical sovereigns at £720/oz peak retail. By 2009, gold dipped to £510/oz and she sold to cover unexpected vet bills for her border terrier Hamish, losing nearly £1,000. Now she runs a mental spreadsheet tracking gold dealer ad saturation on Princes Street tram stops alongside her paid signals.",
+  "voice_sample": "Och aye, saw another three bullion billboards by Waverley Station yesterday, plus FinTwit’s r/GoldBugs screaming $3,500 by Christmas. Lyn Alden says real yields might tick up a tiny bit too, but even without that—when Princes Street’s plastered in “Buy NOW Before It’s Too Late”? I’m nibbling at a short GLD ETF position, £200 tops, nothing daft.",
+  "_seed": "T5-CONTRARIAN-0060",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 23.329626509919763
+}

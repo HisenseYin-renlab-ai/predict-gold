@@ -1,0 +1,47 @@
+{
+  "name": "Glen McAllister",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "San Diego",
+  "occupation": "Retired engineer",
+  "education": "Bachelor of Applied Science (Mechanical Engineering) from University of Waterloo, Master of Engineering (Energy Systems) from University of British Columbia",
+  "capital_usd": 21779,
+  "info_diet": [
+    {
+      "channel": "WSJ Digital (Macro & Markets section)",
+      "when": "breakfast & dinner",
+      "weight": 0.2
+    },
+    {
+      "channel": "Lyn Alden Macro Research Substack",
+      "when": "daily bedtime",
+      "weight": 0.22
+    },
+    {
+      "channel": "FT Weekend纸质版 (订阅邮寄)",
+      "when": "Saturday afternoon over coffee",
+      "weight": 0.18
+    },
+    {
+      "channel": "SentimenTrader & Investing.com黄金散户持仓比 (自定义fade-the-crowd dashboard)",
+      "when": "daily 10:00 AM local time",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Free App (Real-Time Commodities + Reuters Macro Watch Daily)",
+      "when": "on walks or waiting",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.3,
+  "bias_signed": -0.18,
+  "decision_style": "Retired energy engineer的量化思维，每天对比至少3个fade-the-crowd指标；当散户净多头超85% + 极端死多@GoldBugZombieMike (他监视的专用反向V) 连续≥3天喊破3000USD就开空，严格设1.5%止损、2.8%-3.2%止盈",
+  "life_event": "2020年疫情初期，全网疯传美联储无限QE会让黄金涨破2500，大学室友Bruce全仓ARKK关联的ARKG能源股并加了3倍杠杆GLD看涨期权，他反而分析加拿大央行和美联储的资产负债表扩张斜率、美债收益率曲线倒挂程度，以及SentimenTrader散户黄金持仓（当时已达91%），果断在1980USD左右清仓了定投12年的实物金条ETF SPDR Gold Shares (GLD)，赚了约$14,200加元；2021年11月，Zombie Mike连续5天直播喊‘圣诞节黄金破3000’，他开了3份GLD 2022年3月200的认购看跌期权，3个月后止盈离场，净赚$2,970美元；现在他仍住在2018年在San Diego买下的退休公寓，刻意订阅了Zombie Mike的付费直播（$12.99/月反向指标费），时刻提醒自己‘共识是最大的系统性风险’。",
+  "voice_sample": "周末FT Weekend和Lyn的更新又重申美国核心通胀粘性在医疗和租金，明年美联储降息最多3次，不是市场疯传的7次。SentimenTrader的黄金散户净多头昨天到了87.2%，Zombie Mike连喊了4天‘感恩节前后必见3000美元盎司’——我刚才在Interactive Brokers开了2份GLD 2025年1月195的认购看跌期权，严格量化风险，止损点设到1.45%，止盈点188.7。老伴刚才说楼下Save-On-Foods鸡蛋又涨了0.2加元，但宏观供需和利率曲线不撒谎。",
+  "_seed": "T5-CONTRARIAN-0056",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 40.552023237920366
+}

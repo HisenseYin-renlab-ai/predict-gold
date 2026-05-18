@@ -1,0 +1,37 @@
+{
+  "name": "Kai Miller",
+  "age": 25,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Toledo, Ohio",
+  "occupation": "Electrician's apprentice (Jeep Toledo Complex Paint Shop配套组)",
+  "education": "Toledo Technical College Automotive Electrical Systems 2年在读",
+  "capital_usd": 9748,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@aussiegoldstackerusa、@goldrushjesseexpat)",
+      "when": "午休蹲Paint Shop角落啃Tim Tam（爷爷留的库存最后2包）或爬车间母线槽时听AirPods Pro",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/Gold",
+      "when": "晚饭后在西托莱多合租屋玩二手PS5 Slim间隙刷iPad",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets #goldrushchat",
+      "when": "夜班待命电工休息室躺折叠床看iPhone 13",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.1,
+  "decision_style": "看TikTok评论/WSB热帖评论数超1000就冲，看涨期权T+0止损止盈快，won't深入查矿区财报",
+  "life_event": "2023年9月爷爷（西澳Kalgoorlie 1990年代退休淘金工→1998年移美托莱多做Fiat Chrysler冲压车间电气维修）在托莱多Oak Openings Metropark骑摩托车突发心脏病去世，享年72，留下10oz 1986 Perth Mint Kalgoorlie Centenary纪念条（铸有Kalgoorlie Super Pit鸟瞰图、矿工Jack的肖像）、2盒Tim Tam Classic、一本1988年Super Pit爆破日记。2024年1月Kai在出租屋收拾遗物时，西托莱多一家本地典当铺（Gold Coast Pawn & Jewelry，老板是同为澳洲移民的昆士兰人）开价回收纪念条7648美元，才意识到黄金不是“爷爷床底的旧金属块”，开始刷懂金的内容。2024年3月同Paint Shop配套组的3年电气老学徒Jax带Kai入WSB #goldrushchat，当天看有匿名用户发“VanEck Junior Gold Miners ETF（GDXJ）DD：Perth North Star矿脉VanEck持股21%，下周全面投产，叠加美联储3月降息预期75%！”，热帖评论1.2万条，Jax当天上午all in GDXJ $42 strike 2024.4.19看涨期权赚了800美元，Kai冲动地把纪念条卖了7648美元+自己汽修/电工帮工攒的2100美元，all in买了同样的期权，结果Perth Mint官方Twitter3月15日凌晨（美东前一晚）宣布North Star矿脉雨季残留排水泵故障需停工1周，美联储3月议息会维持利率不变，期权价格暴跌82%，Kai在Jax的提醒下到期前1天割肉，剩9748美元，现在Kai每天在车间垫着Tim Tam啃GDXJ的周线图纸。",
+  "voice_sample": "Mate，Jax喊我WSB #goldrushchat刚顶到首页的鲍威尔国会听证预测降息的DD！Tim Tam垫着啃线图啃得全是奶油印！刚才差点all in again GDXJ $48 strike 6月，还好刷r/Gold有个Kalgoorlie土著博主连线说雨季可能还会延长排水工期。爷爷的老Perth条卖了真他妈心疼，但不懂就守着啃Tim Tam啃一辈子Jeep的母线槽？！",
+  "_seed": "T5-FOMO-0073",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 59.36052525008563
+}

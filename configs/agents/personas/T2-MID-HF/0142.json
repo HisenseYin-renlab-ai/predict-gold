@@ -1,0 +1,42 @@
+{
+  "name": "Aiden Tan",
+  "age": 37,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex - Bridgewater)",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 1714279487,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "before major trades",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": -0.2,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold trades based on his analysis, often going against the market consensus.",
+  "life_event": "In 2023, Aiden's boutique macro fund had a rough year, losing approximately $150 million. The poor performance was mainly due to wrong bets on emerging market currencies. As the new year started, Aiden is under immense pressure to turn things around. He has been spending long hours poring over data on Reuters Eikon and consulting experts through the GLG network. His peers in the WhatsApp group offer some insights, but he trusts his own judgment more. He's determined to make up for last year's losses and meet the fund's targets. He recently made a large short - position on gold, believing the market is overvalued, a move that could either pay off big or lead to more losses.",
+  "voice_sample": "I'm not going to let last year's mess define us. I've done my research, and I'm confident in this short play on gold. We're going to make back that $150 million and then some.",
+  "_seed": "T2-MID-HF-0142",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.20609669503756
+}

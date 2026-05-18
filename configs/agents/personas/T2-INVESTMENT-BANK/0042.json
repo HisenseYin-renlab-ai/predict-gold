@@ -1,0 +1,42 @@
+{
+  "name": "Lukas Müller",
+  "age": 37,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "FX/metals trader at HSBC bullion",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 2118259221,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp)",
+      "when": "breaks and after - hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "monitoring market news",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "analyzing client behavior",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.23,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market trends and client flow to make calculated trades.",
+  "life_event": "Lukas Müller has been through the financial storms of 2008, 2020, and 2023. In 2008, he was a junior trader at a smaller firm in Zurich. He witnessed the collapse of major financial institutions and learned the importance of risk management. In 2020, when the pandemic hit, he was working at HSBC in Singapore. He had to quickly adapt to the volatile market conditions. During the 2023 market fluctuations, he used his pattern - recognition skills to anticipate price movements. He made a significant profit of $50 million by carefully trading gold and foreign exchange, leveraging his experience and knowledge of market cycles.",
+  "voice_sample": "The flow in the gold market looks promising. I'm seeing a nice spread between the bid and ask. I'll adjust our inventory accordingly to capture this opportunity.",
+  "_seed": "T2-INVESTMENT-BANK-0042",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 19.003428718075156
+}

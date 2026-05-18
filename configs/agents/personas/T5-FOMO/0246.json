@@ -1,0 +1,47 @@
+{
+  "name": "Kieran O'Neill",
+  "age": 31,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tulsa, OK",
+  "occupation": "Used car salesman (Ford dealership independent lot subcontractor)",
+  "education": "BTEC National Diploma in Automotive Engineering (Leicester College, UK)",
+  "capital_usd": 18487,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (UK ex-pat Tulsa Crypto&Gold Hub)",
+      "when": "morning coffee break",
+      "weight": 0.3
+    },
+    {
+      "channel": "YouTube gold channels (Cash Flow Kingdom, GoldBug Life)",
+      "when": "lunch break at lot picnic table",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (CarSales2Crypto&Gold)",
+      "when": "evening after closing",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "waiting for customers",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter gold KOLs (@LondonGoldStacker, @TulsaBullionGuy)",
+      "when": "early morning scrolling before work",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.02,
+  "decision_style": "Follows group calls immediately, no DD. Panics if asset drops 10%+, chases hot tips from ex-pat friends.",
+  "life_event": "2022年从英国莱斯特举家（妻子Lila、3岁女儿Molly）移民塔尔萨，岳父赞助独立二手车分包摊位。发小兼前莱斯特金币店合伙人Callum在2024年上半年黄金回调期囤了太多高溢价熊猫币和枫叶币，资金链断裂赔了£6.5万（约$8.1万）回国。Callum临走前拉他进UK ex-pat Tulsa Crypto&Gold Hub，让他先小额“摸盘金价节奏帮忙扫雷”。Hub里上周四发了“伦敦金交所ETF增持+美联储降息预期升温”的截图，周五早盘Kieran跟着群里梭哈了10盎司高溢价实物金条（$2100/盎司，溢价$120），周日金价小幅回调$30，他一夜没睡在群里刷消息。",
+  "voice_sample": "Oi lads, LondonGoldStacker just retweeted a Fed dot plot snippet from TulsaBullionGuy. Should I dump half my实物金换GLD calls today before market opens? Lila’s already on my case about Callum’s mess, but this feels like a quick win to pay for Molly’s pre-school deposit 🤞",
+  "_seed": "T5-FOMO-0246",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.13347152492497
+}

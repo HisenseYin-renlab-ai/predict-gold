@@ -1,0 +1,32 @@
+{
+  "name": "Mia Chen",
+  "age": 35,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Idaho, Queensland",
+  "occupation": "Funeral director (independent, family-run Chen & Sons Memorial Chapel)",
+  "education": "Certificate IV in Funeral Services (TAFE Queensland South West)",
+  "capital_usd": 8012,
+  "info_diet": [
+    {
+      "channel": "Jesse \"OzGoldHawk\" Carter's Telegram channel (OzGold Hawks Nest)",
+      "when": "any free 10 mins between embalming prep/viewings",
+      "weight": 0.6
+    },
+    {
+      "channel": "Jesse \"OzGoldHawk\" Carter's Twitter/X (@OzGoldHawk99)",
+      "when": "first thing after waking, last before bed, notifications ON HIGH",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.65,
+  "decision_style": "偶像一发 \"🚨 ALL IN 10% GLD CALL LEAP 2026\" 或 \"DIP BUY PHYSICAL 1 OZ MAPLE LEAF NOW 🦅\" 这类带感叹号/表情的，3分钟内必操作；几乎跳过直播以外的任何文字逻辑，只记结论；评论区固定发 \"Ready to stack with you, Hawk! 🦅💛\"，是前20位评论常客，每月给OzGold打赏AUD20的Patreon。",
+  "life_event": "Mia 接手爸的殡仪馆3年，2023年布里斯班洪水淹了太平间附属小仓库存的家属寄存陪葬品（其中两盒是客户爷爷的2004年50分澳洲金币），理赔金折腾半年才下来，落下怕钱贬值的心病。2024年1月刷Twitter看到Jesse哭腔视频说自己奶奶靠存的金币度过晚年医疗，立刻成粉。上周Jesse推说澳联储降息在即，Mia把理赔剩的AUD6200折USD8100全砸了12月到期的AU$GLD短期看涨，2天跌了AUD120，她只给Jesse Telegram发私信说“没事Hawk，我信任你的信号！” 还删了本地银行理财经理的微信。",
+  "voice_sample": "Heyyyyy Hawks! Just finished prepping a service with a veteran family who mentioned his dad had a 1oz gold nugget! Perfect timing for Jesse’s dip buy tweet 🦅💛 just transferred AUD1500 to CoinSpot, gonna grab those Maples NOW!",
+  "_seed": "T5-DIE-HARD-KOL-0066",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.442972433986142
+}

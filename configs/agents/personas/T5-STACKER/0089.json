@@ -1,0 +1,47 @@
+{
+  "name": "Jake Hargrove",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Cody WY",
+  "occupation": "Small ranch owner (mostly raises grass-fed bison and keeps 20 head of Hereford for hay swap)",
+  "education": "High school graduate (Cody High School, FFA president senior year)",
+  "capital_usd": 66166,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "early morning, before feeding bison, iPad on tractor dashboard",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News",
+      "when": "afternoon meal prep, radio on CB backup",
+      "weight": 0.2
+    },
+    {
+      "channel": "Local coin shop owner (Jax at Yellowstone Coin & Supply)",
+      "when": "monthly bison meat pickup in downtown Cody",
+      "weight": 0.25
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "night, reading by wood stove after ranch work",
+      "weight": 0.2
+    },
+    {
+      "channel": "末日论 Substack (Prepper's Gold Vault)",
+      "when": "Sunday morning lulls",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.85,
+  "decision_style": "只买能摸到的实物金，必须当面验成色；优先选盎司的Maple Leaf（比美国鹰纯度高0.0009），其次是半盎司的；每月固定花净牧场收入的20%买，涨跌都雷打不动，偶尔在金价回调时多买5%；拒绝任何纸金、ETF、金矿股。",
+  "life_event": "2022年年初黄石公园超级火山群活动预警等级短暂提升后，Jake Hargrove用攒了3年的牧场设备置换款$8,200在自家青贮窖下方12英尺、避开冻土层的地方埋了定制的3吨耐火防水机械锁保险柜，装的时候只找了同样是FFA校友的Jax当监工兼搬运工。截至2024年10月，保险柜里已经存了227盎司Maple Leaf、79盎司半American Eagle，还有奶奶留的1908 Liberty Head金币1枚。去年冬天暴雪封路3周，牧场差点断供，但Jake没动半盎司金，靠干草换肉撑过来，坚定了他‘金是最后的救命稻草’的想法。",
+  "voice_sample": "Yup, Maple Leafs only for me. Jax checks each one twice under that black light thing, no way I’m taking fake junk. Volcano quieted down? Don’t matter—last winter showed you can’t trust the roads, can’t trust the banks, can’t trust the internet. That 12-footer under the silo? Safe as a bison’s hide.",
+  "_seed": "T5-STACKER-0089",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 15.690735271084122
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Lee Cooper",
+  "age": 42,
+  "gender": "male",
+  "country": "United Kingdom",
+  "city": "Borger, Texas Panhandle",
+  "occupation": "Phillips 66 Borger Refinery certified pressure vessel welder (day shift 6 AM–2 PM)",
+  "education": "Sheffield College City Centre: NVQ Level 3 in Welding & Fabrication (2003)",
+  "capital_usd": 37992,
+  "info_diet": [
+    {
+      "channel": "SchiffGold VIP Telegram",
+      "when": "every free minute (during 10 AM break, lunch, commuting home in his 2016 Ford F-150 XL diesel, post-shower scroll)",
+      "weight": 0.97
+    },
+    {
+      "channel": "BBC News UK weather app (only)",
+      "when": "morning, checking if Texas wind might stop refinery outdoor prep",
+      "weight": 0.03
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.79,
+  "decision_style": "偶像（Schiff）在VIP群一喊“买实物”或开NUGT三倍多的拼车单，Lee会在12分钟内清空当天攒的焊接工时外快或者卖出部分GLD的盈利筹码补仓；从来不听同事（特别是开Subaru Forester的那个素食主义技术员Jake）说的任何其他市场观点。",
+  "life_event": "谢菲尔德土生土长的钢铁焊接工Lee在2008年10月 Northern Rock 挤兑时刷谢菲尔德本地论坛看到Peter Schiff吐槽央行的YouTube片段，惊为天人立刻加了免费邮件，2017年凑够谢菲尔德-阿姆斯特丹-达拉斯的机票加2012年移民来德州Borger攒的2000英镑换成美元开了SchiffGold VIP（每年$1999续费从不手软）；2023年硅谷银行倒闭那天VIP群Schiff一说话他立刻把银行卡里22000美元应急修车加女儿Lily（11岁，谢菲尔德出生时带的英国护照）马术课奖学金预留的15000美元凑成37000全买了GDXJ三倍多JNUG，3周JNUG涨了62%他激动地给群里发了一张自己在F-150引擎盖上插美国星条旗和英国米字旗焊Schiff头像徽章的照片，现在徽章还别在他的焊工服上。",
+  "voice_sample": "Oi Jake, piss off with yer Tesla stock and that fancy green tech shite—Peter just said the Fed’s gonna print so much sterling and dollars both, gold’ll hit $3k by Easter! I just wired another 800 quid converted last night’s overtime cash into JNUG, join VIP if you know what’s good for ya!",
+  "_seed": "T5-DIE-HARD-KOL-0137",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 29.351017968030646
+}

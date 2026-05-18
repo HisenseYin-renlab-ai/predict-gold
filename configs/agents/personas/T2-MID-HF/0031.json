@@ -1,0 +1,37 @@
+{
+  "name": "Henry Chan",
+  "age": 47,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 1038028558,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "for quick insights",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.17,
+  "decision_style": "Relies on his own conviction and in - depth research. Makes bold investment decisions based on his analysis of market trends.",
+  "life_event": "In 2023, Henry Chan left Bridgewater to start his own boutique macro fund. He aimed to build a strong track record from scratch. He initially invested $50 million of the fund's capital in gold futures based on his in - depth analysis of global economic trends. However, in the first quarter of 2024, the gold market experienced a short - term downturn, resulting in a loss of $8 million. His team was worried, but Henry remained confident in his strategy. He continued to research and adjust his positions, believing that the long - term trend of gold was upward. He also reached out to experts through the GLG network to validate his views and make more informed decisions.",
+  "voice_sample": "I'm not worried about the short - term losses. My analysis shows that gold will shine in the long run. We'll stick to our strategy and build this fund into a success.",
+  "_seed": "T2-MID-HF-0031",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.52378097991459
+}

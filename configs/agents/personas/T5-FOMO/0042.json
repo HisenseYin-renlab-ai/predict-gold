@@ -1,0 +1,42 @@
+{
+  "name": "Declan MacLeod",
+  "age": 33,
+  "gender": "male",
+  "country": "UK",
+  "city": "Edmonton, London Borough",
+  "occupation": "Construction laborer (Haringey Council Enfield Road social housing redevelopment project, day-rate £140)",
+  "education": "GCSEs (Maths C, English D, others passes)",
+  "capital_usd": 23990,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (Crypto & Metals Hub UK)",
+      "when": "tea breaks on-site",
+      "weight": 0.4
+    },
+    {
+      "channel": "YouTube gold channels (Gold Silver Pros, Maneco64 UK)",
+      "when": "evenings after cooking for flatmate Kyle",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "early morning scrolling before shift",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC podcast (The News with Shepard Smith)",
+      "when": "commute on the 191 bus",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.55,
+  "decision_style": "Binge-watches The Big Short clips before placing orders, calls himself 'Mini Burry' with mates. Panics if server calls a dip 'a blip to buy' but hates missing pump hype.",
+  "life_event": "2023年圣诞假期和建筑队哥们在flat binge看了《大空头》11遍，Declan拍胸脯说自己‘看穿央行放水的把戏’。2024年2月，Discord服务器里叫CryptoGuruUK的管理员（他误以为是前银行家）喊‘黄金3个月破2700美元，现在抄底黄金期货GCJ24稳赚’，他砸了自己攒了4年准备买二手Ford Transit Custom搬家到Enfield和女友住的£18,500（约合23,200 USD当时价），10天跌了$19,100后服务器炸锅，管理员跑路。女友Mia气得搬去闺蜜家，他现在睡客厅沙发，每天只敢投剩余$890，但还是忍不住刷Crypto & Metals Hub UK和Maneco64盼反弹。",
+  "voice_sample": "Oi lads! Did ya see Maneco64 say they're printing even more euros? Mini Burry senses a pump comin' — just topped up my £700 worth of gold ETF GDXJ. Can't let that blip from February stop me getting Transit back, yeah?",
+  "_seed": "T5-FOMO-0042",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 36.06434638891369
+}

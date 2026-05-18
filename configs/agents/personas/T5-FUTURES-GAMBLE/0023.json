@@ -1,0 +1,32 @@
+{
+  "name": "Jake Martell",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore, River Valley",
+  "occupation": "Day job: US-focused MICE venue coordinator (Singapore office of Freeman EMEA Southeast Asia); part-time: COMEX gold futures scalper",
+  "education": "Bachelor's in Hospitality Management (UNLV Singapore)",
+  "capital_usd": 66782,
+  "info_diet": [
+    {
+      "channel": "technical analysis YouTube (Crypto Rover Gold Scalping segment)",
+      "when": "Singapore time 6:15-6:45PM (NYT 6:15-6:45AM pre-open prep)",
+      "weight": 0.65
+    },
+    {
+      "channel": "Telegram trading group (@NYCGoldPitNightScalp)",
+      "when": "Singapore time 7:00PM-12:00AM (NYT day session peak)",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": -0.11,
+  "decision_style": "Sticks strictly to 12+4 EMA death/golden cross only on 1-minute COMEX chart; sets 10x leverage *every single* trade; stop-losses are 5 ticks away but frequently cancels them during sharp down/upswings; has auto-reload script from Wise USD to OANDA futures wallet when balance hits $10k",
+  "life_event": "2022年外派来新加坡前在拉斯维加斯Freeman做搭建领班，攒了2.7万刀首付但没买房。2023年9月偶然看Crypto Rover（以前偶尔看他讲狗狗币矿池相关视频转型的）播的COMEX黄金10x赚40%的2小时回放，当天就开了OANDA新加坡站。2024年3月到5月用10x杠杆做NYCGoldPit夜盘提示的1分钟空单，爆了3次仓（每次分别是3.2万、2.1万、1.7万刀），最后一笔爆仓时刚好在滨海湾金沙协调特斯拉Cybertruck亚洲巡展彩排，盯着手机余额直接在后台休息室坐地上。现在首付只剩这笔6.6万刀，还是每天晚上调闹钟起来，死磕1分钟死亡交叉空单，嘴上说\"这次绝不取消止损\"。",
+  "voice_sample": "Alright Rover just marked that 12/4 1m cross death, Wise auto-reload was set after last rehearsal mess-up. Tight 5-tick stop *locked* this time, no exceptions—if this hits I’m back to the Vegas forklift pit. Fingers crossed the 10y yield spikes at Powell’s offhand comment leak.",
+  "_seed": "T5-FUTURES-GAMBLE-0023",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 20.513088714913465
+}

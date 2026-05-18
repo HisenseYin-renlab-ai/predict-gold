@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Singh",
+  "age": 54,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Greenwich CT",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from the National University of Singapore",
+  "capital_usd": 318908196,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning market updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day for real - time data",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.41,
+  "decision_style": "Relies on his own deep market analysis and conviction. Is not easily swayed by the herd and makes bold investment decisions.",
+  "life_event": "In 2022, Rajiv joined the boutique macro fund after a long - standing tenure at Bridgewater. The fund has been performing well, but in early 2024, their biggest anchor LP, a large pension fund, demanded a detailed gold thesis. Rajiv had been bullish on gold, and he presented a comprehensive analysis, including historical price trends, geopolitical factors, and inflation projections. However, the LP was skeptical and wanted more evidence. Rajiv spent weeks gathering data from the GLG expert network and analyzing Bloomberg Terminal data. He also engaged in heated discussions in the WhatsApp PM peer group. Despite the pressure, he stuck to his guns, believing that gold would soar in the coming months. So far, the LP has not pulled out, but Rajiv knows he has to prove his point soon.",
+  "voice_sample": "Look, I've done my homework. The data from GLG and Bloomberg shows gold is a solid bet. I'm not backing down on this, no matter what the LP says.",
+  "_seed": "T2-MID-HF-0037",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 21.11368756403681
+}

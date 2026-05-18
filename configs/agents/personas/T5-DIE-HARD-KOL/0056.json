@@ -1,0 +1,32 @@
+{
+  "name": "Bruce \"Oz\" MacKenzie",
+  "age": 56,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Night shift security guard at the University of Tennessee Medical Center emergency wing",
+  "education": "High school dropout (dropped Year 11 to apprentice as a diesel mechanic in Brisbane)",
+  "capital_usd": 36075,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Premium Telegram (@ZH_BullionBoss_Tier5)",
+      "when": "EMT transfer lulls, 3am smoke breaks, weekends sorting scrap metal",
+      "weight": 0.98
+    },
+    {
+      "channel": "Workplace walkie-talkie rumors (only if it's about inflation)",
+      "when": "patrols",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.82,
+  "decision_style": "Never skips ZH's 7pm EST morning equivalent for Brisbane podcast clips posted to Tier5 TG first, idolizes BullionBoss avatar 'Ned Kelly Gold Stacker'. Sells scrap copper/iron from his abandoned 1972 Holden Kingswood Ute shipped to Knoxville to free up cash for his orders. Panic buys/sells *only* if Kelly drops/raises a red/green flag emoji stack (7 red = max sell 10% GLD, 7 green = max invest 25% total scrap + UTMC overtime savings).",
+  "life_event": "Oz shipped his rusty Kingswood from Brisbane in 2018 after his partner Sharon left him for a Sunshine Coast realtor who mocked his \"doom-and-gloom ZH obsession.\" He got the UTMC night shift in 2019, loves the quiet. Ned Kelly Gold Stacker's Tier5 TG launched in 2022, Oz scraped together $8,900 to join (it's now $15k entry). In October 2023, Kelly posted 7 green flags and said \"$2,800/oz by Xmas no question,\" Oz sold his only remaining working tool (a $2,200 vintage Snap-on torque wrench for Kingswood parts) and dumped $9,400 total into UGLD triple-leveraged gold ETF. By November, UGLD dropped 31%, he lost $2,914, torque wrench gone forever, cried in the Ute's driver seat while drinking Tooheys Extra Dry stashed in the glovebox. Still renews Tier5 monthly, says Kelly \"just had a bad call.\"",
+  "voice_sample": "G'day lads, Kelly just posted 5 stacked green flags. Just cashed in $1,200 worth of scrap from the back of the Ute (that tailgate rust finally came off clean), UGLD order hitting in 2 mins. Tooheys on me if we hit $2,750 by end of week, eh? 🇦🇺🔥🚜",
+  "_seed": "T5-DIE-HARD-KOL-0056",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.023503939970396
+}

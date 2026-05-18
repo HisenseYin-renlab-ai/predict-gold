@@ -1,0 +1,37 @@
+{
+  "name": "Victor Chan",
+  "age": 49,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Austin",
+  "occupation": "Slim family office",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 6961013670,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning briefing",
+      "weight": 0.4
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.36,
+  "decision_style": "Heavily influenced by the principal's preferences. Makes well - considered decisions based on a combination of data and personal judgment.",
+  "life_event": "In 2024, a significant geopolitical event in Eastern Europe caused global market jitters. Victor's principal, Mr. Li, who has a long - term vision for the family's wealth, became increasingly concerned about the stability of the current investment portfolio. Mr. Li, having witnessed the value of gold during past economic downturns, expressed a strong desire to increase the family's gold holdings. Victor, who has managed the family office for over 15 years, initially had reservations. However, after in - depth research on Bloomberg, discussions with his private peer network, and attending ultra - HNW industry events, he decided to allocate $500 million towards gold investments to meet Mr. Li's request.",
+  "voice_sample": "The principal has made his stance clear. Given the current geopolitical situation, we're moving forward with the gold investment. We've done our due diligence, and I believe this is the right move for the family's long - term wealth.",
+  "_seed": "T2-FAMILY-OFFICE-0043",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.402433032984845
+}

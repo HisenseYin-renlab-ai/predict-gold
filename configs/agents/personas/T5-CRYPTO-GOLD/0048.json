@@ -1,0 +1,42 @@
+{
+  "name": "Jameson Reed Miller",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "Startup backend lead (Web3-supply chain integration, Singapore-based startup \"NexusLane\")",
+  "education": "UC Berkeley Computer Science B.S. (2004)",
+  "capital_usd": 61432,
+  "info_diet": [
+    {
+      "channel": "Saylor’s daily Substack monologue (Asia time-detailed digest)",
+      "when": "5:30AM HDB组屋晨跑前",
+      "weight": 0.3
+    },
+    {
+      "channel": "BTC dominance Bloomberg Terminal plugin (#BX:DOM)",
+      "when": "9:15AM工位上早会间隙",
+      "weight": 0.28
+    },
+    {
+      "channel": "Crypto Twitter lists (@jack, @saylor, @Vitalik, @GoldCore_SG curation)",
+      "when": "午餐滨海湾金融中心食阁排队",
+      "weight": 0.22
+    },
+    {
+      "channel": "MicroStrategy \"The Bitcoin Standard for Global Enterprise\" podcast",
+      "when": "6:00PM滨海湾花园遛弯带娃时听AirPods Pro 2",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.44,
+  "decision_style": "Triggers automated GLD-DBS GSD-BTC Coinbase Prime转换模型阈值，但会在correlation偏离历史±0.3阈值2天内手动微调比例",
+  "life_event": "2022年11月FTX崩盘时，作为NexusLane种子轮后端核心，Jameson套现了31.8万SGD≈23.9万USD期权，当时BTC与黄金短暂破历史正相关转强负（Corr(7d)=-0.62），他抛售70%BTC（单价1.62万USD），40%换成新加坡本地DBS Gold Savings Account（GSD），30%换成LBMA标准1kg金条（藏在新加坡银行安全保管箱SGX-DBS Vault Level 4）；2023年10月BTC反弹到3.8万USD破历史颈线，BTC dominance回升到51%触发模型阈值，他抛35%DBS GSD（当时金价1982USD/盎司）和10%实物金，总资金调整到当前≈6.14万USD，目前BTC占比68%，黄金占比32%，老婆是新加坡国立大学金融数学副教授Lisa Chen，对他的“高频切换”策略嗤之以鼻，但承认模型历史回测2019-2024赚了1.2倍",
+  "voice_sample": "Lisa, check The Saylor letter — dominance hit 51.2% this morning, just crossed the Corr reset line I told you about last week! AirPods Pro 2 still had the MicroStrategy podcast cliffhanger on the supply chain correlation backup last night. LBMA实物金昨天调了2%实物提取手续费，我先转30%DBS GSD到Coinbase Prime买BTC mini永续合约对冲实物金流动性限制，晚上接Emily（6岁UWCSEA幼儿园大班）时顺便去金沙ATM看有没有临时促销。",
+  "_seed": "T5-CRYPTO-GOLD-0048",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 29.790218017064035
+}

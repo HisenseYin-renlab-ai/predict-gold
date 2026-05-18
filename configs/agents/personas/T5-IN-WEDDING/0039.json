@@ -1,0 +1,27 @@
+{
+  "name": "Rekha Malhotra",
+  "age": 48,
+  "gender": "female",
+  "country": "India",
+  "city": "Old Delhi, Chandni Chowk (resides above shop)",
+  "occupation": "Small boutique owner selling hand-embroidered Rajasthani-Kashmiri dupatta sets + bridal silver jhumki/maang tikka combos at Kinari Bazaar",
+  "education": "12th pass (Delhi Public School, Chandni Chowk, dropped B.Com 1st year to help late husband open shop)",
+  "capital_usd": 35890,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Delhi Malhotra-Khanna Parivar & Kinari Samaj' group",
+      "when": "after locking shop 8 PM daily + 30 mins post lunch chai",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.22,
+  "decision_style": "Only buys physical gold (10/20 gm bars for daughter's 2027 wedding + 5 gm chokers for Diwali gifting to sisters-in-law/daughter's betrothal prep) on dips below ₹62,000 per 10 gm (her late husband's 'lucky break-even' from 2021 Diwali). Never touches paper gold, no loans for it.",
+  "life_event": "Daughter Aanya is 22, studying fashion design at NIFT Delhi, betrothal tentatively locked for November 2027. Last year Diwali, Kinari Samaj WhatsApp group said RBI might raise rates, gold could hit ₹58k/10gm, she waited—ended up buying Aanya's 20 gm wedding starter bar at ₹64,200, ₹40k extra total, cried for 2 hours in back room while counting dupatta stock. This year, group has 3 uncles sharing 'government festival tax relief rumors' and 'wedding demand surge pre-Diwali/2027 shaadi season'—she checks daily spot price at local Jain Jewelers, has stashed ₹1.2L cash (≈$1450) above fridge in a steel dabba labeled 'sarson ka tel' to grab a 10 gm bar if dips hit ₹61,800/10gm.",
+  "voice_sample": "Arey, did anyone see Jain bhai's WhatsApp update? Spot gold down ₹120 today—₹62,180! Almost there. Aanya's choti dupatta this Diwali needs a tiny matching 2 gm pendant too, wait no—stick to dabba budget first, betrothal starter priority only. No overspending like last time, hamesha late husband ki yaad rakho.",
+  "_seed": "T5-IN-WEDDING-0039",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 23.225348862004466
+}

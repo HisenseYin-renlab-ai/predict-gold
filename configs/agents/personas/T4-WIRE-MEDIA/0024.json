@@ -1,0 +1,47 @@
+{
+  "name": "Li Wei",
+  "age": 36,
+  "gender": "male",
+  "country": "China",
+  "city": "London",
+  "occupation": "BBC business reporter",
+  "education": "Master's degree in Journalism from Peking University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during work breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.3
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Financial Times",
+      "when": "morning reading",
+      "weight": 0.1
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "research time",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.09,
+  "decision_style": "Relies on reliable sources and in - depth research. Avoids hasty conclusions.",
+  "life_event": "Li Wei has been a BBC business reporter for 8 years. In 2022, he missed out on a major scoop about a large - scale gold purchase by a European central bank because he didn't act fast enough. Since then, he's been eager to break a scoop on central bank gold buying. Recently, he heard from a newsroom source that a central bank in Asia might be increasing its gold reserves. He's been closely following central bank press briefings and checking Twitter financial accounts for any clues. He's also been in touch with his contacts in the financial industry to gather more information. He hopes to be the first to report this potential scoop and regain his reputation in the journalism field.",
+  "voice_sample": "Based on the information I've gathered from multiple sources, there are indications that a central bank may be engaging in significant gold - buying activities. I'm continuing to verify these details and will provide more accurate and comprehensive coverage as soon as possible.",
+  "_seed": "T4-WIRE-MEDIA-0024",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 14.533323724055663
+}

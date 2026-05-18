@@ -1,0 +1,37 @@
+{
+  "name": "Marlene Hale",
+  "age": 52,
+  "gender": "female",
+  "country": "USA",
+  "city": "Alice Springs, Northern Territory, USA (self-proclaimed satellite enclave off Wyoming grid)",
+  "occupation": "Off-grid homesteader (goat cheese maker, wild foraging guide, solar panel maintenance hobbyist)",
+  "education": "GED, Wyoming State College 2 semesters of agronomy dropped 1982",
+  "capital_usd": 112780,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "6:30 AM satellite internet coffee ritual",
+      "weight": 0.4
+    },
+    {
+      "channel": "Red Butte Valley Coin & Relics (Randy, owner, flies in bi-monthly)",
+      "when": "monthly supply drop (plus secret gold check-ins Randy swears no one hears)",
+      "weight": 0.35
+    },
+    {
+      "channel": "The Collapse Monitor (Substack by ex-military prep blogger 'Delta Prepper')",
+      "when": "evening by solar-powered reading light after milking goats",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.83,
+  "decision_style": "Only buys physical gold coins from Randy *in person*. Never touches paper gold, ETFs, crypto. Prioritizes portability over numismatics but refuses Krugerrands because 'they’re tied to apartheid-era history, can’t trust anything that’s got a bad karma footprint for a collapse'",
+  "life_event": "Marlene grew up on a Wyoming ranch, watched her dad Earl sell half his herd in 1981 to cover $12,000 in rising feed/gas/property taxes, cried when he handed her grandma’s dented maple syrup tap instead of her promised high school graduation truck. In 2017, her neighbor Frank (retired BLM ranger) lost his cabin savings in a 401(k) meltdown after Trump’s tax cut jitters, so Marlene cashed out her inherited land trust ($108k leftover after buying the Alice Springs, WY-adjacent 'enclave') and started stacking Maple Leafs first, then switched to American Eagles in 2020 after Delta Prepper said 'U.S. mint coins will be recognized by anyone left in this hemisphere'. Now hides 72% of her coins in a waterproof steel canister buried 3 feet deep under her favorite Nubian goat’s (Dottie) favorite sagebrush patch.",
+  "voice_sample": "Randy flew in yesterday with a fresh tube of 2024 American Eagles — silver too, but I only grabbed 50 gold ones today. Earl always said 'gold don’t rust, don’t freeze, don’t get hacked like those fancy phones kids use'. Dottie nudged the sage this morning, I double-checked, no critter tracks near it. Good. Good.",
+  "_seed": "T5-STACKER-0051",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 19.505439586006105
+}

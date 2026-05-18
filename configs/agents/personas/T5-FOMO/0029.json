@@ -1,0 +1,37 @@
+{
+  "name": "Jake Marquez",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bakersfield, CA",
+  "occupation": "U.S. Marine Corps infantry veteran (10% VA disability, left knee半月板三度撕裂)+Home Depot夜场建材区兼职安保",
+  "education": "Bakersfield High School graduate + U.S. Marine Corps Infantry School (Camp Pendleton, 2018)+Bakersfield College welding certificate dropout",
+  "capital_usd": 6388,
+  "info_diet": [
+    {
+      "channel": "Marines Traders Collective (Telegram group,拉他进群的是陆战队老侦察排战友Miguel Gutierrez)",
+      "when": "VA理疗间隙/睡前躺在床上刷",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "蹲坑/建材区午休啃三明治",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC Squawk Box Daily Recap (podcast,晨跑/开车去兼职听)",
+      "when": "碎片时间",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.44,
+  "decision_style": "看Marines Traders Collective喊的单或者rWSB绿箭红箭速冲，倾向于3倍杠杆黄金ETF期权/现货基金，持仓不超过3天除非深度套牢",
+  "life_event": "2022年11月因左膝旧伤退役，每月VA残疾金$1247，兼职Home Depot夜场建材区时薪$21，到2023年6月攒了约$7864。2023年7月陪Miguel在Bakersfield市中心的El Tejano酒吧看《大空头》蓝光原盘重映的酒吧活动，Miguel拍着大腿喊“黄金是下一个反向CDO，冲美元霸权懂不懂”，回家刷Telegram群看到前情报兵群主晒了UGLD（3倍黄金ETF）2周翻4.7倍的交割单，WSB当天也有个顶到前89的DD贴《Just watched The Big Short, UGLD is my Christian Bale bet 🚀🦅》，当晚11点多直接梭了$4100进去，结果7月26日美联储加息25bp，黄金跌1.17%，UGLD跌停前割肉，亏了$1476，对着膝盖支具骂了Miguel半小时语音，第二天Miguel转了$200红包道歉，现在每天蹲点等信号补仓回本。",
+  "voice_sample": "Marines Traders Collective刚发Powell July可能鸽！Gutierrez也跟着喊UGLD call！Let’s f**king ride this reverse CDO wave to Christian Bale’s level 😤🚀",
+  "_seed": "T5-FOMO-0029",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 35.607077099964954
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 70,
+  "gender": "male",
+  "country": "USA",
+  "city": "Kansas City",
+  "occupation": "Federal Reserve Vice Chair",
+  "education": "PhD in Economics from Harvard University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "WSJ",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before FOMC meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.0,
+  "decision_style": "Relies on comprehensive economic data and in - depth analysis. Makes decisions based on long - term economic stability rather than short - term market fluctuations.",
+  "life_event": "In 2024, Harold Thompson joined the Federal Reserve as the Vice Chair. He's eager to build a solid market reputation. During his first few months, he spent countless hours poring over FOMC pre - meeting docs and internal Fed staff economic briefings. In a recent high - profile speech, he emphasized the importance of maintaining a balanced approach to monetary policy. His remarks were closely watched by Wall Street. A few weeks ago, he participated in a panel discussion where he shared his views on inflation and interest rates. His measured and well - informed statements have started to gain respect in the financial community, but he knows he has a long way to go to fully establish his credibility.",
+  "voice_sample": "We must base our decisions on solid economic data. The path forward requires a careful and balanced approach to ensure long - term economic stability.",
+  "_seed": "T1-FED-MEMBER-0013",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 15.57811154902447
+}

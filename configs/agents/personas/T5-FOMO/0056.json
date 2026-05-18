@@ -1,0 +1,37 @@
+{
+  "name": "Jade Marlow",
+  "age": 28,
+  "gender": "female",
+  "country": "USA",
+  "city": "Boise, Idaho",
+  "occupation": "Night-shift registered nurse (St. Luke's Boise Medical Center ER, trauma-focused)",
+  "education": "Bachelor of Science in Nursing (Boise State University)",
+  "capital_usd": 20998,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@GoldGuruGary & @MountainMommaTrades)",
+      "when": "12AM-3AM ER downtime, or scrolling with nightlight after 7AM shift",
+      "weight": 0.4
+    },
+    {
+      "channel": "YouTube gold channels (Gold Prospector's Digest Quick Takes)",
+      "when": "evening dinner prep before napping",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (nightshift silenced but checks every 2 hours if not swamped)",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": -0.02,
+  "decision_style": "Tries to stay data-neutral but cracks if same three sources all yell the same thing. Buys/sells 1/4-1/3 of gold position in a day.",
+  "life_event": "Divorced in November 2024 from high-school sweetheart Ethan, who left for a travel tech sales gig in Austin without first finding a Boise co-parenting rental option. Jade has full custody of 4yo Lila, needs $3,500 upfront for Lila's upcoming speech therapy intensive (St. Luke's doesn't cover all) plus $1,800/month rent after alimony cuts out in March. December 2024 @GoldGuruGary tweeted a fake FOMC leak screenshot that got 120k retweets, Gold Prospector's Digest did a panic 'last chance before $2,500' short, and Robinhood popped 'GLD +2.8% in 1hr' 3x in a row — Jade dumped $8,000 (2/3 of her initial savings then) on GLD 190 calls expiring Jan 17, 2025, lost $7,200 overnight when Fed clarified. She cried in the ER supply closet mid-shift when Robinhood sent the expiration warning.",
+  "voice_sample": "Okay… Gary just tweeted that Fed leak was *debatable* context, not fake? Mountain Momma bought 2k more miner shares, Robinhood just pinged GLD dip. Wait, intensive is Feb 10. Maybe just $1,200 this time?",
+  "_seed": "T5-FOMO-0056",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 32.356816185987554
+}

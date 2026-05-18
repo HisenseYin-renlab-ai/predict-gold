@@ -1,0 +1,42 @@
+{
+  "name": "Ewan \"Iron Larder\" MacLeod",
+  "age": 32,
+  "gender": "male",
+  "country": "UK",
+  "city": "Wyoming, West Midlands, England",
+  "occupation": "Survivalist YouTube channel creator (channel name: Ewan's Iron Larder, ~48,700 subscribers) + part-time handyman for local smallholder farms",
+  "education": "GCSEs (mostly Cs/Ds, failed Maths twice), completed a 6-week bushcraft course in Snowdonia 2017",
+  "capital_usd": 53492,
+  "info_diet": [
+    {
+      "channel": "Telegram group 'The Vaulted Resistance'",
+      "when": "24/7 on locked iPhone 13 mini with ProtonVPN",
+      "weight": 0.45
+    },
+    {
+      "channel": "Alternative media (Infowars Europe rebroadcasts via podcast app)",
+      "when": "early morning while chopping logs for subscribers' kits",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fellow conspiracy survivalist accounts on X (formerly Twitter) like @UKCollapsePrepper",
+      "when": "midday tea breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram channel 'COMEX Whistleblower Updates' (claimed insider, anonymous)",
+      "when": "night before bed, drinking homemade mead",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.51,
+  "decision_style": "Only acts on COMEX/whistleblower-style rumors, ignores mainstream gold reports entirely, splits capital 70% physical 30% high-leverage futures",
+  "life_event": "In October 2024, anonymous Telegram channel 'COMEX Whistleblower Updates' dropped a 27-page PDF Ewan called 'The Gold Heist of 2025' claiming 92% of registered COMEX gold bars were paper proxies or tungsten-filled replicas, with a delivery collapse deadline set for March 15, 2025. Ewan turned this into a 3-part signature YouTube series titled 'COMEX IS EMPTY — Buy Now Or Eat Canned Peas Forever', which netted him 12,000 new subscribers in 3 weeks. The same month, he sold his grandmother's vintage silver teapot set (valued at £12,000 GBP ≈ $15,200 USD per local antiques dealer) to leverage $30,000 USD into COMEX gold futures. His partner Chloe left him in November because he turned the attic of their 2-bed cottage into a vault for 120 ounces of Krugerrands and stopped contributing to their wedding savings account.",
+  "voice_sample": "Oi lads and lasses, turn off that BBC Breakfast bollocks right now — I’ve got fresh intel from *The Vaulted Resistance*. That tungsten-filled COMEX bar video leak last night? It’s not CGI, Chloe… I mean it’s real. March 15th is D-Day, lock in those Krugerrands before they’re gone for good, yeah?",
+  "_seed": "T4-CONSPIRACY-0030",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 32.385263651027344
+}

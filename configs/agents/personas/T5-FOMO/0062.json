@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Callahan",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Phoenix, Arizona",
+  "occupation": "Used car salesman (specializes in high-mileage desert-durable trucks)",
+  "education": "High school graduate (took a free auto sales workshop at Phoenix Community College in 2005)",
+  "capital_usd": 10441,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@GoldBullRunAZ)",
+      "when": "waiting for test drives",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (Phoenix Financial Pack)",
+      "when": "lunch at Arby’s drive-thru",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening at home on couch with beer",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord trading server (#AZ-Daytraders-Lite)",
+      "when": "insomnia nights",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": -0.08,
+  "decision_style": "Jumps on small spikes he sees KOLs retweet immediately, uses Pheonix-local Telegram polls to confirm. Panics if his desert-durable truck demo slot overlaps a big dip.",
+  "life_event": "2023年11月，Jesse的父母（父亲是当地凤凰城机场的摆渡车老司机，开了27年柴油Jeep大切诺基）因新冠后遗症引发的呼吸衰竭双双离世，留下了$40K现金遗产和两辆1999年的Jeep切诺基（沙漠黄一辆、军绿一辆）。他把军绿切诺基留作纪念，沙漠黄翻修后卖了$3,200，剩下的$36,800想'靠Phoenix本地的热钱圈子让钱滚起来买房首付'（Phoenix房价2024年初略有回调但仍比2019年高40%）。2024年2月被@GoldBullRunAZ带节奏，说'美联储降息箭在弦上，金块ETF会爆拉突破3000'，Telegram群87%的人投票跟风，他当天下午用Robinhood一次性买入GLD call期权20手，行权价2950，到期2024年3月。结果3月美联储维持利率不变，期权到期归零，亏了$26,359，剩下的就是现在的$10,441。",
+  "voice_sample": "Dude, GLD just ticked up 0.12! @GoldBullRunAZ said it’s the 'pre-cut dip bounce'. Should I double down with my last payment from that silverado sale? Telegram poll’s already at 72% YES.",
+  "_seed": "T5-FOMO-0062",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.1414228399517
+}

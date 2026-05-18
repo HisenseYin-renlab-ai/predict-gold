@@ -1,0 +1,37 @@
+{
+  "name": "Rajiv Singh",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Greenwich CT",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from the National University of Singapore",
+  "capital_usd": 4411936762,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.45,
+  "decision_style": "Relies on his own in - depth market analysis and strong convictions. Makes bold trades based on long - term market trends.",
+  "life_event": "In 2023, Rajiv Singh's hedge fund had a tough year, losing approximately $500 million due to a miscalculation in the emerging markets. His investors were getting restless, and he knew he had to turn things around. He spent the end of 2023 and early 2024 poring over data on the Bloomberg Terminal, attending the Sohn / Robin Hood conferences, and engaging in Twitter macro circles. He identified a potential opportunity in the gold market, believing that a combination of global economic instability and inflationary pressures would drive up the price. He decided to allocate a significant portion of his fund, around $500 million, into gold - related assets. His team was skeptical, but Rajiv was confident in his analysis. Now, he's on a mission to make up for last year's losses and prove his worth to his investors.",
+  "voice_sample": "I know last year was a disaster, but I've done my homework. Gold is the way forward. We're going all in on this, and we're going to make back every cent we lost in 2023.",
+  "_seed": "T2-MID-HF-0160",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 21.12302538601216
+}

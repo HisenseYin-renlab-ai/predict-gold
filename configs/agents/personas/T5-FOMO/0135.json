@@ -1,0 +1,37 @@
+{
+  "name": "Jackson \"Jax\" O'Leary",
+  "age": 36,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Boise, Idaho, USA",
+  "occupation": "Hospital orderly",
+  "education": "Melbourne TAFE Certificate III in Health Services Assistance",
+  "capital_usd": 21012,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiff, @GoldSilverProsAU)",
+      "when": "12-hour night shift meal/rest breaks",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (@aussie_fin_stack)",
+      "when": "early morning commute via bike",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets (/wsb/ and /wsb_underdogs/ subchannels)",
+      "when": "post-shift shower beer on couch",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.57,
+  "decision_style": "Immediate YOLO trades on viral KOL/TikTok/WSB mentions; ignores stop-losses thinking he’s \"riding the trend like Baum in The Big Short\"",
+  "life_event": "Jax 2021年从墨尔本疫情后的封锁中逃到美国爱达荷州Boise投奔护士姐姐Lila，入职医院当夜班orderly。同年圣诞节姐姐带他去市中心复古影院看《大空头》重映，他拍大腿喊自己“搞懂了央行和市场泡沫的关系”，专门盯能“压注美元/美股崩溃”的资产。2022年9月@PeterSchiff在Twitter疯狂联动@GoldSilverProsAU唱衰美联储超预期加息，aussie_fin_stack的TikTok直播晒了10手GLD看涨期权赚$7k AUD的截图，当晚他转了$17000到Robinhood直接买20手2023年3月2200的call，结果到12月美联储还在暴力加息，GLD从1852跌到1719，期权价值只剩$870，近$16k灰飞烟灭。剩下的$5k不敢碰，但最近@GoldSilverProsAU转发澳联储暂停加息的新闻后，他又开始研究Robinhood的mini gold futures想“回本翻番”",
+  "voice_sample": "Mate, Schiff’s been tweetin’ nonstop about Down Under’s pause spillin’ to Fed cuts! WSB’s /wsb_underdogs/ is blowin’ up with GLD calls under $20! Last time I thought I was Baum junior but got rekt, but this time the vibe’s SO different! Gonna YOLO half my remaining $5k on mini futures by midnight shift end! 🦘💰🐂",
+  "_seed": "T5-FOMO-0135",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 37.81245587405283
+}

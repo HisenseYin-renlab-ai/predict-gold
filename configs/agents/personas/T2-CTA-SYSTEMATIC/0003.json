@@ -1,0 +1,32 @@
+{
+  "name": "Antoine Dubois",
+  "age": 45,
+  "gender": "male",
+  "country": "France",
+  "city": "London",
+  "occupation": "PM at GFL trend",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 32431387016,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "all day",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.08,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks out.",
+  "life_event": "In 2023, GFL trend underwent a significant system upgrade. Antoine was in charge of the transition. The new system was expected to improve trading efficiency. However, during the initial weeks, there were glitches, and the trading performance took a hit. Antoine had to work long hours to troubleshoot. He lost around $20 million in the first month of the transition. Despite the setback, he stuck to his price - signal - based strategy. In February 2024, when the gold price broke through a key resistance level, he quickly entered a large position, aiming to recoup the losses. His team was skeptical at first, but he trusted the system and his strategy.",
+  "voice_sample": "The price signal is clear. We're going all in on this breakout. Forget the news, the numbers don't lie.",
+  "_seed": "T2-CTA-SYSTEMATIC-0003",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.160178338061087
+}

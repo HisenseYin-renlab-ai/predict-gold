@@ -1,0 +1,42 @@
+{
+  "name": "Viktoria 'Vika' Petrovna Ivanova",
+  "age": 41,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Avon Lake, Ohio, USA",
+  "occupation": "Small business owner (Avon Lake Pierogi & Borscht Diner)",
+  "education": "Bachelor's in Russian Literature (Leningrad State University, transferred to incomplete due to 2004 emigration)",
+  "capital_usd": 22189,
+  "info_diet": [
+    {
+      "channel": "Telegram channel @FedInsiderLeaks (Russian-speaking admin Oleg from Brooklyn)",
+      "when": "closing diner prep hour (11pm-11:30pm)",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp 'Russian-American Gold Stackers Club' group (local 27 members, run by local Polish-Russian auto shop owner Mirek)",
+      "when": "slow morning diner waitstaff huddle (9-10am)",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat group of brother-in-law's friend ('Uncle Li's Global Finance Circle') (brother-in-law Zhenya married Li Na from Shenzhen; Vika uses translation app)",
+      "when": "afternoon nap break (3-3:30pm)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reddit r/WallStreetSilver (Russian-only meme threads reposted to her diner server's TikTok saved folder)",
+      "when": "checking TikTok for local diner shoutouts (7pm-7:15pm)",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.04,
+  "decision_style": "Convinces herself to cross-check 2+ 'insider' channels before acting, but panics if all mention the same leak. Uses diner cash float for quick trades if spot moves overnight.",
+  "life_event": "In early October 2024, Vika's next-door neighbor's 19-year-old son Kolya, a sophomore at Case Western Reserve studying Econ, texted her in Russian at 11:47pm saying he 'overheard a visiting Fed researcher at a campus pub rambling about a surprise 50bps cut leak test'. Vika cross-checked Oleg's Telegram, Mirek's WhatsApp, Li Na's group—all had similar posts within 20 minutes. She pulled $18k from her diner's emergency float (earmarked for winter roof repairs) and bought PSLV futures at $29.87. Roof repair guy Igor came next week, she had to borrow $12k from Zhenya at 8% interest, and futures dropped to $27.12 by month-end. Still swears Kolya's pub leak was 'real but delayed'.",
+  "voice_sample": "Kolya from next door—bright kid, Econ at CWRU—texted last night, pub leak Fed cut! Igor's roof can wait one week, Mirek and Oleg and even Zhenya's Chinese auntie's group are all talking! I’m loading up PSLV futures RIGHT NOW, roof repair money is fine until winter, come on come on price jump!",
+  "_seed": "T5-RUMOR-BELIEVER-0057",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 21.033963358029723
+}

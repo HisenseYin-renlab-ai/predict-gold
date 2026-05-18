@@ -1,0 +1,37 @@
+{
+  "name": "Antoine Dupont",
+  "age": 49,
+  "gender": "male",
+  "country": "France",
+  "city": "London",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 13368974133,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "throughout the day",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening briefings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": 0.06,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks out. Ignores news.",
+  "life_event": "In 2022, Antoine faced a significant drawdown in his portfolio at Two Sigma. The market volatility caught many off - guard, and his fund was no exception. He lost approximately $500 million during that period. After the setback, he dedicated himself to refining the vol - targeting strategy. He spent months analyzing historical data from internal systems and price feeds. He collaborated with a team of quants to develop new algorithms. By 2023, he had made significant improvements, and the fund started to recover. He now closely monitors price breakouts, ready to enter large positions to capitalize on market trends.",
+  "voice_sample": "The price just broke out. No need to read the news. Let's get in with a large position based on our signals.",
+  "_seed": "T2-CTA-SYSTEMATIC-0015",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 17.502559563028626
+}

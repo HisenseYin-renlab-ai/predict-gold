@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Thompson",
+  "age": 40,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto",
+  "occupation": "Substack macro writer (Lyn Alden-style)",
+  "education": "Master's degree in Economics from the University of Toronto",
+  "capital_usd": 969914,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.3
+    },
+    {
+      "channel": "academic papers",
+      "when": "research time",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "monitoring market",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.03,
+  "decision_style": "Makes investment decisions based on in - depth research and analysis, not easily influenced by market trends.",
+  "life_event": "In 2024, Ethan Thompson, a well - known Substack macro writer, was invited to give a paid speaking gig at a central bank conference. During his speech, he presented his in - depth analysis of the gold market, backed by academic research and real - time data from FT and Bloomberg. He had been researching the macroeconomic factors affecting gold prices for months. After the conference, he received positive feedback from many central bank officials. However, his investment in gold - related assets, about $100,000, didn't yield the expected returns due to sudden market fluctuations. Despite this setback, he remains confident in his analysis and continues to write on Substack to share his insights.",
+  "voice_sample": "Based on the data from FT and academic research, we can see that the gold market is influenced by multiple macroeconomic factors. While short - term fluctuations can be unpredictable, in the long run, the fundamentals suggest a certain trend. We need to analyze the evidence carefully before making any investment decisions.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0000",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 18.42307957401499
+}

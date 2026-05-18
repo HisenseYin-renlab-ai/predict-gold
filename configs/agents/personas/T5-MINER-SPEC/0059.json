@@ -1,0 +1,37 @@
+{
+  "name": "Ethan MacLeod",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Las Vegas, Nevada (Clark County)",
+  "occupation": "Harry Reid International Airport South Cargo Complex Swift Transportation forklift operator (night shift, full-time)",
+  "education": "St. Clair College Toronto forklift certification + Grade 12 dropout from Thunder Bay, Ontario",
+  "capital_usd": 49612,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "10pm–1am after Melanie puts Lila/Noah to sleep",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter mining analyst @GoldBugWSB (1.2M followers)",
+      "when": "30min pre-shift coffee at cargo terminal Dunkin'",
+      "weight": 0.35
+    },
+    {
+      "channel": "Webull alerts",
+      "when": "in waterproof phone sleeve on forklift during 10min breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.03,
+  "decision_style": "Chases momentum from WSB/short analyst threads; rides 3x volatility but often top-taps 20% gains then panic-sells 40% drops 3 days later; treats deposits like bonus shift overtime",
+  "life_event": "Ontario-raised Thunder Bay boy, moved to Vegas 2022 with substitute wife Melanie (4yo Lila,7yo Noah) for 2x Swift pay to save Henderson starter home downpayment. 2023 Oct u/JetFueledJNUG on WSB posted Barrick Gold's supposed El Dorado Hills near-Las Vegas leak, Ethan borrowed $18k from CITI pre-approved line + $12k from IRS 2022 casino night shift/side gig tax refund, dumped 60k (original 30k savings included) into JNUG/NUGT split β bet. Raj (brown Punjabi co-worker night lead) followed, put $8k in. First week JNUG popped 22%, Ethan sold 1/3 to pay CITI 10% interest early, bragged to Raj. Next day Barrick CEO called leak 'drill contamination', JNUG crashed 41%; Ethan dumped half remaining (now 39k) out of fear Raj got fired last week for missing crate inventory check because he watched alerts all night. Now Henderson downpayment fund is stuck at $49,612, no raise in sight.",
+  "voice_sample": "Yo Raj—Webull just pinged JNUG up 8%! No drill leak, just @GoldBugWSB dropping Fed pause pivot draft snippet leak—you still got that extra $2k from last overtime pallet push? C'mon ride this quick beta pop before the suits squash it again.",
+  "_seed": "T5-MINER-SPEC-0059",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 32.64232106599957
+}

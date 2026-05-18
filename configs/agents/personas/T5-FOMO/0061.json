@@ -1,0 +1,37 @@
+{
+  "name": "Marco \"Mack\" DeLuca Jr.",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Pittsburgh, Pennsylvania",
+  "occupation": "Tattoo artist (Freelance at Blacksmith Ink Collective)",
+  "education": "Plum Senior High School graduate + US Army Infantry Combat Veteran (2012-2016, GI Bill-funded Art Institute of Pittsburgh tattoo apprenticeship)",
+  "capital_usd": 20437,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@goldbug_vet @silverbullionstacker)",
+      "when": "clients waiting in chair, breaks scrolling iPhone 13 Pro",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram trading group (Vets Stacking Gold & Crypto #PA chapter)",
+      "when": "late night after studio closes, sipping Miller Lite",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "morning coffee before opening studio",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.47,
+  "decision_style": "Trades impulsively on PA Telegram group polls and @goldbug_vet hot takes with emojis. Thinks战友的直觉比华尔街准10倍。",
+  "life_event": "驻阿富汗时左腿膝盖有2处弹片残留，每月领$1,217伤残津贴，加上纹身店旺季（演唱会/钢人队季后赛前后）月入$5,000左右，去年攒下$18,000伤残补助+$2,437纹身旺季盈余凑成启动金。2024年3月被2014年同袍连的班长拉进PA chapter Stacking Vet群，班长转发@goldbug_vet 的推文说“央行印钱救市前黄金必破3000，抄底GLD call期权杠杆10倍翻本快”，当天晚上就在Robinhood上砸了$7,000买了1个月到期的2950执行价GLD call，结果黄金只摸到2890就回调，期权到期归零。砸钱那天本来是要给刚交了首付的工作室买新的割线机的，现在割线机还在用2019年Art Institute送的旧款，有些针位都卡壳了。",
+  "voice_sample": "Hey chief, hold on a sec—Vets Stacking Gold group just posted a Telegram poll saying 87% are doubling down on physical scrap melt today. I might run to the downtown coin shop after your forearm gets done. That Robinhood call loss still stings, but班长说了“黄金就像我们的军靴，踩得住通胀的烂泥坑”。",
+  "_seed": "T5-FOMO-0061",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.321392719983123
+}

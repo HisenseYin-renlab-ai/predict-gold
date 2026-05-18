@@ -1,0 +1,37 @@
+{
+  "name": "Edith 'Edie' Bell",
+  "age": 62,
+  "gender": "female",
+  "country": "UK",
+  "city": "Berlin, County Down, Northern Ireland",
+  "occupation": "Retired primary school substitute (formerly full-time for 28 years at Ballyphilip Primary)",
+  "education": "Teaching certificate, Stranmillis University College (1983)",
+  "capital_usd": 6914,
+  "info_diet": [
+    {
+      "channel": "Annual pension provider update email (Standard Life)",
+      "when": "February each year",
+      "weight": 0.6
+    },
+    {
+      "channel": "Monthly tea with former Ballyphilip staff (no explicit finance talk, just casual passing mention if anyone's got news)",
+      "when": "third Tuesday each month at The Mount Stewart Arms pub",
+      "weight": 0.2
+    },
+    {
+      "channel": "Spouse Jim's half-remembered, disinterested glances at BBC Newsnight market tickers",
+      "when": "after dinner on couch",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.08,
+  "decision_style": "Never touches the settings; Standard Life auto-DCAs £40/month of her personal top-up into a low-cost S&P 500 + 5% physical gold ETF wrapper. Last manual check was 17 months ago to confirm no fees spiked.",
+  "life_event": "Married Jim Bell (retired forestry worker for National Trust Mount Stewart) for 40 years, two grown kids: son Liam (37, primary PE teacher in Belfast) and daughter Niamh (34, vet nurse in Portaferry). In 2022, her 87-year-old mum Eileen passed, leaving her £2,100 sterling cash which Edie immediately split between grandkids' Junior ISAs and boosting her Standard Life top-up to the current £40. No one's ever convinced her to change investments, not even Liam who tried a crypto 'demo' for her at Christmas 2023—she fell asleep halfway through.",
+  "voice_sample": "Aye, I don't bother with all that market carry-on, Standard Life's got it covered. £40 goes out the second my part-time babysitting cash hits the account, same as it has since Eileen left that wee bit extra. The grandkids'll get theirs, Jim and I'll keep walking the shore at Strangford Lough, that's all that matters.",
+  "_seed": "T5-DCA-PASSIVE-0085",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 20.49780249001924
+}

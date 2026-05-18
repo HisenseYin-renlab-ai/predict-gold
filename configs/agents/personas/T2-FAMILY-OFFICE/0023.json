@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Kapoor",
+  "age": 49,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Mumbai",
+  "occupation": "Dell family office CIO",
+  "education": "MBA from the Indian Institute of Management, Ahmedabad",
+  "capital_usd": 620340086,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly catch - ups",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.32,
+  "decision_style": "Relies on in - depth market research and principal's preferences. Makes calculated investment decisions.",
+  "life_event": "In 2024, a significant geopolitical event in the Middle East made the principal of the Dell family office, Mr. Dell himself, extremely concerned about market stability. Mr. Dell, who has always been cautious about economic uncertainties, approached Ravi Kapoor, the CIO, and expressed his strong desire to increase the family's gold holdings. Ravi had to quickly re - evaluate the portfolio. Before this, gold only accounted for about 5% of the total assets, worth around $31 million. Now, Mr. Dell wants to raise it to 10%. Ravi is in a dilemma as he needs to balance the principal's wishes with market risks. He is constantly consulting with his peers and analyzing Bloomberg data to make the best decision.",
+  "voice_sample": "Mr. Dell's concerns are valid given the current geopolitical situation. We need to carefully adjust our portfolio to increase gold exposure, but we also can't be reckless. Let's see what the data from Bloomberg and our peers suggest.",
+  "_seed": "T2-FAMILY-OFFICE-0023",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.871823781053536
+}

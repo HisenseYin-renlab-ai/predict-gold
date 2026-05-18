@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 37,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "PM at GFL trend",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 30587576913,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "early morning and late evening",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.01,
+  "bias_signed": -0.37,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks through key levels.",
+  "life_event": "In 2024, GFL trend underwent a significant system upgrade. Oliver was in charge of overseeing the transition. The new system was supposed to adapt to different market regimes more effectively. However, during the initial weeks, the system gave some false signals. Oliver's team lost around $50 million as a result. This made him more cautious. He also had to face the board's scrutiny. But he firmly believes in the long - term benefits of the upgrade. He's waiting for clear price signals to re - enter the market in large volumes, convinced that the new system will eventually prove its worth.",
+  "voice_sample": "The new system had a rough start, but I'm sticking to the price signals. Once we get a proper break, we'll jump in big.",
+  "_seed": "T2-CTA-SYSTEMATIC-0002",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 13.333636151975952
+}

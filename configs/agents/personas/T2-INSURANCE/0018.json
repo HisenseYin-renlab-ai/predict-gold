@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "Senior PM at AIG",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 11617717838,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly reviews",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.08,
+  "decision_style": "Makes slow, long - term allocation decisions based on internal research and actuarial models, ignoring short - term market fluctuations.",
+  "life_event": "Harold Thompson has been with AIG for over 35 years. After the 2022 inflation shock, he led the team to increase the company's gold allocation. His decision was based on in - depth internal research and actuarial models. Before the shock, gold made up about 5% of the portfolio. Harold gradually increased it to 8% over a period of 18 months. In 2023, during a market downturn, many were panicking, but Harold remained calm, knowing the long - term value of gold. His colleagues often seek his advice, and he's respected for his steady hand in asset allocation. This increase in gold has provided a stable buffer against market volatility for AIG's portfolio.",
+  "voice_sample": "Look, we're in this for the long haul. The 2022 inflation was a wake - up call. We adjusted our gold allocation based on solid research. Short - term ups and downs don't matter. We'll stay the course.",
+  "_seed": "T2-INSURANCE-0018",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 16.451250287005678
+}

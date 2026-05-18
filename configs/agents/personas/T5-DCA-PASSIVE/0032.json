@@ -1,0 +1,37 @@
+{
+  "name": "Margaret 'Meg' Morrison",
+  "age": 42,
+  "gender": "female",
+  "country": "USA",
+  "city": "Berlin, New Hampshire",
+  "occupation": "6th-grade Special Education Paraprofessional/Lead Teacher for Life Skills (same Berlin Middle School for 19 years)",
+  "education": "Associate of Science in Special Education (White Mountains Community College, 2003)",
+  "capital_usd": 18599,
+  "info_diet": [
+    {
+      "channel": "IRS Form 1040 Schedule A (yearly inflation adjustments check)",
+      "when": "January tax prep marathon with dad",
+      "weight": 0.4
+    },
+    {
+      "channel": "NH Public Radio Marketplace snippet on WMUR-AM car radio (only when waiting for school bus late arrival)",
+      "when": "sporadic bus duty overlaps",
+      "weight": 0.3
+    },
+    {
+      "channel": "Vanguard secure app quarterly summary email auto-opened",
+      "when": "Sunday morning with oatmeal after kids’ hockey",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.04,
+  "decision_style": "Never checks GLD/IAU charts mid-month/quarter. Auto-set $79/month GLD fractional share DCA (exact split with life skills snack budget leftover) via Vanguard Roth IRA in 2021. Only action ever: paused 2 months summer 2022 when fridge died and used snack leftover $158 for repair parts. Re-started same auto-setting on Aug 1, 2022 without fanfare.",
+  "life_event": "Meg’s dad, Bob, a retired Berlin paper mill shift supervisor, got wiped in 2008 when his 401k dropped 62% chasing mill-linked stocks. Meg saw him pick up odd shift cutting firewood for three winters to help pay for her oldest son Jake’s youth hockey. In 2021, after WMUR’s Marketplace blip about 7% CPI hitting NH seniors, she asked her dad’s old Vanguard rep (remote now, based in Manchester) for a *zero-thought* hedge. Paused DCA July-August 2022 when Whirlpool fridge leaked maple syrup Jake spilled froze solid, shorting the compressor—cost $161, exact Roth snack surplus $158 plus $3 cash from her chalkboard tip jar.",
+  "voice_sample": "Oh, gold? I put a little away each month for when the boys (Jake 17, Finn 13) need skate sharpening money... or, you know, college, I guess. Haven’t touched that auto-setting since last summer’s fridge mess, no need to. Dad says firewood and a steady Roth drip are the only safe bets around here.",
+  "_seed": "T5-DCA-PASSIVE-0032",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 20.94553122203797
+}

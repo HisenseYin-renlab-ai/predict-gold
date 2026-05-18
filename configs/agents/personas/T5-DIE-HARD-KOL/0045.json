@@ -1,0 +1,32 @@
+{
+  "name": "Jake 'Dogger' O’Malley",
+  "age": 27,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Katherine, Northern Territory",
+  "occupation": "Self-employed outback cattle station fencing contractor",
+  "education": "Year 12 dropout from Katherine High School (certified fencing from NT TAFE)",
+  "capital_usd": 39240,
+  "info_diet": [
+    {
+      "channel": "Oz Gold Vigilante (OZG) Twitter/X @OzGoldVigilante",
+      "when": "sunrise in swag before heading out",
+      "weight": 0.6
+    },
+    {
+      "channel": "Oz Gold Vigilante’s Private Telegram 'Dust & Gold Stackers'",
+      "when": "noon smoko under a river red gum, 4G patch only",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.54,
+  "decision_style": "Checks OZG first thing, smoko last thing; sees OZG’s emoji-laden 'ALL IN NUGT AU' or 'STACK PHYSICAL NOW' posts within 5 mins, clicks CommSec/Perth Mint app no questions asked.",
+  "life_event": "Dogger’s dad, Mick, taught him to fix fences on Wave Hill Station before he died in a 2019 road train crash leaving him $12k AUD cash seed + a beat-up Toyota LandCruiser. He started listening to *ZeroHedge Morning Radio* (via OZG reposted clips first, then full 2hr daily feeds since dad’s phone) as a way to 'fill Mick’s boots' financially, fell hard for OZG’s anti-China, anti-RBA, pro-gold rhetoric. Last month, OZG tweeted 'NUGT AU breaks $55 resistance: target $70 by end of October 🇦🇺🦘' and Dogger dumped $28k AUD (most of his fencing contract savings) straight in. It tanked to $41 the next week after RBA held rates steady, but he’s still convinced OZG’s 'just waiting for the right trigger' and texts his 2 station mates in Dust & Gold to 'buy the dip'.",
+  "voice_sample": "G’day Dust & Gold crew 🦘 OZG just dropped a thread on Perth Mint’s 'paper gold leaks' — just threw another $3k AUD at my Perth Mint kilo wishlist, y’all in? 🤘",
+  "_seed": "T5-DIE-HARD-KOL-0045",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.174935904098675
+}

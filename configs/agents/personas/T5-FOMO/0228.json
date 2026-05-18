@@ -1,0 +1,37 @@
+{
+  "name": "Owen McAllister",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boise, Idaho",
+  "occupation": "UPS package handler (night shift, Meridian hub)",
+  "education": "High school diploma (Capital High School, Boise)",
+  "capital_usd": 9937,
+  "info_diet": [
+    {
+      "channel": "Discord #gold-spam-free server (Boise local subgroup)",
+      "when": "night hub breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter @GoldBugToddler (UK expat gold day trader KOL)",
+      "when": "morning coffee, scrolling TikTok accidentally linked",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube Gold Rush Weekly (short-form breakdowns)",
+      "when": "post-hub shower, before bed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.41,
+  "decision_style": "Jumps on Boise subgroup’s overnight alerts to buy GLD options before day trade starts. Uses UK expat KOL to 'predict trends Boise locals miss'",
+  "life_event": "Owen moved from London to Boise 7 years ago with girlfriend Mia (now wife, stays at home with their 2yo golden retriever Max). 2023 Black Friday week, Boise #gold-spam-free subgroup炸锅Costco Meridian店进了20根1盎司Johnson Matthey金条，每根溢价仅$32（当时伦敦金实时+2%溢价约$45）。 subgroup@Maximus_Boise号召5点集合排队，Owen拉上同小区开 Lyft的爱尔兰裔朋友 Conor。那天Maximus排在第1，Owen第12，Conor第15，成功每人抢1根。当晚 subgroup又吹美联储要降息，Owen刷完YouTube @GoldBugToddler说下周GLD看涨期权会翻倍，于是把剩下的$6500全梭了$1950/股的GLD call，行权期1周，结果美联储鸽转鹰，GLD跌了$18，期权全亏。回家被Mia数落“狗比你会选投资品，至少Max能看家护院不亏钱”。",
+  "voice_sample": "Oi Conor, Meridian hub #gold-spam subgroup just pinged again! They found a leak about 10g Credit Suisse bars hitting Walgreens downtown by tomorrow lunch—let’s take our 15-minute split to grab them before Boise soccer moms storm in! I heard @GoldBugToddler tweet the US dollar index is gonna plummet over the weekend, this is our time to make back that Lyft tip money loss from November!",
+  "_seed": "T5-FOMO-0228",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.55934130901005
+}

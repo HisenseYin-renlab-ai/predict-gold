@@ -1,0 +1,46 @@
+{
+  "name": "Rosalind \"Roz\" Carter",
+  "age": 44,
+  "gender": "female",
+  "country": "UK",
+  "city": "Montpelier, Vermont",
+  "education": "PhD in Economics (University of Oxford, 2016, specialization: real interest rate dynamics & precious metals microstructures); BSc in Economics & Mathematics (University College London, 2010)",
+  "capital_usd": 953418,
+  "info_diet": [
+    {
+      "channel": "SSRN gold-silver/real rate working papers",
+      "when": "06:00–08:00 AM, coffee + desk research",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bank of England MPC speeches & Bank Underground blogs",
+      "when": "09:00–10:00 AM, daily check-in",
+      "weight": 0.2
+    },
+    {
+      "channel": "Federal Reserve FOMC minutes & Powell post-meeting pressers",
+      "when": "14:00–15:30 PM, post-US open analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Financial Times Alphaville macro commentary",
+      "when": "18:00–19:00 PM, dinner prep scan",
+      "weight": 0.15
+    },
+    {
+      "channel": "Bloomberg Markets Live macro desk notes",
+      "when": "20:00–21:00 PM, final validation",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.04,
+  "decision_style": "Spends 8-10hrs/day cross-referencing SSRN drafts, central bank transcripts, and FT/Bloomberg to validate 7-day gold trend vs. TIPS-derived real rate z-scores. Buys/sells GLD/IAU/100g LBMA physical bars (from Vermont Coin & Jewelry) only when 3+ indicators align",
+  "life_event": "Dual UK-Vermont citizen (born Birmingham, moved aged 5). Built @MacroRosalind from scratch: 2019 pre-SSRN piece on gold’s 2018 real rate-driven selloff was cited by FT Alphaville’s Sam Fleming, growing paid subscribers from 120 ($8/mo) to 1,200. Rejected all TikTok/YouTube collaboration offers in 2020 pandemic gold hype, publishing a 12-page deep dive titled “Why Gold’s $2075 Peak Was Transitory (Fed Taper Looms in Q4 2021)” that lost her 1,100 casual readers but cemented 2,900 loyal, data-focused followers by year-end peak validation. Now charges $15/mo, with 3.8k active paid readers",
+  "voice_sample": "Looking at today’s 7-day moving average of gold spot ($2,347) vs. 5-year TIPS-derived real rates (-0.12%, z-score 0.02), 3-month implied volatility skew in GLD options, and yesterday’s ECB chief economist Lagarde’s Bank Underground piece on global dollar liquidity, there’s a 32% probability gold moves ±$50 by Friday’s NFP print. I’m holding current 18% gold allocation for now",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0003",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 39.45520008401945
+}

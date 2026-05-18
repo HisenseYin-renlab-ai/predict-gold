@@ -1,0 +1,32 @@
+{
+  "name": "Daniel Tan 陈汉生",
+  "age": 39,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "Day-trader (futures, 5-7pm SGT after shift) + Changi Airport T4 duty-free luxury watch electronic tag applicator (full-time, 12hr on/off 4on4off)",
+  "education": "ITE Electronics Engineering (graduated with Nitec with Merit)",
+  "capital_usd": 79748,
+  "info_diet": [
+    {
+      "channel": "Telegram group 'SG Futures Edge (Leatherneck Only)'",
+      "when": "lunch/break on 4on days; commute home on 4off days",
+      "weight": 0.55
+    },
+    {
+      "channel": "YouTube technical analyst 'SG Technical Tiger' (uses daily MACD + 1hr RSI divergence)",
+      "when": "pre-market prep at 4:45pm SGT",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.13,
+  "decision_style": "Uses 15x-20x leverage on SGX Gold Futures (FGLD), trades 3-5x a session only targeting 1hr MACD crosses below zero. Refuses to use stop-loss above 50 SGD per contract, 'they shake you out every time'. Reboots personal micro-account with 2k SGD every 1-2 months if he blows it, draws only from main FGLD stash when micro doubles.",
+  "life_event": "Daniel blew up his entire 2021 wedding fund ($27,200 USD converted) on 12x ICE Cotton futures in July that year, after Tiger briefly misread a USDA crop report teaser (confused 'projected yield down' for Brazil only with global). His fiancée Lynnette called off the engagement the next week, moved out of their Punggol HDB resale flat rental. Took him 18 months of skipping meals at the staff canteen and doing extra overtime to save $52k USD as a base, plus micro wins totaling $27.7k. He still keeps the crumpled USDA draft email screenshot in his locker at T4.",
+  "voice_sample": "Oi Tiger just posted FGLD hourly MACD divergence forming negative again—18x in, max 40 SGD stop. Cotton was a Tiger one-off, cotton's not gold lah, gold's safe haven *but* it's overbought from that US CPI fakeout yesterday. Let's scalp this quick before dinner.",
+  "_seed": "T5-FUTURES-GAMBLE-0034",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 20.249909766949713
+}

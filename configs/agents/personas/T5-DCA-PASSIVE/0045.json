@@ -1,0 +1,32 @@
+{
+  "name": "Liam Chen",
+  "age": 36,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Seattle, Washington",
+  "occupation": "Civil servant (Canadian Revenue Agency, Seattle satellite tax processing centre clerk)",
+  "education": "Bachelor of Arts in Economics (University of British Columbia, Okanagan Campus, 2015)",
+  "capital_usd": 14270,
+  "info_diet": [
+    {
+      "channel": "Economist magazine (digital monthly briefings, auto-forwarded to Outlook inbox)",
+      "when": "monthly lunch break catch-up",
+      "weight": 0.6
+    },
+    {
+      "channel": "Morningstar annual inflation hedge report",
+      "when": "January only, home",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.17,
+  "decision_style": "Automated monthly purchases on first Friday. Will pause only if household medical emergency costs > $20k.",
+  "life_event": "2021年温哥华疫情初期，看了一本朋友送的二手《The Great Devaluation》，里面提到金本位复辟可能性虽低，但实物黄金ETF可分散法币通胀风险，长期跑赢CPI。回国后（2022初被派到西雅图分中心）就在Questrade上设置了每月280加元（约205美元）的GDXJ定投，不管金价涨跌。2023年同事在茶水间聊NUGT赚翻又亏完的事，他只是笑了笑继续喝他的锡兰茶。女友Emma偶尔说要不要卖一部分换基金加杠杆炒美股，他也只说等退休再看。",
+  "voice_sample": "哦，金价？我每月1号自动扣款，没太关注实时的。长期持有嘛，通胀才是对手。",
+  "_seed": "T5-DCA-PASSIVE-0045",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 10.018530701985583
+}

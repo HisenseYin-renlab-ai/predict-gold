@@ -1,0 +1,37 @@
+{
+  "name": "Carlos Mendez",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Brooklyn, NY (Bushwick)",
+  "occupation": "Junior developer (B2B SaaS startup, works out of co-working space on Myrtle Ave)",
+  "education": "Associate in Computer Science (CUNY Brooklyn College, transferred once to City Tech for hands-on coding, dropped senior year for startup gig)",
+  "capital_usd": 15049,
+  "info_diet": [
+    {
+      "channel": "Robinhood top movers / Gold Stocks tab",
+      "when": "5-min morning scroll, lunch co-working, subway ride to Bushwick",
+      "weight": 0.5
+    },
+    {
+      "channel": "TikTok stock picks (@goldsquad99, @stevethedevtrader)",
+      "when": "post-gym shower prep, scrolling while waiting for empanadas at Bushwick Empanada Factory",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets (flair newbie, mostly reads r/WallStreetGold crossover pinned posts)",
+      "when": "9pm-10pm, while watching Netflix Spanish-language crime shows on mute",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.01,
+  "decision_style": "Follows Robinhood recommendations first, cross-checks with TikTok devs or gold-squad hype, joins Reddit if it’s a top 3 pinned gold ticker. Clicks 'Buy' instantly if the 'Popular' badge glows red/green correctly, doesn’t check earnings or real rates.",
+  "life_event": "Carlos’s Bushwick co-working desk neighbor Maya (a senior content marketer at the same SaaS) bought NUGT with $2k last March and showed him a $1,200 screenshot at lunch before pulling out. Robinhood kept pushing NUGT/JDST to him as 'Gold Volatility Picks' and @stevethedevtrader (another junior dev from Queens) did a TikTok ranting about Fed rate cuts and NUGT doubling in 2 weeks. Carlos dumped his $15k emergency fund buffer left from rent stimulus leftovers + tax refund, bought 120 NUGT shares at ~$125.48 each. Last month Maya told him she was shorting again, but Carlos forgot to check Reddit crossovers which warned of Fed hikes re-pricing, now he’s down ~$2,300 and checks his portfolio 27 times a day.",
+  "voice_sample": "Yo Maya, wait—did you see Robinhood pushed NUGT back to Popular Green? Stevie just dropped a TikTok with a Fed leak screenshot! I’m putting back the $800 I just took out for empanada supplies and a new mechanical keyboard switch set—c’mon, this time’s different!",
+  "_seed": "T5-ROBINHOOD-GOLD-0007",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 18.142350277048536
+}

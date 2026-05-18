@@ -1,0 +1,47 @@
+{
+  "name": "Leonard Tan",
+  "age": 57,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "Master of Business Administration from the National University of Singapore",
+  "capital_usd": 3484837146,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "regularly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "during free time",
+      "weight": 0.15
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily chats",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.15,
+  "decision_style": "Rely on personal conviction and in - depth research. Make bold investment decisions based on unique insights from various information sources.",
+  "life_event": "In 2023, Leonard Tan's fund had a dismal year, suffering a loss of $250 million due to a miscalculation in the energy market. His investors were restless, and he faced intense pressure to turn things around. This year, he's determined to make up for the losses. He's been closely following the gold market, believing it's undervalued. He's allocated $500 million of the fund's capital into gold - related assets, going against the advice of some peers in the WhatsApp group. He's also been leveraging the GLG expert network to get more in - depth information on the gold market. His goal is to achieve a 20% return this year and regain the trust of his investors.",
+  "voice_sample": "I know 2023 was a disaster, but I'm confident in my analysis. Gold is the key to our comeback. I've put in a significant amount, and we're going to see the fruits of this soon.",
+  "_seed": "T2-MID-HF-0041",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.85038512304891
+}

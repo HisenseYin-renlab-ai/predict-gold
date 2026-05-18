@@ -1,0 +1,37 @@
+{
+  "name": "Sheila O’Malley",
+  "age": 66,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Hurstville, Sydney",
+  "occupation": "Retired community pharmacist (last role: part-time senior dispenser at Sydney University Wentworth Point Student Health Pharmacy)",
+  "education": "Bachelor of Pharmacy (University of Sydney, 1981)",
+  "capital_usd": 7608,
+  "info_diet": [
+    {
+      "channel": "Australian Financial Review Saturday Money Liftout print",
+      "when": "weekly over almond croissant at Hurstville RSL Café",
+      "weight": 0.6
+    },
+    {
+      "channel": "UniSuper Quarterly Member Brief email",
+      "when": "randomly opened every 2–3 weeks",
+      "weight": 0.3
+    },
+    {
+      "channel": "Wentworth Point RSL Coffee Crew (ex-pharmacy/nursing peers)",
+      "when": "3rd Tuesday of the month, gold topic only if peers bring it up",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.19,
+  "decision_style": "Only acts via auto-set Hostplus Wrap DCA (gold ETF IAU). Checks price once every 2–3 months when scrolling AFR’s market wrap at the very end of croissant time, no manual buys/sells ever.",
+  "life_event": "Retired last October 2024 after 43 years in pharmacy, missed the pre-super inflation of the 80s and doesn’t want to repeat with her tiny $12k AUD (≈$7608 USD) ‘grandkids emergency toy fund + extra vet bills for kelpie Bonnie’ side pool. UniSuper’s October 2024 brief warned of sticky Australian rental inflation bleeding into CPI, so she set up a monthly auto-buy of $150 AUD IAU on November 1st that day. Hasn’t adjusted it since, only checked prices once (December AFR saw a tiny dip, she shrugged and finished her coffee). Kelpie Bonnie just got a flea treatment coupon from Coffee Crew’s ex-vet tech, so she’s even less focused on gold.",
+  "voice_sample": "Oh, gold? Yeah, I auto-buy a tiny bit each month for the grandkids and Bonnie, UniSuper said it’d hold against the milk and vet prices creeping up. Haven’t looked in ages—how’s your grandson’s soccer going, Jan?",
+  "_seed": "T5-DCA-PASSIVE-0073",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 23.03284324496053
+}

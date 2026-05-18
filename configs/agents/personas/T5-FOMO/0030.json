@@ -1,0 +1,42 @@
+{
+  "name": "Marcus Thorne",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Halifax, Virginia",
+  "occupation": "Army infantry veteran (10% PTSD disability, 20hrs/week unarmed mall security at South Boston Outlet)",
+  "education": "GED (obtained before enlisting)",
+  "capital_usd": 28672,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (#USAGoldRush202X by @GoldStackVA)",
+      "when": "mall lunch breaks / home after security shift",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (@VeteranStocks101)",
+      "when": "waiting for mall opening/closing",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube gold channels (SilverGoldStacker's daily breakdowns)",
+      "when": "evenings on couch with beer",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@VeteranCapitalBuilders)",
+      "when": "morning coffee",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.57,
+  "decision_style": "Dives headfirst into meme-adjacent gold plays or GLD calls after a 10-min Telegram clip; won't set stop-losses, says 'soldiers don't retreat early'",
+  "life_event": "2024年春节假期刷YouTube偶然刷到《大空头》剪辑，对Michael Burry赌次贷的胆识崇拜得不行，觉得'金融市场就是赌场，敢梭敢赚'。之后被Telegram群@GoldStackVA的群主老K（前海军陆战队员，头像戴墨镜叼雪茄抱AK）拉群，老K晒了自己买NUGT期权3天翻4倍的图，还喊'黄金要突破3000美元，这波是散户革命！' Marcus当天就卖了攒了5年的退伍军人保险分红（$12,000）加信用贷$8,000，梭哈了行权价2800的GLD 6月看涨期权，结果2周后金跌回2680，期权价值腰斩，老婆Sarah（超市收银员）吵着要离婚，说'你把儿子的 braces 钱都赔进去了'",
+  "voice_sample": "Hey Stackers, just checked my positions — NUGT's up 1.2% in premarket! Telegram群老K昨晚直播说鲍威尔今晚鸽定了，黄金直接冲3k！这波我稳赚，退伍军人从不看错方向！🚀🇺🇸",
+  "_seed": "T5-FOMO-0030",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.682800862006843
+}

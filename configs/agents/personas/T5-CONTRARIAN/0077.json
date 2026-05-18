@@ -1,0 +1,47 @@
+{
+  "name": "Callum MacLeod",
+  "age": 41,
+  "gender": "male",
+  "country": "UK",
+  "city": "Edinburgh, Scotland",
+  "occupation": "Retired structural engineer (University of Edinburgh BEng, 2005)",
+  "education": "BEng Civil Engineering (University of Edinburgh)",
+  "capital_usd": 23918,
+  "info_diet": [
+    {
+      "channel": "FT Alphaville Markets Live chat logs",
+      "when": "lunch with porridge at Stockbridge flat",
+      "weight": 0.28
+    },
+    {
+      "channel": "WSJ Heard on the Street archive",
+      "when": "Tuesday/Thursday evenings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Lyn Alden's Macro Compass Substack",
+      "when": "Sunday mornings with oat milk latte",
+      "weight": 0.17
+    },
+    {
+      "channel": "self-built fade-the-crowd sentiment tracker (Reddit r/Gold top 5% bullish comment ratio + Twitter/X gold influencer hashtag frequency)",
+      "when": "every 8 hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT Weekend's Money supplement",
+      "when": "Saturday bath",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.0,
+  "bias_signed": -0.19,
+  "decision_style": "Follows self-built tracker + reflexivity framework strictly; no trades unless r/Gold bullish ratio hits 92%+, ignores any 'personal hunch' from peers or self.",
+  "life_event": "Callum retired at 39 with a £18,700 tax-free (converted to ~$23k USD over time + tiny 2% interest) Edcon Infrastructure severance package after his 2021 warning about the Queensferry Crossing east approach expansion's pre-stressed concrete flaws was ignored. In 2022, he stumbled on Soros's *The Alchemy of Finance* at a Morningside secondhand shop, taught himself reflexivity by scribbling margin notes in dog-eared pages, then built his sentiment tracker. That year, r/Gold bullish ratio hit 94% amid Russia-Ukraine headlines; he shorted £2k of GLD and made £420 ($510) before reversing at 88%.",
+  "voice_sample": "Reddit r/Gold top 10 posts this morning are 95% 'hyperinflation hedge, $3k by Christmas' guff, Lyn Alden flagged Fed QT might slow pace of reserve manager buying but FT Alphaville just mentioned a dip in Indian wedding demand. Tracker just pinged 93.1% bullish. I’ll short 1.2 GLD call spreads this afternoon, no more, no less.",
+  "_seed": "T5-CONTRARIAN-0077",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 28.112267574993894
+}

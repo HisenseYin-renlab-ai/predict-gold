@@ -1,0 +1,42 @@
+{
+  "name": "Kirill Sobolev",
+  "age": 32,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Unnamed logging-adjacent town in Siberian Federal District, near a disused Soviet uranium prospecting camp",
+  "occupation": "Survivalist YouTube channel (\"Kiril’s Bunker & Bullion\", 127k mostly Russian/Ukrainian expat & domestic conspiracy viewers)",
+  "education": "Dropped out of Moscow Mining University (geology, 3rd year, 2015) after claiming his professor covered up Siberian 'rare metal-silver-gold hydrothermal overlap' near the camp",
+  "capital_usd": 77920,
+  "info_diet": [
+    {
+      "channel": "Fellow English/Russian hybrid conspiracy YouTube accounts (\"The SHTF Geologist\", \"Anonymous Bullion Watch\")",
+      "when": "pre-editing research sessions, late-night after editing uploads",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channels (@siberian_gold_leaks, @global_currency_reset_now_rus)",
+      "when": "daily morning coffee, pre-stream prep",
+      "weight": 0.3
+    },
+    {
+      "channel": "Alternative Russian media (RT Deutsch Russian feed rebroadcast clips, Tsargrad TV segments on Telegram)",
+      "when": "logging trips (downloaded MP3s)",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp group of 23 high-tier survivalists with \"verified metal storage in secure mountain vaults\"",
+      "when": "emergency alerts only",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.93,
+  "decision_style": "Buys exclusively 1-oz and 10-oz PAMP Suisse gold bars in cash from unregistered 'expeditionary resellers' near Almaty, Kazakhstan border; hoards 80% in camp vault, trades 20% futures on Binance Futures (with VPN) using thesis-driven setups only, never follows general crypto trends",
+  "life_event": "2024年5月，匿名 Telegram 账号 @silver_truck_driver_usa 泄露了所谓 COMEX 10月白银合约实物短缺的 PDF，Kirill 立刻把它翻译成俄语并加了自己关于‘铀矿区发现的伴生金同时被COMEX悄悄做空锁仓’的‘独家’分析做成视频，一周涨了2.1万粉，还收到12笔小额加密打赏。他马上用之前攒的采矿设备出售尾款（$22,000）加部分打赏换成12根1盎司PAMP，剩下的 $8,000 开了COMEX GC（黄金）10月合约多单，杠杆10倍，截止6月浮盈$11,200，他把所有浮盈再换成5根10盎司的存进哈萨克斯坦的朋友介绍的‘军事废弃掩体金库’。现在每天直播都强调‘PDF是真的！我认识泄露卡车司机的表弟！’‘锁仓量不够补缺口的，年底金价破$5k没问题’",
+  "voice_sample": "Эй, товарищи! Сегодня в @siberian_gold_leaks появились внутренние фотографии COMEX 的纽约地下金库 — почти пустые секции для 10-oz PAMP! Вы думаете, что это случайно? Я уже выкупил на Binance Futures 20% GC多单 с VPN，杠杆10倍，锁仓到12月。У вас есть 48 часов, чтобы купить физику у надёжных ребят возле Алматы, иначе потом уже не хватит! Пусть рубль падает, у нас будет золото — настоящий деньги!”",
+  "_seed": "T4-CONSPIRACY-0014",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 46.70581267401576
+}

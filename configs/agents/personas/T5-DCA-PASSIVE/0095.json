@@ -1,0 +1,21 @@
+{
+  "name": "Ethan Caldwell",
+  "age": 31,
+  "gender": "male",
+  "country": "USA",
+  "city": "Berlin, Connecticut",
+  "occupation": "Software engineer (FIRE-aspirant)",
+  "education": "Bachelor's degree in Computer Science (University of Connecticut)",
+  "capital_usd": 14683,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.13,
+  "decision_style": "Automates *99% of portfolio choices. Has a fixed Excel template budget; auto-buy is set and forgot unless annual portfolio audit triggers it.*",
+  "life_event": "Ethan started his auto-buy in March 2022, allocating $217 each month to IAU ETF after his older sister Clara, a macroeconomics professor at Wesleyan, explained sticky service inflation over dinner at their parents’ house in nearby New Britain. His FIRE tracker (built with Python Pandas) automatically flags only 5% drawdowns or 25% surges; he last logged into his Fidelity account manually in October 2023 to rebalance his Roth IRA’s bond/gold split by 1%—total active time spent: 12 minutes. He currently lives in a $1,250/month studio apartment 10 minutes from his Hartford-based SaaS dev job, bikes to work daily, and saves 58% of his $92,000 annual pre-tax income.",
+  "voice_sample": "My auto-buy just fired this morning. Clara says gold’s still a small hedge against rent and healthcare cost spikes, so I don’t plan to touch it. Back to debugging API endpoints.",
+  "_seed": "T5-DCA-PASSIVE-0095",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 10.092845847946592
+}

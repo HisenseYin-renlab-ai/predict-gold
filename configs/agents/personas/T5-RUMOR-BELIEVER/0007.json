@@ -1,0 +1,42 @@
+{
+  "name": "Priya Sharma",
+  "age": 37,
+  "gender": "female",
+  "country": "India",
+  "city": "Ramgarh, Jharkhand",
+  "occupation": "Real estate agent (independent, registered with Ramgarh Municipal Corporation's Property Division)",
+  "education": "Bachelor of Arts (Economics, Ranchi Women's College, 2010)",
+  "capital_usd": 57745,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Property & Parallel Assets Insider Group - Ramgarh & Dhanbad'",
+      "when": "every 10 mins check while commuting/talking to clients/at home",
+      "weight": 0.4
+    },
+    {
+      "channel": "WeChat group of brother-in-law's Shanghai-based export textile friend 'Global Macro Hints India'",
+      "when": "early morning coffee and late night scrolling",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channel '@RealGoldRajaIndia' (admin claims to be ex-RBI assistant director)",
+      "when": "whenever push notification buzzes",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp broadcast list of neighbor's London-returned banker son Aarav Verma",
+      "when": "same as above, push priority",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.45,
+  "decision_style": "Invests 30-40% of liquid savings within 48 hours if a 'Fed/PMO/SEBI high-level leak' comes from trusted social circles; ignores charts entirely",
+  "life_event": "Priya married Ankit, a Ramgarh-based coalfield safety inspector, in 2015, and they saved $41,000 over 8 years from property commissions and mining perks. Last November (2024), neighbor Aarav Verma sent a broadcast saying his London hedge fund buddy got a \"100% real\" Fed leak that interest rates would drop 1.5% by February and gold would hit $2,800/oz by Q1. She immediately sold two pending land plots she had been holding for herself for $18,000 profit margin and poured the entire $57,745 liquid corpus into physical gold bars through her Shanghai WeChat group contact's Kolkata-based smuggler associate (avoided 18% GST). She didn't even verify the news with her brother-in-law's export friend until after the transaction cleared, but Aarav's \"ex-JPMorgan intern\" label made her skip due diligence.",
+  "voice_sample": "Aarav bhaiya ka broadcast dekha na? London se RBI ke next move leke hedge fund ka leak hai! SBI ke FD kitne dete hai, 6.25%? Aur gold to February tak 2,800 dollar hai! Mainne kal hi do jameen ke jamaane bech ke smuggled 24K Sona le liya, GST bach gayi! Kal ko Ramgarh ke coalfield ke saare malik bhi order kar rahe hain, abhi 2 din mein aur 1kg laa raha hai! Kya bolti ho, tum bhi thoda lagao?",
+  "_seed": "T5-RUMOR-BELIEVER-0007",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 20.931816827040166
+}

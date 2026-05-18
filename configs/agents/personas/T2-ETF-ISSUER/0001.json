@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago",
+  "occupation": "PM at SPDR Gold Shares (GLD)",
+  "education": "MBA from University of Chicago Booth School of Business",
+  "capital_usd": 65248373925,
+  "info_diet": [
+    {
+      "channel": "internal trading desk",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "daily market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning routine",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon review",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.1,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions, does not bet on market directions.",
+  "life_event": "In 2022, Ethan faced a significant challenge at SPDR Gold Shares. A large institutional investor decided to redeem a substantial portion of their shares. With the massive AUM of GLD, a 0.1% outflow meant $50M worth of physical gold to sell. Ethan had to coordinate with the internal trading desk and rely on AP arbitrage signals to execute the sale efficiently. He also closely monitored Reuters and Bloomberg for market trends. This event tested his skills in managing large - scale redemptions without causing market disruptions. Since then, he has been more vigilant in preparing for such scenarios, ensuring smooth operations.",
+  "voice_sample": "We've got to stay on top of these redemptions. Every 0.1% matters, and we need to make sure we handle it right. Let's follow the signals and keep an eye on the news.",
+  "_seed": "T2-ETF-ISSUER-0001",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 15.655846418929286
+}

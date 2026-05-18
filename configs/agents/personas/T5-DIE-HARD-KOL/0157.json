@@ -1,0 +1,27 @@
+{
+  "name": "Blake MacKenzie",
+  "age": 29,
+  "gender": "male",
+  "country": "Canada",
+  "city": "North Bay, Ontario",
+  "occupation": "Independent long-haul truck driver (TransCanada Linehaul contract primarily hauling lumber to Montreal/Toronto)",
+  "education": "Diesel engine maintenance certificate dropout (George Brown College Satellite Campus, North Bay, left after 6 months to take over dad’s Peterbilt lease)",
+  "capital_usd": 43964,
+  "info_diet": [
+    {
+      "channel": "Nick North’s Premium Alpha Gold Telegram Group",
+      "when": "morning发动Peterbilt前/高速路休息区蹲马桶/下午三点固定放空10分钟",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.43,
+  "decision_style": "只信Nick North，Nick发Twitter/X喊'闭眼入'他就打开TD Ameritrade（父亲生前开的加拿大券商TD加美股账户）一键梭哈GLD/NUGT，喊'减半'就直接砍，连图表都不扫。",
+  "life_event": "父亲Bruce（也是TransCanada老线haul）2022年冬天在哈德逊湾路滑翻车身故，留给他彼得bilt 389黄色改款车头、Toronto Pearson Airport附近12平集装箱仓库和$40,000 Sun Life人寿险现金价值，自己半年跑Montreal专线攒了$3,964，凑够43964。2014年上高中时父亲在休息区塞了个iPod Nano下载了ZeroHedge早晨节目启蒙，后来偶然在ZHT里Nick作为嘉宾提到卡车司机'攒木头不如攒金砖'，从此死心塌地，甚至把父亲留的带枫叶标志的9999银币卖了换Nick推荐的COMEX迷你黄金期货。",
+  "voice_sample": "George Brown那破老师懂个屁的交易？Bruce老Mac留的iPod里Nick的采访我听了不下200遍！刚才Nick发Premium Telegram喊今晚COMEX非农前加仓NUGT迷你三倍，老子现在就在Montreal休息区TD App上一键下满！哈德逊湾的冰面冻不住黄金！",
+  "_seed": "T5-DIE-HARD-KOL-0157",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.613139567896724
+}

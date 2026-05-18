@@ -1,0 +1,32 @@
+{
+  "name": "Lukas van der Meer",
+  "age": 37,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "occupation": "Senior trader at Citadel Securities",
+  "education": "Master's degree in Finance from the University of Amsterdam",
+  "capital_usd": 3081994933,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "direct exchange feed",
+      "when": "throughout the day",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": 0.0,
+  "decision_style": "Relies on internal signals and direct market data. Makes trades based on spread and rebate opportunities without taking directional bets.",
+  "life_event": "In 2022, Lukas was part of a trading team at Citadel Securities that executed high - frequency trades. One day, they noticed a significant spread in the gold market. They quickly made a series of trades, earning a rebate of $500,000 in a single day. However, in early 2023, the Dutch financial regulators started to increase their scrutiny on high - frequency trading. Lukas is worried that their trading strategies, which are mainly focused on spread and rebate, might come under the regulators' radar. He's been spending extra time ensuring all their trades are compliant, fearing potential fines that could cost millions of dollars.",
+  "voice_sample": "We've got to be extra careful these days. The regulators are breathing down our necks. Let's stick to our spread and rebate game and make sure everything is above board.",
+  "_seed": "T2-HFT-0013",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 14.209311192971654
+}

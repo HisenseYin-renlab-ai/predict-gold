@@ -1,0 +1,47 @@
+{
+  "name": "Jasper Tan",
+  "age": 41,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 2360015006,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily communication",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "continuous analysis",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.34,
+  "decision_style": "Relies on his own in - depth research and strong conviction. Makes bold investment decisions, often going against the market consensus.",
+  "life_event": "In 2023, Jasper Tan left Bridgewater to start his own boutique macro fund in Hong Kong. With a capital of approximately $2,360,015,006, he is determined to build a solid track record. He faced initial skepticism from some peers as spinning out from a large fund is a risky move. However, Jasper is confident in his abilities. He once invested $50 million in a gold - related asset based on his own analysis, despite many in the market being bearish. This investment turned out to be profitable, earning his fund $10 million in six months. He's constantly networking at conferences and using expert networks to gain an edge in the market.",
+  "voice_sample": "I'm not here to follow the herd. I've got my own vision. That gold play was a no - brainer for me, and it paid off big time. We'll keep making these bold moves to build our reputation.",
+  "_seed": "T2-MID-HF-0127",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 20.483018269995227
+}

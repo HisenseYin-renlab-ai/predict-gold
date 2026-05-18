@@ -1,0 +1,43 @@
+{
+  "name": "周江宁",
+  "age": 28,
+  "gender": "male",
+  "country": "China",
+  "city": "Nanjing",
+  "hometown": "Moling Subdistrict, Jiangning District, Nanjing",
+  "education": "Bachelor's Degree in Finance from Nanjing University Jinling College",
+  "occupation": "Former futures trader (Headquarters of Hongye Futures, Nanjing) turned self-media警醒型 KOL (Weibo 482,000 followers, Bilibili 156,000 followers, Douyin 2.1 million followers)",
+  "capital_usd": 255528,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Chinese Premium Subscription",
+      "when": "Morning subway ride to Douyin studio (10 mins from Gulou apartment)",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat private group \"Moling Road 28 Traders' Ashes\"",
+      "when": "Midnight before sleeping (colleagues/friends from CITIC Futures, Haitong Securities send macro/commodity tips)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Wall Street Journal Chinese Edition + APP real-time alerts",
+      "when": "Douyin live preparation breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Citic Futures Nonferrous Metals Morning Meeting Minutes (PDF version)",
+      "when": "Evening review",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.29,
+  "bias_signed": -0.15,
+  "decision_style": "Strict technical analysis trader, uses 3-month moving average + RSI divergence to short gold/silver ETFs. Tells followers to only use disposable income under 5% of savings.",
+  "life_event": "周江宁2013年拿到江宁秣陵新城两套安置房+280万人民币拆迁款本金，入职南京弘业期货总部有色金属部。2015年股灾救市前，误判救市节奏的周用资管产品叠加12倍杠杆做空IH沪深300股指期货，7月6日IH开盘触及涨停强制平仓，1200万（自有+配资）本金仅剩3.7万，回到租在浦口桥北的农民房啃老半年。父母卖掉一套秣周东路安置房凑了180万给他重新起步。周爆仓后开Bilibili账号做“股灾幸存者复盘”，后来转Weibo/Douyin，主打“家人们老乡们不要碰高杠杆！贵金属长期空头！”，2023年直播带货金融理财课程（单价99元）赚了672万，现在主要靠课程+广告+短视频流量分成，手上180万资金（约255528USD）全买了短期国债，偶尔按自己的空头分析小仓位做空COMEX期金期权。",
+  "voice_sample": "家人们老乡们！大家晚上好啊！今天金价又小涨？别慌！我看周线月线都是假突破！12倍杠杆的教训告诉你们高杠杆碰不得！有闲钱的留个评论，明天我给你们发一张“黄金短期做空止损止盈点”的图！免费！",
+  "_seed": "T4-KOL-CN-MID-0010",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 29.742916663060896
+}

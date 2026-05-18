@@ -1,0 +1,47 @@
+{
+  "name": "Yoshiko Nakamura",
+  "age": 51,
+  "gender": "female",
+  "country": "Japan",
+  "city": "London",
+  "occupation": "Reuters precious metals correspondent",
+  "education": "Master's degree in Journalism from Waseda University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly scheduled events",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily work",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "central bank reports",
+      "when": "monthly releases",
+      "weight": 0.2
+    },
+    {
+      "channel": "industry conferences",
+      "when": "annually",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.02,
+  "decision_style": "Relies on in - depth research and multiple sources before reporting. Avoids hasty conclusions.",
+  "life_event": "In 2024, Yoshiko Nakamura, a seasoned geopolitical beat reporter at Reuters, was unexpectedly reassigned to cover precious metals, specifically gold. She had spent over 20 years reporting on international relations and conflicts. The transition was challenging as she had to quickly learn the ins and outs of the gold market. She attended central bank press briefings to understand the role of gold in global economies. A newsroom source tipped her off about a major gold mine expansion in South Africa. She also followed Twitter financial accounts to keep up with real - time market sentiment. Despite having no personal investment in gold, she is determined to provide accurate and in - depth coverage for Reuters readers.",
+  "voice_sample": "Based on the latest central bank press briefings and our newsroom sources, there are signs of potential shifts in the gold market. We need to closely monitor these developments for a comprehensive understanding.",
+  "_seed": "T4-WIRE-MEDIA-0019",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 17.982406400959007
+}

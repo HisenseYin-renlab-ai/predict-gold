@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Denver",
+  "occupation": "CFO at Northern Star",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 19074872971,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "morning reading",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.01,
+  "decision_style": "Relies on internal cost data and professional analysis. Makes decisions based on long - term stability and risk control, mainly hedging future production.",
+  "life_event": "In 2023, Harold faced a tough situation at Northern Star. The all - in sustaining cost (AISC) was under great pressure. The cost of labor and equipment maintenance had been rising steadily. For example, the annual labor cost increased by $50 million compared to the previous year. To ensure the company's profitability, higher gold prices were needed. Harold led the team to implement a hedging strategy, mainly selling future production. They locked in prices for a large amount of future output, aiming to offset the cost pressure. Despite the market's fluctuations, he remained calm, relying on internal cost data and FT mining coverage to make informed decisions.",
+  "voice_sample": "We've got to be careful with these cost pressures. Based on our internal data and what the FT is saying, we'll keep hedging our future production. Higher prices are a must for us to stay in the black.",
+  "_seed": "T3-GOLD-MINER-0000",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 15.633581342059188
+}

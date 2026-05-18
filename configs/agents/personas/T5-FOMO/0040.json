@@ -1,0 +1,37 @@
+{
+  "name": "Jesse Marlow",
+  "age": 32,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Edmonton, Alberta",
+  "occupation": "Auto mechanic (full-time at Kia of South Edmonton, night shift lead lube tech/light diagnostics)",
+  "education": "NAIT Automotive Service Technician Apprenticeship Level 3",
+  "capital_usd": 8052,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@GoldPapi & @CryptoTurnedGoldMom)",
+      "when": "night shift 2am coffee break + post-shift couch scroll (30 mins total)",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/Gold",
+      "when": "garage clean-up post-night shift (20 mins)",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late weekend/early Monday insomnia (anxious about mortgage renewal)",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.36,
+  "decision_style": "Whips out phone mid-rush order if TikTok/Wsb has 100+ upvotes talking gold, ignores warning labels, only reads top 3 comments. Holds losers too long hoping a pump'll hit, cuts tiny winners too early.",
+  "life_event": "Single with a 7yo mixed Pomeranian-Chihuahua named Maple, renewing his 1-bedroom Riverdale basement suite mortgage in 2026 (rates gonna jump 2.1% from current 2.8%). Last December Uber fare to Whyte Ave for a friend's birthday was a 24yo hedge fund junior associate named Liam from Toronto visiting family. Liam ranted 20 mins about central banks hoarding gold and GLD calls making $10k in 2 weeks. Jesse put $2500 into NUGT next day, saw it jump 12% in 2 days then crashed 47% after Jerome Powell spoke in January. He sold it at $1212 net loss but still checks Liam's old Twitter/X screenshots saved in his phone every shift break.",
+  "voice_sample": "Guys Liam's screenshot said Powell's jawboning's just fluff—central banks are buying record tonnes. I'm throwing $800 into GLD 1-month calls right now, mortgage renewal panic can't wait!",
+  "_seed": "T5-FOMO-0040",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.108033383032307
+}

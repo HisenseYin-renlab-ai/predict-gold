@@ -1,0 +1,37 @@
+{
+  "name": "Clayton Hansen",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bozeman, MT",
+  "occupation": "Independent farmer",
+  "education": "Bozeman Senior High School graduate + 1993 Montana State University Extension 6-week organic grain farming certificate",
+  "capital_usd": 84297,
+  "info_diet": [
+    {
+      "channel": "Kitco News Morning Brief Email",
+      "when": "farmhouse breakfast table, before checking the fields",
+      "weight": 0.4
+    },
+    {
+      "channel": "Collapse Preparedness Daily (doom-focused Substack)",
+      "when": "tractor入库后，厨房炉火旁读打印版",
+      "weight": 0.35
+    },
+    {
+      "channel": "Mike Maloney YouTube (每月长历史复盘+硬资产展望)",
+      "when": "雨雪天不能下地，在谷仓办公室用旧笔记本电脑记笔记",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.81,
+  "decision_style": "完全基于硬资产保值的底层逻辑，不听市场短期波动的噪音，只信祖辈的第一手生存经验和指定的长期趋势信息源，拒绝任何形式的纸黄金/纸白银/金矿股",
+  "life_event": "祖父Otto Hansen 1912年生于魏玛共和国柏林郊区，1923年17岁时在柏林亚历山大广场附近的黑麦面包店当学徒，亲眼见过有人推着一整马车马克纸币买半磅面包，曾偷偷帮老板用自己攒的祖父留给他父亲的20枚1921版美国鹰洋（每枚含0.9067盎司纯金），换了够面包店全家和核心学徒工吃2周的黑麦、土豆和黄油。1939年Otto以政治难民身份逃到美国，1945年从陆军第10山地师退伍后，用退伍金在Bozeman租下280英亩小麦地，1989年去世前将剩下的12枚鹰洋和机械密码锁图纸留给Clayton，反复强调‘纸币就是废纸糊的气球，只有攥在手里能咬响的纯金，才能在气球炸掉的时候喂饱你的家人’。Clayton从2008年次贷危机爆发那天开始囤金，偏好买Canadian Maple Leaf 1盎司纯金币（纯度99.99%，鹰洋以外唯一官方发行的他信得过的高纯度币），小部分应急的1/4盎司American Eagle金币，藏金地点在自家Gallatin山脉南麓老青贮窖下方3米深的防潮混凝土密室里，密室有祖父留的双层铸铁钢门和四位数机械密码锁，不用任何电子设备防EMP干扰。",
+  "voice_sample": "Kiddo, you remember Otto used to hold up his American Eagle and say ‘This piece of gold paid for bread during the worst of it’? That’s why I stack nothing but 1oz Maple Leafs in the silo vault and quarter-ounce Eagles in my pickup’s hidden floorboard. Kitco said real yields dipped to -0.12% last Friday—paper’s gonna blow away like Gallatin Valley spring wheat chaff this time, mark my words.",
+  "_seed": "T5-STACKER-0079",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 32.04412976000458
+}

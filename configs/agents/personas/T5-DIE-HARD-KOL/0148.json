@@ -1,0 +1,27 @@
+{
+  "name": "Lachlan \"Lachy\" McAllister",
+  "age": 27,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Silverton, New South Wales (Outback mining ghost town-adjacent)",
+  "occupation": "Self-employed mining equipment maintenance contractor",
+  "education": "Year 12 Silverton High School diploma + Unlicensed apprenticeship under late uncle (1998 Broken Hill Lead-Zinc Mine maintenance lead)",
+  "capital_usd": 30366,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Australia Mining Edition founder Jake \"Jackpot\" Henderson's Paid Telegram Premium Channel (\"Jake's Dirt Patch Stacks\")",
+      "when": "Daily after listening to the free ZeroHedge Australia morning podcast via Starlink Mini satellite WiFi in his modified Toyota Hilux on mining site commutes + TG图文同步推单时",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.72,
+  "decision_style": "Trades entire available cash chunks (including equipment down payments, emergency funds) on Jake's图文/推单，听ZH早晨十年已对主流媒体完全脱敏",
+  "life_event": "Silverton土生土长的Lachy，爷爷是1992年Broken Hill Black Range Mine退休的机电工程师，从小捡碎铅锌矿渣玩矿石收音机听短波财经启蒙。17岁辍学跟着叔叔跑矿区修液压钻机，22岁叔叔因矽肺病去世后单干，靠着踏实肯干攒下约4.5万澳元（近30366USD）。从2014年（十年前）开始，每天开Hilux接活的3小时路程里必听ZH早晨，2021年花360澳/年（240USD）加入付费群。2023年10月24日，刚攒够新Atlas Copco空压机12000澳（8000USD）首付的Lachy，看到Jake群里发的“鲍威尔即将屈服于债务压力，央行重启QE3”配Newcrest收购Peru铜矿的卫星地图推单，当天下午就把定金全转成NCMOZ.CALL.DEC25 52澳的看涨期权，结果11月Fed加息超预期，澳元兑美元暴跌3.2%，金价跌破2300澳，期权到期价值归零。他只能找Smith Mining临时预支6000澳首付，老维修工Bill还贴了张写着“Jake的Dirt Patch是金矿还是坑？”的便签在他工位上，但他现在仍每周按时续Starlink Mini和Jake的会员，说“央行印钞机的齿轮终会卡住纸币，只有碎银子和狗头金靠得住”。",
+  "voice_sample": "Mate，Jackpot Jake今早ZHAU推完图文刚在群里打字喊NCM下周摸55澳，我昨天修Smith Mining三台锚杆机赚的370澳（250USD）全挂了NCMOZ.CALL.MAR26 50的。爷爷的矿石收音机电池用了20年还能响，Jake的话响了十年，错不了！",
+  "_seed": "T5-DIE-HARD-KOL-0148",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 36.335980657022446
+}

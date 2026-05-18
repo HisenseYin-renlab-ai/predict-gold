@@ -1,0 +1,32 @@
+{
+  "name": "Luc Dupont",
+  "age": 38,
+  "gender": "male",
+  "country": "France",
+  "city": "New York",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's in Financial Engineering from École Polytechnique",
+  "capital_usd": 33867020171,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.02,
+  "bias_signed": 0.17,
+  "decision_style": "Makes trading decisions solely based on price signals, ignoring news. Enters large positions on price breakouts.",
+  "life_event": "In 2022, Luc was managing a significant portfolio at Two Sigma. He noticed a strong upward price trend in gold through the price feed. Without considering any news, he followed the pure trend and entered a large position when the price broke through a key resistance level. This decision led to a profit of over $500 million in just three months. However, in early 2023, the market suddenly reversed. Since he didn't deviate from the trend - following strategy, he held his position until the price dropped below his entry point, resulting in a loss of about $200 million. Despite this setback, he remains committed to his trend - following approach, believing it will bring long - term success.",
+  "voice_sample": "The price is breaking out. No need to look at the news. We're going in big.",
+  "_seed": "T2-CTA-SYSTEMATIC-0014",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.476372243952937
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Yuki Nakamura",
+  "age": 42,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Lugano",
+  "occupation": "Trading head at Valcambi",
+  "education": "Master's degree in Finance from the University of Tokyo",
+  "capital_usd": 962966268,
+  "info_diet": [
+    {
+      "channel": "client flow data",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "LBMA news",
+      "when": "morning briefing",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.01,
+  "decision_style": "Relies on data and market news. Makes cautious trading decisions based on long - term trends rather than short - term fluctuations.",
+  "life_event": "In 2022, Yuki noticed a significant pickup in the EM bullion bank flow. He was monitoring client flow data daily and reading LBMA news religiously. A large client from an emerging market suddenly increased their gold purchases by 30%. This caught Yuki's attention as it deviated from the normal market pattern. He decided to analyze the situation further without rushing into any trades. His conservative approach kept him from making hasty decisions. Later, he found that this was part of the client's long - term investment strategy. Despite the market's short - term volatility, Yuki's methodical analysis helped him maintain the stability of the trading department at Valcambi.",
+  "voice_sample": "We've seen this EM bullion bank flow pickup. But we need to look at the data carefully. Let's not jump to conclusions and make decisions based on short - term trends.",
+  "_seed": "T3-REFINER-0003",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 17.242805355926976
+}

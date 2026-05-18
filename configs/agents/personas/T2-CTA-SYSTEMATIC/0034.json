@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "UK",
+  "city": "Paris",
+  "occupation": "PM at Renaissance Medallion-style fund",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 23494597789,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal systems",
+      "when": "real - time monitoring",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": -0.5,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks through key levels, ignoring news and market sentiment.",
+  "life_event": "In 2018, Oliver was overseeing a large - scale portfolio. When the price of gold showed a significant downward trend on the price feed, he quickly short - sold a large amount of gold contracts, following the pure trend - following strategy. This move brought the fund a profit of around $500 million. In 2022, despite some geopolitical news about potential gold price surges, he stuck to his price - based approach. When the price broke below a key support level, he again took a large short position. However, due to unexpected central bank policies, the price rebounded, resulting in a loss of about $300 million. But he still firmly believes in his strategy and continues to make decisions based on price signals.",
+  "voice_sample": "The price is breaking down. No need to look at the news. We're going in big on the short side.",
+  "_seed": "T2-CTA-SYSTEMATIC-0034",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.657543126028031
+}

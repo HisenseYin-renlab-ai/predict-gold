@@ -1,0 +1,37 @@
+{
+  "name": "Luiz Oliveira",
+  "age": 56,
+  "gender": "male",
+  "country": "Brazil",
+  "city": "Beijing",
+  "occupation": "BCB official",
+  "education": "Master's degree in Economics from the University of São Paulo",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "local political establishment",
+      "when": "networking events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily news updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.31,
+  "decision_style": "Relies on in - depth research and official briefings. Makes decisions based on long - term economic trends.",
+  "life_event": "In 2024, Brazil faced a severe currency crisis. As a BCB official, Luiz Oliveira was deeply involved in the crisis management. The Brazilian real was rapidly depreciating, and the country's foreign exchange reserves were dwindling. Luiz knew that the nation's gold reserves were the last line of defense. He participated in high - level meetings with the finance ministry, where they discussed the potential use of gold to stabilize the currency. Local political leaders were also pressuring for a quick solution. Luiz had to balance the short - term need to shore up the real and the long - term value of the gold reserves. He was constantly monitoring Bloomberg for international market trends to make informed decisions.",
+  "voice_sample": "We're in a tough spot. The gold reserves are our ace in the hole. We need to use them wisely to weather this currency storm and safeguard Brazil's economic future.",
+  "_seed": "T1-EM-CB-GOVERNOR-0014",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 14.183915255009197
+}

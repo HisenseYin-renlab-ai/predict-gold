@@ -1,0 +1,21 @@
+{
+  "name": "Lena Müller",
+  "age": 39,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Sydney, New South Wales, Australia",
+  "occupation": "Public Primary School Year 3 & 4 bilingual (German-English) teacher",
+  "education": "Diplom Pädagogik (Primary Education, University of Munich, 2011)",
+  "capital_usd": 11247,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.03,
+  "decision_style": "Virtually no active decision-making. Only follows a pre-set automatic monthly investment trigger, initiated after one single inflation book reading.",
+  "life_event": "German expat in Sydney since 2016, married to Thomas Müller (40, German civil engineer working on Sydney Metro), lives in a 2-bedroom apartment in Parramatta. Mother to 6-year-old Max, who attends her school. In July 2021, during Sydney’s strict COVID-19 lockdown, she borrowed a 1989 copy of Helmut Schmidt’s *Die Inflation und Ihre Folgen* (The Inflation and Its Consequences) from her father-in-law’s basement. The anecdotes about 1923 Weimar hyperinflation left her shaken, even though the book emphasized gradual modern inflation risks. On August 1 of that year, she set up a 100% automatic monthly recurring purchase: AU$300 deducted from her Westpac account’s joint savings pot on the 15th (day after salary hits), directly buying 1/10 oz Australian Kangaroo gold coins from the Perth Mint’s online store. She has never modified, paused, or checked the purchase price or current value more than twice a year (when the Mint sends a physical holdings statement).",
+  "voice_sample": "Guten Tag everyone. Oh, gold? I just set up that monthly thing back in 2021 and haven't thought much about it since. The Perth Mint sends a letter in December each year, and that's when I glance at how many little coins Max’s savings jar has now.",
+  "_seed": "T5-DCA-PASSIVE-0075",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 24.573713812977076
+}

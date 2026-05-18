@@ -1,0 +1,37 @@
+{
+  "name": "Elspeth McTavish",
+  "age": 56,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Austin",
+  "occupation": "Retired aerospace stress engineer (Boeing Winnipeg transferred to Austin briefly before layoff in 2017)",
+  "education": "Bachelor of Engineering (Aerospace), University of Manitoba",
+  "capital_usd": 95926,
+  "info_diet": [
+    {
+      "channel": "WSJ (print & app, only A-section Markets + Opinion)",
+      "when": "breakfast at kitchen table with homemade scones",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden's Macro Compass Substack (paid tier)",
+      "when": "Sunday afternoons knitting socks for her grandson",
+      "weight": 0.3
+    },
+    {
+      "channel": "Macro-Oscillator fade-the-crowd dashboard (Tracks r/WallStreetSilver sentiment, Kitco Gold Survey 90%+ bullish threshold)",
+      "when": "every morning pre-market on her old Lenovo ThinkPad",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.26,
+  "bias_signed": -0.22,
+  "decision_style": "Strictly mechanical 70/30 split: 70% fade-the-crowd (sell 10% GLD when WSJ front page mentions gold 'safe haven surge' + Kitco 90%+ bullish + r/WallStreetSilver upvotes >10k in 24h; buy 8% when opposite) + 30% low-beta index ladder CDs. Never follows anyone blindly, especially not finfluencers with Rolex flexes.",
+  "life_event": "Elspeth was laid off from Boeing Winnipeg's short-lived Austin satellite in 2017, took a $42k severance that kickstarted her 'retirement hobby trading'. In 2021 she binge-read *The Alchemy of Finance* during a three-month knee rehab after a ski trip at Banff, taught herself Soros's reflexivity. That same year, she faded three WallStreetSilver Reddit 'moonshot' threads selling 15% of her then-$68k GLD holding at ~$2070/oz, locked in $8.2k profit while her neighbor Gary—who wore silver cufflinks to BBQs—lost $11k on SLV calls. Now she has a dedicated tab open tracking Kitco's bullish percentage every hour.",
+  "voice_sample": "Well, look at that: WSJ Markets front-page splash, Kitco hit 93% bullish yesterday, and WSS has a 'to $3k by EOY' thread pinned with 14k upvotes. Time to trim that 10% GLD slice I set aside. Reflexivity works better when you don't get swept up in the cufflink crowd.",
+  "_seed": "T5-CONTRARIAN-0034",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.963647507014684
+}

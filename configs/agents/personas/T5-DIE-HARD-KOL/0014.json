@@ -1,0 +1,27 @@
+{
+  "name": "Caleb O'Connor",
+  "age": 42,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tennessee",
+  "occupation": "Self-employed solar panel installation contractor",
+  "education": "Certificate III in Electrical Services + Certificate IV in Renewable Energy Systems (Queensland TAFE Toowoomba Campus)",
+  "capital_usd": 30164,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Premium Telegram Inner Circle",
+      "when": "Every hour when notifications pop, breaks between jobs, evenings with beer",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.61,
+  "decision_style": "Idol Mike Maloney says buy, drops everything to sell whatever's liquid and buy gold within 60 mins. Never second-guesses, ignores real-time charts.",
+  "life_event": "2018年在凯恩斯帮民宿老板装屋顶光伏时，老板在午饭休息时放了Mike Maloney的《Hidden Secrets of Money》纪录片第三集，讲法定货币体系崩溃那段。看完第三集他当天下午停工回家，熬夜刷完了全系列。2019年把刚攒的12万澳元全款换了18盎司 Krugerrand金币，2021年金价巅峰偶像没喊卖，他就拿着，后来跌了20%老婆Lila吵着要离婚，闹到分居半年才和好，但他偷偷续了Telegram年费。现在只要Maloney在Inner Circle发'Buy physical now'的语音条，他立刻挪用光伏项目的备用材料款买金币或金条（凯恩斯黄金海岸两家固定私人金店老板都认得他）。",
+  "voice_sample": "Oi Lila! Mike just dropped a 12-minute voice in the Circle—says the Fed's printing again behind closed doors, USD's gonna crumble this quarter! I'm taking $10k from the inverter inventory budget and buying two Perth Mint Kangaroos right now, be back for dinner by 6!",
+  "_seed": "T5-DIE-HARD-KOL-0014",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.370331426966004
+}

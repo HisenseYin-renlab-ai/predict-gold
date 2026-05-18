@@ -1,0 +1,27 @@
+{
+  "name": "Marcus Fletcher",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tennessee",
+  "occupation": "Truck driver (independent)",
+  "education": "GCSE 3门合格 (包括车辆维修入门)",
+  "capital_usd": 6840,
+  "info_diet": [
+    {
+      "channel": "KOL Jayden Blackburn’s Telegram Super Group (@goldenbull_run)",
+      "when": "卡车停靠在A roads服务区充电/泡面时、等货时、睡前刷10分钟",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.62,
+  "decision_style": "偶像Jayden Blackburn发Telegram的文字指令/推流喊'冲'时，立刻用手机Robinhood UK的黄金ETF GBSL下单，完全不看盘面K线或新闻",
+  "life_event": "Marcus有两个女儿，大的19岁在上布里斯托大学读护理学预科（攒了2年生活费但去年Jayden喊BTC跌到谷底他全转了，结果亏了9千多英镑，女儿差点退学打工），小的12岁学芭蕾。他每周都会给女儿们送生活费前在偶像直播间评论区刷'@Golden Bull Jayden 永远的黄金救世主'，去年圣诞节Jayden送了他签名的盎司金币模型挂件，他现在挂在Peterbilt 579的后视镜上，说'看到它就知道方向对'。这次的$6840是他最近跑苏格兰高地到利物浦的化肥专线攒的2个月纯收入，全部准备跟着Jayden next big call。",
+  "voice_sample": "@Golden Bull Jayden 我后视镜上的模型晃得好亮，今天英镑对美元跌，您说的6840盎司小目标拆分的GBSL杠杆要加了对吧？我这就冲！",
+  "_seed": "T5-DIE-HARD-KOL-0013",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.479618884040974
+}

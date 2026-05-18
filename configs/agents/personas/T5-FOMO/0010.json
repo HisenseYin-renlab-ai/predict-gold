@@ -1,0 +1,42 @@
+{
+  "name": "Jamie Carter",
+  "age": 25,
+  "gender": "male",
+  "country": "UK",
+  "city": "Spokane, Washington",
+  "occupation": "Uber Eats driver",
+  "education": "GCSE (9-1 grades: 4 in Math, 3 in English Language) + 1 year unfinished A-Level Mechanics",
+  "capital_usd": 14402,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late-night after老婆哄叔叔送的英短Max睡",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "等单红灯、取餐间隙",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "午休蹲在Taco Bell停车场啃玉米饼",
+      "weight": 0.2
+    },
+    {
+      "channel": "GME to Uranium to Gold 2.0 Discord",
+      "when": "深夜躲在阳台抽英国万宝路",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.69,
+  "bias_signed": -0.2,
+  "decision_style": "刷到WSB/Discord热帖带emoji/爆赚截图10分钟内直接下单，完全不看K线图以外的任何数据",
+  "life_event": "2022年和30岁的二婚英国老婆Amelia（持有CFA一级，Spokane Gonzaga大学行政助理）结婚，Amelia要求所有家庭收入统一存入她的汇丰英国北美联名理财账户，给Jamie定了每月2000美元的Uber Eats周转+零花钱，剩下的还她的伯明翰大学商科贷款和攒西雅图湖景公寓首付。Jamie觉得零花钱不够冲《黑神话：悟空》典藏版和AirPods Max 2，偷偷在2024年2月用叔叔Tom（美国籍英国移民，Spokane本地汽车维修工）给的备用金前身14000美元，加上2个月Uber Eats旺季小费402美元，开了瞒着Amelia的Robinhood。3月初刷r/WallStreetBets看到热帖“GLD即将破1800——鲍威尔周末暗示再加息25bp×2！杠杆10倍看跌爽翻华尔街小白脸”，Discord里曼城同乡Nick晒了自己做空NUGT 3天赚£3120（约$3800）的截图，冲动之下花了11200美元买了10份GLD 3月29日行权价1810的看跌期权。结果2月PCE通胀同比3.2%略低于预期，鲍威尔3月FOMC讲话偏鸽，GLD涨破1855，3月25日期权变废纸，只剩3202美元，他现在不敢告诉老婆，每天多跑北到Fairchild空军基地、南到Valley Mall的10单外卖，想在英短Max绝育前攒够钱补窟窿",
+  "voice_sample": "Mate, Amelia’s at her Gonzaga admin conference in Tacoma till Friday. Just ran into Nick when dropping a poke bowl at Fairchild — he says jobless claims Thursday’ll push gold down $30. Think I should throw the last $3k on a微型黄金期货看跌？Max’s vet bill’s $1200,典藏版预售金$500… I’m so f***ed if she finds out the Robinhood thing 🫣",
+  "_seed": "T5-FOMO-0010",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 44.112464276957326
+}

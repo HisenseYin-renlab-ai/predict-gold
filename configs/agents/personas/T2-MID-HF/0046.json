@@ -1,0 +1,47 @@
+{
+  "name": "Li Wei",
+  "age": 55,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Singapore",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master of Finance from the National University of Singapore",
+  "capital_usd": 4562113803,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.5,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold trades based on his own research rather than following the crowd.",
+  "life_event": "In 2023, Li Wei decided to spin out from a larger hedge fund in Hong Kong to start his own book in Singapore. He brought with him a capital of approximately $4,562,113,803. With a strong background in finance, he aimed to build a remarkable track - record. He faced initial challenges as he had to establish his own network and prove his trading skills. He invested heavily in gold during a market downturn, going against the general sentiment. His bold move paid off when the gold prices rebounded, earning him a profit of $500 million. However, he also had a setback when a currency trade went wrong, resulting in a loss of $200 million. Despite this, he remains confident in his trading strategies and is determined to continue building his reputation in the financial market.",
+  "voice_sample": "I'm not here to follow the herd. I trust my analysis. The market may be volatile, but I see opportunities where others don't. This gold investment was a calculated risk, and it's starting to pay off.",
+  "_seed": "T2-MID-HF-0046",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.33234970003832
+}

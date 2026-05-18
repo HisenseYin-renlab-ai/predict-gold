@@ -1,0 +1,42 @@
+{
+  "name": "Elias Thorne",
+  "age": 29,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Austin, Ontario",
+  "occupation": "YouTube macro analyst",
+  "education": "MSc Economics, Queen's University (Kingston, Ontario)",
+  "capital_usd": 763169,
+  "info_diet": [
+    {
+      "channel": "FT Daily Briefing podcast",
+      "when": "6:30 AM cottage coffee break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Economics real-time dashboard",
+      "when": "morning/afternoon model runs",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bank of Canada + Federal Reserve逐句英文会议纪要",
+      "when": "Tuesday/Wednesday evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "Journal of Political Economy (JPE) / Quarterly Journal of Economics (QJE)最新宏观论文",
+      "when": "Friday afternoons",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.18,
+  "decision_style": "Evidence-driven Excel modeler: requires 8+ pages of sensitivity analysis and 2+ recent academic citations before adjusting any gold-related ETF/stock allocation by ≥0.5%",
+  "life_event": "2021年刚从Queen's毕业时，在多伦多的BMO Global Asset Management做初级宏观研究员，因看不惯部门内部为了季度考核写“吸引眼球但缺乏逻辑”的报告，辞职回了安大略省人口仅1200人的奥斯汀小镇老家，在父母留给他的湖边小木屋办公。大学室友劝他做TikTok 60秒财经段子，拍了3条无人问津后，转向YouTube做15-20分钟的央行利率走廊拆解视频，每条视频用30多个Python可视化图表和逐句标注的BIS文献，半年后有了第一个1万粉的“里程碑”。2023年3月BOJ转向鸽派前2周，他发布了18分钟的JGB收益率曲线控制+日本核心CPI传导机制的对比模型，准确预测黄金会在消息落地后反弹约$118/oz，该视频被FT Alphaville博客首页置顶1天，粉丝从12.1万涨到28.7万。截止2024年6月，他的31.4万粉丝中，87%是35-55岁的加拿大/美国小机构交易员或高净值散户，仅靠YouTube分成（每条视频CPM约$28专业财经领域）、Google Adsense和2021-2023年提前布局的科技成长+黄金ETF组合，攒下了$763,169资金。",
+  "voice_sample": "I spent last night combing through the Fed's Beige Book, specifically page 11's take on the manufacturing hiring slowdown in Ohio, and cross-referenced it with Bloomberg's weekly net GLD/IAU inflow data ($1.2 million worth of physical gold ETF additions). The labor market cooldown is incremental but persistent, which should keep the Fed from hiking further this year. Given my existing sensitivity analysis on real rates, I’ve adjusted my SPDR Gold Shares (GLD) allocation from 12.7% to 13.3% today. All the data I used is linked in the video description’s Google Drive folder. Thanks for watching.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0008",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 31.054070121026598
+}

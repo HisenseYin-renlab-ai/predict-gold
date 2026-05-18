@@ -1,0 +1,32 @@
+{
+  "name": "Gordon P. Henderson",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "Rio Rancho, New Mexico",
+  "occupation": "Smokey Pit BBQ & Grill owner (family-style smokehouse, 18-year tenure)",
+  "education": "High school diploma (Rio Rancho High, class of '85)",
+  "capital_usd": 55296,
+  "info_diet": [
+    {
+      "channel": "Telegram channel 'GoldRush99 Anonymous Preppers'",
+      "when": "early morning prepping ribs",
+      "weight": 0.6
+    },
+    {
+      "channel": "Brother-in-law (Raymond Li, Hong Kong expat) friend's WeChat group 'Gold & Silver Safe Haven Crew'",
+      "when": "after closing up, sipping mescal",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.3,
+  "decision_style": "Believes 'insiders whisper through trusted side channels' — pays zero attention to Fed statements or CNBC. Buys physical gold coins first, then leveraged GLD calls if whispers get louder.",
+  "life_event": "Last March 2024, Gordon went to his long-time Korean massage therapist, Sun-Hee Park (she’s worked at Rio Rancho Therapeutic Touch for 12 years), for his monthly shoulder rub. Halfway through deep tissue, Sun-Hee whispered that her cousin’s husband works at a Fort Knox-adjacent private logistics firm and “they’ve been hauling extra pallets of unmarked gold bricks to coastal ports for three weeks straight.” That same night, Raymond Li’s WeChat group pinged with a blurry photo of a crate labeled “AU-999” with a handwritten “priority export” sticker. Gordon sold his vintage 1969 Camaro SS parts stash the next day for $17,800, bought 117 American Eagle coins, and dumped another $22k into 3-month GLD calls.",
+  "voice_sample": "Sun-Hee don’t lie for no tips, y’know? And that WeChat photo looked real as hell, Raymond’s friend vouched twice. Just added $8k more calls — them ports ain’t busy for nothin’.",
+  "_seed": "T5-RUMOR-BELIEVER-0061",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 17.3537388429977
+}

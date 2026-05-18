@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Becker",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "Wichita, Kansas",
+  "occupation": "Long-haul truck driver (independent contractor, drives a 2019 Freightliner Cascadia Redline package)",
+  "education": "GED + 1 year of diesel mechanic night school at Wichita Area Technical College",
+  "capital_usd": 14920,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "overnight layovers in truck stops",
+      "weight": 0.35
+    },
+    {
+      "channel": "Kansas Truckers Stackers Discord server (#spot-gold-trades channel)",
+      "when": "morning coffee runs with local red Cascadia drivers",
+      "weight": 0.4
+    },
+    {
+      "channel": "Instagram finance reels (@goldstackerusa)",
+      "when": "waiting for scale tickets or fuel pumps",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.05,
+  "decision_style": "Buys small spot GLD fractions impulsively on Reddit/Discord hype, but panics and dumps if price drops >$8/oz in 48hrs",
+  "life_event": "2024年2月刚和结婚7年的妻子Maya离婚，女儿Lena（5岁）抚养权归妻子，每月需支付$1,250赡养费。经济紧张到卖了家里的皮卡，只剩挂车跑活。同小区离婚的卡车司机老Kurt（开Peterbilt 579银标）在Stackers群里晒他一周前抄底100盎司金矿期货赚了$9,200的截图，@他说‘Lena的舞蹈课钢琴课都靠这个’。Lukas当晚冲动在TD Ameritrade买了NUGT三倍做多金矿ETF $11,000，第三天美联储放鹰加息预期金价大跌6%，NUGT跌停亏了$3,300，他躲在威奇托北服务区停车场的卧铺里哭了半小时，现在只剩$3,920生活费和$11,000市值腰斩的NUGT",
+  "voice_sample": "Guys, did Kurt see the Fed minutes leak? My NUGT’s in the toilet, Lena’s next week’s dance tuition is due and I gotta refill the Cascadia’s DEF tank by noon. Should I sell half and buy spot now, or ride this Discord hype saying Powell’ll flip dovish Friday?",
+  "_seed": "T5-FOMO-0166",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.720790429972112
+}

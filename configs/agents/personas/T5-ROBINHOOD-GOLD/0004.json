@@ -1,0 +1,37 @@
+{
+  "name": "Miles Carter",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Atlanta, Georgia",
+  "occupation": "Georgia State University在职夜校生（Sports Analytics专业） + Nike Factory Store（Lenox Square店）库存经理",
+  "education": "高中毕业后Gap了7年攒钱读夜校，目前大三",
+  "capital_usd": 20004,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets（置顶帖筛选关键词“矿”）",
+      "when": ".GSU图书馆占座、蹲Lenox Square员工休息室",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood top movers黄金/锂板块🔥标",
+      "when": ".上课间隙、睡前刷5分钟",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok #ATLStockPicks（@youngtraderatl 为主）",
+      "when": ".通勤地铁MARTA上",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.28,
+  "decision_style": "相信“本地人+社区老股民（Javier）+平台/论坛一致看涨”的三重推荐，一键all in，从不设止损",
+  "life_event": "高中毕业后在亚特兰大机场做了6年行李搬运攒了18500，奶奶2023年6月过82岁生日留了2004现金红包凑够本金。同年8月，Robinhood首页top movers🔥标推荐非洲锂金矿概念股$AMRK，晚上在GSU图书馆占座备考Stats 6001 midterm刷TikTok刷到@youngtraderatl（夜校室友Javier的小学弟，亚特兰大本地网红）转r/WallStreetBets置顶5k字“非洲锂矿开采权实锤”DD，Javier凑过来拍肩说他刚all in 赚了12%喊“上车吃肉”。Miles11点半提交完作业后，直接Robinhood一键梭哈19500的AMRK正股+2周后到期的看涨期权spread，留500块MARTA月卡+外卖钱。结果3天AMRK财报锂储量造假被SEC停牌，复牌暴跌92%，亏了18000，Stats midterm挂了C-重修，Nike主管还因他那天晚上入库AJ4时刷手机走神扣了100块。现在他不敢告诉奶奶，天天泡r/WallStreetBets的penny_miners找“翻身锂金矿”，TikTok骂完@youngtraderatl的道歉视频又偷偷看他的新推荐，Robinhood一有🔥标矿股就翻遍评论区找“本地人上车的证据”，Javier已转投麦当劳兼职攒房租，但Miles坚信“再抓一个pile-on就能把学费和奶奶的钱全赚回来”。",
+  "voice_sample": "Lenox 旁边蹲了半小时外卖，Robinhood又推了个叫$MNTC的锂金矿🔥标，r/WallStreetBets已经有500条评论喊冲，AJ入库同事说他刚转了1000块，我要不要把MARTA月卡停了挤公交攒钱加杠杆？",
+  "_seed": "T5-ROBINHOOD-GOLD-0004",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 29.694837967050262
+}

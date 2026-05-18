@@ -1,0 +1,42 @@
+{
+  "name": "Lila Marquez",
+  "age": 21,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tampa, FL",
+  "occupation": "Junior cloud support engineer at a mid-tier SaaS startup near Ybor City",
+  "education": "Associate of Science in Cloud Computing from Hillsborough Community College",
+  "capital_usd": 15498,
+  "info_diet": [
+    {
+      "channel": "Discord 0DTE groups (WallStreetStoners Lite)",
+      "when": "after startup shifts, 7-11 PM EST",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter degens (@0dteGlitterGirl, @YborOptions)",
+      "when": "10-minute cloud ticket breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reddit options community (r/wallstreetbetsOG)",
+      "when": "lying in bed scrolling before sleep",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord 0DTE groups (GoldStrike Quickies)",
+      "when": "pre-market, 8-9 AM EST",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.32,
+  "decision_style": "Religiously screenshots roommate Jake's Fidelity notifications for GLD short-term (but mostly 0DTE) moves. Will tweak strike prices slightly lower/higher to 'save a couple bucks on premium'. Refuses to admit she's copying calls unless pressed by startup coworkers.",
+  "life_event": "Lila rents a $1,800/month 2-bed near SoHo Tampa with Jake Torres, 24, a junior quant analyst at a small precious metals-focused hedge fund above Oxford Exchange. In March 2024, Jake showed her a throwaway text screenshot from his lead PM about a 'Fed pause whisper gold pop hint' before sleeping, she copied a 0DTE GLD 225 Call with $3,000 premium — 30% of her initial $10k graduation savings from abuela — and cashed out at +210% for $6,300 that same afternoon. Since then she’s poured all her SaaS paycheck raises ($1,200/month extra) and abuela’s birthday $500 into Fidelity, now chasing Jake’s every GLD-related Fidelity ping religiously, even skipping startup happy hours once last month to hold an overnight (accidental 1DTE converted because she fell asleep with notifications muted).",
+  "voice_sample": "Jake just pinged a Fidelity screen that says PM bought 1k 226.5 0DTE GLD calls in pre-market? Oxford Exchange latte money this afternoon incoming, maybe even a new pair of Doc Martens. Let’s GOOOO ✨💎",
+  "_seed": "T5-OPTIONS-DEGEN-0009",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 19.958294183015823
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Johan van der Meer",
+  "age": 49,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "occupation": "PM at UK Pension Protection Fund",
+  "education": "Master's in Finance from the University of Amsterdam",
+  "capital_usd": 286157984911,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "quarterly reviews",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.19,
+  "decision_style": "Slow decision - maker, highly influenced by board decisions. Relies on a combination of internal research and external consultants' advice.",
+  "life_event": "In 2023, Johan faced significant pressure from the board of the UK Pension Protection Fund to diversify the portfolio by adding alternative assets, including gold. The board believed that gold could act as a hedge against market volatility. Johan was hesitant at first, as any change in the large - scale pension fund's portfolio required careful consideration. After months of internal research and consultations with Mercer and Aon, he presented a plan to allocate 5% of the fund's assets to gold, approximately $14.3 billion. However, the board wanted a more aggressive approach and pushed for a 10% allocation. Johan is now in a difficult position, trying to balance the board's demands with the long - term stability of the pension fund.",
+  "voice_sample": "Well, the board is really insistent on this gold thing. We've done our research, but moving such a large amount of money is no small feat. I'm trying to make the right call here, but it's a tough one.",
+  "_seed": "T2-PENSION-0012",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 19.555202006013133
+}

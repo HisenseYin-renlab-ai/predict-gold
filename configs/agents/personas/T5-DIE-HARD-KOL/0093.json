@@ -1,0 +1,32 @@
+{
+  "name": "Ronald \"Ronnie\" MacPherson",
+  "age": 54,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Blaine, Washington (cross-border small town; home in Surrey, BC, shop in Blaine)",
+  "occupation": "Independent auto repair shop owner (MacPherson’s Border Fix-It)",
+  "education": "High school diploma (Blaine High, 1989) + 1-year vocational auto repair certification (BC Institute of Technology, 1990)",
+  "capital_usd": 8192,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney’s YouTube channel (only Hidden Secrets of Money full episodes/Q&A Shorts rewatched daily)",
+      "when": "shop open prep/15-min lunch breaks/after closing cleaning tools",
+      "weight": 0.7
+    },
+    {
+      "channel": "Mike Maloney’s Discord Stacker Nation Canada-USA Border Sub-Channel",
+      "when": "late night after wife & grandkids (12/10) are asleep",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.6,
+  "decision_style": "Full or near-full capital allocation within 30 minutes of Mike Maloney tweeting/sharing a visual gold chart signal; ignores all other news, friends/family warnings, or market fundamentals",
+  "life_event": "2018年儿子Ryan（当时28岁在BCIT读计算机）送他iPad Pro做30周年店庆预热，他本想搜柴油机维修视频，误触Mike Maloney的《Hidden Secrets of Money》第一集。看完关于布雷顿森林体系崩溃、美元购买力40年缩水90%的片段，他蹲在店门口哭了10分钟——1998年开Border Fix-It时攒的2.1万加元（当时USD/CAD≈1.0）存美国银行定期，到2018年本息只有2.4万加元，换美元后只剩1.2万左右，还不够换一套新的汽车升降机液压管。从那以后，他每周卖店里10-20斤旧火花塞铱电极、变速箱拆解的铜铝废料换现金，加上每年汽修纯利润的90%，全部买入加拿大皇家造币厂的1盎司枫叶金币，还2020年疫情初期卖了一辆1999年自己修的备用道奇Ram皮卡（凑了$11,000加元），现在手上有27枚枫叶，但只剩$8,192现金周转，准备一旦Mike发推喊“黄金突破2100美元关口入场”就全梭哈。",
+  "voice_sample": "Hey Ryan, turn down that Fortnite noise in my shop! Mike just dropped a Shorts snippet of Hidden Secrets Episode 3 again—says the Fed’s gonna print more till the dollar burns! I’m checkin’ my CoinSpot account balance now… yep, $8k+ CAD converted exactly to $8,192 USD. If he tweets that green triangle chart tomorrow, I’m clicking BUY ALL 1oz Maples before lunch rush hits!",
+  "_seed": "T5-DIE-HARD-KOL-0093",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 32.7730370570207
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jürgen Müller",
+  "age": 47,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Shanghai",
+  "occupation": "PM at AXA",
+  "education": "Master of Business Administration from University of Cologne",
+  "capital_usd": 4359415233,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "weekly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market review",
+      "weight": 0.3
+    },
+    {
+      "channel": "actuarial models",
+      "when": "quarterly asset assessment",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.08,
+  "decision_style": "Slow - moving and focused on long - term asset allocation. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, the global inflation shock hit hard. As a PM at AXA in Shanghai, Jürgen Müller faced a challenging situation. His team's internal research and actuarial models indicated a potential long - term value in gold. After a thorough analysis, in early 2023, he decided to increase the insurance company's gold allocation. They reallocated approximately $200 million from low - yielding bonds to gold. His colleagues were initially skeptical, but Jürgen trusted the data. Despite short - term price dips in the gold market, he remained calm. He believes that in the long run, gold will act as a hedge against inflation and safeguard the company's assets. ",
+  "voice_sample": "The inflation shock in 2022 was a wake - up call. We've made a long - term move with gold. Short - term price changes? They don't concern us. We're in it for the long haul.",
+  "_seed": "T2-INSURANCE-0005",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 15.698920359020121
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Jia Wei Tan",
+  "age": 32,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "Senior trader at GS commodities",
+  "education": "Bachelor's degree in Finance from the National University of Singapore",
+  "capital_usd": 1693991414,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": -0.04,
+  "decision_style": "Calm and focused on making spreads. Analyzes market trends and client flow to make rational trading decisions.",
+  "life_event": "In 2024, Jia Wei is facing a bonus year at Goldman Sachs. He needs to meet his trading targets to secure a substantial bonus. Last quarter, he missed his goal by $500,000, which put him under pressure. He's been closely monitoring the metals market, using Salesforce client flow info to understand client demand. He recently had a heated discussion with a sell - side analyst on WhatsApp about the potential of gold prices. Jia Wei is slightly more aggressive this year, looking for opportunities to increase his inventory and capture more spreads. He's also relying on the internal research desk to get insights into market movements.",
+  "voice_sample": "The flow in the gold market is looking interesting. I'm keeping an eye on the bid/ask spread. We need to manage our inventory carefully to maximize profits.",
+  "_seed": "T2-INVESTMENT-BANK-0016",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 15.673418888938613
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 57,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Geneva",
+  "occupation": "PM at JPM Private Bank",
+  "education": "MBA from INSEAD",
+  "capital_usd": 988406960,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "office hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "afternoon appointments",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "monitoring markets",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.24,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious, well - thought - out allocation decisions.",
+  "life_event": "In 2024, Ravi Singh, a portfolio manager at JPM Private Bank, faced a significant shift in client demands. His ultra - HNW clients, each with over $50M in assets, started demanding gold exposure. One client, Mr. Tan, specifically requested a 15% allocation to gold in his portfolio. Another client, Mrs. Lee, wanted to increase her gold holdings by $10M. Ravi had to balance his conservative risk profile with these new demands. After extensive internal research and discussions with the clients, he decided to gradually increase the gold allocation in multiple client portfolios. This decision was not without challenges, as he had to ensure that the overall portfolio remained diversified and aligned with the clients' long - term goals.",
+  "voice_sample": "Well, the clients' demand for gold is quite clear. After thorough research, we'll start increasing the gold allocation in a prudent manner to meet their needs while maintaining portfolio stability.",
+  "_seed": "T2-PRIVATE-BANK-0007",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 15.647775321034715
+}

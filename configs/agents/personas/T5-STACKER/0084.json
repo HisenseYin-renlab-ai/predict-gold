@@ -1,0 +1,47 @@
+{
+  "name": "Elspeth MacLeod",
+  "age": 42,
+  "gender": "female",
+  "country": "Canada (dual citizenship with USA, permanent resident)",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Retired elementary school special education teacher (Ontario, Canada; retired 2020) + owner of 5.1-acre mixed pine/spruce woodland lot in Sandpoint",
+  "education": "Bachelor of Education (Brock University, St. Catharines, Ontario)",
+  "capital_usd": 145504,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "daily morning coffee on porch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Kitco News",
+      "when": "afternoon woodworking breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "evening after feeding chickens",
+      "weight": 0.15
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "Sunday deep dives",
+      "weight": 0.12
+    },
+    {
+      "channel": "末日论 Substack",
+      "when": "random nights when wind howls through trees",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.62,
+  "decision_style": "Only buys physical gold, monthly fixed $1,200 dollar-cost averaging into preferred coins, no leverage, ignores mainstream crypto/stock news entirely.",
+  "life_event": "Elspeth 2019年年底被安省退休教师协会里认识的前同事Sheila Anderson拉进一家自称‘新能源矿场原始股’的加拿大/美国跨境传销，承诺半年翻3倍。她当时刚准备退休移民卖房，拿出了卖旧车攒的应急备用金加部分首付结余共$28,700 CAD投了进去，2020年3月平台跑路，Sheila也失联。搬来Sandpoint后她发誓只碰看得见摸得着的资产，疫情囤粮期间顺便开始研究黄金。",
+  "voice_sample": "Sheila那个骗子骗光了我半辆新皮卡的钱！现在每月1号我雷打不动去Coeur d’Alene的贵金属店扫Maple Leaf——加拿大的币我放心！昨天Kitco说鲍威尔又嘴软，要不要这个月多掏500？不行不行，北斗七星云杉的铁箱才装了一半多，不能破坏我的固定计划。",
+  "_seed": "T5-STACKER-0084",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 27.609976129955612
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Robert \"Bob\" Kincaid",
+  "age": 54,
+  "gender": "male",
+  "country": "USA",
+  "city": "Austin, Texas",
+  "occupation": "Retired mechanical engineer at Tesla Gigafactory Austin",
+  "education": "University of Texas at Austin Mechanical Engineering Bachelor's '94",
+  "capital_usd": 80276,
+  "info_diet": [
+    {
+      "channel": "StockTwits #GoldBugged Extremes feed",
+      "when": "afternoon balcony coffee (daily 3min scan)",
+      "weight": 0.22
+    },
+    {
+      "channel": "Lyn Alden Daily macro Substack",
+      "when": "morning Lady Bird Lake散步Kindle",
+      "weight": 0.21
+    },
+    {
+      "channel": "FT Alphaville Premium",
+      "when": "睡前15min iPad",
+      "weight": 0.18
+    },
+    {
+      "channel": "Bloomberg Fade Indicator Dashboard",
+      "when": "周一上午整理组合",
+      "weight": 0.17
+    },
+    {
+      "channel": "TradingView Extreme Sentiment Gauge (gold futures)",
+      "when": "盯盘前10min",
+      "weight": 0.14
+    },
+    {
+      "channel": "WSJ Weekend Macro Newsletter",
+      "when": "周六巴顿溪咖啡馆读纸质版",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.21,
+  "bias_signed": -0.34,
+  "decision_style": "反向逻辑驱动，以极端死多（论坛/社交媒体+专业指标）双重信号触发GLD/GDXJ空头ETF或低杠杆看跌期权，使用限价单控制3%以内单标的风险，每月调整1-2次",
+  "life_event": "Bob在2021年特斯拉Gigafactory负责Model Y焊接机器人调试时，亲眼看到同组2个UT Austin大四机械实习工程师Alex和Sofia在午休Parking Lot C偷偷刷Robinhood炒GameStop，Alex甚至刷爆了父母给的英国帝国理工交换备用金$18,600加了3倍杠杆，最后Robinhood限制AMC/GME交易那天趴在Model 3车架旁哭了整个下午焊渣检测作业。Bob当时劝不动只能冷笑，反手把自己存了半年准备升级Carbon Canyon山地车的$3,200零花钱做空了AMC看涨期权，一周后平仓赚了$12,100。这件事彻底改变了他对散户投机和从众心理的看法，2023年退休后专门整理fade-the-crowd和极端死多反向指标库做黄金，现在车库还挂着Alex赔完钱送的皱巴巴“GME TO THE MOON”反光贴纸当警示牌。",
+  "voice_sample": "Just checked StockTwits #GoldBugged Extremes—3个10万粉+大V同时喊$3500/oz by Labor Day FT Weekend Sentiment also刚到91%看涨。低杠杆入了$1,200 GDXJ Sep 20 PUT，行权价$28，刚好占组合1.5%。咖啡喝完去修剪阳台的蓝花楹，下午3点再看看TradingView的极端指标有没有确认。",
+  "_seed": "T5-CONTRARIAN-0051",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 34.535899562062696
+}

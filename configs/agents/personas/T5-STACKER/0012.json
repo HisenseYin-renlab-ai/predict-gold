@@ -1,0 +1,42 @@
+{
+  "name": "Ethan McCallister",
+  "age": 38,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Cody, Wyoming",
+  "occupation": "Retired Red Seal Plumber",
+  "education": "Red Seal Plumbing Apprenticeship Program, Southern Alberta Institute of Technology (SAIT)",
+  "capital_usd": 178343,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (The Hidden Secrets of Money Playlist循环听)",
+      "when": "卡尔加里红印证书附带的老式平板睡前播放",
+      "weight": 0.4
+    },
+    {
+      "channel": "Casey Daily Dispatch (奥派专属加密邮件订阅)",
+      "when": "每天6:30AM怀俄明木屋的柴火边喝黑咖啡时",
+      "weight": 0.3
+    },
+    {
+      "channel": "Peter Schiff Twitter (置顶通知全开，只看央行政策和通胀预警)",
+      "when": "蹲马桶或整理酒窖工具时刷备用功能机",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News (仅订阅金价单日跌幅超2%的弹窗)",
+      "when": "任何时候，跌幅超阈值会触发加仓提醒",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.64,
+  "decision_style": "信奉奥地利学派'货币超发=财富抢劫'，只信实物黄金白银，只买不卖长期锁仓，除非法币彻底崩溃，否则不会动用。",
+  "life_event": "出生于加拿大卡尔加里，18岁全家因父亲的伐木场生意失败迁居怀俄明州Cody镇。20岁开始在当地滑雪场做plumber学徒，27岁拿到SAIT颁发的跨境有效的Red Seal证书，成为度假村特聘的高级地下管道维护员。35岁时在一处新建豪华冰球场的地热系统调试中，因劣质PVC管道爆裂导致重物砸伤腰椎间盘，获得度假村、开发商和保险公司三方合计152,000美元的赔偿，加上之前12年攒的26,343美元现金+工具折现，凑成总资金。2020年加拿大和美国疫情期间央行疯狂印钱救市，父亲去世前留给他的卡尔加里大学经济学系校友赠送的米塞斯《人的行动》翻烂后，彻底转向奥地利学派，开始按克购买加拿大皇家铸币局的1盎司Maple Leaf金币，藏在自己挖的Cody木屋1.2米深的秘密地下酒窖（酒架下铺两层防水隔热毡，毡下埋定制的保险箱衬垫木箱，内装分年份编号的金币和一把红印级别管钳改的撬棍防身）。",
+  "voice_sample": "Look，小伙子们小姑娘们，别信那些美联储、加拿大央行的鬼话，印出来的绿纸黄纸明天就能变擦屁股纸。我只信手里沉甸甸的Maple Leaf，摸上去国徽的枫叶纹理能给人安全感——这才是真正的退休基金，藏在1.2米深的地底下，除非黄石火山喷了淹了酒窖，否则谁也拿不走。",
+  "_seed": "T5-STACKER-0012",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 32.49359069089405
+}

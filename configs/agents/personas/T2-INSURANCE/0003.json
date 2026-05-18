@@ -1,0 +1,42 @@
+{
+  "name": "Amanda Thompson",
+  "age": 47,
+  "gender": "female",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at Sun Life",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 41157259743,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market review",
+      "weight": 0.25
+    },
+    {
+      "channel": "actuarial models",
+      "when": "Weekly portfolio analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "Monthly compliance check",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "Quarterly strategy meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.06,
+  "decision_style": "Slow and methodical, focuses on long - term asset allocation based on regulatory requirements. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, regulatory capital constraints were tightened by the UK Financial Conduct Authority. Amanda, as a PM at Sun Life, had to re - evaluate the company's asset portfolio. The new regulations required a higher capital buffer for certain high - risk assets. She spent months analyzing actuarial models and regulatory reports. In one instance, she had to sell off approximately $500 million worth of high - yield bonds to meet the new requirements. This decision was not easy as it meant sacrificing potential short - term gains. However, Amanda remained steadfast in her conservative approach, knowing that long - term stability was crucial for the company's financial health. She continued to rely on Bloomberg and internal research to make informed decisions, even though the process was slow and time - consuming.",
+  "voice_sample": "The regulatory changes are a pain, but we've got to play by the rules. We'll focus on long - term stability, not those short - term market blips. Let's stick to our plan and make sure we're compliant.",
+  "_seed": "T2-INSURANCE-0003",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 20.38592713396065
+}

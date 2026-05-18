@@ -1,0 +1,42 @@
+{
+  "name": "Javier Lim Jian Yu",
+  "age": 29,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "Recently fired (GlobalFoundries Pasir Ris wafer testing technician, laid off in Nov 2024) decided to 'try trading'",
+  "education": "ITE College West Diploma in Electrical Engineering (Specialization in Semiconductor Testing)",
+  "capital_usd": 61407,
+  "info_diet": [
+    {
+      "channel": "Technical analysis YouTube (Singaporean creator 'SG Futures Trader Ben')",
+      "when": "after midnight (insomnia, jobless time warped)",
+      "weight": 0.35
+    },
+    {
+      "channel": "TradingView COMEX GC alerts (custom MACD + RSI crossover)",
+      "when": "wakes up every 1.5hrs at night via smartwatch",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group 'Singapore Leverage Pit'",
+      "when": "24/7 notifications muted but scrolls every 45 mins",
+      "weight": 0.25
+    },
+    {
+      "channel": "Yahoo Finance Singapore Gold Futures tab",
+      "when": "idle at 24hr kopi tiam",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.4,
+  "bias_signed": -0.22,
+  "decision_style": "Short-only COMEX futures (10x minimum, maxed 15x once). Frequent scalping (5-10 trades/night), panics closes stops at 0.3% loss but lets greed override targets. Rebuilds with leftover from previous layoff payout after every mini-blowup (3 in 6 weeks).",
+  "life_event": "Javier was one of 212 GlobalFoundries Pasir Ris test techs laid off Nov 2024, got SGD83k (~$61.4k) payout plus unused CPF OA withdrawn via hardship scheme to cover rent for 1-bedroom Punggol SIT flat. Saw SG Futures Trader Ben’s TikTok cutdown on Dec 14, 2024, titled 'Why GC will hit $1980 by New Year'. Joined Singapore Leverage Pit same day, used first 10x short on Dec 16 ($1995 entry) — scalped 3% profit, bought kopi for 3 regulars at Punggol Hawker. Lost $11,200 on Dec 22 when Fed pivot rumor pushed gold to $2050; blew up $18,900 on Jan 7 when Israel attack fears faded gold dip only 0.7%. Last week blew another $7,300, now only $24k left but checks Ben’s stream nightly.",
+  "voice_sample": "Oi Ben just posted SG Futures Pit Ben GC RSI crossover signal right? I’m shorting another 10x GC futures at $2032 — Fed’s definitely bluffing those cuts, gold gotta tank lah. Kopi tiam uncle’s still giving me free teh c peng, can’t mess this up.",
+  "_seed": "T5-FUTURES-GAMBLE-0018",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 21.022463278961368
+}

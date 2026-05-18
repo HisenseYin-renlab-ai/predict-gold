@@ -1,0 +1,37 @@
+{
+  "name": "Jorge Vasquez",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Houston, Texas",
+  "occupation": "IT support specialist (Harris County Public Library, 18 years tenure)",
+  "education": "Associate of Applied Science in Computer Networking, San Jacinto College Central",
+  "capital_usd": 30719,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (daily before bedtime)",
+      "when": "after helping son with homework",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter/X mining analyst @Mining_Mickey (followed Ray’s recommendation)",
+      "when": "coffee breaks at library",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood real-time price + news alerts",
+      "when": "always",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.47,
+  "decision_style": "Goes all-in on triple-levered junior gold ETFs after tight-knit friend tips. Panics when down but scrolls WSB 3x faster to find 'buy the dip' confirmation.",
+  "life_event": "2024年8月，高中休斯顿牛仔铁杆球迷群里的Ray Martinez（现加拿大阿尔伯塔Fort McMurray某小型砂金勘探公司后勤）私发老板开会漏的边角料：第三钻孔砂金品位达1.2g/t。Jorge心动，偷偷拿出妻子Lila锁在手机备忘录草稿箱（只有他能看到备份）的儿子Jose从San Jacinto转德州农工的22k预备金，又刷Capital One Quicksilver凑12k，全仓三倍看多小型金矿ETF的NUGT。第一天赚了4100，差点告诉儿子买PS5。结果第二天美联储主席鲍威尔暗示可能再加息，GDXJ连跌5天，NUGT直接亏近6k，剩30719。现在妻子每周五都查联合账户邮件通知，Jorge凌晨三点偷偷删预警，同时WSB还在刷'NUGT $100 EOY'。",
+  "voice_sample": "Y'know, Ray was there when we snuck into NRG for the 2017 playoff game, he ain't no liar—plus Mickey's charts are straight fire. Quicksilver's got 0% APR until March, so I'mma throw in another 2k next week when my library overtime hits. 🚀🚀🚀",
+  "_seed": "T5-MINER-SPEC-0031",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 30.40410933108069
+}

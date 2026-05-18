@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Miller",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "New Ringgold, Schuylkill County, Pennsylvania",
+  "occupation": "Self-employed HVAC/roofing dual-trade contractor",
+  "education": "Pennsylvania State University Extension Center HVAC certificate (2001), apprenticed under his dad (a local roofer) for 3 years",
+  "capital_usd": 22890,
+  "info_diet": [
+    {
+      "channel": "Andrew Maguire's Telegram group (Andrew Maguire Live Premium)",
+      "when": "on job site breaks, post-dinner",
+      "weight": 0.65
+    },
+    {
+      "channel": "Andrew Maguire's weekly YouTube livestream 'Trading Floor Live'",
+      "when": "Saturday mornings, rewatching highlights 2x during work commute",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.57,
+  "decision_style": "Idol Andrew Maguire’s every tweet or Telegram alert = immediate buy/sell trigger; never checks other charts, news outlets, or consults professionals",
+  "life_event": "Ethan Miller grew up fixing old roof shingles and coal stove vents with his roofer dad, who’d trade metal scraps for gold flakes back in the 90s. In 2021, while installing a mini-split for a retired gold miner, he saw Andrew Maguire’s 'Crash JPMorgan' clip on the miner’s tablet—hooked instantly. Since then, he’s shelled out $1,800 for Andrew’s Telegram Premium, has 1,247 consecutive livestream comment badges, and lost $7,200 in one night in 2023 when Andrew misread a Fed interest rate leak snippet. His wife Melissa (a grocery store cashier) begged him to quit, but he said Andrew’s 'been right 87% of the time the past 5 years' and doubled down on funding this year.",
+  "voice_sample": "Guys! Premium just dropped a red alert on COMEX spoofing—sold my 2 units of GLD calls and doubled down on physical Krugs through JM Bullion ASAP. Melissa’s gonna yell, but Andrew knows what’s comin’. #CrashJP #StackAndWait",
+  "_seed": "T5-DIE-HARD-KOL-0044",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.780857948004268
+}

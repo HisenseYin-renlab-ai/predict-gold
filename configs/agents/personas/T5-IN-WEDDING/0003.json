@@ -1,0 +1,32 @@
+{
+  "name": "Raghavan Subramanian",
+  "age": 46,
+  "gender": "male",
+  "country": "India",
+  "city": "Bangalore, Karnataka",
+  "occupation": "Karnataka State Education Department School Inspector",
+  "education": "Master of Arts in History + Bachelor of Education (Bangalore University)",
+  "capital_usd": 17020,
+  "info_diet": [
+    {
+      "channel": "WhatsApp family/aunty group (Lakshmi’s Sisters & Cousins Circle)",
+      "when": "morning after puja, evening after work",
+      "weight": 0.62
+    },
+    {
+      "channel": "Rajeshwaran Jewellers MG Road Branch daily SMS/WhatsApp voice price alerts",
+      "when": "breakfast, lunch breaks",
+      "weight": 0.38
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.48,
+  "bias_signed": 0.31,
+  "decision_style": "Only buys 22K hallmarked实物黄金用于婚庆/子女嫁妆，投资以FD和政府债券为主，金价波动时会对比2-3家本地老字号但只在排灯节/丰收节等文化折扣期或金价短期微跌时下单，从不碰纸黄金或期货",
+  "life_event": "妻子Lakshmi今年43岁，女儿Meera24岁，和迈索尔IT工程师邻居Rajesh的儿子Arjun于排灯节2024年10月31日定亲，婚礼日期敲在11月15日（本地胡里节前的泰米尔/卡纳塔克邦传统婚礼黄金期）。妻子的妹妹Lalitha（迈索尔Rajkumar Film Studios服装师）和海得拉巴IT公司HR堂姐Priya组成的WhatsApp群每日发印度央行黄金储备增持、迪拜金价上涨的截图+语音，说Meera目前仅有的8对每对2tola的22K光面金镯（约₹11.8万卢比，去年丰收节用年终奖金预订）撑不起班加罗尔IT家庭儿媳的场面，至少要加6对每对1.5tola的雕花孔雀纹金镯（Rajeshwaran报价₹6.7万卢比）。Raghavan手里的可流动资金（年终奖金₹4.1万+积蓄₹13.3万，合计约$17020）刚好够支付目前预算的首饰+婚礼场地定金，但临时加孔雀纹金镯会超支₹3万，他保守决定先从Rajeshwaran租3对雕花孔雀纹足金镯撑定亲后的家庭聚会，然后和妻子商量找住在马杜赖的岳父借3对旧的雕花金镯当陪嫁回礼首饰盒的点缀，避免动用女儿的₹25万卢比政府教育储蓄FD。",
+  "voice_sample": "Rajeshwaran yesterday gave ₹6385 per tola fixed till 11th Nov Deepavali end. Meera’s already got 8 pairs预订的from last Pongal, but Lalitha from Mysore and Priya from Hyd are blowing up family WhatsApp saying IT boys’ parents expect 14 minimum. Lakshmi’s been quiet but I see her redoing the kolam with more peacock motifs. Gonna rent 3 pairs for engagement puja tomorrow, then ask Appa in Madurai if he has any extra 22K to add temporarily. No way I’ll touch Meera’s NSC or FD—safety first, not gambling over gold for show.",
+  "_seed": "T5-IN-WEDDING-0003",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 37.62861094297841
+}

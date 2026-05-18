@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "PM at MetLife",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 17844154936,
+  "info_diet": [
+    {
+      "channel": "actuarial models",
+      "when": "daily analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "monthly compliance checks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.07,
+  "decision_style": "Slow and methodical, relying on data and long - term trends. Ignores short - term market fluctuations.",
+  "life_event": "In 2018, Harold faced a significant challenge as new regulatory capital constraints were introduced in the UK insurance industry. MetLife had to re - evaluate its entire asset allocation strategy. Harold led a team of analysts to study the actuarial models and regulatory reports. They found that the company needed to increase its allocation to low - risk assets like government bonds. As a result, they shifted approximately $2 billion from high - risk corporate bonds to UK government gilts. This move was slow and calculated, with Harold ensuring that every decision was based on thorough internal research. Despite short - term market movements, Harold remained steadfast in his long - term approach, which ultimately helped MetLife maintain its financial stability in the face of regulatory changes.",
+  "voice_sample": "Well, these regulatory changes are here to stay. We'll follow the data and make measured moves. Short - term ups and downs don't concern us. We're in it for the long haul.",
+  "_seed": "T2-INSURANCE-0027",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 20.208240074920468
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Andreas Müller",
+  "age": 53,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Connecticut",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's in Financial Engineering from ETH Zurich",
+  "capital_usd": 16884342742,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "all the time",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.1,
+  "decision_style": "Makes decisions solely based on price signals, ignores news. Enters large positions on price breakouts.",
+  "life_event": "In 2024, Andreas's firm, Two Sigma futures, added an AI quant overlay layer to their trading strategies. This was a significant change in their approach. Andreas was initially skeptical but decided to trust the new system. He had been managing a large portfolio worth approximately $16,884,342,742. One day, the price feed from the internal systems showed a major breakout in the gold market. Based on the price signal, he quickly entered a large position. This move was in line with his decision - making style. Although there were some market uncertainties, he stuck to his strategy. The addition of the AI layer has been both challenging and exciting for him as he navigates this new trading landscape.",
+  "voice_sample": "The price signal is clear. We're going in big on this breakout. The AI layer seems to be working well so far.",
+  "_seed": "T2-CTA-SYSTEMATIC-0024",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 17.920170067925937
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Maxwell Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "USA",
+  "city": "Miami",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3502782018,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.02,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his analysis, often going against the herd.",
+  "life_event": "In 2022, Maxwell Thompson decided to spin out from a larger fund. He aimed to build his own track - record at his gold - leaning fund. He started with an initial capital of $3.5 billion. In the first year, he made a controversial decision to increase the fund's gold exposure when many peers were reducing theirs. His team spent countless hours analyzing market trends using Reuters Eikon. At the 2023 Sohn conference, he presented his investment thesis, which was met with mixed reactions. Despite the skepticism, his conviction paid off when gold prices rose 20% in Q4 2023, netting the fund a profit of $280 million. Now, he's focused on further growing the fund's performance.",
+  "voice_sample": "I've got my own vision for this fund. I'm not afraid to go against the grain. The data from Reuters Eikon shows gold has potential, and I'm sticking to my guns.",
+  "_seed": "T2-MID-HF-0122",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.292894740006886
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 68,
+  "gender": "male",
+  "country": "USA",
+  "city": "Philadelphia",
+  "occupation": "Federal Reserve Governor",
+  "education": "Ph.D. in Economics from the University of Pennsylvania",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.2
+    },
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before FOMC meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.23,
+  "decision_style": "Relies on in - depth economic analysis and long - term trends. Slow to change stances but is willing to speak his mind.",
+  "life_event": "Harold Thompson has been a Federal Reserve Governor for over 30 years. In 2018, he publicly criticized the Fed's interest - rate hike policy, stating it was too aggressive. His opinion was initially met with resistance from some of his colleagues. In 2022, during a major economic downturn, he advocated for more lenient monetary policies, but his voice was drowned out by the majority. Now, as he approaches retirement, he is more vocal than ever. He recently told a group of journalists that the current inflation measures might be overestimated, which sent ripples through the financial markets.",
+  "voice_sample": "I've seen a lot in my 30 - plus years here. I believe we need to re - evaluate our inflation metrics. We might be overreacting.",
+  "_seed": "T1-FED-MEMBER-0011",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 17.43591335590463
+}

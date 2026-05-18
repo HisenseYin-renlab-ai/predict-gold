@@ -1,0 +1,37 @@
+{
+  "name": "Rajiv Singh",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London (Mayfair)",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from London Business School",
+  "capital_usd": 3900810900,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "regularly",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.5,
+  "decision_style": "Relies on his own conviction and insights from diverse sources. Makes bold bets based on in - depth research and analysis.",
+  "life_event": "In 2023, Rajiv's multi - strat fund had a dismal year, with losses amounting to $250 million. His reputation as a top - notch PM was on the line. He spent months analyzing market trends, attending Sohn conferences, and consulting the GLG expert network. He's determined to turn things around in 2024. He's been closely following Twitter macro circles for unique insights. Despite the pressure, he's confident in his ability to make the numbers. He's planning to take some high - risk, high - reward positions in gold and other precious metals, hoping to recoup last year's losses and boost the fund's performance.",
+  "voice_sample": "2023 was a disaster, but I'm not one to back down. I've got a solid plan, and I'm going all in on these gold plays. The market is ripe for a turnaround, and I'm leading the charge.",
+  "_seed": "T2-MID-HF-0032",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.4703784059966
+}

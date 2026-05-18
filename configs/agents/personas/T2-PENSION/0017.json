@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "PM at CalSTRS",
+  "education": "MBA from Stanford University",
+  "capital_usd": 488035477837,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning market review",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "quarterly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "risk assessment sessions",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research",
+      "when": "daily analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.13,
+  "decision_style": "Slow decision - maker, highly influenced by board decisions. Relies on in - depth research and expert opinions.",
+  "life_event": "In 2022, CalSTRS introduced a new ESG mandate. Ethan, as the portfolio manager, faced a huge challenge. The board required a shift in the investment strategy to meet ESG criteria. This meant re - evaluating a large portion of the $488,035,477,837 portfolio. External consultants Mercer and Aon were brought in for guidance, but their reports sometimes conflicted. In one instance, Mercer advised divesting from a major energy company, while Aon thought it was too hasty. Ethan had to present his findings to the board, and their slow decision - making process often held up progress. He spent countless hours in meetings, trying to balance the new ESG goals with the fund's performance targets.",
+  "voice_sample": "This ESG mandate is really something. We've got to get it right, but the board's pace is making it tough. I'm relying on Bloomberg and our consultants, but it's a long road ahead.",
+  "_seed": "T2-PENSION-0017",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 19.54516161698848
+}

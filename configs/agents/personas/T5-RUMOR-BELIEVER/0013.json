@@ -1,0 +1,32 @@
+{
+  "name": "林美珠 Lin Meizhu",
+  "age": 42,
+  "gender": "female",
+  "country": "USA",
+  "city": "Salem, Oregon",
+  "occupation": "Single owner of \"Meizhu’s Chinese Takeout\" (focus on Fujianese & Cantonese fast food)",
+  "education": "High school diploma (Shaxian, Fujian Province, China)",
+  "capital_usd": 24836,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group \"Golden Silver Insider Alert 202X\" (admined by a Chinese immigrant \"investment guru\" from Seattle)",
+      "when": "between lunch and dinner rushes, checking every 5 mins",
+      "weight": 0.48
+    },
+    {
+      "channel": "WeChat group of brother-in-law’s former business partner \"North American Chinese Wealth Path 1\"",
+      "when": "after closing at 10 PM, while counting cash",
+      "weight": 0.52
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.37,
+  "decision_style": "Blindly follows \"real-time leaks\" from Asian immigrant groups. Buys all available capital when rumors align with bullish beliefs, no research.",
+  "life_event": "美珠2018年从福建沙县移民到Salem，用父母和姐姐凑的$12,000开了这家外卖店，每天起早贪黑送沙县小吃和云吞面，三年来除了房租水电和儿子的生活费，攒了$24,836准备下半年翻修厨房。上个月2号，WhatsApp群和WeChat姐夫朋友群同时转发了西雅图那个\"投资大师\"转的Telegram截图，说COMEX黄金库存只剩3.2吨，下周一就要大面积违约，黄金下周必破$3,000/oz。美珠当天下午提前关了外卖店半小时，打车到Salem唯一的Fred Meyer楼下珠宝店，花$19,200买了5盎司18k投资金块和剩余的钱全买了手机Robinhood上的GLD迷你合约。结果黄金只涨到$2,380就回调了5%，厨房翻修也泡汤了，现在每天闭店后蹲在出租屋的沙发上刷两个群的消息到凌晨，盼着黄金涨回$3,000。",
+  "voice_sample": "阿妹阿弟们👋今天黄金又跌了$12，大师说只是\"回调蓄力\"哦🔥Fred Meyer楼下还有3盎司库存，有没有人一起凑单团购投资金呀，多买多送擦银布✨🔥",
+  "_seed": "T5-RUMOR-BELIEVER-0013",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 24.593817127053626
+}

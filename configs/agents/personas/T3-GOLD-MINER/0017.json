@@ -1,0 +1,32 @@
+{
+  "name": "Zhang Wei",
+  "age": 56,
+  "gender": "male",
+  "country": "China",
+  "city": "Johannesburg",
+  "occupation": "CFO at Northern Star",
+  "education": "Master of Business Administration from a top Chinese university",
+  "capital_usd": 27695972204,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.6
+    },
+    {
+      "channel": "internal cost data",
+      "when": "weekly financial meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.16,
+  "decision_style": "Relies on in - depth financial analysis and market data. Makes decisions based on long - term stability and risk management.",
+  "life_event": "In 2022, Zhang Wei initiated a quarterly hedging program at Northern Star. The company was facing volatile gold prices, and he saw an opportunity in the favorable forward curve. He decided to sell forward a significant portion of the company's future gold production. This was a strategic move to lock in profits and reduce the impact of price fluctuations. The initial hedging volume was worth $500 million. In the first quarter of 2023, due to a sudden drop in gold prices, the hedging program saved the company from a potential loss of $200 million. However, in the third quarter of 2024, the gold price unexpectedly soared, and the forward sales meant the company missed out on additional revenue. Zhang Wei still believes in the long - term benefits of the program for financial stability.",
+  "voice_sample": "We've got to stick to our hedging strategy. The market is unpredictable, but our program is based on solid data. It's about long - term stability, not short - term gains.",
+  "_seed": "T3-GOLD-MINER-0017",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 14.288950894027948
+}

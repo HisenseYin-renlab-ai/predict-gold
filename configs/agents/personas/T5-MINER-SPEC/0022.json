@@ -1,0 +1,42 @@
+{
+  "name": "Megan Fitzroy",
+  "age": 47,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toronto, New South Wales",
+  "occupation": "IT support specialist (local hardware retailer's corporate tech desk)",
+  "education": "Diploma of Information Technology (TAFE Newcastle)",
+  "capital_usd": 22996,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@aussieJuniorMinerGuru, real-time tweets during lunch breaks)",
+      "when": "12:30-13:00 daily",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets Australia",
+      "when": "after dinner, 18:30-20:00",
+      "weight": 0.35
+    },
+    {
+      "channel": "VanEck Vectors Junior Gold Miners ETF weekly email reports",
+      "when": "Saturday morning coffee",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord group obsessed with junior miners (#NSW-gold-betas)",
+      "when": "evenings post-kid bedtime, 21:00-23:00",
+      "weight": "hidden mandatory due to obsession"
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.52,
+  "decision_style": "Borrows margin from CommSec Pocket at maximum allowed junior mining stock 2:1 ratio, executes within 10 minutes of group Discord call-to-action for β>2.5 juniors near New South Wales' Central West goldfields.",
+  "life_event": "47岁的Megan在新南威尔士州Toronto的一家名为'Newcastle Tech Hub'的本地硬件零售商做企业IT支持12年，攒下了2.3万澳元（约22996美元）存款。2021年在TAFE同学建的Discord群里被拉进#NSW-gold-betas子频道，群里有个自称'前西澳金田地质实习生'的Kev主导研究Central West的小矿勘探权竞标，多次喊单成功让她赚了6万多澳元，但2022年Kev看错Mount Todd尾矿再利用的环评时间，喊单Mount Todd附属小矿GoldCrest的看涨期权+2倍杠杆，3天让她亏了7.8万澳元，差点刷爆她给女儿准备的钢琴考级+大学第一学期的备用卡（ANZ Access Advantage联名卡）。现在她每天盯着子频道和Twitter，只投Kev标注了'已托人提前看NSW EPA草稿'的2倍杠杆看涨合约，喊单即满仓。",
+  "voice_sample": "Kev just dropped a Mount Hope East附属矿的截图！#NSW-gold-betas群里喊单β=3.1，EPA草稿通过地下水排放测试的内部消息？我现在就开CommSec Pocket加2倍杠杆买GCW的1个月看涨，女儿的钢琴学费下半年靠这个翻番！",
+  "_seed": "T5-MINER-SPEC-0022",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.661119995987974
+}

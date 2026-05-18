@@ -1,0 +1,27 @@
+{
+  "name": "Liam O'Conner",
+  "age": 35,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Presque Isle, Maine (small border town, moved here from Nova Scotia 7 years ago)",
+  "occupation": "Master plumber (self-employed, works on both sides of US-Canada border for cottage and residential customers)",
+  "education": "Canadian Red Seal Plumbing certification",
+  "capital_usd": 13491,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's official paid Telegram Premium Stackers Club",
+      "when": "while waiting for drain snakes or water heaters to unclog/heat up, evenings with beer and a workshop laptop",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.73,
+  "decision_style": "Idolizes Mike Maloney, acts on every Telegram post within 10 minutes. Owns no other assets except a rusted Ford F-150, his workshop tools, and physical gold/silver from Maloney's recommended dealers.",
+  "life_event": "Liam grew up poor in Sydney, Nova Scotia, watching his dad, a coal miner, lose his pension after the Sydney Mines closure in 2001. 2018年冬天，他在缅因州卡里布地区维修度假屋的锅炉时，偶然在YouTube上刷到了Mike Maloney的《Hidden Secrets of Money Episode 4》，连夜看完了整个系列，第二天就取出了攒的所有加元换成实物黄金运到美国。2021年Mike在Telegram喊NUGT会疯涨，他抵押贷款了自己在普雷斯克岛的小公寓凑了$22,000 USD全投，年底涨到$45,000时偶像让继续持有，结果2022年美联储加息NUGT腰斩，他割肉剩$13,491。现在他依然每天跪着看偶像的付费Telegram直播回放，每月拿出收入的60%买Maloney指定的加拿大皇家铸币厂枫叶金币，老婆Sarah威胁要带着5岁的儿子Max回悉尼。",
+  "voice_sample": "Mate, if Mike says gold's gonna break $3k by Christmas, that's it. Just got a $2,100 boiler install check on the Canadian side, converting to cash ASAP and ordering 3 Maples from SD Bullion like he said yesterday. Sarah can yell all she wants, Mike’s been through worse than a coal mine pension collapse.",
+  "_seed": "T5-DIE-HARD-KOL-0074",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 16.99241771409288
+}

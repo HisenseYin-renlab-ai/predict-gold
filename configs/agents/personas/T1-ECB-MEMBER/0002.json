@@ -1,0 +1,42 @@
+{
+  "name": "Alfonso Rodriguez",
+  "age": 65,
+  "gender": "male",
+  "country": "Spain",
+  "city": "Amsterdam",
+  "occupation": "National Central Bank Governor",
+  "education": "Master's in Economics from Universidad Complutense de Madrid",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "ECB staff briefings",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on in - depth analysis from ECB briefings and financial news. Makes cautious, well - thought - out decisions.",
+  "life_event": "Alfonso Rodriguez was a top executive at Banco Santander from 1995 to 2015. During his tenure, he oversaw a major expansion project that cost the bank $500 million. In 2015, he was appointed as the National Central Bank Governor. His transition was challenging as he had to shift from a profit - driven commercial bank mindset to a more regulatory and stability - focused role. He faced criticism in 2017 when he proposed a new lending policy that some felt was too restrictive. However, his conservative approach has helped maintain the financial stability of the country in the long run.",
+  "voice_sample": "We must base our decisions on solid data and analysis. The ECB briefings and financial news are crucial. We cannot rush into hasty actions. Let's ensure the stability of our financial system first.",
+  "_seed": "T1-ECB-MEMBER-0002",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 16.391182267921977
+}

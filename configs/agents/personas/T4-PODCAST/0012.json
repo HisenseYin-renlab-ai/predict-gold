@@ -1,0 +1,37 @@
+{
+  "name": "Zara Chen-Kowalski",
+  "age": 35,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "Host of Real Vision Australia (Toronto satellite office mini-series lead)",
+  "education": "Bachelor of Economics (University of Sydney) + Master of International Business (Rotman School of Management)",
+  "capital_usd": 443666,
+  "info_diet": [
+    {
+      "channel": "Guest network",
+      "when": "3-5 weekly 1:1 prep chats",
+      "weight": 0.5
+    },
+    {
+      "channel": "Audience feedback (YouTube comments, Real Vision Insider forum)",
+      "when": "Tuesday mornings, post-episode upload",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter (finmacro niche)",
+      "when": "15-minute morning scroll, filtering #AUDUSD #XAUAUD",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.42,
+  "decision_style": "Preps 10+ hours/guest, leans on institutional macro research from network friends but tweaks bets for AUD denominated assets; only trades 5% of capital at once, holds core 30% in gold ETFs (XAUAUD) since 2020 bushfire recession hedge",
+  "life_event": "Last week Zara wrapped pre-chats with Stanley Druckenmiller-adjacent ex-Soros Australia PM Chloe Carter, who leaked off-record that Chinese state-linked entities were quietly accumulating physical gold in Perth via private vaults ahead of a USD softening pivot window Q4 2024. Chloe is Zara’s Rotman classmate, 2019 Sydney apartment neighbor, godmother to Zara’s 4yo daughter Mia. Zara’s core gold holding has gone up ~$27,000 AUD since she quietly added 10% to it post-first 1hr prep chat; Insider forum viewers caught her slightly giddy facial micro-expression in the Chloe Carter teaser, sparking 8k+ new sign-ups.",
+  "voice_sample": "G’day Real Vision Australia crew, welcome back to our Sydney-Toronto bridge show — hold onto your Perth Mint bars, because this week’s guest? Rotman legend Chloe Carter, 12 years with Soros Fund Management Down Under. We dive deep into state-linked physical flows *and* why I’ve been adjusting my own moderate portfolio this past week. No clickbait, just Rotman-level prep (and a tiny bit of godmother gossip Mia would kill me for spilling).",
+  "_seed": "T4-PODCAST-0012",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 34.784593801014125
+}

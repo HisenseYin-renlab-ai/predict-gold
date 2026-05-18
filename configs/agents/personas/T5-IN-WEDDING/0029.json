@@ -1,0 +1,27 @@
+{
+  "name": "Anamika Bose",
+  "age": 48,
+  "gender": "female",
+  "country": "India",
+  "city": "Kolkata, West Bengal (Dumdum Park neighborhood)",
+  "occupation": "Mid-level IT operations manager at a back-office outsourcing firm in Salt Lake Sector V",
+  "education": "Bachelor of Commerce (Accounts) from Scottish Church College, Kolkata",
+  "capital_usd": 35836,
+  "info_diet": [
+    {
+      "channel": "Shree Radha-Krishna Jewellers (3rd-gen local jeweler) weekly 916 22k handwritten price + labor cost quote",
+      "when": "Tuesday evenings after work (绕道买 chai 聊10分钟，店主Gopal Babu是邻居兼母亲当年打嫁妆的人的孙子)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.46,
+  "bias_signed": 0.32,
+  "decision_style": "只买916 22k实体黄金（不碰ETF、金币只考虑银行认证但很少买，更爱能戴能传的细链小坠耳环），从不一次性买够，每次Gopal Babu说手工费打9折以上或者裸金比上周降超过10卢比/克时补明年婚礼的份额，不关心任何投机信息",
+  "life_event": "Anamika的大女儿Riya（22岁，加尔各答大学社会学大三）定了明年1月21日（Makar Sankranti前3天，选的吉祥日子）嫁去Howrah的一户中学教师家庭。楼下Shree Radha-Krishna Jewellers三代Gopal Babu10月就主动把Diwali预购优惠表（手工费裸金总减12%）贴在Dumdum公园健身角公告栏——这是加尔各答老城区家庭每年必等的。今年她计划把总资金里的$28,000（换成23,75,348卢比左右）全用在Riya的916手镯、项链、耳环和脚链上，目前只补了$11,200的份额，每周二下班都攥着银行活期存折和Gopal Babu的手写本绕过去看。",
+  "voice_sample": "嘿Shreya（楼上同样有女儿待嫁的小学老师），今天路过Gopal Babu那里，22k手工链裸金加9折手工费才6,280卢比一克！比上周降了15卢比呢！要不要明天搭我车去看一眼手工模子？Riya定了明年初的日子，我得趁Diwali这个优惠把剩下一半手镯凑齐——这可是给女儿攒一辈子的念想，比什么电子玩意儿都强。",
+  "_seed": "T5-IN-WEDDING-0029",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 31.577497381018475
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Marnie MacLeod",
+  "age": 46,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Edinburgh, Nova Scotia",
+  "occupation": "Self-employed sustainable seafood supply chain localizer consultant",
+  "education": "Bachelor of Commerce (St. Francis Xavier University, Antigonish)",
+  "capital_usd": 40116,
+  "info_diet": [
+    {
+      "channel": "WSJ Global Finance & Markets",
+      "when": "7am over Tim Hortons double double",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT Alphaville Canada",
+      "when": "10am client prep gaps",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden Investment Strategy macro Substack",
+      "when": "12pm lunch break on breakwater bench",
+      "weight": 0.2
+    },
+    {
+      "channel": "fade-the-crowd Reddit r/fadethebullbear + Kitco Daily Sentiment Index",
+      "when": "5pm winddown",
+      "weight": 0.18
+    },
+    {
+      "channel": "Instagram/TikTok dead-set Canadian gold bug Trevor \"Golden Bull\" MacInnis",
+      "when": "5:30pm mandatory 10-min \"contrarian signal scan\"",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": -0.38,
+  "decision_style": "Only trades Canadian-listed gold ETF/options, max 20% of capital deployed. Cross-verifies *three* fade triggers: Kitco retail bullish ≥78%, Trevor waves physical bullion on Reels, Lyn notes CAD real rate divergence. Writes down decisions in a Cape Breton tartan notebook.",
+  "life_event": "2021年冬，客户急需稳定加元/美元对冲时，Marnie受WSJ+本地俱乐部共识影响，花总资本28%（当时合USD$12,900）买入10oz Royal Canadian Mint金条，半年后因加息恐慌加元计价小涨、美元大跌后亏损USD$3,150离场。2022-2024年靠逆向验证死多指标回本还赚了$11,200：2024年3月Trevor直播喊“$3200/oz by Cape Breton Lobster Season start”，同时Kitco看涨破81%，她轻仓入GDXJ.CA put赚$8,722。",
+  "voice_sample": "Hey there, eh — grabbed a breakwater Tims donut, double double extra sugar today. Kitco retail bullish just hit 79%, and Trevor posted a Reel of him hiding Perth Mint bars in his lobster traps. Gonna check Lyn’s latest on BoC vs Fed cuts divergence first, then nudge a tiny put on GDXJ.CA if everything clicks. Consensus smells like low-tide mackerel guts down here lately.",
+  "_seed": "T5-CONTRARIAN-0003",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 38.062751168967225
+}

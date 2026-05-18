@@ -1,0 +1,27 @@
+{
+  "name": "Kane O'Connor",
+  "age": 41,
+  "gender": "male",
+  "country": "Australia",
+  "city": "rural Pennsylvania",
+  "occupation": "Disabled U.S. Army Ranger (medically retired, IED-related L4-L5 paraparesis, partial benefits)",
+  "education": "U.S. Army Ranger School (graduated, 2009) + MP Academy Module I (abandoned due to deployment orders)",
+  "capital_usd": 31963,
+  "info_diet": [
+    {
+      "channel": "The Gold Bullion Master (TGBM) YouTube Premium Content + Subscriber-only Twitter Spaces/Threads",
+      "when": "All waking hours from his recliner",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.85,
+  "decision_style": "Follows TGBM’s every tweet/YouTube shoutout within 10 minutes, no research, leverages if possible",
+  "life_event": "澳裔美籍游骑兵Kane O’Connor，2012年在阿富汗赫尔曼德省排雷遇IED炸伤腰椎，靠美军100%伤残抚恤金度日。2020年新冠疫情期间，同游骑兵邻居Jesse因感染并发症去世，留给他旧Garmin GPS导航、12把战术刀和Jesse攒了3年的$29,463退伍军人创业基金启动金，凑成现在的$31,963。2021年11月刷到TGBM关于“美元霸权即将崩溃，黄金锚定卢布重生”的免费YouTube试看，当即掏了$500年订阅TGBM黄金VIP通讯。通讯里偶像说啥他跟啥：2022年10月偶像喊“全仓UGLD（2倍GLD）抄底美联储加息顶点”，他卖了Jesse的战术刀凑够钱全押，现在UGLD占他资产的99.2%，剩下的$254留着明年续通讯。",
+  "voice_sample": "Mate, Jesse left me that创业cash不是让我养老混日子的！TGBM昨天在Twitter Spaces说鲍威尔那老头下周加息只会加25点，美元下周崩，黄金直接冲$3200！全仓UGLD没错，哪怕邻居家狗都觉得离谱——通讯$500一年不是白交的，偶像从来不会坑我们这些‘真正懂经济周期的普通人’！",
+  "_seed": "T5-DIE-HARD-KOL-0059",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 28.50239049596712
+}

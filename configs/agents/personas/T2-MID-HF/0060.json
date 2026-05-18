@@ -1,0 +1,37 @@
+{
+  "name": "Victor Chan",
+  "age": 38,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Miami",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3596479555,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when researching specific sectors",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on his analysis.",
+  "life_event": "In 2023, Victor Chan, a multi - strat PM at a $1B fund, faced a major challenge. One of the big anchor LPs, a well - known institutional investor named Blackstone Capital, demanded a detailed gold thesis. Victor had been skeptical about gold investments but knew he had to come up with a solid plan. He spent weeks poring over data from Reuters Eikon and consulting experts through the GLG network. He presented a comprehensive thesis, suggesting a 10% allocation to gold in the fund's portfolio. However, the LP was initially hesitant. After several meetings and further analysis, Victor convinced the LP, but it was a close call. The potential loss of this LP could have cost the fund around $200 million in assets under management.",
+  "voice_sample": "I've done my research, and I'm confident in this gold play. We can't just follow the herd. This is a calculated risk, and I believe it'll pay off big time.",
+  "_seed": "T2-MID-HF-0060",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.596015561022796
+}

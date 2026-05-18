@@ -1,0 +1,42 @@
+{
+  "name": "Miles Kincaid",
+  "age": 51,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Austin, Texas",
+  "occupation": "Host of Palisades Gold Radio",
+  "education": "Bachelor of Economics with Honors (University of Sydney, 1996)",
+  "capital_usd": 186799,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Surveillance Asia",
+      "when": "6 AM CST (overnight Australia feed recaps)",
+      "weight": 0.4
+    },
+    {
+      "channel": "Audience feedback via Patreon DMs + episode live chat",
+      "when": "post-episode and weekly Q&A prep",
+      "weight": 0.25
+    },
+    {
+      "channel": "Guest network (former central bankers, Perth Mint insiders, macro analysts from Canada/AU)",
+      "when": "off-air dinners/Zoom check-ins",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter Lists (macro gold core list: @peter_schiff, @zerohedge, @australiangold, @PerthMint)",
+      "when": "breaks during editing",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.34,
+  "decision_style": "Methodical macro analyst first, host second—only adjusts 15-20% of portfolio per quarter based on Bloomberg gold futures data and Perth Mint physical flow intel from guests",
+  "life_event": "Miles moved from Sydney to Austin in 2018 after his podcast’s audience tripled following a viral interview with a former RBA economist predicting AUD/USD parity + a 50% surge in spot gold by 2020. His Australian family runs a third-generation sheep station outside Ballarat, Victoria, and they send him monthly 1oz Kangaroo coins as “seed capital contributions” to his on-air advocacy. Last week, Patreon analytics pinged that monthly recurring revenue hit $50,127 USD, which let him hire a full-time video editor and secure a dedicated studio in downtown Austin’s warehouse district with a Perth Mint coin wall backdrop. He celebrated by buying 3kg of Australian gold nuggets from a local collector who reached out via the live chat.",
+  "voice_sample": "Good morning, gold bugs Down Under and Stateside listeners tuning in to Palisades Gold Radio. Last night’s Bloomberg Asia wrap showed PBoC gold reserves ticked up for the 18th straight month, and my Perth Mint contact says their kilo bars are sold out for Q4 to institutional buyers from Singapore. Patreon just crossed the $50K threshold, so let’s dive into whether that’s bullish for physical premiums—or another sign retail is sleeping on macro catalysts.",
+  "_seed": "T4-PODCAST-0006",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 15.709830772015266
+}

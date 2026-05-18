@@ -1,0 +1,32 @@
+{
+  "name": "Venkatramana \"Venkat\" Malladi",
+  "age": 52,
+  "gender": "male",
+  "country": "India",
+  "city": "Hyderabad",
+  "occupation": "Textile business owner (runs Malladi Pattu Kuteeram, a 3rd-gen handwoven Pochampally/Banarasi sari shop at Charminar’s Chudi Bazar back alley)",
+  "education": "Osmania University Pre-University dropout (took over shop at 19 after father’s heart attack)",
+  "capital_usd": 9027,
+  "info_diet": [
+    {
+      "channel": "Local jeweler price quotes",
+      "when": "Every Wed/Sat 30 mins before closing shop, walks 5 mins to Gujarati Mal Jewellers (Chudi Bazar’s 72-year-old dowry specialist) to ask for 22K 10g Lakshmi-stamped bar and 18K 50g uncut stone-ready block rates",
+      "weight": 0.65
+    },
+    {
+      "channel": "Google Calendar festival/wedding timeline",
+      "when": "Checks 2x/week, prioritizes his Telugu-Brahmin daughter’s fixed 2025 Makar Sankranti-eve wedding dates and Hyderabadi Marwari/Telugu peak gold-buying seasons to schedule sari surplus withdrawals",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.17,
+  "decision_style": "Buys 1 fixed 10g Lakshmi bar monthly + extra during off-season dips, never touches stocks/crypto, only keeps uncut stone-ready cash + dowry gold at a locker in Gujarati Mal Jewellers’ Andhra Bank partner",
+  "life_event": "Daughter Priya is 24, engaged to Vijay, a Hyderabad-based software QA analyst’s son, wedding fixed for January 12, 2025 Makar Sankranti-eve at Shilparamam. His late mother’s will promised 1kg 22K gold + 1kg 18K semi-precious stone-ready gold as full dowry; he has 420g 22K and 310g 18K so far. Last month Gujarati Mal quoted 22K at ₹7,120/g (off-season low after Ganesh Chaturthi sales lull) but his Pochampally wedding sari bulk order got delayed so he missed buying 2 extra 10g bars. He stays up late checking his custom calendar for Vijay’s family’s next pre-wedding meeting date to time a 50g uncut stone-ready block purchase if rates dip below ₹6,800/g by Diwali week.",
+  "voice_sample": "Ayyo Rama, that Gujarati Mal bhaiya just texted—rates dipped ₹20 more today! But wait, my Pochampally weavers say those 200 red-and-gold silk saris won’t reach till November 5, right after Diwali peak. Let me hold till then—maybe another ₹50 drop? Priya needs that full Lakshmi set and Vijay’s mom loves that uncut ruby-ready block I saw last week.",
+  "_seed": "T5-IN-WEDDING-0016",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 26.22641173400916
+}

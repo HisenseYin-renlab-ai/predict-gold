@@ -1,0 +1,32 @@
+{
+  "name": "Lukas Becker",
+  "age": 37,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Singapore",
+  "occupation": "DeFi enthusiast & freelance Curve/Uniswap v4 LP optimizer",
+  "education": "ETH Zurich Computer Science (BSc, exchange 2015-2016), Singapore Management University Finance (BSc)",
+  "capital_usd": 77082,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (followed Vitalik, SaylorBot, @SGXGoldKOL_de, @CurveLP_Optimizer)",
+      "when": "24/7 via Telegram & X apps",
+      "weight": 0.65
+    },
+    {
+      "channel": "MicroStrategy YouTube Weekly German Subtitle Monologue",
+      "when": "Sunday 20:00 SGT",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.33,
+  "decision_style": "Triggers 24h BTC ±5% volatility threshold → checks SGX-Crypto Exchange联动指标 → executes Vaultoro swap (no cold storage frictions)",
+  "life_event": "2017年用ETH Zurich创业大赛赢的1.2万欧元（当时约1.4万美元）在币安SG买了BTC，单价$1402。2021年11月8号BTC从历史最高$68300跌8.1%，当天下午两点半在Vaultoro把98%的BTC（12.29枚）换成了4.72kg AU99.99金条。老婆Lisa是新加坡普华永道的高级会计，刚开始骂他‘炒空气’，转金后每月帮他核对金库增值和币圈残留资金。2023年10月BTC破$34200，他又把1/3金条换成micro-BTCs投到了Uniswap v4的ETH-BTC Gold token池",
+  "voice_sample": "Mate, did you catch Saylor’s monologue last night? SGX gold futures dropped 1.7% right after BTC pumped above $38k’s morning high. I’m eyeing my Vaultoro dashboard to swap 0.5kg more into micro-BTCs for the Curve TriCrypto vault refresh.",
+  "_seed": "T5-CRYPTO-GOLD-0045",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 26.350674532004632
+}

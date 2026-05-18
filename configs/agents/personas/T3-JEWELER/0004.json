@@ -1,0 +1,37 @@
+{
+  "name": "Aarav Patel",
+  "age": 37,
+  "gender": "male",
+  "country": "India",
+  "city": "Shenzhen",
+  "occupation": "Procurement at Chow Tai Fook",
+  "education": "Bachelor's degree in Business Administration from a university in India",
+  "capital_usd": 297826417,
+  "info_diet": [
+    {
+      "channel": "festival calendar",
+      "when": "daily review",
+      "weight": 0.3
+    },
+    {
+      "channel": "local consumer demand data",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "monthly negotiation",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.02,
+  "decision_style": "Relies on data and market trends for procurement decisions. Is cautious during festivals to balance demand and cost.",
+  "life_event": "In 2024, Aarav Patel, a procurement specialist at Chow Tai Fook in Shenzhen, is gearing up for the upcoming festivals. The festival calendar shows Diwali, Akshaya Tritiya, and the Spring Festival are approaching, and local consumer demand data indicates a strong forecast for gold jewelry. Aarav has a budget of $297,826,417 to procure gold. He's in constant communication with refiners to get the best wholesale price quotes. Last year, during Diwali, he miscalculated the demand and over - procured, resulting in a surplus of $5 million worth of inventory. This year, he's being more cautious, analyzing price elasticity and adjusting his procurement quantity accordingly to meet the expected high demand without overspending.",
+  "voice_sample": "The festivals are coming, and the demand is looking strong. I've got to balance the quantity and price right this time. Let's see what the refiners have to offer.",
+  "_seed": "T3-JEWELER-0004",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 13.602037378004752
+}

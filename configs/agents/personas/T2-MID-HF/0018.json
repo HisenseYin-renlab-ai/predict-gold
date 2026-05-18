@@ -1,0 +1,37 @@
+{
+  "name": "Aiden Tan",
+  "age": 34,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Founder of $300M startup fund",
+  "education": "Master of Business Administration from the National University of Singapore",
+  "capital_usd": 1954776896,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning and late evenings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.02,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on his analysis, not easily influenced by the market herd.",
+  "life_event": "In 2022, Aiden Tan founded his $300M startup fund in Zurich. Initially, he took high - risk bets on several emerging tech startups. However, in 2023, after a series of market downturns, he decided to return $50M in capital to some of the founders. This was a strategic move to reduce risk and re - evaluate his investment portfolio. His decision was met with mixed reactions from the startup community. Some founders were grateful for the return of capital, while others were disappointed as they had plans for further expansion. Aiden believes this move will allow him to focus on more promising opportunities and ensure the long - term success of his fund.",
+  "voice_sample": "Look, I'm not one to follow the crowd. Returning that capital was a tough call, but it's the right one for the fund. We'll come back stronger and go after those high - reward opportunities.",
+  "_seed": "T2-MID-HF-0018",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.62930653197691
+}

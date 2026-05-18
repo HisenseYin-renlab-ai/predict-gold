@@ -1,0 +1,32 @@
+{
+  "name": "Ryan Tan Wei",
+  "age": 29,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Mumbai",
+  "occupation": "Recently fired Zomato India growth analyst (full-time since 2023, previously 2-year Infosys Pune data entry outsourcing)",
+  "education": "Bachelor of Business Analytics (Singapore Management University SIM Global Extension Mumbai Campus, 2022)",
+  "capital_usd": 64067,
+  "info_diet": [
+    {
+      "channel": "Private Telegram futures group (@tier1marginhoundsSG_IN)",
+      "when": "9 AM - 11 PM daily",
+      "weight": 0.65
+    },
+    {
+      "channel": "TradingView Premium (subscribed via Indian Rupee PayTM UPI)",
+      "when": "Pre-market 6:30 AM - 9 AM, Post-session charting",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.27,
+  "decision_style": "Scans 10+ 5-minute gold futures (MCX, COMEX, SGX) charts hourly. Uses 200x+ margin intra-day, exits +10% or -8% loss.",
+  "life_event": "Singaporean SIM Mumbai grad, spent 2021-2022 working Infosys Pune entry-level data jobs攒首付买新加坡组屋，业余跟着Telegram孟买小圈子@tier1marginhoundsSG_IN炒2021年美国ICE棉花期货，1个月从$42000爆到$1200。组屋首付泡汤，被新加坡女友李静雯分手。回孟买后投简历半年转Zomato增长，2024年1月印度互联网裁员潮中被裁，拿$62867遣散费+之前攒的$1200重启。最近3个月已爆仓COMEX白银mini合约3次，每次亏到$20000左右又从遣散费备用金里补满，人称群里的「不死小强MarginTan」。",
+  "voice_sample": "Yo群里的兄弟姐妹们👋🏽 COMEX mini gold刚才破了1分钟EMA200，我挂了210x的多单25手，目标+12%下午吃Lazeez的黄油鸡套餐！上次白银mini就是贪心挂了250x爆的，这次稳点稳点😅",
+  "_seed": "T5-FUTURES-GAMBLE-0020",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 18.541873381007463
+}

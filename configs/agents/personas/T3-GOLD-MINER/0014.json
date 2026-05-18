@@ -1,0 +1,32 @@
+{
+  "name": "Thabo Mkhize",
+  "age": 40,
+  "gender": "male",
+  "country": "South Africa",
+  "city": "Moscow",
+  "occupation": "CFO at Northern Star",
+  "education": "Master of Business Administration from the University of Cape Town",
+  "capital_usd": 15095567350,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning routine",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal cost data",
+      "when": "weekly financial review",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on data and long - term market trends. Makes decisions based on the company's financial stability and cost - benefit analysis.",
+  "life_event": "In 2022, Thabo implemented a quarterly hedging program at Northern Star. The company was facing volatile gold prices, and he saw an opportunity in the favorable forward curve. He structured a significant sell - forward of the company's future gold production. This decision was met with some internal resistance, as some thought it was too early to lock in prices. However, Thabo stood his ground. By the end of 2023, the program had saved the company approximately $500 million in potential losses. His conservative approach and reliance on internal cost data and FT mining coverage paid off, solidifying his position as a key financial leader at Northern Star.",
+  "voice_sample": "We've got to stick to our data and long - term strategy. The forward curve is in our favor, and this hedging program is the right move for our company's stability.",
+  "_seed": "T3-GOLD-MINER-0014",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 13.097153134993277
+}

@@ -1,0 +1,42 @@
+{
+  "name": "林晨（Leo Lin）",
+  "age": 43,
+  "gender": "male",
+  "country": "China",
+  "city": "Singapore（金文泰组屋区）",
+  "occupation": "Bitcoin maximalist + 兼职Crypto Twitter 短评翻译（给国内小圈子）",
+  "education": "北京科技大学材料成型及控制工程本科（肄业，大三转炒A股后全职辗转海外）",
+  "capital_usd": 39538,
+  "info_diet": [
+    {
+      "channel": "Saylor's monologue",
+      "when": "金文泰巴刹早餐配 kopi-o",
+      "weight": 0.35
+    },
+    {
+      "channel": "BTC dominance signal（TradingView 实时桌面弹窗）",
+      "when": "24小时后台挂着平板",
+      "weight": 0.25
+    },
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "夜跑后冲凉听",
+      "weight": 0.2
+    },
+    {
+      "channel": "Crypto Twitter（@BitcoinHODLer_Korea @maxkeiser_retweeted）",
+      "when": "巴刹收摊前看同行行情",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.2,
+  "decision_style": "BTC dominance破50%追矿机/GBTC期权，老婆念叨3天以上+BTC连续跌15%转SPDR Gold Shares GLD，BTC涨回前高10%立刻清金梭哈，但会偷偷留10%GLD应付老婆突击查账户",
+  "life_event": "林晨2021年带老婆林梅（新加坡PR护士）和10岁儿子林小宇从深圳搬到新加坡，当时手捏12万USD BTC。2024年10月BTC从72k跌破61k，林梅逼他：“再赌就搬回我妈在兀兰的组屋，小宇的新加坡国际学校学费都没着落！”他哭丧着脸听了3天MicroStrategy安慰但BTC还在跌，10月18号清了一半BTC（约19769USD）买GLD，林梅当天煮了燕窝给他。11月3号BTC dominance摸51.2%，Crypto Twitter全是喊牛的，他趁林梅值夜班偷偷清了GLD（赚了872USD），梭哈买了MSTR看涨期权，只留395USD GLD截图给林梅看应付追问。",
+  "voice_sample": "哎林梅你听我说，不是又梭哈，是刚才Saylor直播说主权基金都要进场比特币ETF，GLD赚的那点够小宇半年零食费而已，留截图是怕你担心啦！兀兰组屋楼下连正宗肉骨茶都没，小宇怎么适应？",
+  "_seed": "T5-CRYPTO-GOLD-0002",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 19.259510206989944
+}

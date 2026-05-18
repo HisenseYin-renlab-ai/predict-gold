@@ -1,0 +1,37 @@
+{
+  "name": "Jake 'JayQiang' Marquez",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Shenzhen, Guangdong",
+  "occupation": "Crypto trader (remote for US-based niche digital asset fund)",
+  "education": "Bachelor's in East Asian Studies (UCLA) + Mandarin immersion certificate (Tsinghua)",
+  "capital_usd": 27785,
+  "info_diet": [
+    {
+      "channel": "BTC dominance signal (TradingView custom alert)",
+      "when": "24/7 push to Apple Watch Ultra",
+      "weight": 0.45
+    },
+    {
+      "channel": "Saylor's monologue (X Spaces recordings on YouTube)",
+      "when": "morning jogs along Shenzhen Bay Park",
+      "weight": 0.25
+    },
+    {
+      "channel": "Crypto Twitter/X (curated list of 27 macro/crypto cross traders)",
+      "when": "afternoon tea at Futian CBD office pod",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.65,
+  "bias_signed": 0.1,
+  "decision_style": "Trades 60% of capital daily/hourly: BTC dominance >52% → full BTC spot/leverage; BTC dominance <48% → half water beads gold bar from Shui Bei friend A-Qiang, half GLD calls; in between sits tight with T-bills ETF proxy. Relies on hard rules *but* 65% likely to flip if 10+ cross traders tweet same pivot.",
+  "life_event": "Jake moved to Shenzhen in 2019 for a logistics startup before quitting to trade crypto full-time in 2021. 2022 FTX collapse wiped out his $82k LUNC bag, so he started meeting A-Qiang weekly at Shui Bei’s Hong Kong Gold & Silver Exchange counter to learn physical gold's'safety net'. 2024 March BTC dominance spiked to 57% after ETF flows—he sold his $12k 100g gold bar stack and went 2x long BTC, making $9k in 10 days; April dominance crashed to 45% post-Mt. Gox settlement leaks, he flipped back to A-Qiang’s 50g bars + GLD calls, losing $1.8k but keeping the shiny chunks. Still texts A-Qiang daily: '今天金价动没？水贝有新珠子吗？'",
+  "voice_sample": "Hey A-Qiang, quick—send me a pic of the new 50g water beads bars from the vault? TradingView just pinged dominance dropping 46.8% again. Yeah, I’ll swing by Shui Bei after my 4pm client sync—bring that chrysanthemum tea too, I’ve been staring at screens all morning.",
+  "_seed": "T5-CRYPTO-GOLD-0008",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 23.55840044596698
+}

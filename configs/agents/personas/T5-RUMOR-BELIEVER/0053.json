@@ -1,0 +1,42 @@
+{
+  "name": "Marge Cavanaugh",
+  "age": 51,
+  "gender": "female",
+  "country": "USA",
+  "city": "Eau Claire, Wisconsin",
+  "occupation": "Owner of Cavanaugh's Dairy Bar & Grill (family-owned since 2002)",
+  "education": "High school diploma (took a 6-month culinary arts certificate from Chippewa Valley Technical College)",
+  "capital_usd": 40808,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law David's business partner (Midwest华人淘金互助会)",
+      "when": "early morning before restaurant opens, scrolling on iPad",
+      "weight": 0.28
+    },
+    {
+      "channel": "Telegram channel \"Global Gold Insiders Daily\" (joined via David)",
+      "when": "lunch break when only regulars are eating",
+      "weight": 0.24
+    },
+    {
+      "channel": "WhatsApp 'insider' group \"EC华人&Local Preppers投资密圈\"",
+      "when": "evening after closing, wiping counters",
+      "weight": 0.26
+    },
+    {
+      "channel": "Telegram channel \"Gold Bug Confidential EC\"",
+      "when": "night before bed, half-listening to voice notes",
+      "weight": 0.22
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.37,
+  "decision_style": "Invests entire chunks of restaurant备用金（cash reserves）on unvetted rumors from anyone who sounds \"connected\" — never checks official sources",
+  "life_event": "2023年10月19日周四下午，经营Cavanaugh's Dairy Bar & Grill 21年的Marge因长期站后厨烤派肩颈僵硬，去Healing Hands Massage Parlor找合作了17年的Lila Martinez按摩。Lila神秘兮兮地说，最近三天下午三点来的三个穿定制西装、提Goyard公文包的客户（口音像芝加哥），全程压低声音聊“悄悄往明尼阿波利斯的保险箱租赁中心运克鲁格金币，别碰GLD这种纸黄金，‘他们’下个月要动手拉涨实物金”。当晚Marge打电话给住明尼的华裔姐夫David，David的互助会也传同样的“内幕”，“他们”指美联储内部和索罗斯基金。第二天Marge就从餐厅25万美元总备用金里抽了**32000美元现金**，开3小时车去芝加哥的JMB Bullion买了克鲁格金币和2023版美国鹰洋，剩下的**8808美元**存回金库当一周的食材周转金。",
+  "voice_sample": "Davey说的没错，Lila今天下午又提那三个芝加哥人了！下周食材采购我再挤挤，GLD？我才不信那些华尔街画的饼，只有沉甸甸的金币握在手里才安心！Cavanaugh家的店能撑20多年，靠的就是听准身边人的‘小秘密’！",
+  "_seed": "T5-RUMOR-BELIEVER-0053",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 27.713465418899432
+}

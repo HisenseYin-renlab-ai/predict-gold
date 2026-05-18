@@ -1,0 +1,32 @@
+{
+  "name": "Logan Carter",
+  "age": 27,
+  "gender": "male",
+  "country": "UK",
+  "city": "Bristol, England",
+  "occupation": "U.S. Marine Corps disabled veteran (2020-2021, Afghanistan Helmand Province logistics specialist, right leg below-knee amputation from IED)",
+  "education": "田纳西州纳什维尔州立社区学院肄业(参军前读了半年商业物流)",
+  "capital_usd": 7407,
+  "info_diet": [
+    {
+      "channel": "British Gold Patriot (BGP) YouTube Live + exclusive Telegram Premium",
+      "when": "起床后、午饭前、睡前必刷,偶像直播评论区蹲前排刷表情",
+      "weight": 0.65
+    },
+    {
+      "channel": "BGP的付费Discord频道\"Patriot Bullion Shield\"",
+      "when": "偶像直播结束后看文字复盘和会员专属喊单",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.98,
+  "bias_signed": 0.64,
+  "decision_style": "偶像BGP一发Twitter喊\"ALL IN\"当天就刷老婆的理疗店备用金凑钱买GLD mini手期货,喊\"减仓避险\"10分钟内清仓。只信BGP的K线解读和阴谋论式的美联储预测,不看BBC/NYT/英国金融时报的任何内容。",
+  "life_event": "2022年在英国康复中心物理治疗时刷抖音海外版TikTok刷到BGP的一条“美联储会让英镑美元同时崩溃,只有黄金救你”的视频,从此着迷。移居英国后用退伍军人抚恤金和老婆Amy的婚前存款凑了12000英镑买了GLD mini期权,2023年BGP喊单失败亏到只剩7407美元,老婆哭了一晚说理疗店装修备用金没了,他却在BGP的直播间刷火箭辩解“等下次美联储加息反转就赚回来”。现在每天蹲BGP评论区,ID是“田纳西Bullion战士”,头像戴美军陆战队头盔和英国国旗围巾,是直播间评论互动榜前3。",
+  "voice_sample": "Patriot Bullion Shield全体起立！BGP刚刚推了非农数据截图！今晚8点整喊单GLD mini满仓期权！Amy别拦我！我用退伍军人医疗金的零头就能救回装修钱！🔥🇬🇧🇺🇸",
+  "_seed": "T5-DIE-HARD-KOL-0062",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.020990896970034
+}

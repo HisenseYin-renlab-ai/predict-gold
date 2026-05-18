@@ -1,0 +1,37 @@
+{
+  "name": "Jake Miller",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Wichita, Kansas",
+  "occupation": "Electrician's apprentice (IBEW Local 269, 2nd year)",
+  "education": "GED (Wichita North High dropout 2019, earned GED 2022)",
+  "capital_usd": 18097,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@GoldStackerBros Midwest)",
+      "when": "break at job sites, lunch",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening couch time after helping with side lawn gigs",
+      "weight": 0.3
+    },
+    {
+      "channel": "IBEW Local 269 off-topic Discord server side thread #metal-spec",
+      "when": "30min commute home via Bluetooth audio",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.43,
+  "decision_style": "Saves paycheck scraps and lawn gig cash to splurge on what peers/Discord/Reddit/TikTok say is 'the next big guaranteed metal run', checks spot price every 10 mins when bored, hates missing even tiny pre-rally dips",
+  "life_event": "2024年9月威奇托西 Kellogg 大道的 Costco 排队抢限量金条那天，他和一起割草坪的发小Cole一起蹲了5小时——Cole咬咬牙买了两根1盎司的，Jake当天刚凑够IBEW Local的季度医保加升级工具包的钱（$4,100），剩的只够买半盎司碎银链，回家刷@GoldStackerBros说“错过了今年Costco黄金最后一个溢价低点！下一波GLD至少冲250！”刷到凌晨三点没睡，第二天咬碎牙退了Cole借来的割草机升级零件的一半预算，凑了$6,800全买了NUGT三倍做多金矿股，现在套牢27%，每次Local Discord有人提Costco就炸毛但还是忍不住蹲后续的金属预告",
+  "voice_sample": "Y’all Kellogg’s Costco gold drop was pure chaos—Cole got TWO, TWO OUNCES! I blew my NUGT bet last week but man, @GoldStackerBros said Kansas coin shops are gonna jack premiums 15% by Thanksgiving. Gotta scrape together every dollar from rewiring Mr. Henderson’s garage this weekend, NO EXCUSES.",
+  "_seed": "T5-FOMO-0075",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.97888890001923
+}

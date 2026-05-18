@@ -1,0 +1,20 @@
+{
+  "name": "Lachlan Kato",
+  "age": 47,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tokyo",
+  "occupation": "Software engineer (FIRE-aspirant)",
+  "education": "悉尼大学计算机科学学士，东京早稻田大学软件工程硕士",
+  "capital_usd": 6969,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.13,
+  "decision_style": "very rare action, almost no active decisions—only automated monthly purchases",
+  "life_event": "Lachlan 2018年在悉尼科技大厂工作时经历了全球贸易摩擦引发的澳元波动，妻子Emi（婚前姓Suzuki，东京出生的小学教师）提醒他需要稳健的通胀对冲工具。2019年因公司索尼游戏工作室东京分部的长期技术顾问邀请全家移居千代田区神田川附近，为了简化海外投资流程，他在Charles Schwab日本版绑定了东京银行的工资卡，2019年9月10日起设置每月日元换算约$120的IAU自动扣款（偶尔GLD会有汇率优惠时临时改，但只改了2次），不管金价涨跌，甚至很少登录账户，只有每年3月日本个人所得税申报季妻子整理财务报表时才会瞟一眼余额累计到了多少。",
+  "_seed": "T5-DCA-PASSIVE-0011",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.81360561400652
+}

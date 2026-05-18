@@ -1,0 +1,42 @@
+{
+  "name": "Elias James \"Ellie\" Carter",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Austin, Ontario",
+  "occupation": "Host of Forward Guidance",
+  "education": "Bachelor of Arts in Economics (University of Waterloo), Master of Financial Economics (Schulich School of Business)",
+  "capital_usd": 564466,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal Global Gold & Rates Dashboard",
+      "when": "6-8 AM daily macro prep",
+      "weight": 0.45
+    },
+    {
+      "channel": "Guest network Slack (#macro-elite-private)",
+      "when": "10 AM-noon and 4-5 PM after podcast cuts",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter (verified industry accounts only, muted finfluencers)",
+      "when": "lunch break 12-1 PM",
+      "weight": 0.15
+    },
+    {
+      "channel": "Google Form quarterly listener feedback + Patreon Discord #deep-dive-pitches",
+      "when": "Sunday afternoons",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.41,
+  "decision_style": "Anchors gold decisions on Bloomberg’s weekly macro data dashboard, fine-tunes entry points with elite macro guest network’s off-the-record hints, ignores viral chatter entirely, and considers only 1-2 listener pitches per quarter if they align with long-term 0.41 bias thesis.",
+  "life_event": "2024年2月17日下午，在自家改造的木制录音室（3年前花了$48,900加币安装了专业指向性麦克风和隔音毡，墙上贴满了前加拿大央行副行长Tim Lane的签名加息曲线图）里，Elias终于通过长期私交的前高盛加拿大首席经济学家Don Coxe，敲定了Mark Carney口中‘加拿大最接近Druckenmiller’的对冲基金传奇David Rosenberg作为3月7日的深度访谈嘉宾。此前Rosenberg只接受过彭博电视台5分钟连线和CNBC的10分钟直播，从未登上过加拿大本地小镇主持人的播客。这件事让Forward Guidance的Patreon订阅费24小时内涨了218人，Neil Young的旧歌《Heart of Gold》在他的Spotify分享歌单里播放量突破了1.2万——因为是Rosenberg指定的录制暖场曲。",
+  "voice_sample": "Friends, Forward Guidance listeners—just wrapped the tightest 15-minute prep call ever with a guy Don Coxe called our nation’s answer to Druckenmiller. If you caught my Feb 12 tweet comparing COMEX registered gold levels to 2013 taper tantrum bottoms, this March 7th chat with David Rosenberg is gonna put that 0.41 conviction thesis under a high-res Bloomberg lens. We’re skipping small talk, diving straight into pivot windows and maple syrup prices’ hidden correlation to global inflation hedges. See you behind the Patreon paywall for the first 30 minutes, public release at 9 AM EST sharp.",
+  "_seed": "T4-PODCAST-0013",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 32.328274363069795
+}

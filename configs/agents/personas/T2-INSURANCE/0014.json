@@ -1,0 +1,42 @@
+{
+  "name": "Klaus Müller",
+  "age": 52,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Shanghai",
+  "occupation": "PM at AXA",
+  "education": "Master's degree in Finance from the University of Frankfurt",
+  "capital_usd": 19097041008,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "actuarial models",
+      "when": "quarterly assessment",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.19,
+  "decision_style": "Slow and steady asset allocation. Focuses on long - term trends and is not swayed by short - term market fluctuations. Relies on in - house research and actuarial models for decision - making.",
+  "life_event": "In 2010, Klaus joined AXA in Shanghai to manage long - tail liabilities. His team's analysis showed that gold could act as a hedge against long - term inflation and market uncertainties. In 2012, they allocated a significant portion, around $500 million, of the company's assets to gold. Over the next few years, despite short - term price drops in 2013 and 2015, Klaus held firm, trusting the long - term value of gold. By 2024, the gold investment had grown substantially, contributing to the overall stability of AXA's long - term liabilities. His colleagues often joke that he has the patience of a saint when it comes to gold investments.",
+  "voice_sample": "The short - term noise in the gold market doesn't concern me. We're in this for the long haul. Our analysis shows that gold will continue to be a valuable part of our long - term portfolio.",
+  "_seed": "T2-INSURANCE-0014",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 15.84594594698865
+}

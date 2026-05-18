@@ -1,0 +1,42 @@
+{
+  "name": "Kai Williams",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Construction laborer (specializing in residential framing for local contractors)",
+  "education": "GED (General Educational Development) obtained at age 18",
+  "capital_usd": 8121,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@gold_bug_danny, @the_option_guy_toledo, @ohio_prepper_hub)",
+      "when": "lunch breaks at job sites, scrolling during commute",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evenings after dinner, sitting on the couch with his dog, a beagle mix named Max",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (#ohio_retail_champs, gold-only subchannel)",
+      "when": "midnight snack runs, can't sleep thinking about工友的期权",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@bluecollar_bulls_gold)",
+      "when": "waiting for materials at supply yards",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.34,
+  "decision_style": "Makes 80% of trades within 10 minutes of seeing a 'hot take' from @gold_bug_danny or his framing crew foreman's nephew (who drops by job sites sometimes to talk crypto/options).",
+  "life_event": "2024年2月的一个周五，在Toledo的Lowe's supply yard等2x4木板时，Kai看到他同班组干了11年的工友Leroy Jenkins拿着iPhone 15 Pro Max在跟其他工人吹牛。Leroy说他2023年12月在Max的侄子推荐下，用攒了2年的屋顶维修小费$6,700买了GLD 4月到期的看涨期权，到期前金价涨了$42，他赚了$28,900。当晚Kai就在Twitter上搜@gold_bug_danny的期权分析，然后在Robinhood上冲了$5,000买了GLD 6月到期的深度虚值看涨期权，本想周末给女朋友Lila买钻戒的首付，结果周一开盘金价微跌1.2%，期权溢价蒸发了30%，他现在每天盯着Lowe's停车场的Max侄子，想知道下一步该怎么办。",
+  "voice_sample": "Yo Max, ya nephew around today? Danny on Twitter said China's buying 20 tons a day, GLD's gonna break $2200 next week. I need to double down my framing crew tip savings to fix that last week's mess 🤬",
+  "_seed": "T5-FOMO-0078",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.806127128074877
+}

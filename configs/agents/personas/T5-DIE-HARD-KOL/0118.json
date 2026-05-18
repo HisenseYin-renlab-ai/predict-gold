@@ -1,0 +1,31 @@
+{
+  "name": "Barry \"Bazza\" Flanagan",
+  "age": 57,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Texas Panhandle",
+  "occupation": "Auto repair shop owner (self-employed, Bazza's Rural Outback Tyre & Transmission)",
+  "education": "Tasmanian TAFE Certificate III in Light Vehicle Mechanical Technology",
+  "capital_usd": 23506,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney Twitter/X @GoldSilverMike",
+      "when": "every time he gets a push notification, weight 0.85"
+    },
+    {
+      "channel": "Mike Maloney's Private Gold Discord 'The Silver Lining Crew'",
+      "when": "smoko at 10am and 3pm in workshop lunchbox",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.58,
+  "decision_style": "Refuses to check other news or analysts. Screenshots Maloney's tweets/posts before executing any gold move, calls it 'getting the Holy Grail of timing'. Buys/sells physical Perth Mint bars and GLD calls based on exact wording.",
+  "life_event": "2019年Bazza在塔斯马尼亚继承了父亲的小农场，卖掉后拿到$62k AUD换了$41k USD闲钱。YouTube偶然刷到Mike Maloney的Hidden Secrets of Money EP4，反复看了17遍连吃饭睡觉都戴耳机，认定法币'下个月就会成废纸'，当时全仓砸进了GLD的长期期权，结果2020年疫情初期期权归零亏了$28k USD。后来老婆Sharon差点和他离婚，逼他把剩下的钱放一半进定期。但Maloney2022年发推说'黄金牛市重启'，他又偷偷把定期转了$15k回来，跟着买了一堆微型金矿股和实物，现在账户里凑凑刚好$23506，Sharon至今不知道。",
+  "voice_sample": "Oi Sharon, pass me the workshop iPad! Maloney just put up a thread on China hoarding Perth Mint kilobars! We’re gonna top up the safe this arvo, this is the one mate—this time we don’t miss the moon shot!",
+  "_seed": "T5-DIE-HARD-KOL-0118",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 13.468855167971924
+}

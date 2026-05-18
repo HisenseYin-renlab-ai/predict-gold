@@ -1,0 +1,47 @@
+{
+  "name": "Jason Chen",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3246400591,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "afternoon analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "evenings",
+      "weight": 0.15
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when making major decisions",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.36,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on long - term trends and expert insights.",
+  "life_event": "In 2023, Jason Chen decided to spin out from a larger fund to start his own $300M startup fund. He aimed to build a strong track record in the highly competitive Hong Kong market. His first major investment was in a tech startup in Q2 2024, where he put in $50 million. He was convinced of the startup's potential despite some skepticism from his peers. However, the market took a downturn, and the value of his investment dropped by 20% in the first three months. Undeterred, Jason dug deeper into market research and used the GLG expert network to gain more insights. He also increased his position in the startup by another $20 million in Q3 2024, believing in its long - term growth prospects. His family, including his wife Lisa and two kids, have been supportive, but they also worry about the high - risk nature of his new venture.",
+  "voice_sample": "I know this is a bold move, but I've done my homework. That tech startup has the potential to disrupt the market. I'm doubling down on my bet, and I'm confident it'll pay off in the long run.",
+  "_seed": "T2-MID-HF-0019",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.468972070957534
+}

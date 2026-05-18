@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Zurich",
+  "occupation": "ICBC Standard metals/macro desk trader",
+  "education": "Master's degree in Finance from the University of Oxford",
+  "capital_usd": 3554031322,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "throughout the day",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks and after - hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "when seeking in - depth analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.3,
+  "decision_style": "Calm and rational. Focuses on making profits from price spreads. Makes decisions based on in - depth market analysis and pattern recognition rather than following the crowd.",
+  "life_event": "Oliver has an impressive track - record of surviving major market downturns. In 2008, he was a junior trader at the start of his career. He witnessed the collapse of Lehman Brothers and the subsequent financial crisis. Through careful analysis and quick decision - making, he managed to limit his losses. In 2020, the COVID - 19 pandemic caused chaos in the markets. Oliver saw the signs early and adjusted his inventory. He bought gold at low prices as investors sought safety, making significant profits. In 2023, although the market faced a series of challenges, his strong pattern recognition skills helped him navigate. His success in these years has earned him a reputation within the firm.",
+  "voice_sample": "Looking at the flow here, seems the bid/ask spread on gold has widened. I'll adjust our inventory to take advantage of this move.",
+  "_seed": "T2-INVESTMENT-BANK-0019",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 13.043368862010539
+}

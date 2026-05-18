@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 62,
+  "gender": "male",
+  "country": "UK",
+  "city": "Cayman Islands",
+  "occupation": "Newsletter writer (Casey-style)",
+  "education": "Master's degree in Economics from the London School of Economics",
+  "capital_usd": 1607620,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "evening research",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer group of fellow goldbugs",
+      "when": "weekly discussions",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.77,
+  "decision_style": "Relies on in - depth economic analysis and his own long - term market predictions. Buys large positions in gold - related assets during market dips.",
+  "life_event": "In 2008, Harold Thompson accurately predicted the financial collapse. His newsletter, which had a small readership at the time, suddenly gained traction as his warnings came true. He advised his readers to invest heavily in gold, and those who followed his advice saw significant returns. Since then, he has been riding the wave of his success. In 2011, when gold prices reached new highs, he made a fortune for himself and his subscribers. Over the years, he has built a large and loyal audience. He once lost $200,000 in a short - term market fluctuation but quickly recovered by doubling down on his gold investments. His influence in the gold - bug community is immense, and he continues to advocate for gold as the ultimate store of value.",
+  "voice_sample": "Gold is the only real currency! The fiat system is on the verge of collapse. I've been right since 2008, and I'll be right now. Buy gold, buy it all, and hold on for dear life!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0001",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 14.335486540105194
+}

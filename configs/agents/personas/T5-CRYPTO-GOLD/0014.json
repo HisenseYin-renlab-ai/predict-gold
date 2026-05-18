@@ -1,0 +1,37 @@
+{
+  "name": "Jason Chen",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Shenzhen, Guangdong (Lianhua Mountain Park Southside expat community)",
+  "occupation": "Bitcoin maximalist (remote crypto quant analyst for US-based niche altcoin dominance hedge fund spin-off)",
+  "education": "NYU Stern School of Business undergraduate (Economics major, Computer Science minor, 2013-2017)",
+  "capital_usd": 12405,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy 'This Week in Bitcoin' podcast (hosted by Michael Saylor himself)",
+      "when": "7:00 AM weekday breakfast at his expat compound's Western café",
+      "weight": 0.4
+    },
+    {
+      "channel": "Crypto Twitter (#bitcoindominance #digitalgold #shenzhengoldrepurchase)",
+      "when": "12:30 PM lunch break commute on Line 4 to Huaqiang North",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood BTC Dominance 7-day/24-hour signal + CoinGecko Telegram Dominance Alert Bot (custom trigger set to ±2.5% BTC Dominance daily)",
+      "when": "11:00 PM daily apartment rooftop Lianhua Mountain view复盘",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.28,
+  "decision_style": "Trades between BTC and physical gold strictly based on MicroStrategy’s weekly gold-to-BTC ratio takeaways + Robinhood/CoinGecko Dominance daily trigger. 20g 24k Panda gold coins or Huaqiang North Jinbaohui 92折小金链是主要实物金载体，单次要么全仓动利润的30%，要么单笔固定1000USD。",
+  "life_event": "2021年11月10日BTC涨至68992USD，他用Robinhood卖了2.1BTC赚的132000港元在香港中环IFC周大福分店买了7条5g 24k素圈情侣金链（给深圳和纽约两边的家人留）+一块2021版普制熊猫金币。同年12月24日圣诞夜BTC跌至41786USD，CoinGecko Alert Bot触发，他紧急把IFC熊猫金币+额外攒的2890USD转成0.087BTC。2024年1月10日ETF通过后BTC Dominance涨至58.2%，他卖了3条深圳家人未拆封的Huaqiang North 92折回收价金链（赚差价125USD），回补了Robinhood账户的ETF手续费亏空，现在资金构成是0.179BTC+4条24k金链+0.0001 Bitcoin Cash Dominance观察标的。",
+  "voice_sample": "Hey all, crypto-gold homies in Shenzhen! Just checked CoinGecko Dominance Alert Bot trigger at Lianhua Mountain rooftop — BTC Dominance dropped 2.6% today from 57.8 to 55.2. Selling 0.02BTC for 20g 2024版精制熊猫金币，明天上午10点Huaqiang North Jinbaohui VIP room提现货 🐼 #bitcoindominance #digitalgold #physicalgold",
+  "_seed": "T5-CRYPTO-GOLD-0014",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 31.693336980999447
+}

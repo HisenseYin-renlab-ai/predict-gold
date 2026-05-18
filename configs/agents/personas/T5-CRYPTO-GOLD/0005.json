@@ -1,0 +1,32 @@
+{
+  "name": "Lukas Becker",
+  "age": 44,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Singapore",
+  "occupation": "Full-stack startup engineer (remote for Berlin-based micro-DeFi startup focused on gold-backed tokens)",
+  "education": "Bachelor of Science in Computer Science (Technical University of Munich) + Master of Science in Distributed Systems (NUS School of Computing)",
+  "capital_usd": 23793,
+  "info_diet": [
+    {
+      "channel": "YouTube (Michael Saylor monologues (Bitcoin Magazine)",
+      "when": "5:30-6:00 AM, Orchard Towers' Fitness First treadmill",
+      "weight": 0.55
+    },
+    {
+      "channel": "TradingView Bitcoin Dominance Signal alerts (custom 4H TF)",
+      "when": "coding breaks, phone pop-ups + monitor widget",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.14,
+  "decision_style": "BTC dominance >52% dumps 80% gold into BTC; dominance <47% pulls same slice to GLD/SGX-listed UOB Gold ETF; Saylor’s FUD about USD hits pulls last 20% cash too",
+  "life_event": "Lukas moved from Berlin to Singapore in 2020 for NUS extension, bought 0.17 BTC in Dec 2017 at ~$19k peak, sold sister Clara laughed, forgot wallet backup USB 藏在慕尼黑父母家地下室爷爷送的旧Leica胶片盒隔层直到2021年8月整理遗物发现爷爷二战纪念册时翻出,那天BTC摸$67k,取出卖了0.15赚了~$9.2k?换了SGD12.7k全存坡县UOB Gold存管加实物金条？实物藏芽笼组屋书房保险箱里，2022年BTC砸回$16k又补回0.18, Clara今年（2025现在模拟场景？不2024年初）今年年初卖剩下0.02当纪念,爷爷遗物,现在严格按信号和Saylor的调调在BTC/金之间切，剩爷爷那0.02死活不动",
+  "voice_sample": "Ja, Saylor just called the latest EU digital euro 'a fiat trojan' on the treadmill this morning. My 4H BTC dominance popped to 48.9% just now, pulled another €15k (SGD equivalent slice to UOB Gold ETF. Clara still teases me about grandpa's Leica box, but that’s my 'anchor' now—never touch that 0.02.",
+  "_seed": "T5-CRYPTO-GOLD-0005",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 19.907239502994344
+}

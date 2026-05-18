@@ -1,0 +1,37 @@
+{
+  "name": "Landon Carter",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boise, Idaho",
+  "occupation": "Electrician's apprentice (Local Union 291, Boise branch)",
+  "education": "Boise State University Technical College肄业（读了1年工业电气技术，提前半年通过学徒选拔）",
+  "capital_usd": 12049,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "睡前蹲工地宿舍上铺1小时",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram trading group (Midwest ShortSqueeze Collective)",
+      "when": "午休/爬电线杆间隙蹲角落抽烟刷",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord trading server (#precious-metals-shorts)",
+      "when": "周末Maya去孕妇瑜伽直播回放",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": -0.16,
+  "decision_style": "完全跟着群/帖/本地空头博主@BearTraxID（爱达荷州博伊西人，做过12年短线交易员）的盘中喊单和热帖关键词操作，从不看K线以外的基本面除了直接关联美联储的",
+  "life_event": "2024年1月17日测早孕，妻子Maya（29岁，本地Power Yoga Co的兼职教练）怀上了第一个孩子，预产期10月2日。Landon想给她顺产的Saint Alphonsus Regional Medical Center高级产房补12000美元差额+宝宝前6个月的Similac Organic PRO-ADVANCE奶粉钱（每月约520美元）+Stokke Tripp Trapp餐椅。2024年3月19日，Discord #precious-metals-shorts里@BearTraxID发长语音说美联储1天后代点阵图会维持降息2次预期而非市场疯传的3次，鲍威尔会在记者会上强调通胀反弹风险，黄金矿业股会集体崩盘，当晚他把攒了半年准备买Stokke的5800美元全仓DUST（黄金矿业三倍做空ETF）。结果3月20日金价因降息预期靴子落地跳涨1.8%到2220美元，DUST连续两天触发熔断机制跌停，损失了2247美元，回家Maya盯着Robinhood的亏损额没说话，摸了摸肚子叹了口气。",
+  "voice_sample": "Dude, BearTraxID just pinged Telegram again with Fed insiders’ leaks — Powell’s gonna drop a straight-up hawk nuke tomorrow, call out the market for overpricing rate cuts. Gonna yolo $1200 more on DUST margin to recoup Similac money. My boy ain’t drinking Walmart Great Value first month, I tell you that.",
+  "_seed": "T5-FOMO-0097",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.25136313994881
+}

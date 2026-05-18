@@ -1,0 +1,27 @@
+{
+  "name": "Selma Özkan",
+  "age": 52,
+  "gender": "female",
+  "country": "Turkey",
+  "city": "Istanbul, Kadıköy",
+  "occupation": "Mid-tier engineer working in IT",
+  "education": "Bachelor’s degree in Computer Science (Bogazici University, 1993)",
+  "capital_usd": 18239,
+  "info_diet": [
+    {
+      "channel": "WhatsApp neighborhood Kadıköy Bahariye Sokak Women Engineers & Moms Network",
+      "when": "morning coffee, lunch break, evening after cooking",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.62,
+  "bias_signed": 0.58,
+  "decision_style": "Follows verified Bahariye Sokak network admins (mostly retired accountants)’ real-time换汇换金指导, acts within 20 minutes of consensus posts.",
+  "life_event": "2022年9月埃尔多安央行突然第三次降息后，里拉1天暴跌11%到1美元兑18.6里拉，当天下午财政部又宣布限制企业和个人每日美元购汇额度到5000美元，禁止黄金出口到非欧盟国家以外地区。Selma当晚在Bahariye Moms群看到退休工行土耳其分行会计Ayşe Hanım的紧急语音，说银行明天黄金库存会断、黑市黄金溢价会到40%，立刻取出丈夫Kerem（退休土木工程师）当年卖伊斯坦布尔老城区1间小储藏室存的最后12000里拉现金，开车20分钟到位于Kadıköy海岸边的百年金店Ayşe Gold排队到凌晨1点，把钱全换成了22K金手镯和金币套盒，藏在自家厨房抽油烟机上方的通风口暗格。现在她每月发工资后第一件事就是去银行预约少量实物黄金ETF份额，剩下的全换成美元存硬钱包。",
+  "voice_sample": "Ayşe Hanım刚才发语音了！银行金柜明天只剩10条项链！我抽油烟机上还有位置！立刻预约！",
+  "_seed": "T5-FX-CRISIS-0017",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 14.424717149930075
+}

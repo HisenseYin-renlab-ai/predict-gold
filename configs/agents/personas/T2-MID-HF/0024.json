@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 41,
+  "gender": "male",
+  "country": "UK",
+  "city": "Zurich",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Masters in Finance from London School of Economics",
+  "capital_usd": 3399492036,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "afternoon analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "monthly consultations",
+      "weight": 0.15
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "evenings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.19,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold trades based on his own research, often going against the market consensus.",
+  "life_event": "In 2023, Oliver Thompson left Bridgewater to start his own boutique macro fund in Zurich. He aimed to build a strong track - record from scratch. His first major investment was a $500 million bet on gold, based on his in - depth analysis of global economic trends. He faced initial skepticism from some peers in the WhatsApp PM group. However, within six months, the gold prices soared, earning his fund a profit of $120 million. This success gave him more confidence to make even bolder trades. He's now focused on expanding his client base and further solidifying his reputation in the industry.",
+  "voice_sample": "I've done my research, and I'm sticking to my guns. This gold trade is just the beginning. We're here to make a mark in the market.",
+  "_seed": "T2-MID-HF-0024",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.56946583802346
+}

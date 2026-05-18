@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "IMC trader",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 2520792018,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "direct exchange feed",
+      "when": "throughout the day",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.01,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on internal signals and direct exchange feeds to make quick, spread - based trades. Does not take directional bets.",
+  "life_event": "In 2022, Oliver Thompson, an IMC trader in Singapore, was part of a large - scale trading operation. His team made significant profits of around $150 million that year through spread and rebate strategies. However, in early 2023, rumors started circulating about increased regulatory scrutiny in the market. The UK's financial regulators were looking into high - frequency trading practices. Oliver's firm received a notice for a routine inspection. He worried that any misstep could lead to hefty fines and damage the firm's reputation. With a capital of over $2.5 billion at stake, he's constantly on edge, double - checking every trade and strategy to ensure compliance.",
+  "voice_sample": "Look, we've got to be extra careful. The regulators are breathing down our necks. Let's stick to the spread and rebate game and avoid any unnecessary risks.",
+  "_seed": "T2-HFT-0015",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 18.87201486201957
+}

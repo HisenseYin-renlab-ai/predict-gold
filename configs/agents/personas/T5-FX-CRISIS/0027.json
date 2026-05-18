@@ -1,0 +1,27 @@
+{
+  "name": "Zeynep Karakaş",
+  "age": 37,
+  "gender": "female",
+  "country": "Turkey",
+  "city": "Caracas",
+  "occupation": "Doctor in private practice (obstetrician-gynecologist)",
+  "education": "Istanbul University Faculty of Medicine + 2-year residency at İstanbul Okmeydanı Training and Research Hospital, Turkey; temporary行医执照 issued by Venezuela Ministry of Health in 2021",
+  "capital_usd": 15790,
+  "info_diet": [
+    {
+      "channel": "WhatsApp neighbor network (Turkish-Venezuelan侨民互助群“Anadolu-Carabobo Neighbors Hub”)",
+      "when": "每小时检查一次，患者等待或午休时",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.64,
+  "decision_style": "严格按照邻居群里经验最足的几位侨领制定的每日限额分批换金，绝不提前或超额",
+  "life_event": "2022年从伊斯坦布尔举家搬到加拉加斯，丈夫Mehmet是土耳其建筑公司Cengiz Construction在委办事处的会计，带了$8,000美元启动资金，Zeynep在郊区租了一室的诊室，专门接待当地有美元现金或能提供等值黄金饰品的中产孕妇——委内瑞拉玻利瓦尔通胀率2024年已超300%，政府强制私人诊所只能收玻利瓦尔，但银行换汇每天限额仅约$3美元，而且黑市美元波动极大。她和Mehmet每天晚上和邻居群里的土耳其面包师、五金店老板、水电工凑玻利瓦尔，偷偷找郊区瓜伊雷河畔的黎巴嫩金贩子换金币，每次换1-2克的克鲁格金币或维也纳爱乐，2023年全年攒了127克，还卖掉了伊斯坦布尔带来的结婚钻戒（2.3克拉，原本值$11,000，只换了28克金币+200美元黑市现钞），现在家里床底的铁盒子里全是金币，诊所抽屉锁着2根5克的金条应急。",
+  "voice_sample": "瓜伊雷河那边的哈立德今天又涨价5%，不过侨领说央行明天可能还要加息200个基点？赶紧把今天上午收的12万玻利瓦尔凑给面包店的阿里，让他下午3点去换爱乐金币。",
+  "_seed": "T5-FX-CRISIS-0027",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 16.887944417074323
+}

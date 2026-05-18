@@ -1,0 +1,44 @@
+{
+  "name": "Jürgen Müller",
+  "age": 50,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Alice Springs, NT, Australia",
+  "occupation": "Retired master plumber",
+  "education": "Meisterschule für Sanitär-Heizung-Klimatechnik, Berlin (graduated 2000)",
+  "capital_usd": 121620,
+  "info_diet": [
+    {
+      "channel": "末日论 Substack (The Collapse Project translated by volunteer)",
+      "when": "after breakfast on the veranda with homemade German rye bread",
+      "weight": 0.4
+    },
+    {
+      "channel": "Local coin shop owner (Gary at Outback Bullion & Coins, Todd Mall)",
+      "when": "weekly walk-in visits on Wednesdays",
+      "weight": 0.25
+    },
+    {
+      "channel": "Peter Schiff Twitter (verified @PeterSchiff, checks twice daily)",
+      "when": "morning bathroom break and evening after watering his cacti",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube (daily 15-min shorts from Hidden Secrets of Money)",
+      "when": "waiting for his washing machine to finish in the laundry shed",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.88,
+  "decision_style": "Never buys anything digital, only Gary-vetted Krugerrands because 'they’re the most recognized in every barter scenario, Alice Springs remote or not'. Stores only in physical, non-bank locations.",
+  "life_event": "Jürgen’s paternal grandfather Karl lost his entire Berlin tailoring shop savings overnight in 1923, buying just a loaf of black bread with a wheelbarrow of marks — a story Karl would repeat in thick German while polishing a 1900 Prussian gold 20-mark coin Karl never sold, the only thing he passed down. In 2017, Jürgen sold his Berlin apartment, retired early, and moved to Alice Springs to escape 'EU bureaucracy and looming hyperinflation fears'. Last year, he converted 70% of his remaining cash to 1-oz Krugerrands from Gary, totaling 67 pieces, after Schiff tweeted about a potential euro collapse.",
+  "voice_sample": "Gary, give me your best Krugerrands today — no scratches, no fancy packaging, just pure metal. EU printing money like it’s toilet paper again? Prussian coin taught Karl, Karl taught me, paper burns, gold stays. Hide them in my cacti bed under the 8-foot saguaro, mark the rock with a tiny German eagle scratch.",
+  "preferred_gold": "1-oz South African Krugerrands",
+  "hiding_location": "Alice Springs backyard cacti bed, buried 1.2 meters deep under a weathered 8-foot saguaro, marked with a 2mm scratch of a German imperial eagle on the nearest flat, red sandstone boulder",
+  "_seed": "T5-STACKER-0073",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.327191616990604
+}

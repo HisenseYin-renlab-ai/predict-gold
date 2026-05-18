@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Patel",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Shenzhen",
+  "occupation": "Procurement at Titan Tanishq",
+  "education": "Bachelor's degree in Business Administration from a local university in Shenzhen",
+  "capital_usd": 418205604,
+  "info_diet": [
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "local consumer demand data",
+      "when": "weekly market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "festival calendar",
+      "when": "monthly planning",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.05,
+  "decision_style": "Makes procurement decisions based on a combination of price quotes, demand data, and festival schedules. Tends to plan ahead and adjust orders according to market trends.",
+  "life_event": "In 2023, Ravi noticed that the festival demand forecasts for Diwali, Akshaya Tritiya, and the Spring Festival were extremely strong. Based on the local consumer demand data and wholesale price quotes from refiners, he decided to increase the gold procurement for Titan Tanishq. He ordered an additional $10 million worth of gold in anticipation of the high sales during these festivals. However, the gold price suddenly dropped by 15% just a week before Diwali. Despite the price fall, the sales during Diwali were so good that the company still made a profit of $5 million. Ravi learned that while price is important, the seasonal demand is a more reliable factor in jewelry procurement.",
+  "voice_sample": "Well, the festival demand is looking real strong this year. We gotta stock up on gold, but also keep an eye on the prices. Can't let a sudden drop catch us off guard.",
+  "_seed": "T3-JEWELER-0000",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 16.81509027502034
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Isabelle Dubois",
+  "age": 43,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Sacramento",
+  "occupation": "PM at ABP (Netherlands)",
+  "education": "Master's in Finance from the University of Toronto",
+  "capital_usd": 286472844509,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.5
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly strategy meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.03,
+  "decision_style": "Slow - moving, heavily influenced by board decisions. Relies on data and expert advice from Bloomberg and Mercer.",
+  "life_event": "In 2023, ABP received a new ESG mandate which added significant complexity to Isabelle's role as a pension fund manager. The board required her to re - evaluate the entire investment portfolio to ensure it met the new ESG standards. This meant divesting from some long - held, profitable stocks that did not align with the ESG criteria. Isabelle had to work closely with Mercer to identify suitable ESG - compliant investments. The process was slow, as she needed board approval at every step. For example, a planned investment of $500 million in a traditional energy company had to be scrapped due to ESG concerns. Despite the challenges, she is committed to making the fund more sustainable in the long run.",
+  "voice_sample": "The new ESG mandate is no joke. We've got to be really careful with our investments now. I'm relying on Bloomberg and Mercer to guide us through this, but it's a slow process getting board approval for everything.",
+  "_seed": "T2-PENSION-0022",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 12.92486861301586
+}

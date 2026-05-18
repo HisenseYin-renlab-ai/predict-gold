@@ -1,0 +1,37 @@
+{
+  "name": "Miles Carter",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Knoxville, TN",
+  "occupation": "Solar panel installer (full-time at SunRun Knoxville branch; weekend lawnmower for neighbors)",
+  "education": "Pellissippi State Community College Solar Energy Technology Certificate (2020)",
+  "capital_usd": 9382,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@KnoxvilleHustleFin, Miles’ former co-worker’s account)",
+      "when": "install breaks, morning commute, post-lawnmower showers",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening on couch scrolling Reddit",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiffKnoxvilleTN, a local Schiff affiliate)",
+      "when": "lunch at SunRun breakroom",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.16,
+  "decision_style": "All-in虚值看涨期权if TikTok finfluencer晒GLD/KGC翻倍数的实盘截图；亏到只剩10%本金才割肉，割完立刻追当天新的热门小涨标的补仓",
+  "life_event": "Miles’ ex-SunRun crewmate Sam Jenkins quit in 2022 to stream on TikTok @KnoxvilleHustleFin, targeting local blue-collar workers with solar+gold联动喊单话术，2024年2月精准预测非农前一周GLD回调后反弹（实盘翻2.7倍），涨粉破25万。Miles当时刚攒够7000USD女朋友Kara的engagement ring首付（剩下2382留房租和修草坪工具油钱），3月1号听Sam直播喊单3小时晒KOL群里的\"内部非农数据偏差\"截图后，冲动在Robinhood投了7000USD GLD 3月22日到期的$225虚值看涨期权。3天后非农新增就业27万超预期20万，美联储降息预期从5月推迟到7月，GLD暴跌至$212，期权直接归零。Kara原计划5月拍Great Smoky Mountains的婚纱照，现在被迫改到年底，Miles不敢说实话，只能每天提前1小时起床去沃尔玛兼职收货、周末多接3家草坪活，现在偷偷刷Sam的直播回放和r/WallStreetBets找gold板块的\"反弹信号\"想补回损失。",
+  "voice_sample": "Y’all checkin’ @KnoxvilleHustleFin archive from last week? Sam dropped hints about a \"big green energy dollar dump\" coming tomorrow! I’m this close 👌 to putting my收货赚的$410 back in to make up Kara’s ring money 🫣💍 No more cash left in my Venmo except for Chick-fil-A biscuits",
+  "_seed": "T5-FOMO-0107",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 37.37543515802827
+}

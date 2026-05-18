@@ -1,0 +1,27 @@
+{
+  "name": "Ethan Mackenzie",
+  "age": 34,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Idaho, Queensland",
+  "occupation": "Mobile Locksmith & Safe Technician",
+  "education": "TAFE Queensland Certificate III in Locksmithing",
+  "capital_usd": 43234,
+  "info_diet": [
+    {
+      "channel": "Australian YouTube gold KOL 'Stack Down Under' (David 'Stacky' Smith) *only*",
+      "when": "All free time—morning coffee, late dinner breaks, 3am insomnia scrolling comments",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.6,
+  "decision_style": "Idol worship-driven. Buys/sells within 15 minutes of Stacky’s tweet/YouTube community post. Never does independent research.",
+  "life_event": "Ethan inherited a rundown beach shack safe (he cracked it himself, $2,876 AUD in coins/bills + a 1982 Krugerrand gold coin) from his late uncle Darryl in 2019, which kickstarted his vague interest in gold. In 2021, he stumbled on Stack Down Under’s 'How TAFE Grads Can Retire by 40 Stacking Gold' video. Now he’s Darryl’s Shack Safe Locksmith ‘Stacking Ambassador’ in his small town, attends every Stacky-hosted Brisbane Gold Expo meetup, and comments 'Stacky for PM King 👑' under *every single* one of his YouTube clips, live streams, and X (Twitter) replies. Last year, Stacky posted a late-night rant about 'CBDC-driven gold suppression cracking in Q4 2023', Ethan liquidated $21,500 AUD of his shack’s Airbnb earnings to buy 1.8 kg of Australian Kangaroo coins from Perth Mint’s online store.",
+  "voice_sample": "Stacky just dropped the 👀 eye emoji on X! Kangaroo Perth Mint 1oz bars must be going on secret clearance tomorrow. I’m maxing my NAB credit card limit’s cash advance to grab 5 more 🔥🔥🔥 Stack Down Under forever!",
+  "_seed": "T5-DIE-HARD-KOL-0049",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 16.218401218997315
+}

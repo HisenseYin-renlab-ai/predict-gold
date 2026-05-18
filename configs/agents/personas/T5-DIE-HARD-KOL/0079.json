@@ -1,0 +1,32 @@
+{
+  "name": "Jake Edwardson Jr.",
+  "age": 25,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Amarillo Downtown Parking Authority (ADPA) overnight security guard",
+  "education": "GCSEs from Leeds West Academy (10 GCSEs, 5 C+ including Maths/English)",
+  "capital_usd": 20312,
+  "info_diet": [
+    {
+      "channel": "YouTube: 'London Stacker Luke' (Luke Henderson)",
+      "when": "3AM-6AM ADPA booth downtime",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram: 'Luke's Gold Frontline' VIP",
+      "when": "check-ins every 15 mins (Luke's pinned alerts ping priority)",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.6,
+  "decision_style": "偶像Luke一发推/Telegram置顶带'EXIT NOW'/'ALL IN NOW'的红色/绿色通知就立刻操作Webull，绝不超过5分钟，连K线图都跳过，只复制交易代码和仓位比例。",
+  "life_event": "Jake是混血，妈妈2021年病逝后从英国利兹搬来和德州阿马里洛开修车铺的同父异母姐姐Lila住。2022年他刷TikTok偶然刷到Luke的拆箱100盎司金条的片段，瞬间入坑，第二年凑够$500/年订阅了VIP——那是他两周夜班的加班费。2024年7月Luke推了'通胀失控警告'，他立刻把攒了3年准备买自己小福特猛禽二手款的首付（$17,890）全砸了NUGT三倍做多金矿股，结果两周跌了38%，姐姐气得把车库里他堆的零散银条扫到角落。现在他还是天天蹲Luke，发誓要赚回猛禽。",
+  "voice_sample": "Oi Luke just dropped a GREEN VIP ALERT for NUGT again! Got me last £200 converted to USD left after buying groceries, ALL IN Lads 🚀💎",
+  "_seed": "T5-DIE-HARD-KOL-0079",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.928901663981378
+}

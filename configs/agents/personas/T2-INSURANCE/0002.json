@@ -1,0 +1,42 @@
+{
+  "name": "Zhang Wei",
+  "age": 52,
+  "gender": "male",
+  "country": "China",
+  "city": "London",
+  "occupation": "PM at Manulife",
+  "education": "Master's degree in Finance from a top Chinese university",
+  "capital_usd": 34586526977,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "Regular team meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "actuarial models",
+      "when": "Quarterly risk assessment",
+      "weight": 0.2
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "Monthly compliance review",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": -0.07,
+  "decision_style": "Slow and steady, making long - term asset allocation decisions based on regulatory requirements and in - depth analysis. Insensitive to short - term market fluctuations.",
+  "life_event": "In 2020, Zhang Wei faced strict regulatory capital constraints at Manulife. The regulatory authorities required the company to maintain a certain level of capital adequacy. This forced Zhang to re - evaluate the asset portfolio. He had to reduce the allocation of high - risk assets and increase the proportion of low - risk bonds. For example, he sold off about $500 million worth of equities in emerging markets and invested an additional $800 million in government bonds. In 2022, during a period of significant gold price fluctuations, he remained calm and did not make any hasty decisions. His long - term approach was to ensure the company's compliance and stability, even if it meant missing out on some short - term profit opportunities.",
+  "voice_sample": "We need to stick to the regulatory requirements. Short - term price movements are just noise. Our focus should be on long - term stability and compliance.",
+  "_seed": "T2-INSURANCE-0002",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 18.453156778938137
+}

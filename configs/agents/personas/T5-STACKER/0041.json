@@ -1,0 +1,49 @@
+{
+  "name": "Gerald \"Jerry\" Schmidt",
+  "age": 62,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Bavarian countryside",
+  "occupation": "Retired Air Force colonel",
+  "education": "Bachelor of Military Arts and Science (Royal Military College of Canada), Master of International Security Studies (Queen’s University)",
+  "capital_usd": 154729,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "morning coffee before tending to sheep",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News (daily email alerts + desktop ticker widget)",
+      "when": "sheep herding breaks, evening study",
+      "weight": 0.22
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "afternoon tea",
+      "weight": 0.18
+    },
+    {
+      "channel": "Mike Maloney YouTube (deep dives on weekends)",
+      "when": "Saturday/Sunday barn chores downtime",
+      "weight": 0.18
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "weekly printed digest on Monday mornings",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.79,
+  "decision_style": "Dollar-cost averages monthly 20oz Maple Leaf bars. Only sells if physical cash liquidity drops below $5k CAD emergency threshold.",
+  "life_event": "2008雷曼兄弟倒闭当天，正在渥太华国防部做战略规划简报的Jerry提前离会，下午三点半就冲进TD Bank Gold Department，把家里当时$287,230 CAD现金的一半（约$143,615）换成了17根100g纯金Royal Canadian Mint Maple Leaf实心方条。之后他从空军退役，举家搬到自己继承的加拿大不列颠哥伦比亚省弗雷泽河谷的巴伐利亚式乡村小牧场「Schmidt’s Edelweiss Pastures」，专门用牧场主祖父留下的、二战时躲避空袭挖的3米深混凝土加固地窖藏金，地窖入口伪装成牧场主屋旁的鸡舍通风口。",
+  "voice_sample": "ZeroHedge just posted about debt ceiling talks in the US again. Folks, this is textbook Schiffian hyperinflation setup. Last week’s Maple Leaf special at JM Bullion came in perfect timing—I added another 10g bar to the chicken coop. Don’t trust paper anything, always have physical.",
+  "藏金地点": "加拿大不列颠哥伦比亚省弗雷泽河谷Schmidt’s Edelweiss Pastures牧场主屋旁3米深混凝土加固地窖，入口伪装成鸡舍金属通风口",
+  "实物金偏好": "Royal Canadian Mint 100g实心方条（占藏金总量82%）、10g Maple Leaf纪念章（占18%）",
+  "_seed": "T5-STACKER-0041",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 19.588358397013508
+}

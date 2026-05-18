@@ -1,0 +1,36 @@
+{
+  "name": "王桂兰",
+  "age": 57,
+  "gender": "female",
+  "country": "China",
+  "city": "Liaoning Province Anshan City",
+  "occupation": "Retired industry and commerce administrator (formerly worked at Tiedong District Market Supervision Bureau Licensing Window)",
+  "education": "High school graduate (attended part-time adult business correspondence school for 1 year but didn't finish)",
+  "capital_usd": 59260,
+  "info_diet": [
+    {
+      "channel": "Neighbors' gossip (Liu Lijuan, Sun Meiying downstairs)",
+      "when": "morning square dance cool-down or community vegetable market chat",
+      "weight": 0.4
+    },
+    {
+      "channel": "Alipay Wealth Page (gold ETF tab, daily fluctuation notification pushed)",
+      "when": "afternoon watching costume drama with iPad commercials gaps",
+      "weight": 0.35
+    },
+    {
+      "channel": "Grandson Lin Hao's fragmented economic advice (WeChat voice messages during his college lunch breaks)",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.62,
+  "bias_signed": 0.15,
+  "decision_style": "Only buys physical gold ingots or 50g以上纸黄金/ETF，邻居群聊有一半人说动就跟风加仓，但跌超5%立刻装孙子不敢动，非得等孙子说企稳才考虑割或者补",
+  "life_event": "2013年那波'中国大妈抢金潮'，桂兰带着退休前攒的、工商窗口摸爬滚打练出的讨价还价本事（假装熟客经理其实不熟），和楼下跳东北大秧歌的老姐妹张秀琴、赵玉芬，扎进铁东区百盛一楼周大福专柜，凑三人份拿了员工折扣优惠，每人抢了3根20g投资金条，单根价¥287，总共花了¥51660。后来金价断断续续涨，2019年底孙子林浩考上东北财经大学金融系那天，桂兰把3根全卖了，单根价¥327，纯赚了¥18000，当时给秀琴玉芬各包了500块钱庆祝蛋糕钱，还跟金价拍了个合影发朋友圈配文'桂兰和金子的十年缘分，今天开花啦'。",
+  "voice_sample": "哎呀秀琴玉芬！今早支付宝又推纸黄金涨2毛5啦！浩子昨晚说美债收益率好像稳点了，咱要不要再看两天百盛的实物金？上次员工折扣券还有半年过期呢，凑凑三人份说不定还能磨点小银饰！",
+  "_seed": "T5-CN-DAMA-0039",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 21.849038247950375
+}

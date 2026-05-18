@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at Lombard Odier",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 967926857,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "during workdays",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "office hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ",
+      "when": "evening at home",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious, well - thought - out decisions.",
+  "life_event": "In 2024, Oliver attended a rigorous compliance training at Lombard Odier. This training emphasized the importance of conservative investment strategies. One of his long - term ultra - HNW clients, Mr. Henry Black, expressed a strong desire to increase his gold holdings. Oliver, being a conservative portfolio manager, carefully analyzed internal research and articles from FT and WSJ. After a series of client meetings, he decided to allocate an additional $10 million of Mr. Black's portfolio into gold. This decision was in line with the client's demand and the conservative approach he learned during the compliance training. However, he also closely monitored the market to ensure the investment remained stable.",
+  "voice_sample": "Mr. Black's request for more gold is valid. Based on our research and compliance standards, we've made a prudent decision to increase his gold allocation. Let's keep a close eye on the market trends.",
+  "_seed": "T2-PRIVATE-BANK-0013",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 20.2331777139334
+}

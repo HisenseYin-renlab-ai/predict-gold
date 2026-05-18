@@ -1,0 +1,32 @@
+{
+  "name": "Debra \"Deb\" Chen",
+  "age": 49,
+  "gender": "female",
+  "country": "USA",
+  "city": "Medford, Oregon",
+  "education": "Rogue Community College AAS in Real Estate (2002)",
+  "capital_usd": 18831,
+  "occupation": "Licensed solo real estate agent (Douglas County & Jackson County, Oregon)",
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law Kenny’s friend Li’s \"Bay Area Investment Insider USA Oregon Chapter\"",
+      "when": "nightly scrolling in bed",
+      "weight": 0.52
+    },
+    {
+      "channel": "WhatsApp \"Southern Oregon华人黄金私密扫货群\"",
+      "when": "daytime breaks between house showings",
+      "weight": 0.48
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.57,
+  "decision_style": "Follows urgent, anonymized word-of-mouth from non-professional groups immediately, no formal due diligence beyond matching group screenshots, prioritizes 'securing scarce gold' over rationality",
+  "life_event": "Debra是俄勒冈州Medford（人口8.1万的木材旅游小城）做了22年的独立房产经纪人，丈夫Kevin是波特兰总部外派的ABC软件运维。每周四晚她会去同小区La Vida Spa找52岁的淋巴排毒师Linda Martinez，Linda是远近闻名的小区‘内部消息喇叭’——之前推过学区房内部待售捡漏盘。2024年3月俄勒冈南部樱花怒放的那周，Linda边推背边压声说：‘Deb啊，最近有‘来头大的’老板扫俄勒冈南部的二手金饰金币，听说下周美联储降息金价直接跳涨500刀！’当晚回家她翻了Kevin拉的BIL Kenny的朋友李总建的WeChat群，看到李总发了一张湾区某金店‘Krugerrand预订排期至4月’的模糊截图，她连夜约了第二天Rogue Valley Relics（本地唯一卖二手金条币的店）的老板Tom，掏出资金里的16250美元Venmo买了6.5盎司有轻微磕碰的南非Krugerrand，剩下2581留作带刚考上俄勒冈州立大学森林系的儿子参观的机票酒店。",
+  "voice_sample": "Tom！你说只剩最后6.5盎司带划痕的Krugerrand现货？没关系没关系！下周降息要疯涨！李总群里发了排期截图！我现在转你16250！锁盒打包好给我留着！",
+  "_seed": "T5-RUMOR-BELIEVER-0028",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 42.167404181091115
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Liam Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Chicago",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 14829788207,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "daily meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning and evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market analysis time",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.02,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2022, Liam noticed a significant increase in retail sentiment through the ETF flows of GraniteShares BAR. During that year, there was a sudden surge in subscriptions, with retail investors pouring in over $500 million in a single month. He discussed this with his team at the internal trading desk and analyzed the AP arbitrage signals. In 2023, there was a period of heavy redemptions, around $300 million in three months. Liam's role was to ensure smooth operations and maintain the balance. He closely monitored Reuters and Bloomberg for market trends. Despite the fluctuations, he stuck to his passive response strategy, not making any hasty decisions based on his own market predictions.",
+  "voice_sample": "The ETF flows are showing some interesting trends. We'll just keep an eye on them and handle the subscriptions and redemptions as they come. No need to take any unnecessary risks.",
+  "_seed": "T2-ETF-ISSUER-0014",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 17.10452122206334
+}

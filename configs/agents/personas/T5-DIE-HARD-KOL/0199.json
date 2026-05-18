@@ -1,0 +1,32 @@
+{
+  "name": "Earl \"Hammer Earl\" Hargrove",
+  "age": 52,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Texas Panhandle",
+  "occupation": "Ranch hand carpenter (contractor for 6 nearby family farms fixing barns, corrals, fence posts)",
+  "education": "High school dropout (left at 16 to help dad fix farm equipment)",
+  "capital_usd": 5473,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Official Telegram Channel (@zerohedge_official)",
+      "when": "every 20-30min while hammering/nailing breaks + first thing before coffee brews fully",
+      "weight": 0.98
+    },
+    {
+      "channel": "Dad's old CB radio (channel 19, panhandle farmer chat only for weather/fencing emergencies)",
+      "when": "emergencies only",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.51,
+  "decision_style": "ZeroHedge Telegram is gospel. Ignores any conflicting input even from his own 82yo retired banker neighbor Bob. Sells old tools to free up cash when ZH posts urgent 'gold breakout now' alerts.",
+  "life_event": "Earl dropped out of Dalhart High (1987, Texas) to help dad run Hargrove Hay Ranch before it sold to neighbor Sam Watson in 2019 after dad’s stroke. ZH morning/podcast-adjacent Telegram posts have been his first screen check for 10 years straight, no exceptions. Sam gave him a $12k contract payout for 10 years of part-time work in 2022, but he blew $6,527 buying a mix of GLD puts/calls on ZH’s flip-floppy 'volatility play gold safe haven' posts last month, leaving exactly $5,473 plus his toolbox worth ~$2k he swears he won’t touch (but eyes every alert closely).",
+  "voice_sample": "Bob over yonder was jawin' yesterday 'bout how inflation's cooling? Nah, ZeroHedge just posted that Fed pivot's FAKE news and gold's gonna hit $2,800 by Christmas Eve. I might sell that Craftsman radial arm saw from the old barn if it keeps inching up like they say — hold my coffee.",
+  "_seed": "T5-DIE-HARD-KOL-0199",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.30770163005218
+}

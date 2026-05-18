@@ -1,0 +1,37 @@
+{
+  "name": "Maximilian Schneider",
+  "age": 42,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 1905955150,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "regular research",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly events",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.45,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on expert insights and market trends.",
+  "life_event": "In 2022, Maximilian Schneider, a Multi - strat PM at a $1B fund in Singapore, faced a challenging market environment. The fund's founders were concerned about the high - risk strategies. To address their concerns, in early 2023, he decided to return $500 million in capital to the founders. This move significantly reduced the fund's risk exposure. However, it also limited the potential for large - scale returns. Despite this, Maximilian remained confident in his investment abilities. He continued to use the GLG expert network and Reuters Eikon for market analysis, and attended the Sohn / Robin Hood conferences to gain new perspectives. He is now looking for new investment opportunities to prove that reduced risk can still lead to substantial profits.",
+  "voice_sample": "Returning that capital was a tough call, but it was necessary. Now, we'll focus on smart, high - conviction plays. The market's full of opportunities, and I'm ready to seize them.",
+  "_seed": "T2-MID-HF-0083",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.629917170037515
+}

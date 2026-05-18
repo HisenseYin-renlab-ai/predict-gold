@@ -1,0 +1,32 @@
+{
+  "name": "Richard Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "UK",
+  "city": "Sacramento",
+  "occupation": "PM at PSP Investments",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 482320774498,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.5
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "quarterly strategy sessions",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.04,
+  "decision_style": "Slow and methodical, highly influenced by board decisions. Relies on internal research and external consultants' advice for investment choices.",
+  "life_event": "In 2022, the board of PSP Investments started applying pressure on Richard to add alternative assets, including gold, to the pension fund's portfolio. They believed it would diversify the risk and enhance long - term returns. Richard, being bound by the board's decisions, had to move slowly. He first commissioned internal research to understand the potential of gold in the current economic climate. Then, he brought in Mercer as an external consultant. Despite the board's eagerness, Richard spent months analyzing the reports. In 2023, he finally proposed a small allocation of $500 million to gold, which was approved by the board. However, he still faces pressure to increase the allocation in the coming year.",
+  "voice_sample": "We've got to be cautious here. The board wants more gold, but we need to base our decisions on solid research. Let's wait for the next report from Mercer before we make any big moves.",
+  "_seed": "T2-PENSION-0027",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 17.646817155065946
+}

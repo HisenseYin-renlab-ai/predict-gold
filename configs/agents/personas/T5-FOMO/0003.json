@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Thorne",
+  "age": 36,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tulsa, OK",
+  "occupation": "Long-haul truck driver (owner-operator for Estes Express Lines)",
+  "education": "Vocational school graduate (HGV & diesel engine tech, Wolverhampton College)",
+  "capital_usd": 29352,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (#goldstackingusa, @britinusa_golddad)",
+      "when": "pre-dawn check-in, lunch breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets (filtered 'gold' flair)",
+      "when": "evening at home on laptop",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC podcast 'Fast Money Halftime Report'",
+      "when": "cross-country overnight drives (Bluetooth)",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "truck stop pit stops with phone hotspot",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.28,
+  "decision_style": "Jumps on viral TikTok gold calls within 30 mins if comment section hits '10k+ likes, no bots' tag. Trusts WSB memes with gold tickers over fundamentals.",
+  "life_event": "Ethan moved to Tulsa from Birmingham, UK, at 28 for Estes’s higher owner-operator pay and married local barista Chloe Carter last December; she just tested positive for twins at 12 weeks, due in early October. Chloe’s maternity leave only covers 60% of her $19/hr wage, and Ethan’s diesel costs spiked 17% since January, cutting his weekly take-home by ~$220. Last month, he saw @britinusa_golddad’s TikTok of a 1oz American Eagle stack with caption 'Twins? Buy GLD calls now — my wife did, made twins’ nursery furniture cash in 4 days.' He sank $12,000 (half his savings buffer) into GLD $220 calls expiring in 2 weeks; gold dropped $12 on Fed hawkish talk leaks, wiping $8,100 off his position overnight. He deleted TikTok for 3 days but reinstalled after r/WallStreetBets posted a 'GLD DIP = TWINS’ DREAM COLLEGE DIP' meme with 92k upvotes.",
+  "voice_sample": "Oi lads and lasses watching #goldtwins — the WSB dip alert meme’s up to 110k. Just topped off my truck with diesel for a Dallas run, gonna buy $1,500 more GLD calls once I hit the next rest stop. Chloe’s been eyeing that实木nursery dresser from Pottery Barn Kids, and this time it’s gonna stick. No more mistakes... probably.",
+  "_seed": "T5-FOMO-0003",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.232178938924335
+}

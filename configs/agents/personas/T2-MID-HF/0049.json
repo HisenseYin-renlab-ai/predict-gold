@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Singh",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Greenwich CT",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 4453707659,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily market monitoring",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "after - hours analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.05,
+  "decision_style": "Makes bold investment decisions based on his own in - depth research and conviction, less influenced by the market herd.",
+  "life_event": "In 2023, Ravi's family - backed fund had a tough year with significant losses, amounting to approximately $200 million. His family, who are the main backers of the fund, were understandably concerned. As 2024 rolled in, Ravi knew he had to turn things around. He's been spending long hours poring over data from the GLG expert network and Bloomberg Terminal. He recently identified a potential opportunity in the gold market and is considering a large - scale investment. He's aware that this is a high - risk move, but he's confident in his analysis and is determined to make up for last year's losses.",
+  "voice_sample": "Last year was a disaster, but I've done my homework. This gold play is my shot at redemption. I'm going all - in.",
+  "_seed": "T2-MID-HF-0049",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.885869884979911
+}

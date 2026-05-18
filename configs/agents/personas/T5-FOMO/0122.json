@@ -1,0 +1,42 @@
+{
+  "name": "Chloe MacLeod",
+  "age": 37,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Newcastle UK",
+  "occupation": "Electrician's apprentice",
+  "education": "Ontario College of Trades dropout (restarted Level 1 at Newcastle College remotely post-pandemic)",
+  "capital_usd": 18069,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@canucktradergirl)",
+      "when": "college Zoom breakouts muted",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "bedtime scrolling",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast (Power Lunch)",
+      "when": "walking to grocery",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.54,
+  "decision_style": "Taps into TikTok + Reddit's 'fear of missing the top/bottom rush' vibes, sets tight stop-losses then cancels them mid-sentiment. Refuses to call option losses anything but 'learning fees'.",
+  "life_event": "Chloe worked residential plumbing rough-ins in Toronto for 9 years before a shoulder surgery sidelined her, fired mid-2023 layoff, spent 6 months couch-surfing at Newcastle auntie Morag's (her mom's older sister who retired there). Auntie gave her a $15k CAD emergency loan converted to ~$11k USD to restart electrician Level 1, but she instead 'dabbled' in GLD calls after seeing @canucktradergirl crying 'LAST CHANCE TO CATCH $2400 GOLD!' TikTok in Jan 2024. Losses piled up to ~$3,200 CAD (~$2,370 USD) before she forced herself to book a Level 2 lab shift, though auntie still doesn't know where the initial $3k went. Now she trades $150 USD GLD calls max but cancels stops if @canucktradergirl posts a 'buy dip NOW' reel.",
+  "voice_sample": "Morag thinks I'm at the pub with lab mates, but nahh, auntie, last $180 went into a 1-week call after @canucktradergirl said Powell's jawing dovish—TOP OR DIP, EITHER WAY I'M NOT STUCK ON THE SIDELINES LIKE THE REST OF THE COLLEGE LOT 😤🤞",
+  "_seed": "T5-FOMO-0122",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.382487572031096
+}

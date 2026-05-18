@@ -1,0 +1,42 @@
+{
+  "name": "Abdulaziz Al-Saud",
+  "age": 49,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Beijing",
+  "occupation": "PIF Saudi Arabia",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 424488384500,
+  "info_diet": [
+    {
+      "channel": "sovereign peer network",
+      "when": "weekly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "daily review",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "monthly reports",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "real - time monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.18,
+  "decision_style": "Slow - paced, goal - oriented asset allocation. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2020, as geopolitical tensions were rising globally, Abdulaziz Al - Saud, a key figure at PIF Saudi Arabia, recognized the need to build reserves. He led a significant investment of $50 billion into gold - related assets. This decision was based on internal research indicating gold's stability during uncertain times and advice from the sovereign peer network. In 2022, despite market fluctuations, he resisted the urge to adjust the portfolio, sticking to the long - term strategy. His team's in - depth analysis and real - time monitoring via Bloomberg also supported this approach. By 2024, the gold reserves had significantly contributed to the fund's stability, validating his decision - making process.",
+  "voice_sample": "We're in this for the long haul. Geopolitical risks are ever - present, and our gold reserves are a safeguard. No hasty moves, just steady asset management.",
+  "_seed": "T2-SOVEREIGN-FUND-0029",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 19.702610670938157
+}

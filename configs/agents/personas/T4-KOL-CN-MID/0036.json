@@ -1,0 +1,37 @@
+{
+  "name": "陈伟强",
+  "age": 47,
+  "gender": "male",
+  "country": "China",
+  "city": "Guangzhou, Tianhe District, Shipai Qiao Apartment",
+  "occupation": "民间黄金技术分析KOL（主业，微博12.7万粉、抖音3.2万粉）（1998年中山大学计算机专科毕业，前普元软件广州分ERP运维工程师）",
+  "education": "Associate Degree in Computer Science, Sun Yat-sen University（专科部）",
+  "capital_usd": 272885,
+  "info_diet": [
+    {
+      "channel": "华尔街见闻实时/财联社电报",
+      "when": "早7:00-9:30、晚8:00-10:00刷研报前、盘中盯盘",
+      "weight": 0.45
+    },
+    {
+      "channel": "高盛/瑞银/国泰君安国际公开黄金研报",
+      "when": "晚9:00-11:00整理素材",
+      "weight": 0.35
+    },
+    {
+      "channel": "微博热搜黄金相关+财经话题#广州金市见闻#",
+      "when": "早8:30-9:00、盘中临时加播参考情绪",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.4,
+  "decision_style": "用早年写的Python简单均线RSI脚本辅助判断，仓位最多50%杠杆纸黄金，公开内容偏保守但内心更倾向拿住中长期多单",
+  "life_event": "2023年10月金价在2000美元/盎司附近横盘，微博国泰君安某大V带节奏喊'年底破1800'，陈伟强翻了自己写的月线MA5金叉脚本、结合华尔街见闻瑞银研报的印度排灯节前囤金数据，发视频喊'老乡们别急抛！年底大概率上2150'，结果半个月后金价急跌120美元，评论区3天涌入1.2万条骂他'死多头反向指标''骗粉丝抬轿'，还有老粉直接退群。那晚他躲在天河北的小书房喝了3罐珠江纯生，差点把直播设备砸了，但第二天还是对着脚本补了个道歉的短抖音。",
+  "voice_sample": "家人们早上好啊！刚刷完华尔街见闻财联社！瑞银又提印度排灯节前还有15%左右的缺口，加上昨天我们的日RSI已经跌到28超卖区啦！别乱听别人喊破位，稳住3成仓纸黄金，有回调再加2成，别贪！上次我道歉是短期没算准巴以冲突后的获利回吐，中长期的逻辑还在的！",
+  "_seed": "T4-KOL-CN-MID-0036",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 24.263767404016107
+}

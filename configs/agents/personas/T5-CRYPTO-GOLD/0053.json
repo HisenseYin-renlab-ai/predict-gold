@@ -1,0 +1,32 @@
+{
+  "name": "Lincoln Teo",
+  "age": 41,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Shenzhen, Guangdong",
+  "occupation": "Bitcoin maximalist + independent small-batch consumer electronics customs clearance consultant (working between Shekou, Shenzhen and Yishun, Singapore)",
+  "education": "Ngee Ann Polytechnic Diploma in Logistics & Supply Chain Management",
+  "capital_usd": 13281,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter",
+      "when": "late-night Shenzhen apartment after sending clearance docs, Singapore HDB balcony morning coffee",
+      "weight": 0.55
+    },
+    {
+      "channel": "Saylor's monologue",
+      "when": "cross-border subway (Futian Checkpoint → Lok Ma Chau Spur) or Grab rides in Singapore",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.08,
+  "decision_style": "Follows Saylor’s 'gold as volatility hedge for BTC reserves' whisper, but panics switches 30-50% daily capital between physical Singapore 1oz PAMP gold bars (locked in Yishun POSB vault) and Coinbase Pro BTC; chases pumps with Coinbase credit card top-ups, hates missing out even 5%",
+  "life_event": "Lincoln was persuaded by his Ngee Ann ex-classmate, who now runs a crypto OTC kiosk in Bugis, to dump SGD 28k (~USD 19.5k then) of his POSB wedding fund into BTC in July 2017. By November 2021, the stash was SGD 142k (~USD 106k then) — he sold 80% for SGD 113k, splurged on a SGD 10k proposal ring in Orchard, and locked SGD 80k (~USD 60k then) into 1oz PAMP gold. Since 2022 LUNA collapse, he’s been whipsawing: in March 2024 he sold 35% of remaining gold (~USD 24k) to catch BTC ETF rally, lost half to April’s dip, panicked back to gold. Now he’s exactly at the hard-capped initial input capital, living off clearance fees in Shekou/HDB split, terrified of touching his vaulted gold beyond small switches.",
+  "voice_sample": "Oi Teck Hock’s OTC WhatsApp said Coinbase’s GLD-BTC vault swap fees dropped 0.1% — Saylor just ranted again on monorail Grab about Bitcoin being 'digital gold but unconfiscatable', but gold ETF inflow just hit 30-day high? Wait, I’ll split 50/50 first lah, no guts all in or all out after last April.",
+  "_seed": "T5-CRYPTO-GOLD-0053",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 19.89763247501105
+}

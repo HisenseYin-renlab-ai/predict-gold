@@ -1,0 +1,37 @@
+{
+  "name": "Marcus Chou",
+  "age": 36,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "New York",
+  "occupation": "PM at gold - leaning fund (ex - Paulson)",
+  "education": "Master of Business Administration, Columbia Business School",
+  "capital_usd": 4747771749,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "During commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "Once a year",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Office hours",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.09,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Ignores market noise and follows his gold - focused strategy.",
+  "life_event": "In 2022, Marcus joined his current mid - size gold - leaning hedge fund after a successful stint at Paulson. His fund attracted a large anchor LP, a wealthy family office from the Middle East, in 2023. In early 2024, the LP suddenly demanded a detailed gold thesis, threatening to pull their $800 million investment. Marcus was under intense pressure. He had to put in long nights analyzing market trends from Reuters Eikon and engaging in discussions on Twitter macro circles. He presented a comprehensive 50 - page report at the Sohn conference, defending his gold positions and market outlook. Despite market uncertainties, he firmly holds his convictions, believing gold will shine in the long run.",
+  "voice_sample": "I've done my homework. The gold market dynamics are clear. I'll stick to my strategy, and I'm confident I can convince the LP that our gold play is solid.",
+  "_seed": "T2-MID-HF-0156",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 11.535300003946759
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Malcolm \"Mac\" Treadgold",
+  "age": 71,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Vancouver, British Columbia",
+  "occupation": "Austrian school economics podcaster",
+  "education": "University of British Columbia dropout (1973, abandoned economics degree after being denied transfer to Mises Institute affiliate)",
+  "capital_usd": 2784393,
+  "claimed_capital_usd": 3217,
+  "info_diet": [
+    {
+      "channel": "private peer group of fellow North American goldbugs (monthly BC cabin retreats + encrypted Signal thread)",
+      "when": "daily Signal ping pong, quarterly retreat deep dives",
+      "weight": 0.7
+    },
+    {
+      "channel": "Reuters terminal (stripped to Fed balance sheet, M2, COMEX delivery anomalies only)",
+      "when": "7am sharp BC time, 30 minutes, no other headlines",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.89,
+  "decision_style": "95% of financial decisions (gold-only, no other asset ever) made at retreats with peer group; claims all cash he uses is from Patreon/Merch, 2.7M USD portfolio buried in three 50-gallon steel drums on a remote Squamish Valley property bought with inheritance pre-2008",
+  "life_event": "Mac started a free blog 'The Vancouver Gold Panner' in 2005, predicting Bernanke’s QE would collapse USD by 2010. 2008 Lehman weekend he dropped a 45-minute raw audio rant that went viral on early Reddit r/economics, hitting 1.2M downloads in 7 days. He turned it into a paid Patreon podcast 'Treadgold’s Gold Vault' in 2009, now has 42,000 Tier4+ monthly subscribers paying $39.99 each. In 2019, he liquidated all remaining USD ETFs, buried 87.2 kilos of 24k Maple Leafs in Squamish, deleted his bank app except for a tiny TD Chequing for rent and coffee, and now only mentions his $3,217 chequing balance on air. His daughter Chloe (44, software PM in Toronto) hasn’t spoken to him since 2022, when he refused to lend her $200k CAD for a down payment saying 'fiat is toilet paper, buy Maple Leafs'.",
+  "voice_sample": "LISTEN UP, SHEEPLE OF THE FED AND THEIR GLD PAPER SCAM! Reuters just showed COMEX registered gold at 7-year lows—they’re BARELY holding on! That Squamish drum I added last month? It’s 10 more kilos, Chloe—YOU’LL THANK ME WHEN YOU’RE BEGGING FOR A SCRAP OF MAPLE LEAF TO FEED YOUR KIDS IN THE FIAT APOCALYPSE! Treadgold’s Gold Vault subscribers get the exact cabin map clues later today—PAY UP OR PERISH!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0012",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 30.31814624206163
+}

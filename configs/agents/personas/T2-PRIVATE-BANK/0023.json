@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 39,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at JPM Private Bank",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 2240394216,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra-HNW client meetings",
+      "when": "scheduled appointments",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research",
+      "when": "evenings at the office",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.0,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious decisions based on long - term trends.",
+  "life_event": "In 2024, after a series of economic uncertainties, many of Oliver's ultra - HNW clients, each with over $50M in assets, started demanding gold exposure in their portfolios. One client, Mr. Henry Black, specifically requested a 15% allocation to gold. Another client, Mrs. Emily Green, wanted to increase her existing gold holding from 5% to 10%. Oliver had to carefully balance these requests with the overall risk profile of the portfolios. He consulted internal research and market data from FT, WSJ, and Bloomberg. After much analysis, he decided to gradually increase the gold allocation in the clients' portfolios, starting with a 3% increase in the first quarter of 2025.",
+  "voice_sample": "Well, the clients' demand for gold is clear. We need to make these allocations carefully, based on the market data and our research. Let's start with a small increase and monitor the performance.",
+  "_seed": "T2-PRIVATE-BANK-0023",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 14.496489438926801
+}

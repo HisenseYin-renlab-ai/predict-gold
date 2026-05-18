@@ -1,0 +1,42 @@
+{
+  "name": "Dominic \"Dom\" Marquez",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "New Braunfels, Texas",
+  "occupation": "Owner of family-run Tex-Mex taqueria (Dom’s El Sol Taqueria)",
+  "education": "Culinary Arts & Hospitality certificate (San Antonio College Community Continuing Education)",
+  "capital_usd": 23354,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law’s Chinese import-export seafood supplier circle",
+      "when": "afternoon prep breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channel: Gold Insider Alert (Anonymous Admin)",
+      "when": "late night after closing",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp \"Whisper Fed Gold Club\" (invite-only, neighbor’s son added him)",
+      "when": "always (push notifications turned on full volume)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channel: Leverage Gold Traders’ Hangout",
+      "when": "while waiting for taco shells to fry",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.43,
+  "decision_style": "Blindly trusts anonymous/\"insider\" tips from tight circles or casual acquaintances, ignores macro basics, jumps directly into short-term leveraged instruments (calls, NUGT) without due diligence",
+  "life_event": "Dom’s El Sol has been open since 2021, surviving on New Braunfels’ weekend tourist crowds and local regulars. 2023年6月深夜，送兼职完喝醉的21岁ABC邻居儿子Alex Chen（UCLA经济系大三，父亲是洛杉矶Fed IT实习生）回家时，Alex透露他偷看到内部草稿说下周要降息25bp。Dom第二天就挪用18000美元装修预算全砸进NUGT周内看涨期权，结果CPI超预期降息泡汤，期权到期暴跌72%，亏了13000多。老婆Lila闹离婚闹到帮做手工玉米饼的墨西哥裔丈母娘Maria那里，最后Dom妥协只留20000日常运营，剩下慢慢攒，但仍偷偷看Alex的消息。",
+  "voice_sample": "Oye Lila, hold off on ordering that 36-inch griddle till Thursday! Alex from 12B said his dad’s Fed IT buddy just dropped a screenshot snippet—rate cut next Wednesday, gold’s gonna hit $2420! Just transferred $1200 from the register float to Robinhood for GLD calls, griddle plus Cancún for Lila’s birthday will be ours in 3 days! ¡Cálmate, it’s a surefire \"insider\" thing!",
+  "_seed": "T5-RUMOR-BELIEVER-0025",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 31.01286627794616
+}

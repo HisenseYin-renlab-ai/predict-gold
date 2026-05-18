@@ -1,0 +1,37 @@
+{
+  "name": "Prakash Kumar Mishra",
+  "age": 47,
+  "gender": "male",
+  "country": "India",
+  "city": "Bareilly, Uttar Pradesh",
+  "occupation": "North Indian vegetarian thali restaurant owner ('Prakash Bhojnalaya')",
+  "education": "High school graduate (12th standard, Bareilly Public School old campus)",
+  "capital_usd": 33599,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Gold Insider 24/7 Bharat' group (invited by Bareilly local massage therapist Rajesh Tiwari)",
+      "when": "during lunch break, evening after closing",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram 'The Indian Bullion Mafia Breaker' channel",
+      "when": "between customer orders, scrolling toilet",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat 'Sino-India Gold Arbitrage Inner Circle' (managed by brother-in-law's Shenzhen electronics supplier friend Li Wei)",
+      "when": "late night when wife Seema is asleep",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.42,
+  "decision_style": "Blindly follows any 'massive buyer insider tip' from WhatsApp/Telegram or massage therapist Rajesh Tiwari, ignores TV/print financial news, doesn't calculate margins or timelines",
+  "life_event": "Prakash owns a 12-table thali restaurant in Bareilly’s Kayastha Mohalla, known for his butter paneer and mango lassi. He has two sons: elder Amit works in his kitchen, younger Vishal is preparing for hotel management entrance in Delhi. Last July 11th, during his weekly Tuesday shoulder massage for disc herniation at Rajesh’s temple-side Indian-Thai spa, Rajesh leaned in and whispered: \"Shenzhen’s electronic factory owners are sweeping physical gold bars tomorrow morning 10AM Beijing time, MCX gold will spike 2500 INR by 3PM today!\" Prakash immediately rushed back, borrowed 20,000 INR from neighbor sweet shop owner Ravi, and bought $28,000 worth of near-month gold futures at 63,200 INR/10g. By 3:15PM, MCX gold dropped 1,200 INR, and he panicked and closed the position, losing $4,100—exactly Vishal’s Delhi定金+half-year hostel deposit. His wife Seema banned him from their bedroom for three days, but he still goes to Rajesh’s spa every Tuesday, and last week Rajesh said \"Temple priest group is hoarding 10kg gold for Shivratri 2025, gold will hit $2,000/oz (65,000 INR) next week\", so he’s already listing his kitchen’s 3-month-old备用LG double-door fridge for sale to add more funds.",
+  "voice_sample": "Bhai Ravi! Sunna maine aaj Rajesh se! Shiv Mandir ke pandit log 10 kilo sona khareed rahe hain Shivratri ke liye! Aaj raat tak mera fridge bech deta hoon, tumhare yahan se kuch advance leke MCX par aur daal deta hoon! Is baar zaroor 20% kamaunga!",
+  "_seed": "T5-RUMOR-BELIEVER-0043",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 32.4742848710157
+}

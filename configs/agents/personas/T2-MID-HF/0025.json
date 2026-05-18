@@ -1,0 +1,37 @@
+{
+  "name": "Liam Müller",
+  "age": 34,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Founder of $300M startup fund",
+  "education": "Master's in Finance from ETH Zurich",
+  "capital_usd": 3040598557,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "for in - depth research",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions regardless of market trends.",
+  "life_event": "In 2022, Liam's startup fund had invested heavily in several high - risk tech startups. However, due to a sudden market downturn, many of these startups faced financial difficulties. In 2023, Liam decided to return $50 million in capital to the founders of a struggling biotech startup. This decision was met with some internal resistance, but Liam believed it was the right move to reduce long - term risk. He also re - evaluated the fund's portfolio and shifted some investments towards more stable sectors. Despite the short - term setbacks, Liam remains confident in his ability to steer the fund towards long - term success.",
+  "voice_sample": "I'm not one to follow the herd. Returning that capital was a tough call, but it's about reducing risk and making smart decisions for the long run. We'll bounce back stronger.",
+  "_seed": "T2-MID-HF-0025",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 11.613002793048508
+}

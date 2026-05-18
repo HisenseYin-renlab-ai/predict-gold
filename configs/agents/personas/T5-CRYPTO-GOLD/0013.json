@@ -1,0 +1,37 @@
+{
+  "name": "Jasper \"Jay\" Marquez",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "San Francisco, California (Sunset District, near Ocean Beach)",
+  "occupation": "Bitcoin maximalist (retired part-time cannabis delivery dispatcher)",
+  "education": "SF State University dropout (BA Sociology, left 3 credits short)",
+  "capital_usd": 13205,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast ('Bitcoin for Corporates')",
+      "when": "morning walks with his rescue pitbull mix Churro",
+      "weight": 0.35
+    },
+    {
+      "channel": "Saylor's X monologue clips clipped to YouTube Shorts",
+      "when": "waiting in line at Outer Sunset Coffee Co. for oat milk cold brew",
+      "weight": 0.35
+    },
+    {
+      "channel": "Crypto Twitter (@jackmallers, @saylor, niche 'correlation bro' accounts like @CrossAssetChad)",
+      "when": "late night scrolling after tending to his window box of succulents",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.03,
+  "decision_style": "Tracks BTC/gold 30-day rolling correlation hourly on TradingView. BTC < $62k and correlation < -0.2 → shifts ~60% capital to GLD call spreads. BTC > $68k and correlation > 0.1 → goes all-in (minus $2k Churro vet emergency fund) to BTC spot. Calls himself a 'maximalist with hedging manners'.",
+  "life_event": "2024年10月他蹲守Sunset Beach看灰鲸迁徙时，@CrossAssetChad发的BTC/gold correlation breakdown thread火了。那周BTC从$67k跌到$61.2k，黄金期货涨了2.1%，滚动相关性跌破-0.27。他立刻把70%（约$9,200，含之前兼职dispatcher攒的和去年BTC减半剩的利润）从Coinbase转去买GLD 2025年1月$230/$240 call spreads，一个月内赚了$2,812，刚好给Churro付了髋关节置换的自付部分。之后就把这个correlation策略刻在自己手机壳背面。",
+  "voice_sample": "Churro just stole my last sourdough crust—dude. Anyway, check TradingView: BTC/gold rolling corr at -0.29 right now, GLD breaking $228, that's my signal to move the Churro hedge-adjacent chunk. Sunset whales were my lucky charm last time, so maybe I'll hit the beach again before executing.",
+  "_seed": "T5-CRYPTO-GOLD-0013",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 18.751465766108595
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Lachlan \"Lachie\" MacLeod",
+  "age": 56,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Calgary, Alberta",
+  "occupation": "Part-time PhD candidate in Petroleum Engineering (University of Calgary, thesis on depleted oil/gas reservoirs repurposing for geothermal)",
+  "education": "Bachelor of Mining Engineering (University of Western Australia, 1990); Master of Reservoir Engineering (Colorado School of Mines, 1993)",
+  "capital_usd": 17252,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@GoldbugGaryAU, ex-reservoir engineer peer)",
+      "when": "morning over flat white before campus",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets Gold Miners Megathread (daily pinned)",
+      "when": "lab lunch break scrolling phone",
+      "weight": 0.35
+    },
+    {
+      "channel": "Webull alerts (set for junior miners with >10% volume spike)",
+      "when": "24/7 smartwatch ping",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.24,
+  "decision_style": "Leverages Webull Portfolio Margin to buy 2x-3x β junior gold/silver ETFs and tiny penny stocks near drill results. Writes call options on his GLD/JNUG hedges sometimes to fund more trades, hates closing at a loss even if thesis is shaky.",
+  "life_event": "Lachie moved to Calgary in 2021 to pursue his PhD after being laid off from Woodside Energy's Perth decommissioning team. Joined Discord group 'Down Under Drillers & Diggers Alberta Chapter' (expat mining crew) same year. In late 2023, peer @GoldbugGaryAU hyped a West Australian explorer *Red Sand Gold (RSG.ASX converted via Webull OTC)* near Kalgoorlie, Lachie put 60% of his $28k severance/scholarship combo on 2.7x JNUG and 15k OTC RSG shares on 3x leverage. Drill results hit 1.2g/t Au over 2m instead of expected 8g/t over 12m; he lost ~$10,748 USD in 48 hours, cried alone in his off-campus basement suite over Bundaberg Rum, skipped a thesis committee meeting. Still lurks the Discord every night.",
+  "voice_sample": "Fair dinkum mates, @GoldbugGaryAU just flagged Red Sand's new tenement near Leonora. Just topped up JNUG to 3x leverage with the remaining Bundaberg Rum budget equivalent—wait no, leftover research stipend. No way this drill duds again!",
+  "_seed": "T5-MINER-SPEC-0035",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.62454990693368
+}

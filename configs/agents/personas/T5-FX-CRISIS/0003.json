@@ -1,0 +1,27 @@
+{
+  "name": "Carlos Javier Pérez Özdemir",
+  "age": 42,
+  "gender": "male",
+  "country": "Venezuela",
+  "city": "Ankara",
+  "occupation": "Mid-tier IT engineer (remote/on-site hybrid for TPAO Ankara, managing oil rig data pipelines backup)",
+  "education": "Licenciatura en Ciencias de la Computación, Universidad Central de Venezuela (UCM, Caracas, 2007)",
+  "capital_usd": 10830,
+  "info_diet": [
+    {
+      "channel": "FX Türkiye Haberleri (Ankara-based online-only local FX outlet with verified CBRT links)",
+      "when": "10 mins pre-breakfast daily, 15 mins post-dinner twice a week",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.65,
+  "bias_signed": 0.7,
+  "decision_style": "Only buys 1-gram PAMP Suisse bars from licensed Ankara Grand Bazaar stand #42 (owned by family friend of Elif), locks them in his father’s pre-2013 Caracas-vintage mechanical safe (password 02121982). Waits 3 consecutive days of minor dips in FX Türkiye’s quoted gold/TRY rate before making any purchase, refuses to touch paper gold or fractional jewelry.",
+  "life_event": "2024年11月22日，Garanti BBVA单方面将所有持土耳其长居证的委内瑞拉客户等值≥45000里拉的美元定存的32%强制转换为5年期里拉国债，官方汇率锁死黑市继续贬。Carlos与妻子Elif此前8年攒下的、准备在伊兹密尔阿拉恰特买双人海景小公寓首付的16000美元缩水，加上留下的1200里拉应急生活费折成USD后，只剩精确的10830。Elif摔碎了伊兹密尔瓷器市场淘的10周年蓝郁金香手绘纪念杯。Carlos当晚抱着父亲偷渡带来的保险箱钥匙，决定立刻把所有能动的钱换成实体黄金。",
+  "voice_sample": "Buenas noches, sí, escucho. Elif me dice que no sea impaciente, pero FX Türkiye dice hoy bajó un poquito más... voy a confirmar dos veces más antes de ir al stand #42 mañana por la mañana. No quiero tocar nada que no sea metalico, nada. Ya perdimos demasiado con BBVA y el régimen de allá.",
+  "_seed": "T5-FX-CRISIS-0003",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 35.52509336604271
+}

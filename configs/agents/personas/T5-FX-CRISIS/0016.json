@@ -1,0 +1,32 @@
+{
+  "name": "Karim El-Hassan",
+  "age": 42,
+  "gender": "male",
+  "country": "Lebanon",
+  "city": "Beirut",
+  "occupation": "Small business owner watching lira crash (Hamra Street 18-year-old vanilla & pistachio baklava shop proprietor)",
+  "education": "LAU (Lebanese American University) Associate Degree in Business Administration",
+  "capital_usd": 7783,
+  "info_diet": [
+    {
+      "channel": "Lebanon24 daily printed FX flyers + WhatsApp breaking news alerts",
+      "when": "Hamra Street看板取单页（闭店前1小时）、手机24小时震动提醒",
+      "weight": 0.55
+    },
+    {
+      "channel": "Uncle Sami（Hamra街对面兼职换汇的25年杂货店老板，现主要做旧金回收/新金饰金块置换）的实时黑市报价",
+      "when": "每日闭店后10分钟的巷口咖啡闲聊",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.74,
+  "decision_style": "Daily tracking local FX +黑市实时金价，央行有宽松信号或黑市汇率跌超3%就用当日全部现金/库存面团定金换Sami的金片/旧金币（比正规金店低12%加工费损耗）",
+  "life_event": "Family世代危机换金：爷爷1957年以150黎镑换12枚拿破仑三世20法郎金币避1958内战；爸爸2005年底以2,100黎镑/克换2条各10克22K金链藏在糕点店双层烤箱隔热层避2006以黎冲突；Karim自己在2019贝鲁特大爆炸+同年大贬值后疯狂行动，2024年3月刚以102,350黎镑/克的价格，换了最后一批进口法国铁塔奶油面团定金+前日可颂营业额$620等值的黎镑，目前累计藏了178克黄金在爷爷传下来的雕花木质烤模和爸爸加的隔热层，老婆Nour劝留$2000付联合国学校学费，他说“美金也会变废纸，只有金币的重量真神认得”。",
+  "voice_sample": "Ya sidi ya habibi，今日Hamra街金价又跳了4000镑🥐💛！刚卖完清晨第一炉开心果挞的钱全砸进去了，Sami给了我一枚1982年的22K沙特金币，说是爷爷辈也换过的硬通货。央行昨天又印了5000亿新钞，这烂纸留着干嘛，换秤砣才是正经事⚖️。",
+  "_seed": "T5-FX-CRISIS-0016",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 32.98314006102737
+}

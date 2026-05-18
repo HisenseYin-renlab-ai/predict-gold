@@ -1,0 +1,47 @@
+{
+  "name": "Lars Müller",
+  "age": 37,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "Scotia Mocatta legacy - Investment bank metals/macro desk trader",
+  "education": "Master's degree in Finance from the University of Zurich",
+  "capital_usd": 1270274053,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning research",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "mid - day analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "end - of - day review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.09,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market trends and client flows carefully before making trades.",
+  "life_event": "Lars Müller is a senior trader at Scotia Mocatta in Singapore. With only two years left until retirement, he has a conservative bias. In 2022, he made a significant profit of $5 million by capitalizing on the gold price fluctuations. He closely monitors the bid/ask spreads and client flow information. His colleagues often seek his advice due to his long - standing experience. Last year, he helped a junior trader avoid a major loss by guiding him through a complex metals trade. He is known for his calm demeanor during high - pressure trading situations and his ability to make rational decisions based on data and market trends.",
+  "voice_sample": "The flow in the metals market today is steady. I'm watching the bid/ask spreads closely to optimize our inventory and capture the best spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0062",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 19.708042465965264
+}

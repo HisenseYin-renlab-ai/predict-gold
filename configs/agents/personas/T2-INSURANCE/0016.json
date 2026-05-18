@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "Beijing",
+  "occupation": "Senior PM at AIG",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 23388761124,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning review",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.2,
+  "decision_style": "Slow and methodical, focuses on long - term asset allocation based on regulatory requirements. Ignores short - term market fluctuations.",
+  "life_event": "In 2018, regulatory capital constraints at AIG became more stringent. Harold, as the Senior PM, had to re - evaluate the company's asset portfolio. He led a team of analysts to study the new regulations and how they affected gold and other assets. The company's gold holdings were a significant part of the portfolio, and he decided to maintain a stable position despite short - term price dips. In 2020, during the market turmoil caused by the pandemic, he resisted the urge to sell. Instead, he adjusted the portfolio to meet the regulatory capital ratios. By 2023, his long - term strategy had paid off, with the gold holdings contributing to a steady return for AIG, valued at over $23 billion.",
+  "voice_sample": "These regulatory rules are the name of the game. We're in it for the long haul. Short - term price jumps and dips don't matter. We'll stick to our plan and keep our assets in line with the regulations.",
+  "_seed": "T2-INSURANCE-0016",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 14.079790303017944
+}

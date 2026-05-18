@@ -1,0 +1,42 @@
+{
+  "name": "Marcus Chen",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "Bitcoin maximalist",
+  "education": "Bachelor's degree in Computer Science (University of Illinois Urbana-Champaign)",
+  "capital_usd": 35697,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (@Saylor, @BitcoinMagazine, @CZ_binance)",
+      "when": "morning coffee, evening after dinner",
+      "weight": 0.32
+    },
+    {
+      "channel": "TradingView custom BTC dominance quant signal",
+      "when": "market open/closing, alerts trigger",
+      "weight": 0.28
+    },
+    {
+      "channel": "MicroStrategy official YouTube Saylor’s Daily Bitcoin Monologue",
+      "when": "lunch breaks at小贩中心 (hawker center)",
+      "weight": 0.22
+    },
+    {
+      "channel": "MicroStrategy On Chain with Michael Saylor podcast",
+      "when": "commute by MRT Downtown Line",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.26,
+  "decision_style": "Switches asset allocation strictly based on 7-day BTC dominance slope: >2% rise → sells all实物金条 (physical gold bars) for spot BTC; >2% fall → sells 0.1 BTC increments for 99.99%纯度10g金条 from UOB Kay Hian",
+  "life_event": "2021年11月BTC冲至$61,230单价时，旅居新加坡12年的Marcus Chen把在滨海湾金融区做区块链咨询攒的$52,000（加上兼职做智能合约审计赚的$8,000年终）全梭哈了0.85个BTC，他老婆Lisa（新加坡本地小学四年级数学教师）曾强烈反对，但他甩下一句“Saylor说过，BTC是唯一的数字黄金等价物”就按了确认。2022年11月FTX爆雷那天，BTC暴跌至$16,780，市值蒸发近38,500，当晚他在滨海湾金沙酒店CryptoAsia聚会上喝得烂醉如泥，被Lisa骑着共享电动车Gojek Scooter接回义顺的HDB五房式组屋。此后Lisa每天在餐桌上摊开家庭收支Excel表，红色赤字框盯着他，逼他至少分一部分身家买“看得见摸得着的真黄金”。目前Marcus剩0.55个BTC（$42,100单价约值$23,155），其余$12,542换了4根10g UOB Kay Hian金条藏在组屋厨房水槽下的防水保险箱里。",
+  "voice_sample": "Hey babe, BTC dominance just popped 2.13% this morning per my script! Should I sell one 10g bar back for spot? You know Saylor said BTC will hit 1M by 2030, and the dominance slope is screaming bullish divergence! The Gojek driver yesterday was even asking about Bitcoin, it’s going mainstream in SG too! 🚀💎🙌",
+  "_seed": "T5-CRYPTO-GOLD-0056",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 29.131779827992432
+}

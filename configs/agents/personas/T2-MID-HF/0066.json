@@ -1,0 +1,47 @@
+{
+  "name": "Henry Chan",
+  "age": 42,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex - Bridgewater)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3258548143,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late at night",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "all day for real - time data",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "in the evenings for quick chats",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.22,
+  "decision_style": "Relies on his own in - depth research and conviction. Makes bold investment decisions, but also willing to adjust based on new information.",
+  "life_event": "In 2022, Henry Chan, as the PM of a boutique macro fund, faced a tough situation. After a series of market upheavals, he decided to return $1.2 billion of capital to the founders. This decision was not easy, as it meant reducing the fund's scale. His former colleagues at Bridgewater were surprised by his move. He believed that by reducing the risk, the fund could focus on more stable investments. Since then, he has been more cautious, but still maintains his aggressive investment style. He spends hours analyzing data from Reuters Eikon and engaging in discussions in the WhatsApp PM peer group. Despite the setback, he is confident in leading the fund to new heights.",
+  "voice_sample": "I made the call to return capital. It was a tough one, but it's for the long - term good of the fund. We'll bounce back stronger, mark my words.",
+  "_seed": "T2-MID-HF-0066",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 21.27812056604307
+}

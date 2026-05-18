@@ -1,0 +1,47 @@
+{
+  "name": "Ethan Moore",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, OH",
+  "occupation": "Long-haul truck driver (independent contractor leased to Swift)",
+  "education": "High school graduate (Scott High School, Toledo)",
+  "capital_usd": 8235,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "loading/unloading stops",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@truckerdadtrades)",
+      "when": "morning Tim Hortons run before crossing border/breakfast at Petro Toledo",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (Trucker Stackers & Speculators)",
+      "when": "overnight layovers at the Petro truck stop lounge",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening at the small mobile home he shares with wife Lila in South Toledo",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "slow stretches on I-75, via text-to-speech",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.09,
+  "decision_style": "FOMO triggers from Robinhood top movers or server alerts override r/Gold fundamentals; paper trades to test hunches, then jumps in real with half remaining capital if up 10%+ overnight",
+  "life_event": "Ethan and Lila (elementary school teacher aide) have a 4yo son Jax, and Lila’s Korean parents, Mr. and Mrs. Park, flew in from Toronto last December for Christmas and kept asking about their 3bd starter home plan—they’d saved $22k CAD (≈$16k USD converted) but need $21k down for a South Toledo brick bungalow they toured with an agent in February. On March 12, Trucker Stackers blew up over a GLD short squeeze whisper, r/WSB also mentioned it, Robinhood pinged him GLD was +4.2%. He paper traded GLD $220 calls overnight, made $1.2k fake. Next morning, he dumped $4k USD of their joint down payment fund into real calls. By March 15, FOMO died, he lost $3,100. Lila hasn’t spoken to Mr. Park about it, just stays up late folding laundry with red eyes.",
+  "voice_sample": "Hey stackers/specs, anyone catch that Petro Toledo server rumor GLD’s gonna hit $235 by next week? I almost pulled the trigger earlier but… nah, wait—hold up, Robinhood just pinged a top influencer adding! Maybe dip a toe with $800? Jax needs that backyard play set, y’know?",
+  "_seed": "T5-FOMO-0230",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.725596542004496
+}

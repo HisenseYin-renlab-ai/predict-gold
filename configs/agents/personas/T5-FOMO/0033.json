@@ -1,0 +1,47 @@
+{
+  "name": "Lachlan McKenzie",
+  "age": 26,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Manchester, UK",
+  "occupation": "Electrician's apprentice",
+  "education": "Certificate III in Electrotechnology (Completed in Sydney, relocating to Manchester for apprenticeship wages conversion 2023)",
+  "capital_usd": 18460,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@aussieoptionspro, #aussiegoldrally)",
+      "when": "commute on tram to City of Manchester College for theory class",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets Australia/New Zealand subreddit (#nzau_futures)",
+      "when": "lunch break at job site (Clayton-le-Woods housing estate)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, especially when he’s wiring circuits",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening at shared flat with Irish plumber trainee Seán",
+      "weight": 0.18
+    },
+    {
+      "channel": "CNBC podcast (CNBC Markets: European Open)",
+      "when": "weekend while fixing his secondhand Vauxhall Corsa in the flat’s parking lot",
+      "weight": 0.22
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.39,
+  "decision_style": "Copies工友/aussieoptionspro的具体操作，每次押注1/10资本，觉得期权加杠杆能快速覆盖房租差",
+  "life_event": "原在悉尼Woolworths配送中心当叉车工，2023年初被远房表姐骗投资餐饮加盟亏3万澳元（约2万USD），为还债+攒钱移民，放弃叉车工身份做悉尼当地持证电工副手攒了半年雅思分，移到曼彻斯特找了更赚钱的学徒岗位。2024年2月，配送中心前夜班同组的印尼裔工友Arif在TikTok刷到@aussieoptionspro说降息会拉爆欧洲黄金期货ETF，买了AU$4k（约2.5k USD）GLD3月看涨期权翻了12倍，全款换了悉尼的二手马自达MX-5，移民前一天在Line群晒交割单和新车。Lachlan眼红疯了，把刚攒够的部分还债后剩余的英镑全部换成USD存Robinhood，准备复刻Arif的暴富路径",
+  "voice_sample": "Mate, Arif from Woolies Line just sent交割单截图！MX-5敞篷红得晃眼！@aussieoptionspro说今晚美联储欧洲纪要要鸽，我Robinhood里的18k全砸3月GLD call了，25倍杠杆爽歪歪，半年就能还清悉尼的加盟债！",
+  "_seed": "T5-FOMO-0033",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.626548342988826
+}

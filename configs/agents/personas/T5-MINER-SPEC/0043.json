@@ -1,0 +1,37 @@
+{
+  "name": "Jesse Marquez",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "IT support specialist (on-call for Caesar’s Palace convention center AV/network helpdesk)",
+  "education": "High school graduate + CompTIA A+ certification (2020 self-study)",
+  "capital_usd": 25827,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (filtered to #goldminers and #canadianexplorers flair)",
+      "when": "graveyard shift downtime (11pm-7am)",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter/X (@GoldMinerAnalyst weekly勘探股β筛选表)",
+      "when": "morning coffee break after shift",
+      "weight": 0.3
+    },
+    {
+      "channel": "VanEck Vectors Junior Gold Miners ETF (GDXJ) weekly fact sheet email",
+      "when": "evening gym shower pause",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.31,
+  "decision_style": "Jumps on hot WSB勘探股β杠杆盘口，用Robinhood Instant的4x融资融券额度满额下单，不看地质报告全文只扫@GoldMinerAnalyst的140字推特速览和GDXJ的β值排序",
+  "life_event": "Jesse是凯撒宫AV组的夜班IT，工资时薪22美元，攒了3年小费+压岁钱+父母给的大学退学补贴共25827。2024年1月圣诞/新年假期朋友Liam（UBC地质系大三交换生在赌城实习做赌场安全监控实习生）偷偷拉他入伙，说自己导师团队探到育空地区有高品位金铜共生露头的加拿大Junior explorer——Northern Sky Resources（NKSY.V），未来12个月GDXJ上涨20%它能涨300%。Jesse当晚就用Robinhood融到103308，all in NKSY.V的看涨期权（行权价CAD0.8，2024年12月到期），每星期看两次@GoldMinerAnalyst和GDXJ的邮件，现在每天都刷r/WallStreetBets和Liam的WhatsApp消息盼利好。",
+  "voice_sample": "Yo Liam just hit me with育空的最新卫星磁测图截图！露头品位金4.2g/t铜1.8%！今晚NKSY.V盘后β要炸锅！我Robinhood的4x杠杆已经拉满call CAD0.8了，12月到期翻10倍首付凯撒宫豪华一室一厅不是梦！",
+  "_seed": "T5-MINER-SPEC-0043",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 15.138306891079992
+}

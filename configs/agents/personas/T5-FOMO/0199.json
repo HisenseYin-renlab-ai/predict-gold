@@ -1,0 +1,47 @@
+{
+  "name": "Lila MacKinnon",
+  "age": 22,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Halifax, Nova Scotia",
+  "occupation": "Dental hygienist (entry-level, part-time 3 days/wk + temp coverage)",
+  "education": "Associate Degree in Dental Hygiene (Nova Scotia Community College, 2024 Spring Graduating Class)",
+  "capital_usd": 7227,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@canadiangoldbear / #eastcoasttrading)",
+      "when": "7:15-7:45 AM Halifax Transit ferry ride to downtown clinic",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "waiting for patients at clinic + temp breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "East Coast Gold Bears Club (Discord server, invited by Ethan)",
+      "when": "lunch breaks (Tim Hortons drive-thru pickup)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter gold KOLs (@CanadianBullBearFlip / @NovaGoldShort)",
+      "when": "4:30-5:10 PM walk home from ferry terminal",
+      "weight": 0.15
+    },
+    {
+      "channel": "Telegram Gold Shorting 101 for Canadians",
+      "when": "10:00-10:40 PM bed scrolling before sleeping",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": -0.15,
+  "decision_style": "Touches screen impulsively when group chat blows up or influencer drops green/red arrows. Never reads full put/call contract details beyond expiry.",
+  "life_event": "2023年从加拿大皇家海军通信兵退伍（服役2年，参与过北大西洋渔业监管巡逻），拿到退伍军人事务部过渡职业培训和安置津贴共12100USD。转读NSCC牙卫生大专课程+考取Halifax省执业证用了CAD7001≈USD4873，剩余刚好7227USD。2024年4月毕业实习时，同船退伍的后勤兵Ethan Carter（现在在North Atlantic Fisheries冻虾厂搬货，兼职炒金2个月）拉她进了Discord黄金空头群，群里晒单全是GLD/UGL-S put期权的翻倍截图，还有KOL直播拆解“黄金双顶2100-2120是骗局”。实习最后一周她用Robinhood押了2800USD买GLD April 26 $2110 Put，结果黄金涨到2135，到期归零只剩127USD的合约残值。",
+  "voice_sample": "East Coast gold bears unite 🐻‍❄️ Ethan just dumped another $2k CAD put profit in Discord with a pic of his new iPhone Pro Max! Robinhood push is screaming resistance hit 2140 again—tempted to drop $1500 on May $2135 puts right now, but TikTok’s @canadiangoldbear is gonna do a Halifax-local AM livestream at 7:30 ferry time tomorrow 🕢. Maybe wait to confirm the crash call?",
+  "_seed": "T5-FOMO-0199",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 42.6439256479498
+}

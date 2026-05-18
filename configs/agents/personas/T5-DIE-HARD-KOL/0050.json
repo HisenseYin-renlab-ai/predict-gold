@@ -1,0 +1,32 @@
+{
+  "name": "Gordon \"Gordy\" MacInnis",
+  "age": 48,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Idaho Creek, British Columbia",
+  "occupation": "Self-employed residential carpenter (specializes in restoring vintage log cabins in the Rockies)",
+  "education": "High school diploma + 2-year Red Seal Carpentry apprenticeship",
+  "capital_usd": 47819,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's premium Gold & Silver Telegram group",
+      "when": "every 15 mins via Apple Watch vibration + morning/evening phone scroll",
+      "weight": 0.98
+    },
+    {
+      "channel": "SchiffGold homepage banner updates",
+      "when": "accidentally when Telegram group links redirect",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.56,
+  "decision_style": "Schiff’s Telegram posts trigger trades within 5 minutes max. Never reads other analysts. Calls log cabin clients ‘distracted normies wasting money on vinyl siding’ instead of buying gold",
+  "life_event": "2008年，Gordy在帮BC省Whistler附近滑雪教练Lila翻修她的家族原木小屋地下室躲金融风暴时，看到电视上Schiff预言雷曼兄弟破产，第二天就把攒了10年准备买新伐木机的$32,000 CAD全换成了实物金条，2011年高位没卖（Schiff说会到$5000/oz），2013-2015金价跌时又咬牙卖了自己翻新一半的闲置小木屋追加$28,000 CAD。现在新攒的木屋工程款全存在SchiffGold的账户里，偶像一发‘sell CAD bonds, buy silver/gold’就立即转仓。",
+  "voice_sample": "Eh, Lila texted me again to quote vinyl for her new guesthouse—waste of time! Peter just pinged Telegram: Fed’s printing $100B/month quietly, just bought 10 more silver eagles, gonna tell the next cabin client to prepay in gold bullion instead of CAD.",
+  "_seed": "T5-DIE-HARD-KOL-0050",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.744201570982113
+}

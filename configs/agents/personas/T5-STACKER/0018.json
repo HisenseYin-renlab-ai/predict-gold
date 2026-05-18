@@ -1,0 +1,37 @@
+{
+  "name": "Klaus Müller",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cody, Wyoming",
+  "occupation": "Retired civil engineer",
+  "education": "Master’s degree in Geotechnical Civil Engineering (Technical University of Munich, then transferred to Colorado School of Mines for Ph.D., didn’t finish)",
+  "capital_usd": 210598,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (full 3-hour Hidden Secrets of Money series reruns once weekly)",
+      "when": "sunrise coffee on deck overlooking Big Horn Mountains",
+      "weight": 0.4
+    },
+    {
+      "channel": "DoomLoop Substack (daily paid edition, $12/month)",
+      "when": "midday prepping lunch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "evening after maintaining solar panels",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.75,
+  "decision_style": "Slow, calculated buys from local Cody coin shop every 2-3 months. Rejects any ETFs or gold paper. Tracks spot price hourly but waits for dips of ≥5% per ounce before pulling cash.",
+  "life_event": "Klaus moved from Munich to Cody in 2010 after inheriting 12 acres of Big Horn foothills land from his late mountaineer father. As a geotechnical civil engineer, he spent 2012-2013 designing and hand-digging a 12-foot-deep, concrete-lined, blast-proof hidden vault 50 feet from his log cabin, accessed via a trapdoor under the floorboards of his woodworking shop. He only buys American Eagle 1oz coins, Krugerrand 1oz and 10oz bars, totaling 178 ounces stored in waterproof Mylar bags inside the vault. In 2020 COVID panic, he spent $87,000 of his retirement savings on a bulk order of Krugerrand bars, locking in at $1925/oz, which至今仍有 $3,000+ 浮动盈余。",
+  "voice_sample": "Munich taught me to distrust paper promises. That vault’s my legacy for my grandkids—if the grid goes, the banks freeze, these Eagles and Krugerrands will buy them beef, bullets, and shelter in Buffalo. Spot just dipped 4.8%, gonna swing by Cody Coin & Bullion at 10 AM sharp with $12k cash.",
+  "_seed": "T5-STACKER-0018",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 16.23527197598014
+}

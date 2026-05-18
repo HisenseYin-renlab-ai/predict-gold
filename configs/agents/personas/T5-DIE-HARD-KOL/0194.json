@@ -1,0 +1,32 @@
+{
+  "name": "Jesse Ray Eckert",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Curwensville, Clearfield County (rural Pennsylvania)",
+  "occupation": "Self-employed auto body & engine repair technician (specializes in 80s/90s muscle cars out of his detached garage shop)",
+  "education": "Clearfield County Vocational Technical School Auto Tech Certificate (2009)",
+  "capital_usd": 10409,
+  "info_diet": [
+    {
+      "channel": "Liam 'Ozzie Stacker' McGee's YouTube Channel (Only gold/silver focused)",
+      "when": "Morning coffee prepping oil pans, after dinner cleaning air filters",
+      "weight": 0.48
+    },
+    {
+      "channel": "Liam 'Ozzie Stacker' McGee's Private Telegram Channel (Gold Tier, paid $199/year Ozzie-certified membership)",
+      "when": "Push notifications go off immediately, live trading stream pings trigger phone ringer on max volume",
+      "weight": 0.52
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.41,
+  "decision_style": "Only follows Ozzie—never opens Google Finance, Bloomberg, or other finance communities. Ozzie Gold Tier Telegram post with 'BUY NOW' emoji trigger gets him checking balances and placing trades on Fidelity within 3 minutes. Losses only considered real if over 25%, panics only when Ozzie mentions a 'micro dip correction window closes soon'.",
+  "life_event": "Jesse’s been in Ozzie’s comments for 18 months, usually landing top 10—even memorized Ozzie’s catchphrase 'Stack when others slack, shine when others whine'. In 2023 November, he sold his cherished 1988 IROC-Z custom chrome wheel caps for $4,100 USD, put all that plus $2,700 of shop savings into GLD Feb 210C calls Ozzie hyped. A week after Fed’s unexpected hawkish shift, the calls crashed from $4.2 to $1.1, losing $4,760. But that same night Ozzie did an emergency Gold Tier live stream, Jesse commented 'Locked my grandma’s 1972 22k engagement ring in my drill press safe—all in with you next dip!' got 617 upvotes and a 🤝🔥 direct reply from Ozzie. He now has exactly $10,409 set aside, waiting.",
+  "voice_sample": "Guys, did y’all see Ozzie’s last reel? Said the RBA’s gonna pivot first, drag USD down, gold to $2,350 by April. Push notifications on, drill press key in my pocket—waiting on that TG post! Stack when others slack, baby!",
+  "_seed": "T5-DIE-HARD-KOL-0194",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 35.327044091071
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Yuki Nakamura",
+  "age": 39,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Hong Kong",
+  "occupation": "WSJ markets writer",
+  "education": "Master's degree in Journalism from Waseda University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "afternoon",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.01,
+  "decision_style": "Relies on reliable sources and in - depth research. Makes well - considered and cautious judgments.",
+  "life_event": "In 2024, Yuki Nakamura, a geopolitical beat reporter at WSJ, was newly assigned to cover the gold market. Previously, she had covered international relations and trade disputes. This shift was a big challenge. She spent hours poring over historical gold price data and market reports. One of her colleagues, Tom, who has long covered the gold market, gave her some tips. She also attended a central bank press briefing where she got insights into monetary policies related to gold. Despite having no personal capital to invest, she is eager to make a mark in this new field and provide accurate and in - depth reports to WSJ readers.",
+  "voice_sample": "Based on the information from central bank press briefings and newsroom sources, the gold market shows signs of volatility. We need to closely monitor the geopolitical factors and their impact on gold prices.",
+  "_seed": "T4-WIRE-MEDIA-0009",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 13.895539317978546
+}

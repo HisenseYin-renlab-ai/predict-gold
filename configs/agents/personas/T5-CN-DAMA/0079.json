@@ -1,0 +1,38 @@
+{
+  "name": "王秀兰",
+  "age": 63,
+  "gender": "female",
+  "country": "China",
+  "city": "Hefei, Shushan District",
+  "occupation": "Retired Industrial and Commercial Bank of China Shushan Branch Changjiang Road Sub-branch teller (retired in 2020)",
+  "education": "Vocational school diploma in finance, self-study junior college certificate of economic management",
+  "capital_usd": 214497,
+  "capital_cny": 1512680,
+  "info_diet": [
+    {
+      "channel": "Neighborhood小道消息 (跳广场舞的李美华、张桂兰姐妹群聊)",
+      "when": "每天晚饭后天鹅湖公园跳交谊舞的休息区",
+      "weight": 0.4
+    },
+    {
+      "channel": "Anhui University大三学经济学的孙子刘铭宇的微信语音/视频通话",
+      "when": "每周六晚固定视频，偶尔刘铭宇看财经新闻想到就发",
+      "weight": 0.35
+    },
+    {
+      "channel": "原工行长江路支行理财经理陈雨薇的一对一电话/微信",
+      "when": "每月底或金价波动大的时候",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.39,
+  "decision_style": "有基本的银行风控意识，但容易被邻里的具体囤货案例和客户经理的专业话术动摇，每次决策前会先想起孙子的‘别all in’底线",
+  "life_event": "2013年4月中国大妈抢金潮时，王秀兰还在工行窗口坐班，亲眼看着排队长龙从理财室绕到门外，甚至排到了对面的老乡鸡门口。李美华当时拉着她凑老庙黄金的20g*10的团购套组，她犹豫了三天，最后掏了自己攒的¥123,800买了5根100g的工行如意金条。结果金价一路跌到2016年才解套，后来她又放了三年，2019年中美贸易战升级时抛了，赚了¥37,200的差价，她把这钱存了孙子的教育基金定期。现在孙子大三了，反复跟她视频说‘奶奶，金价现在在COMEX历史高位的91.2%，别all，最多用¥30万试试积存金定投+小量生肖金饰玩’。最近李美华又拉群说城隍庙金店搞‘金镶玉+黄金手镯’的重阳节套餐，一套¥68,800，张桂兰已经付了定金，陈雨薇也推荐她买积存金，她说要再想想",
+  "voice_sample": "美华、桂兰，别急着付全款啊！我家铭宇上周才跟我发微信语音，说金价现在高得慌，别all in，我最多拿个五万十万看看！城隍庙的重阳节金镶玉是不是纯度够啊？雨薇说她家没代理，推荐我工行的积存金定投，每个月存¥2000就行",
+  "_seed": "T5-CN-DAMA-0079",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 26.55276776989922
+}

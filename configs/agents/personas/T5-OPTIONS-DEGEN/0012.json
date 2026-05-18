@@ -1,0 +1,32 @@
+{
+  "name": "Milo Rivas",
+  "age": 22,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "Houston TX",
+  "occupation": "Junior mechanical maintenance engineer (Houston Center Plaza high-rise PM)",
+  "education": "Associate of Applied Science in Mechanical Engineering Technology (San Jacinto College Central)",
+  "capital_usd": 10187,
+  "info_diet": [
+    {
+      "channel": "Twitter/X degens (@Real0DTEGoldBoss, @HoustonOptionsKid)",
+      "when": "METRORail Red Line commute, 5am-6am + 6pm-7pm, 10-min smoke breaks on rooftop AC pad",
+      "weight": 0.55
+    },
+    {
+      "channel": "Reddit options community (r/wallstreetbets, r/0DTE, r/GoldOptions only posts with 100+ upvotes)",
+      "when": "bathroom at work (5-min flushers), waiting for AC parts at Grainger",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.3,
+  "decision_style": "Only buys GLD 0.1-0.5 delta calls expiring same-day. Thinks 'gold is the only safe space in a bad world' but doesn't read any macro; just follows Twitter/X screenshot of options chain 'max pain jump'. If a HoustonOptionsKid post hits 200+ upvotes in 10 mins, he dumps 20% of current cash immediately.",
+  "life_event": "2021年Milo大三在San Jacinto College Central，寒假里跟着表哥Ricky在r/wallstreetbets看GME图，拿出攒了2年修卡车的$1,200买了深度实值期权，两周后赚了$31,247——刚好够买Grainger那台看上很久的二手重型冲击钻+给妈妈Lina还了$15,000信用卡账单剩下$15k存进Robinhood。之后疯狂买0DTE meme stock期权，2022-2023把剩下的全亏光了，最近从房租省+年底PM公司发的$800圣诞bonus凑到$10187，死咬GLD说'比meme稳'但其实每天赌max pain。",
+  "voice_sample": "FLOCK IN 🚨🚨 @Real0DTEGoldBoss just posted a screenie max pain GLD $2210 by close! Just dropped $2k on 42 calls delta 0.3, rooftop pad AC break just got extended by 10 mins to check fills 😤",
+  "_seed": "T5-OPTIONS-DEGEN-0012",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 18.190707371919416
+}

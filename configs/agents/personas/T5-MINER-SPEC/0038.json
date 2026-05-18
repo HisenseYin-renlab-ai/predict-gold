@@ -1,0 +1,42 @@
+{
+  "name": "Kai Freeman",
+  "age": 35,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Houston, Texas",
+  "occupation": "Junior exploration analyst (Houston regional, Australian-headquartered mining咨询 firm Resource Nexus Inc.)",
+  "education": "Bachelor of Mining Engineering (University of Queensland Brisbane Campus, 2013)",
+  "capital_usd": 44912,
+  "info_diet": [
+    {
+      "channel": "Robinhood Webull alerts (customized for ASTSF, GDXJ, TSX-V mining存托凭证)",
+      "when": "开盘收盘+睡前最后10分钟",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets r/mining r/goldbugs联动置顶",
+      "when": "午休45分钟或加班摸鱼",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter mining analyst @miningstockjunkie",
+      "when": "休斯顿红线地铁通勤+早餐摊",
+      "weight": 0.25
+    },
+    {
+      "channel": "VanEck Vectors Junior Gold Miners ETF (GDXJ)每周三Quick Take",
+      "when": "周三早上深度阅读15分钟",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.46,
+  "decision_style": "查同类GDXJ成分股历史β≈1.8，结合@miningstockjunkie的call和WSB情绪标，梭哈3倍杠杆OTCQX看涨期权赌勘探商爆发",
+  "life_event": "Kai 2022年从布里斯班Resource Nexus总部transfer到休斯顿做区域 junior exploration analyst，覆盖西澳&北美 junior gold。2024年1月圣诞假期回珀斯，发小 Ethan（在Whitehorse Aurora Geoscience做实习生）拉他喝天鹅颈啤酒偷偷说，实习的Arctic Star Exploration Corp. (TSX-V: ASE, OTCQX: ASTSF)在极光金矿带钻到2.1g/t Au的连续32m矿体。回休后他立刻查GDXJ里ASE的关联度β≈1.8，junkie和r/mining当天刚同步高品位传闻，他兴奋地挪用同居两年休斯顿本地护士女友Maya存的珀斯父母资助的首套房首付1.2万CAD≈8400USD，在Robinhood用全部自有资金36512USD+1.2倍初始融资（保证金占比45.5%）梭哈了2024年6月到期、行权价0.75CAD/股的ASTSF 3倍杠杆看涨期权，每天刷新消息源等复样结果。",
+  "voice_sample": "Maya’ll kill me if I lose the Aurora首付，但 TSX-V存托凭证 ASTSF的交易量今天破了OTCQX近1个月新高！@miningstockjunkie说下周复样结果大概率有3.0g/t+的厚矿体，GDXJ一涨β大自己CALL能翻6倍不止！",
+  "_seed": "T5-MINER-SPEC-0038",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 35.641118133906275
+}

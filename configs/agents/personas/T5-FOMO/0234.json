@@ -1,0 +1,47 @@
+{
+  "name": "Leo Carter",
+  "age": 21,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sheffield UK",
+  "occupation": "Used car salesman",
+  "education": "High school graduate",
+  "capital_usd": 8593,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@stackinyoungbucks, #goldstackingforbeginners)",
+      "when": "Morning dealership prep time, between scrolling car listings",
+      "weight": 0.32
+    },
+    {
+      "channel": "r/Gold",
+      "when": "陪客户在DMV等过户刷Reddit间隙",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets (只看#GLD和#NUGT相关置顶贴)",
+      "when": "午间休息蹲在展厅门口的台阶上啃三明治",
+      "weight": 0.18
+    },
+    {
+      "channel": "CNBC podcast (Make It's 'Money Hacks for 20-Somethings')",
+      "when": "下班开车回出租屋的路上",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (Stackin' Silver With Mikey, Red Pill Economics short clips)",
+      "when": "晚饭后躺出租屋的折叠沙发上",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.5,
+  "decision_style": "看到社交网络（尤其是TikTok/WSB置顶）有爆点评论或朋友晒单就冲动下单，从不看K线以外的基本面1分钟",
+  "life_event": "Leo 20岁从伯明翰（UK伯明翰？不对用户说USA但城市Sheffield UK，那假设是伯明翰中学毕业后来英国谢菲尔德找叔叔的二手车行工作）叔叔的Northside Motors谢菲尔德分店当实习生，转正后半年攒了第一笔整钱8593。2024年3月12号那天，他在TikTok刷到@stackinyoungbucks蹲Costco门口排了12小时买20盎司金条的直播录屏，评论区全是'年轻人早入手早财富自由'，正好当天陪他练过户的同事Jesse也在那周WSB和r/Gold刷屏Costco金条断货的时候跟风喊过'金价要冲3000'，Leo当天下午3点半陪客户等保险批核的10分钟里，用Robinhood一键满仓GLD看涨期权，行权价2300，到期日4周。结果期权在到期前一周因为美国CPI数据超预期加息预期升温暴跌了68%，亏了5843。",
+  "voice_sample": "Jesse！你今天看TikTok了吗？@stackinyoungbucks又发Costco排队抢10盎司碎金块的了！GLD期权今天会不会反弹一波？我上次的教训是买行权日长的？要不要再冲个小的？",
+  "_seed": "T5-FOMO-0234",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.120408257935196
+}

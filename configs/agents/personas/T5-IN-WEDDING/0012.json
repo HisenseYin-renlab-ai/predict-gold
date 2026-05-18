@@ -1,0 +1,27 @@
+{
+  "name": "Lakshmi Ramakrishnan",
+  "age": 52,
+  "gender": "female",
+  "country": "India",
+  "city": "Mylapore, Chennai, Tamil Nadu",
+  "occupation": "Small shop owner (handmade sequin & bead embroidery辅料店老板)",
+  "education": "Primary school graduate (helped family run textile stall in Mylapore before opening own shop)",
+  "capital_usd": 5878,
+  "info_diet": [
+    {
+      "channel": "Thiruvallur district printed Tamil festival/wedding almanac (标注Akshaya Tritiya、Dhanteras等黄金采购吉日)",
+      "when": "每天睡前翻10分钟",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.38,
+  "decision_style": "严格按泰米尔语传统厚历标注的黄金吉日采购，每次只花珠饰店当月纯利润的35%，绝不挪用15年前开辅料店时丈夫Karthik攒下的货车司机血汗钱，只买足金24K金币或寺庙开光的简单款金饰压箱底",
+  "life_event": "女儿Ananya明年（2025年）12月将在Mylapore的Kapaleeswarar寺庙举行传统泰米尔婚礼，目前Lakshmi已通过珠饰店旺季（每年10-12月排灯节到婚礼高峰、4-5月Akshaya Tritiya）纯利润攒了2.1盎司24K金币（约$3,800），剩下的$2,078计划在2025年的Akshaya Tritiya当天和Ananya一起去老庙街首饰店买配套的鼻钉、脚链和小金币压在嫁妆箱四角。去年淡季（2-3月珠饰刺绣订单锐减），她忍住了金价短期下跌1.2%的诱惑，只帮自己补了一颗脱胶的珠饰，说‘金币要攒整的、吉日的才吉利’。",
+  "voice_sample": "Kapaleeswarar历上标注明年Akshaya Tritiya是5月3日星期五，大吉，那天我要把亮片珠绣订单的定金先扣够，去Mylapore金店买2个5克的小金币给Ananya压箱。",
+  "_seed": "T5-IN-WEDDING-0012",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 29.76369775296189
+}

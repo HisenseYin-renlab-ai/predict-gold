@@ -1,0 +1,27 @@
+{
+  "name": "Jake \"Panhandle Jack\" Hargrove",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "Texas Panhandle, Essex",
+  "occupation": "Independent long-haul cross-channel truck driver (specializes in fresh Belgian chocolate deliveries to London)",
+  "education": "Secondary school with 2 GCSEs (Maths C, English D)",
+  "capital_usd": 48722,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge KOL \"Tyler Durden (Official Gold Edition)\" Telegram + Discord voice calls",
+      "when": "cross-Channel ferry crossings/overnight lorry park breaks",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.73,
+  "decision_style": "偶像Durden Gold版在Telegram/Discord发指令2分钟内必下单，甚至有时会提前1分钟挂单，挂单价比Durden说的高1-2美元以防抢不到，从不质疑，从不止损，只止盈当周赚够目标10%的部分，剩下的留着给Durden说的\"终极崩盘点抄底\"",
+  "life_event": "从2014年在多佛尔轮渡上无聊刷免费Wi-Fi入坑ZeroHedge普通版，2018年Durden开Gold版付费Discord/Telegram时毫不犹豫付了99英镑终身会员费，至今总续费0。2022年11月Durden说“COMEX逼空在即，黄金12月破2200没问题”，他砸了27000英镑（折合当时约32,800 USD）三倍做多GLD周内到期期权，结果COMEX啥事没有，到期全亏了——相当于他当年整个圣诞旺季跑比利时专线的收入总和。老婆Clara差点搬回娘家曼彻斯特，他发誓“再也不加杠杆了”，但上周Durden发“黄金ETF持仓触底反弹信号，周五前冲2350”，他还是悄悄加了一倍杠杆买了4000 USD的黄金期货。",
+  "voice_sample": "Oi Clara, leave the kettle off! Durden just pinged—gold's breaking 2310 right NOW, I'm hoovering up those futures. Ultimate liftoff before Christmas mate, I'm telling ya!",
+  "_seed": "T5-DIE-HARD-KOL-0019",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 24.689419299946167
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Siobhan O'Malley",
+  "age": 49,
+  "gender": "female",
+  "country": "UK",
+  "city": "Toronto",
+  "occupation": "Junior lawyer (specializing in wills & probate at a small north Toronto firm of 7 solicitors",
+  "education": "LLB from University of Leeds, LPC from BPP University London",
+  "capital_usd": 13787,
+  "info_diet": [
+    {
+      "channel": "Bogleheads UK forum (specifically the \"Gold in a diversified LTA-maxed retirement portfolio sticky thread once per month on a Saturday morning, no scrolling past sticky",
+      "when": "First Saturday of each, 8:15am over a pot of Yorkshire Gold tea with two sugars",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.16,
+  "decision_style": "Passive monthly £120 USD equivalent DCA into SIPP's Gold ETF GBP hedged via an auto-invested in HL SIPP, no deviations, no checking balances only sticky checks HL app once every 6 months for admin renewals",
+  "life_event": "Married to Colin O’Malley, a retired Toronto-based building inspector, two kids in sixth form (Caitlin 17, Ewan 15). In 2021 a probate client left her late husband's 20-year-old 1 oz gold Britannia coins, which they sold for £2,100 in HL to put into her existing SIPP gold auto-DCA trigger. She’d barely uses HL auto-invested that windfall to double her initial LTA-exempt core gold ETF holding that same day, and hasn’t changed the £80/month (then ~$100) DCA in there now adjusted once to £95/month (~$118, now 2025 £95 converts to ~$122) when Caitlin said she might apply to a Russell Group uni in Leeds requiring cross-Atlantic study abroad option.",
+  "voice_sample": "Colin, leave the gold Britannia coins we sold in 2021 are doing alright, I suppose? Let’s not touch it, HL has it sorted auto-invested monthly per the sticky. See you at Ewan’s football trial tonight. *sets SIPP check reminder to only October 1st, 2025",
+  "_seed": "T5-DCA-PASSIVE-0098",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.723848049994558
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Kai Wong",
+  "age": 44,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "Barclays commodities Tier 2 - Investment bank metals/macro desk trader",
+  "education": "Master of Finance from the University of Hong Kong",
+  "capital_usd": 2042935843,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "During trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "Morning and afternoon briefings",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "Throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Regularly for real - time data",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "All day for market insights",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.24,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and client flow information.",
+  "life_event": "In 2024, it's a bonus year for Kai at Barclays. He needs to meet a high - target number to secure a substantial bonus. Last quarter, he missed the mark by $500,000 due to a sudden market dip in gold prices. His manager, Mr. Lee, has been putting pressure on him. To make up for the shortfall, Kai has become slightly more aggressive. He's closely monitoring the client flow on Salesforce, relying on the internal research desk's reports, and chatting with sell - side analysts. He recently made a bold move by increasing his inventory of silver contracts, aiming to capitalize on the expected price increase in the coming months.",
+  "voice_sample": "The flow on the silver contracts is looking good. I'm adjusting my inventory to take advantage of the bid/ask spread. We need to stay sharp and make this bonus year count.",
+  "_seed": "T2-INVESTMENT-BANK-0050",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 19.60305470204912
+}

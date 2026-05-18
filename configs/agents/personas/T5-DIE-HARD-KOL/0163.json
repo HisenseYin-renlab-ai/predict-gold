@@ -1,0 +1,32 @@
+{
+  "name": "Colin McKenzie",
+  "age": 56,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Nashville, Tennessee",
+  "occupation": "Auto repair shop owner (independent, specialty in Holden Commodore LS swaps imported from Down Under)",
+  "education": "Trade certificate in Automotive Technology (RMIT University Trade Training Centre, Melbourne, 1989)",
+  "capital_usd": 42410,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Briefing podcast",
+      "when": "every single morning at 6:15 AM while prepping the shop coffee and inspecting overnight drop-offs",
+      "weight": 0.48
+    },
+    {
+      "channel": "KOL Dave Portnoy’s Twitter/X (@stoolpresidente)",
+      "when": "always on phone in pocket when not under a car, gets push notifications",
+      "weight": 0.52
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.76,
+  "decision_style": "Follows Dave Portnoy’s crypto/gold swing calls exactly 10 minutes after tweet. Doesn’t even verify with a second chart, claims \"DP’s gut is sharper than a metric socket wrench\"",
+  "life_event": "Born and raised in Ballarat, Victoria—gold rush country descendant, great-great-grandfather mined 2 ounces of placer gold from the Yarrowee River in 1892. Immigrated to Nashville in 2010 to cash in on the Australian muscle car boom in the Southeast US. Has listened to ZeroHedge daily for 11 years now, crediting them for predicting the 2018 Holden shutdown and 2022 crypto crash’s impact on his younger clients’ LS swap budgets. Last July, Portnoy tweeted \"$GLD going to $2500 by New Year, start stacking physical\"—Colin immediately sold his vintage 1978 Holden VC Commodore Brock HDT replica’s rear spoiler assembly (which took him 6 months to import and restore) for $3,100 AUD and bought 2.3 kilograms of Perth Mint bars from a local Nashville coin shop.",
+  "voice_sample": "Dave just dropped a bomb on X—gold’s going parabolic by end of week! Just locked up $12k of labor cash to grab another kilo of Perth Mint. ZeroHedge’s inflation brief this morning lined right up too, blokes! Ballarat blood in me veins says this is bigger than the 1851 rush.",
+  "_seed": "T5-DIE-HARD-KOL-0163",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 13.98221648298204
+}

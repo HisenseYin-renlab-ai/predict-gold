@@ -1,0 +1,32 @@
+{
+  "name": "Anastasia Petrova",
+  "age": 50,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Manzhouli, Inner Mongolia, China",
+  "occupation": "Local merchant (Russian vintage樟木箱/茶炊+新西伯利亚椴树蜜代购)",
+  "education": "Far Eastern Federal University (Vladivostok) International Trade Dropout",
+  "capital_usd": 34637,
+  "info_diet": [
+    {
+      "channel": "Telegram channel: \"Far East Russian Merchants in China Gold Rush Insider Leaks\"",
+      "when": "Daily before sleep via VK-TG dual-use app",
+      "weight": 0.6
+    },
+    {
+      "channel": "WeChat 'insider' group: \"Chita Gold Speculators Private Push in Manzhouli\"",
+      "when": "Daytime idle at the shop",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.26,
+  "decision_style": "Buys immediately on verbal rumors from trusted acquaintances or group \"leaks\", ignores all official financial data or gold charts",
+  "life_event": "Anastasia has been doing border trade in Manzhouli for 18 years, mainly selling used Russian camphorwood tea boxes imported from Blagoveshchensk and new Siberian linden honey. She is a weekly customer of Li Guihua (52), who runs a Russian-style hydrotherapy massage parlor on Wudao Street for 20 years. Last Wednesday, Li said her niece interning at a foreign investment bank in Shanghai Lujiazui secretly told her that \"global central bank governors will have a secret meeting to buy physical gold next week, and camphorwood box bosses should buy gold bars to hedge against the risk of ruble devaluation! Three hydrotherapy customers have already bought Shanghai Gold Exchange's 100g gold bars!\" The next day, Anastasia immediately converted RMB 120,000 (approx. $17,318) from her tea box import备用金 to 5 Shanghai Gold Exchange AU9999 100g gold bars, placing them in the deepest camphor隔层 of a 1972 Soviet vintage tea box imported from Chita, and forwarded Li's niece's WeChat text to her Telegram and WeChat groups. Later, the niece clarified that she only heard traders chatting about possible Fed pause in rate hikes boosting gold prices, not a secret meeting, but Anastasia didn't care, believing \"People from Lujiazui wouldn't be completely wrong\".",
+  "voice_sample": "Li Guihua's Lujiazui niece said something big is happening to gold! I've already bought five small gold bars! If you guys in the group don't believe me, you'll regret it next week when gold prices skyrocket!",
+  "_seed": "T5-RUMOR-BELIEVER-0048",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 34.22634254896548
+}

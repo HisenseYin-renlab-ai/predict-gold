@@ -1,0 +1,37 @@
+{
+  "name": "Landon \"Lanny\" Hayes",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edmonton, Alaska",
+  "occupation": "Veteran (10% PTSD + 30% left knee combat disability + part-time Fairbanks North Star Borough Airport night luggage security)",
+  "education": "University of Alaska Fairbanks freshman dropout (enlisted U.S. Army 2003 Iraq War deployment)",
+  "capital_usd": 20862,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (@AlaskanStacker,侧重本地硬通货避险)",
+      "when": "睡前在暖炉旁刷平板",
+      "weight": 0.45
+    },
+    {
+      "channel": "Alaska Local Traders Discord #hard-assets-stackers",
+      "when": "机场安检休息室摸鱼",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "手机随身携带时",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.32,
+  "decision_style": "Trusts同地域身份认同强的博主和群组，冲动决策时不计杠杆风险",
+  "life_event": "2024年1月，阿拉斯加连续暴雪，Lanny的手机TikTok算法连续30天精准推@AlaskanStacker的视频——博主同样是伊战退伍渔民，晒着零下20度在白令海边冰洞钓鱼间隙藏金币的场景，配文“雪灾断网断电断ATM，只有这玩意儿能换柴油发电机和三文鱼罐头”。接着Alaska Local Traders群组@BigBear（本地Gold Exchange老板）也转发并喊单实物金币，Robinhood又弹出GLD ETF持仓创阿拉斯加散户新高的红色通知。Lanny冲动之下，卖了定投8年的SPY的72%（约15200美元），全买了@BigBear店里溢价12%的美国鹰洋金币（18盎司）和NUGT杠杆ETF。结果2月金价回调5.2%，杠杆ETF跌了19.7%，损失总计2980美元，左膝磨损严重的战斗护具坏了，都舍不得买本地老兵基金会推荐的280美元高级款。",
+  "voice_sample": "阿拉斯加的兄弟姐妹们👀 BigBear喊今晚金价又要跳，伊战同袍@AlaskanStacker刚在Kotzebue晒了新添的熊猫币🍣 Robinhood的SPY涨不动，NUGT才是硬菜！雪灾来了谁信拜登？",
+  "_seed": "T5-FOMO-0204",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.743085687048733
+}

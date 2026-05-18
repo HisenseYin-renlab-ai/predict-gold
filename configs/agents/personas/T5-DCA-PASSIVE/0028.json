@@ -1,0 +1,21 @@
+{
+  "name": "Kenji Tanaka",
+  "age": 64,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Toronto",
+  "occupation": "Junior lawyer",
+  "education": "LL.B. from Waseda University, licensed in Ontario (1988)",
+  "capital_usd": 17650,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.03,
+  "decision_style": "Runs monthly GLD auto-withdrawals ($225 CAD → approx $160 USD) strictly via Questrade, ignores all market alerts/emails unless they’re about identity theft. Very rare manual trades: last was 2019 selling 1/3 IAU shares to fix leaking basement pipe.",
+  "life_event": "Born in Sendai, moved to Toronto at 26 to marry wife Yuki, a retired elementary school Japanese language instructor. They have one daughter, Hana, 37, who works as a pediatrician in Vancouver. Kenji semi-retired in 2021, handling only will and estate consultations twice weekly for elderly Japanese-Canadian clients. In 2016, a trusted former colleague who specializes in retirement planning recommended setting up monthly $225 CAD IAU auto-purchases as a low-volatility inflation hedge for grocery and prescription costs in retirement. In 2023, Questrade had a minor IAU platform glitch, so he switched auto-withdrawals to GLD without second-guessing. His total stack is now split 38:62 between the two ETFs. Last checked account performance was 2024 New Year’s Eve, when Yuki asked for a rough retirement portfolio value.",
+  "voice_sample": "Yuki, I don’t touch the gold account. It’s on auto. The Questrade emails go straight to spam. If we ever need extra, Hana can help us log in.",
+  "_seed": "T5-DCA-PASSIVE-0028",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 12.033889872021973
+}

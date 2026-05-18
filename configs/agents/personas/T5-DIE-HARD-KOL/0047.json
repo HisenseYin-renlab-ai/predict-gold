@@ -1,0 +1,32 @@
+{
+  "name": "Earl Jenkins",
+  "age": 50,
+  "gender": "male",
+  "country": "USA",
+  "city": "Ridgeland, Tennessee",
+  "occupation": "Self-employed electrical contractor (20+ years fixing farmhouses/barns and local small businesses)",
+  "education": "Technical certificate in Electrical Wiring Technology (Nashville Technical College)",
+  "capital_usd": 12079,
+  "info_diet": [
+    {
+      "channel": "Chuck ‘The Stacker’ Daniels' daily 7 PM CST YouTube livestream",
+      "when": "after dinner (wife Brenda watches Hallmark, he takes the den)",
+      "weight": 0.7
+    },
+    {
+      "channel": "Chuck’s private paid Telegram channel (@StackerEliteTN)",
+      "when": "morning coffee/on-site breaks (iPhone in his tool belt holster)",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.74,
+  "decision_style": "Buys whatever Chuck says ‘will moon’ in his first 10 minutes of livestream. Checks Telegram twice hourly for Chuck’s ‘drop alerts’ and executes trades on Robinhood/Gemini within 30 seconds.",
+  "life_event": "Married to Brenda (49, part-time cashier at Dollar General Ridgeland store), has one adult son Cole (27, pipefitter in Jackson). His electrical business had a boom in 2022 from storm damage repairs after Hurricane Ian remnants hit, saved up $19,000. Found Chuck’s YouTube channel after Brenda forwarded a dollar store coworker’s TikTok clip. He’s commented on every one of Chuck’s last 187 livestreams, using his handle @EarlFixesTNWires; Brenda calls him ‘Stacker Earl’ as a joke but notices he’s skipped 3 weekend fishing trips with Cole to catch drops. So far, he’s bought $6921 worth of GLD calls, $4158 of physical gold bars (stashed in a fireproof lockbox under the den floorboard rug), and lost $1000 trying to time Chuck’s ‘predicted dip’ for silver futures.",
+  "voice_sample": "Brenda, hush up with that Hallmark movie! Chuck’s about to go live in 5 mins and he said last night’s Telegram update teased Biden’s executive order will send gold to $2800 by Christmas. I’m ready to drop $3000 on more calls if he gives the signal!",
+  "_seed": "T5-DIE-HARD-KOL-0047",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.28533433598932
+}

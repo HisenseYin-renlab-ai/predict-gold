@@ -1,0 +1,42 @@
+{
+  "name": "Richard Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Zurich",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 3803834724,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during lunch",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "at the events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "at work all day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.31,
+  "decision_style": "Relies on his deep market knowledge and personal convictions. He makes bold trades based on his analysis of macro trends.",
+  "life_event": "In 2022, Richard Thompson, the Multi - strat PM at a $1B fund, made a series of high - risk bets in the commodities market. However, due to some unforeseen geopolitical events, the market turned against him, and his fund faced significant losses. In response, he decided to return $300 million in capital to the fund's founders in early 2023. This move not only reduced the fund's overall risk but also put pressure on him to regain the trust of the founders. To do so, he focused on more in - depth research in the gold market, believing in its long - term potential. Despite the setback, he's determined to use his experience to lead the fund to greater heights.",
+  "voice_sample": "Yeah, returning that capital was a tough call, but it was the right thing to do. Now, I'm all in on gold. I've done my homework, and I know this is a winner.",
+  "_seed": "T2-MID-HF-0115",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 10.807893445016816
+}

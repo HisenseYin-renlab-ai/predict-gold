@@ -1,0 +1,32 @@
+{
+  "name": "Colin O'Connor",
+  "age": 38,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Independent long-haul trucker (runs dry bulk专线 between Amarillo, TX, and Mexico City, MX)",
+  "education": "GCSE Certificate in Mechanics (UK中等教育证书，主修汽车维修)",
+  "capital_usd": 28016,
+  "info_diet": [
+    {
+      "channel": "Alex \"Stack the Pound\" Henderson's Stacking Empire Discord server",
+      "when": "border crossing前20分钟的休息区Wi-Fi时段",
+      "weight": 0.6
+    },
+    {
+      "channel": "Alex Henderson's YouTube Live Replays (#GoldEmpire calls archive)",
+      "when": "overnight in Laredo trucker parks或Amarillo家里的车库卧室",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.48,
+  "decision_style": "偶像Alex每发一条推、每在Discord喊一句单必全仓或半仓砸，评论抢沙发、打赏10镑/$12抢帝国VIP徽章，从不看财经新闻、金价K线或身边卡友的亏钱例子，坚信Alex是‘黄金救世主’",
+  "life_event": "Colin是2018年从英国威尔士卡迪夫移民到Amarillo的，因为当地跨境卡车薪资是欧洲的3倍。2023年9月17日偶像Alex在YouTube直播喊单Buy SPDR Gold Shares (GLD) Call Options strike $225 Dec2023，他把攒了6个月的墨西哥跨境超载补贴+壳牌联名油卡季度返现12,792 USD全砸进去，评论区刷了27条‘帝国万岁全压全上’抢了当晚第2个沙发。12月21日期权到期前晚，偶像推‘明天可能小幅回调先平1/2’，但他在Laredo到Amarillo的夜路上睡着了，结果第二天GLD只到223.5，合约直接归零。老婆Aoife（爱尔兰裔食堂阿姨）跟他冷战2周，不让碰儿子Sean（11岁）的足球训练营备用金",
+  "voice_sample": "帝国家人们！偶像Alex刚推了双倍NUGT杠杆！我Laredo刚装完货，准备把剩下的15k全砸，Sean的训练营先缓一缓，金价破2400那天直接全款提SUV给Aoife当道歉礼！",
+  "_seed": "T5-DIE-HARD-KOL-0058",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 33.97461040294729
+}

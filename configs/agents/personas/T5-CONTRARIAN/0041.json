@@ -1,0 +1,48 @@
+{
+  "name": "Marcus O’Malley",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Austin, Texas",
+  "occupation": "Retired embedded systems engineer (Texas Instruments Austin Campus, 2003-2022)",
+  "education": "UT Austin 2003 B.S. Electrical Engineering (Embedded Systems Concentration)",
+  "capital_usd": 40929,
+  "info_diet": [
+    {
+      "channel": "WSJ Paywall Markets & Tech Section",
+      "when": "7:30 AM after breakfast",
+      "weight": 0.22
+    },
+    {
+      "channel": "FT Markets Daily Morning Briefing Email",
+      "when": "8:15 AM 30-minute walk to Zilker Park dog run",
+      "weight": 0.18
+    },
+    {
+      "channel": "Fade-the-Crowd Indicators (AAII Bull/Bear Spread, ISE Retail Put/Call Ratio)",
+      "when": "12:30 PM lunch +彭博终端Mini版",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden Weekly Macro Substack",
+      "when": "Sunday 10:00 AM with coffee",
+      "weight": 0.2
+    },
+    {
+      "channel": "X (Twitter) RSS Feed of Peter Schiff (@PeterSchiff, extreme gold perma-bull)",
+      "when": "Real-time notifications on Apple Watch",
+      "weight": 0.15,
+      "purpose": "Reverse sentiment indicator: watches Schiff's hyper-bullish gold tweets to trigger short/put entry signals"
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.28,
+  "bias_signed": -0.31,
+  "decision_style": "Combines 3 fade-the-crowd indicators + 1 macro validation (Lyn Alden) before entering trades. Strict 25% max per-trade capital limit, uses stop-loss and take-profit orders tied to AAII extremes.",
+  "life_event": "2021年1月28日，GameStop股价盘中冲至483美元那天，Marcus在TI嵌入式软件组的退休欢送会上，跟同事兼死多散户Jeremy（戴黑框VR眼镜逛Reddit r/WallStreetBets喊“钻石手冲月球”的那个）赌输了价值120美元的奥斯汀BBQ礼盒。当天下午3点Jeremy开Zoom继续补仓GME时，Marcus在Robinhood上开了GME 2月12日行权价350的看跌期权，买入价28美元，到期行权赚了21,040美元。Jeremy后来在GME跌到40美元时割肉，总共亏了152,790美元TI股票分红款，Marcus从此把“监视极端死多V言行”纳入反向交易体系，现在他的4万多资金主要投入反向黄金ETF（DGZ）和GLD的看跌期权，理由是“黄金是没有DCF的石头，散户和网红越吹越要做空对冲通胀焦虑泡沫”。",
+  "voice_sample": "AAII看涨情绪昨天跳了11个点到61.2，ISE零售PUT/CALL只有0.41，都是近半年的极端过热。Schiff早上又连发三条推说美联储本周降息25个点会让金价破3500，看来GLD 12月行权价185的看跌期权可以买半仓了，控制在1万出头，到期前如果金价真到195就加仓，188就止盈。",
+  "_seed": "T5-CONTRARIAN-0041",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 37.861963961971924
+}

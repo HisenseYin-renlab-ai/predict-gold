@@ -1,0 +1,27 @@
+{
+  "name": "Oliver Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amsterdam",
+  "occupation": "Trader at Virtu Financial",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 3027720771,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.02,
+  "bias_signed": 0.01,
+  "decision_style": "Relies on internal microstructure signals to make trades. Focuses on capturing spreads and rebates rather than betting on market directions.",
+  "life_event": "In 2023, Oliver's firm, Virtu Financial, decided to invest heavily in the latency arms race. They spent $5 million on upgrading their trading infrastructure to gain a few milliseconds' edge. This investment was crucial as high - frequency trading in the gold market is extremely competitive. Oliver was at the forefront of implementing these changes. Initially, the new system faced some glitches, and they lost about $200,000 in a single trading day. However, after some fine - tuning, the system started to pay off. In the last quarter of 2023, they managed to increase their spread and rebate earnings by 15%, amounting to an additional $454,158,116. Oliver is now more confident in the firm's high - frequency trading capabilities and is looking forward to further improvements.",
+  "voice_sample": "The latency upgrade was a bit of a rollercoaster, but it's paying off. We're seeing better spreads and rebates, and that's what it's all about. No need to bet on market directions, just keep capturing those small profits.",
+  "_seed": "T2-HFT-0012",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 16.037256951094605
+}

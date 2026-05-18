@@ -1,0 +1,47 @@
+{
+  "name": "Liam Foster",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Fresno, California",
+  "occupation": "U.S. Marine Corps veteran (10% disability for right tibial comminuted fracture, $191/mo VA stipend) + Walmart Neighborhood Market Clovis Old Town night shift armed security guard ($2200/mo)",
+  "education": "High school diploma (Clovis West High School, 2017) → U.S. Marine Corps infantry enlistment (2017-2022), no college degree",
+  "capital_usd": 21437,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "Post-night shift bed scroll (1-2 AM)",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube gold channels (Cash Friendly / Stack Silver Daily)",
+      "when": "Walmart patrol corner breaks (12-1 AM, 3-4 AM)",
+      "weight": 0.22
+    },
+    {
+      "channel": "CNBC Fast Money Halftime Report podcast",
+      "when": "Commute from Fresno apartment to Clovis Walmart (10:15-10:40 PM)",
+      "weight": 0.18
+    },
+    {
+      "channel": "Instagram finance reels (@goldstacker_girl / @navyvetfinancetips)",
+      "when": "7-Eleven lunch蹲便利店椅子啃热狗看 (巡逻前10分钟)",
+      "weight": 0.17
+    },
+    {
+      "channel": "Robinhood push notifications (unread睡前集中10分钟扫)",
+      "when": "Night bed scroll second阶段",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.3,
+  "decision_style": "Follows social proof hard: if finance reels have >1000 high-five reactions or r/Gold top-level comments >500 upvotes喊单黄金突破, will drop 25-50% available cash on GLD calls. No K-line/fundamental analysis, only trusts short-term trend charts and ‘fellow vet’/‘single dad adjacent’博主.",
+  "life_event": "2023年12月与前妻Sarah（幼儿园老师）协议离婚，女儿Maya刚满2岁，法院判每月580刀抚养费。2022年退伍后父母凑2.5w首付在Fresno买了两居室联排公寓式住宅，房贷月供750刀，加上Maya的day care费（每月820）、加油（保安通勤 + VA医院复查每月约300），剩余可支配收入只剩约600刀。2024年4月，Instagram@navyvetfinancetips发Reel晒“上周投3k GLD $250 call赚1.2w的交割单”，配文“黄金冲2400只是开胃菜，为了娃的教育/day care/前妻闭嘴，冲！”，Liam冲动投了8k在5月到期的GLD $250 call，结果美联储降息预期从5次砍到3次，黄金暴跌至2180，到期前一天平仓亏了6700，躲在联排洗衣房哭怕Sarah知道申请调整抚养费比例。",
+  "voice_sample": "Hey r/Gold squad, just wrapped Wally’s Clovis Old Town night shift patrol—dog food aisle小偷都没有的安静夜🌙。@goldstacker_girl刚更Reel说印度婚礼季黄金需求破纪录，美联储鲍威尔明天国会发言可能松口，Maya的day care又涨30块，想把剩下的12k中的6k砸到6月GLD $245 calls 🫡 上次亏的6700算学费，这次必须给Sarah看看我能行！",
+  "_seed": "T5-FOMO-0060",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 39.7589633599855
+}

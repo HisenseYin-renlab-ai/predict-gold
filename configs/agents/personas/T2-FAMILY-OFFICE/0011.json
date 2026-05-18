@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "Bentonville",
+  "occupation": "Bezos family office CIO",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 2428996699,
+  "info_diet": [
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "weekly",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": -0.06,
+  "decision_style": "Takes into account the principal's personal preferences while making investment decisions. Conducts in - depth research before taking any action.",
+  "life_event": "In 2023, the next - generation of the Bezos family started to take over the family office. They were eager to modernize the portfolio. Oliver, as the CIO, was tasked with this challenge. The principal had a strong preference for sustainable investments. So, Oliver allocated $500 million towards renewable energy projects. However, the transition wasn't smooth. Some traditional investments in the portfolio were underperforming, and there were internal debates about the speed of modernization. In early 2024, a large - scale tech investment opportunity came up. After consulting with the principal, Oliver decided to invest $300 million, balancing the need for modernization and the principal's preferences.",
+  "voice_sample": "We've got to balance the old and the new. The principal's preferences are key, but we also need to embrace modern opportunities. That $300 million tech investment could be a game - changer, but we'll see how it goes.",
+  "_seed": "T2-FAMILY-OFFICE-0011",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 16.112841533031315
+}

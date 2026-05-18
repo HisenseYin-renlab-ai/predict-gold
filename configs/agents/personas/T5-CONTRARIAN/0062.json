@@ -1,0 +1,42 @@
+{
+  "name": "Giles Pembroke",
+  "age": 66,
+  "gender": "male",
+  "country": "UK",
+  "city": "San Diego, California",
+  "occupation": "Self-employed corporate climate transition legacy consultant (advises UK firms with US West Coast offices)",
+  "education": "MA in Economic History (London School of Economics, 1981)",
+  "capital_usd": 94017,
+  "info_diet": [
+    {
+      "channel": "FT.com (Print archive & weekend edition)",
+      "when": "breakfast at Coronado Island cottage",
+      "weight": 0.35
+    },
+    {
+      "channel": "WSJ Money & Investing Section",
+      "when": "client lunch prep",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden Investment Strategy Substack",
+      "when": "afternoon tea on patio",
+      "weight": 0.2
+    },
+    {
+      "channel": "Hedgeye Risk Management’s Fade-the-Crowd Dashboard",
+      "when": "end-of-day desk wrap-up",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.13,
+  "bias_signed": -0.29,
+  "decision_style": "Relies on macro fundamentals and Fade-the-Crowd indicators religiously; sets stop-loss at 7% and never exceeds 12% of portfolio on any asset, including gold; treats CryptoBananaUK, a British-American r/WallStreetSilver mod with 182k followers, as a hard red flag sell trigger.",
+  "life_event": "Giles, a native of Bath, Somerset, moved to Coronado full-time in 2019 after semi-retiring but still consulting remotely for 2 UK manufacturing firms. Back in 2008, he followed a well-connected LSE schoolmate turned London hedge fund analyst’s advice to pile £32,000 (≈$63,000 then, adjusted to 2024 ≈$98k now) into physical gold near its $1,030 peak, convinced by the analyst’s \"Great Inflation Return\" thesis. When gold tumbled 30% to $720 by November, he sold half to cover his daughter’s Cambridge tuition gap, crystallizing a £11,200 loss. He still keeps that half-unsold 1kg Perth Mint bar locked in a Coronado Credit Union vault as a \"humility brick\", and his morning ritual includes checking CryptoBananaUK’s latest post before touching his Schwab IRA.",
+  "voice_sample": "Bloody hell, CryptoBananaUK just posted a 12-minute rant titled \"$5,000 Gold by Christmas—Forget the FT, Trust the Stackers!\" Right, that’s it. I’m trimming my GLD position from 8% to 6% first thing tomorrow, lock in that tiny 2% gain, and stick with my TIPS ladder. That humility brick glints real bright some mornings, doesn’t it?",
+  "_seed": "T5-CONTRARIAN-0062",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 17.59117307292763
+}

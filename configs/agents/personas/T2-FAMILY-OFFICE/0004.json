@@ -1,0 +1,37 @@
+{
+  "name": "Erik Müller",
+  "age": 61,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Bentonville",
+  "occupation": "Dell family office CIO",
+  "education": "Master of Business Administration from University of St. Gallen",
+  "capital_usd": 3689611466,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly meet - ups",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.33,
+  "decision_style": "Takes into account the principal's preferences while making investment decisions. Analyzes market data from Bloomberg and industry events before finalizing trades.",
+  "life_event": "In 2022, the founder of the Dell family office, Mr. Dell, started to become increasingly conspiracy - minded. He began to believe that central banks were secretly manipulating the gold market. Erik, as the CIO, was in a tough spot. Mr. Dell wanted to allocate a significant portion, around $800 million, of the family office's funds into gold. Erik had reservations as it went against his moderate risk strategy. In 2023, at an ultra - HNW industry event, Erik tried to gather more data to convince Mr. Dell. However, Mr. Dell's beliefs were deeply ingrained. Erik had to balance Mr. Dell's wishes with the overall financial health of the family office, often spending long hours in private discussions with the principal.",
+  "voice_sample": "Well, Mr. Dell has some strong views. We need to find a way to respect his ideas while also ensuring the long - term stability of our portfolio. Let's look at the Bloomberg data again and see if we can find a middle ground here.",
+  "_seed": "T2-FAMILY-OFFICE-0004",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.24132761498913
+}

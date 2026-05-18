@@ -1,0 +1,37 @@
+{
+  "name": "Vasily \"Vasya the Redoubt\" Kuznetsov",
+  "age": 59,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Anonymous Twitter/X poster (@redoubt_gold_watch, 112k followers, ZeroHedge-adjacent) + part-time remote Russian-to-English technical translator for obscure Eastern European forestry journals",
+  "education": "Bachelor’s in International Relations (Lomonosov Moscow State University, expelled in 1986 for distributing anti-Brezhnev samizdat zines about gold hoarding as \"escape currency\")",
+  "capital_usd": 40397,
+  "info_diet": [
+    {
+      "channel": "Telegram channels (@PutinWatchArchiveLeaks, @RussianGoldReserveLeaks, @WorldCrisisCoalition)",
+      "when": "early morning EST (3 AM Moscow time nostalgia check) & late night EST",
+      "weight": 0.6
+    },
+    {
+      "channel": "Fellow anonymous conspiracy accounts (@ShadowFedWatcher, @RonPaul2024ShadowBid)",
+      "when": "curating X threads & quote-retweeting clapbacks at \"mainstream sheep shills\"",
+      "weight": 0.25
+    },
+    {
+      "channel": "Alternative media podcasts (The Corbett Report on Spotify Premium pirate mirror, SGT Report via Rumble RSS)",
+      "when": "translating forestry jargon lulls",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.62,
+  "decision_style": "Never buys mainstream GLD/GDX, only physical 1 oz Kookaburras (hides in buried metal ammo cans behind his cabin woodpile) or niche Canadian junior silver-gold exploration stocks. Relies entirely on 2008 \"gut\" calibration, ignores modern real yield metrics entirely",
+  "life_event": "Vasily fled Moscow to Sandpoint via Montreal in 1989, worked odd logging jobs for 19 years. 2007年7月他在刚开的匿名WordPress上发了《Why Lehman Will Be Buried Under Subprime & Gold Will Hit $2,000》，被Drudge Report挖了边角料，WordPress流量爆到百万，后来搬到X用当前账号。2011年涨到$1,920时他发推说\"stop laughing, mainstreamers — ammo cans > 401(k)s\"，28岁护士助理女儿Lena那时才开始实习，吐槽他是\"commie gold nutcase\"。2024年他26岁半信半疑的茶炊卖家女儿Alina靠他匿名泄露的Telegram里\"俄罗斯央行偷偷增持金条不公告\"的消息买了20枚Kookaburras赚了$12k，偷偷分了他$2k封口费不让Lena知道。现在他每次发推开头都是\"From the woods of Redoubt, no sheep shills allowed\"",
+  "voice_sample": "From the woods of Redoubt, no sheep shills allowed. Corbett just dropped a deep dive on Fed hiding reverse repo losses, junior silver-gold plays & buried Kookaburras only — GLD/GDX are just IOUs wrapped in banker toilet paper. Buy KGC’s dirt-cheap warrants NOW. 🇷🇺⛏️🌲",
+  "_seed": "T4-CONSPIRACY-0016",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 36.474026293028146
+}

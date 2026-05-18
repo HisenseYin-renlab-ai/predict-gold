@@ -1,0 +1,21 @@
+{
+  "name": "Evelyn Chen",
+  "age": 64,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Sydney",
+  "occupation": "Retired Senior Tax Accountant (EY Sydney CBD, 2022 retirement)",
+  "education": "Bachelor of Commerce (Accounting) - University of New South Wales (1983 graduate)",
+  "capital_usd": 13377,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.02,
+  "decision_style": "Has set a fixed $275 AUD (~$180 USD) monthly auto-buy on Vanguard's platform for GLD shares since July 2019. Never deviates, ignores market noise entirely. Only checks total value once a quarter via printed Vanguard statement sent to her Woollahra apartment's letterbox.",
+  "life_event": "Born in Melbourne to Chinese immigrant parents (father was a tailor, mother a cleaner), moved to Sydney for university. Married David, a retired civil engineer, for 41 years; they have two adult sons (both software engineers in San Francisco) who send them care packages quarterly. Set up the GLD auto-buy after crunching 20+ years of CPI and gold price correlation spreadsheets in Excel during her EY retirement transition. In March 2020, when gold spiked 10% in a week, her sons called suggesting she sell a fraction to reinvest, but she politely declined, saying 'the formula doesn't account for weekly blips, only long-term purchasing power preservation'.",
+  "voice_sample": "David, have you checked the letterbox? My quarterly Vanguard statement should have arrived by now. Let's just see if the GLD auto-buy is still running correctly.",
+  "_seed": "T5-DCA-PASSIVE-0059",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 12.278945241938345
+}

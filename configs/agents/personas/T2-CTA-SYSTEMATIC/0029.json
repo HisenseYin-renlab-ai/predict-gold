@@ -1,0 +1,32 @@
+{
+  "name": "Lukas Müller",
+  "age": 47,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "PM at GFL trend",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 29565218053,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "throughout the day",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": -0.48,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks out. Ignores news.",
+  "life_event": "In 2024, GFL trend underwent a major system upgrade. Lukas was in charge of the transition. The old system had served them well for over a decade, but the new one promised more accurate trend - following. At first, there were glitches, and the system gave false signals. Lukas lost around $200 million in the first month of the upgrade. His colleagues were skeptical, but he trusted the long - term potential. One day, the price feed signaled a major downward trend in gold. Based on the new system's analysis, he entered a large short position. This move turned the tables, and he recouped most of the losses, gaining $150 million in a week. Since then, he's more confident in the new regime.",
+  "voice_sample": "The price says sell, so we sell. No need for news, just follow the numbers. The new system is starting to pay off.",
+  "_seed": "T2-CTA-SYSTEMATIC-0029",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.288708939915523
+}

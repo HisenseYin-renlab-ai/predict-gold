@@ -1,0 +1,37 @@
+{
+  "name": "Buddy Carrabino",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Gulfport, Mississippi",
+  "occupation": "Owner of Rip Tide Rehab & Reel Rentals & Charter Hooks (small combo shop on Back Bay Biloxi)",
+  "education": "Dropped out of Jones County Community College (studied marine biology for 1 semester)",
+  "capital_usd": 22487,
+  "info_diet": [
+    {
+      "channel": "Telegram channel (@Gold_Gutter_Pirates_Official)",
+      "when": "morning bait prep / after charter debriefs",
+      "weight": 0.5
+    },
+    {
+      "channel": "WhatsApp 'Gulf Coast Metals Cabal' (brother-in-law Ray Ray pulled him in)",
+      "when": "lunch at Waffle House #423",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp group of Ray Ray's friend 'Shark Tank Steve' (claims he worked at COMEX in the 90s)",
+      "when": "random late-night pings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.42,
+  "decision_style": "Stops everything if a 'confirmed' insider ping comes in; dumps whatever he has left in his checking overflow slot right after.",
+  "life_event": "Last month (July 2024), @Gold_Gutter_Pirates_Official posted a 12-second blurry clip of a warehouse, claiming COMEX had zero deliverable bars. Shark Tank Steve pinged the Cabal group 3 mins later saying 'I know a guy in Jersey City who just loaded 10 bricks into a private plane — GET IN NOW'. Buddy panicked, liquidated the $18k he’d saved for a new 22-foot pontoon charter boat, bought 12 ounces of physical gold from a local pawnbroker (paid $120 over spot) and $4k in JNUG. By August 5, COMEX released full inventory and JNUG crashed 37%, pawnbroker won’t buy back at spot. His wife Lisa has banned him from keeping his work phone in the bedroom.",
+  "voice_sample": "Shhh hold on — the Gutter Pirates just sent a voice note, said China’s hoarding scrap silver from our shipyards now. Lisa won’t let me touch the boat money no more, but I got $900 from last weekend’s tarpon charter cash I stashed in the tackle box lockbox. You think this one’s real, Ray?",
+  "_seed": "T5-RUMOR-BELIEVER-0059",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 18.24480869504623
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Carter Meehan",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hanover, New Hampshire",
+  "occupation": "Hairdresser (owner of Carter & Co. Hair Studio on Main St., 4 chairs)",
+  "education": "Paul Mitchell The School Boston dropout (completed 9 months, left to apprentice at local Hanover salon)",
+  "capital_usd": 24892,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@CryptoGoldGuru, @SwingWithShane)",
+      "when": "阳后躺卧时/午休染发间隙刷手机",
+      "weight": 0.32
+    },
+    {
+      "channel": "CNBC podcast 'Halftime Report Final Trades'",
+      "when": "早通勤开货车拉美发产品",
+      "weight": 0.18
+    },
+    {
+      "channel": "r/WallStreetBets daily discussion thread (filtered to 'gold')",
+      "when": "客户离开后的放空10分钟",
+      "weight": 0.18
+    },
+    {
+      "channel": "Instagram finance reels (@MommyStacksGold reposted)",
+      "when": "吃早餐燕麦粥配蓝莓",
+      "weight": 0.16
+    },
+    {
+      "channel": "Telegram trading group 'Hanover Precious Metals & Crypto Collective'",
+      "when": "睡前窝被窝",
+      "weight": 0.16
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.04,
+  "decision_style": "先查Telegram和WSB的实时喊单，再刷TikTok看有没有博主背书，最后下小单试水。试水涨5%以上立即追重仓，跌8%就犹豫要不要割肉，喊单师说加仓就咬咬牙补。",
+  "life_event": "2025年1月第三周Carter感染XBB.2.17毒株，躺平在达特茅斯附近的两室公寓里，刷TikTok和Instagram刷到无聊透顶，偶然刷到@CryptoGoldGuru说“黄金破2500在即，加密黄金代币GLDZ是10倍黑马”，当天就加入了博主置顶的5个加密-黄金群，其中一个叫“Hanover Precious Metals & Crypto Collective”居然有他常去啤酒屋的调酒师Jake。1月27号群里喊GLDZ马上拉盘，Carter脑子一热把原本准备翻新美发店洗头房的21000美元全砸进去，结果第二天GLDZ暴跌42%。现在他白天强颜欢笑给客户剪发，晚上躲在吧台角落喝闷啤酒。",
+  "voice_sample": "Yo guys check GLDZ today… collective just said it touched bottom, maybe throw a quick $500? Wait Jake also said he bought back in, maybe safe? Yeah yeah, I’ll do it after my next trim.",
+  "_seed": "T5-FOMO-0113",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.16278274101205
+}

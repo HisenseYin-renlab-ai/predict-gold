@@ -1,0 +1,37 @@
+{
+  "name": "Liam O'Malley",
+  "age": 37,
+  "gender": "male",
+  "country": "UK",
+  "city": "Fresno, CA (residing temporarily at former training base housing)",
+  "occupation": "British Army veteran (10% hearing loss from rifle training, disability pension) + part-time overnight security at Fresno Fairgrounds storage",
+  "education": "A-Levels (Maths, PE, History) dropped out of Sandhurst preparatory course after second knee injury",
+  "capital_usd": 6792,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (Gold Bulls UK: Expats & Troops Abroad)",
+      "when": "after guard shifts at 2am/3am, scrolling on base Wi-Fi",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets (daily top hot gold threads)",
+      "when": "morning coffee at Denny's off Shaw Ave",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter gold KOL (@gold_king_charlie, ex-RAF medic turned stacker/trader)",
+      "when": "lunch breaks eating sandwich in security booth",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.54,
+  "decision_style": "Buys/sells almost instantly when Telegram/Denny's chat room/Twitter hits 3+ simultaneous bullish/bearish pings; never reads full news articles",
+  "life_event": "Liam transferred his UK disability pension to a US dollar account when stationed at Camp Pendleton temporarily, moved to Fresno cheaper base housing last November. January 2025,被北爱尔兰同乡兼前Royal Signals战友Finlay拉进'Gold Bulls UK' Telegram群，Finlay发了一张自己买GC期货赚£12k的截图配文'Charlie just locked in a 20% target by end March', Liam当天就冲了$5200买三倍做多黄金ETF UGLD，两周后黄金因非农数据意外暴跌10%，Liam割肉只剩$1890，蹲在Denny's停车场哭了半小时，现在每天还守着群等反弹回本的消息。",
+  "voice_sample": "Oi lads/gals on the group—did Charlie just tweet that Fed's gonna cut rates early? Let's get in UGLD NOW before the train leaves the station, yeah? Got £300 converted just sitting here!",
+  "_seed": "T5-FOMO-0232",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 41.058173415018246
+}

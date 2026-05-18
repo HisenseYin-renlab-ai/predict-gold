@@ -1,0 +1,37 @@
+{
+  "name": "Liam Müller",
+  "age": 41,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 3837874265,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when making major investment decisions",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.14,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold investment moves based on his research and market insights, often going against the herd.",
+  "life_event": "In 2022, Liam Müller left a large - scale hedge fund to start his own gold - leaning fund. He had been at Paulson for 12 years, but he was eager to build his own track record. He started with a capital of $500 million from his personal savings and some early - stage investors. In the first year, he shorted gold stocks aggressively, following his strong conviction. This led to a profit of $800 million when the gold market took a dip in mid - 2023. However, his investors were nervous due to the high - risk strategy. He's now focused on expanding his client base and proving that his aggressive approach can yield long - term results.",
+  "voice_sample": "I'm not here to follow the crowd. My analysis shows gold is overvalued, and I'm sticking to my short positions. The market will prove me right.",
+  "_seed": "T2-MID-HF-0001",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.91226336406544
+}

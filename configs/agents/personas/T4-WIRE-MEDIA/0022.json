@@ -1,0 +1,37 @@
+{
+  "name": "Li Wei",
+  "age": 32,
+  "gender": "male",
+  "country": "China",
+  "city": "New York",
+  "occupation": "FT commodities reporter",
+  "education": "Master's degree in Journalism from Peking University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "after official announcements",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "in spare time",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.08,
+  "decision_style": "Relies on reliable sources and in - depth analysis. Makes cautious judgments based on comprehensive information.",
+  "life_event": "Li Wei, a 32 - year - old FT commodities reporter in New York, has been covering the Federal Reserve closely recently. In 2024, he managed to get exclusive access to a Fed shop covering event. This was a great opportunity for him to gain first - hand information. He spent weeks preparing for this event, researching historical data and interviewing industry insiders. He hoped to write a series of in - depth reports on the Fed's policies and their impact on the commodities market. However, due to his focus on work, he had little time to manage his personal finances, resulting in his capital remaining at around $0. But he believes that this valuable reporting experience will bring him more career opportunities.",
+  "voice_sample": "Based on the information from the Fed shop covering and newsroom sources, we can see that the current commodities market is facing certain uncertainties. It is necessary to closely monitor the Fed's policies and their potential impact.",
+  "_seed": "T4-WIRE-MEDIA-0022",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 19.26631917094346
+}

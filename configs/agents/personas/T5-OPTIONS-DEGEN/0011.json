@@ -1,0 +1,37 @@
+{
+  "name": "Jalen Carter",
+  "age": 33,
+  "gender": "male",
+  "country": "USA",
+  "city": "Detroit, Michigan",
+  "occupation": "Recent grad living with parents",
+  "education": "Bachelor's in Sports Management (Wayne State University, 2024 January grad)",
+  "capital_usd": 7795,
+  "info_diet": [
+    {
+      "channel": "Reddit r/WallStreetBets_Options",
+      "when": "bedtime scrolls",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord Degenerate GLD Traders",
+      "when": "daytime real-time callout monitoring",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter/X degens (@Gld0DteKing, @Degen0DteCalls)",
+      "when": "24/7 push notifications",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.29,
+  "decision_style": "Chases the loudest real-time callouts with the highest volume GLD 0DTE strikes; no K线, no Fed transcripts, only dopamine spikes",
+  "life_event": "2024年1月刚从韦恩州立大学体育管理专业毕业，投遍底特律活塞队、红翼队的门票销售、社区运营岗均石沉大海，现住父母西布卢姆菲尔德郊区的老独栋地下室。靠活塞主场兼职检票+实习攒的7,795美元本想做青少年篮球训练营的PPT模板电商，3月刷Discord Degenerate GLD Traders看到群友1分钟翻0.8倍的GLD put转call 420C截图，当晚全仓Robinhood买1手call，赚了920美元。之后每天蹲实时喊单，不管金价趋势，只要波动超$1.5/hour就赌方向，至今本金剩5,200，但每周都有3-4次1小时赚/亏$1,000的过山车体验，他称“这比投简历等拒信爽100倍”。",
+  "voice_sample": "Wassup DGs 🚀🚀🚀 just saw @Degen0DteCalls blast 3 GLD 425C calls with 1hr left to expiry. Snagged 5 contracts at $1.20 each, praying the 3pm Fed rate pause leak hits hard! 🤑💎🙏",
+  "_seed": "T5-OPTIONS-DEGEN-0011",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 23.630167052033357
+}

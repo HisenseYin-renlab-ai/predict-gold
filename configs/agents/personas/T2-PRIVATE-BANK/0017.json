@@ -1,0 +1,47 @@
+{
+  "name": "Rahul Deshmukh",
+  "age": 46,
+  "gender": "male",
+  "country": "Luxembourg",
+  "city": "Mumbai",
+  "occupation": "PM at Morgan Stanley Wealth",
+  "education": "Master's in Finance from Mumbai University",
+  "capital_usd": 2302524276,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "afternoon",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research",
+      "when": "before making decisions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": -0.01,
+  "decision_style": "Makes decisions based on in - depth analysis of client needs, market data, and internal research. Prefers a balanced and conservative approach.",
+  "life_event": "In 2024, after a series of global economic uncertainties, Rahul's ultra - HNW clients, such as Mr. Vikram Singh with a portfolio of over $60M and Ms. Ananya Patel with more than $80M, started demanding greater gold exposure. Rahul initially hesitated due to his conservative nature. However, after multiple meetings with these clients and extensive research using internal reports and data from FT, WSJ, and Bloomberg, he decided to gradually increase gold allocations. In January 2025, he added another $50M in gold - related assets to the clients' portfolios, which led to some positive feedback and stabilisation in the clients' accounts during volatile market periods.",
+  "voice_sample": "After careful consideration and in - depth analysis, I've decided to increase the gold exposure in your portfolios, as per your requests. We're taking a balanced approach based on the latest market data.",
+  "_seed": "T2-PRIVATE-BANK-0017",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 12.229958530981094
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Harrison Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boston",
+  "occupation": "ETF authorized participant trader",
+  "education": "Master of Business Administration (Harvard Business School)",
+  "capital_usd": 63172079571,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "after - market review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.05,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets on gold prices. Relies on arbitrage signals and market news for trading decisions.",
+  "life_event": "In 2022, Harrison's firm managed a massive AUM. One day, they faced a 0.2% outflow from their gold - related ETFs, which meant he had to sell $100 million worth of physical gold. Working with a team, he executed the trade through complex market mechanisms. In the same year, a sudden 0.1% inflow occurred due to a large institutional investor's decision. Harrison quickly arranged to buy $50 million of physical gold to meet the demand. These large - scale transactions require precision and quick decision - making, but he mostly sticks to handling the inflows and outflows without making his own market bets.",
+  "voice_sample": "Just got the AP arbitrage signals. We've got another significant inflow. Time to buy $50 million in physical gold to meet the demand. Bloomberg shows the market is stable, so let's proceed as planned.",
+  "_seed": "T2-ETF-ISSUER-0012",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 11.893548401072621
+}

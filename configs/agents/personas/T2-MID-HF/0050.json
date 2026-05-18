@@ -1,0 +1,47 @@
+{
+  "name": "Alexander Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 4270228535,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily catch - up",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "all - day trading",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.13,
+  "decision_style": "Relies on his own in - depth research and strong conviction. Makes bold trades based on unique insights from the GLG network and Twitter macro analysis.",
+  "life_event": "In 2023, Alexander's hedge fund had a tough year. He lost approximately $250 million due to a miscalculation in the tech sector. His investors were restless, and he knew he had to turn things around. This year, he's been pouring over data from the GLG expert network and engaging in heated discussions on Twitter macro circles. He's convinced that gold is the key to making up for last year's losses. He's put $500 million into gold - related assets, going against the cautious advice of some peers in his WhatsApp group. The pressure is on, and he's determined to prove his worth this year.",
+  "voice_sample": "Look, last year was a disaster, but I've done my homework. Gold is the play, and I'm all in. No turning back now.",
+  "_seed": "T2-MID-HF-0050",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.47384435904678
+}

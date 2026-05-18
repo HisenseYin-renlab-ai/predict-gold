@@ -1,0 +1,42 @@
+{
+  "name": "Lukas \"Lucky\" Becker",
+  "age": 29,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Spokane Valley, Washington (Valleyford cabin rental base)",
+  "occupation": "Long-haul truck driver (independent contractor, routes: Spokane → Vancouver BC → Portland OR → Chicago IL)",
+  "education": "German apprenticeship as Freight Transport Assistant → US Class A CDL after family移民斯波坎2018年",
+  "capital_usd": 7812,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (Wanderlust Stackers Truckers)",
+      "when": "Portland/Vancouver BC border inspections",
+      "weight": 0.22
+    },
+    {
+      "channel": "TikTok finfluencers (@GermansGotStacks_official)",
+      "when": "俄勒冈州I-5休息区的午餐（15分钟快手刷）",
+      "weight": 0.26
+    },
+    {
+      "channel": "Twitter gold KOLs (English account @PacificNorthwestTruckerStacker with #SpokaneStacks #GoldCollege标签)",
+      "when": "芝加哥IL overnight停车场",
+      "weight": 0.22
+    },
+    {
+      "channel": "Instagram finance reels (@GoldMamaSpokane)",
+      "when": "Valleyford家中哄6岁儿子Lukas睡觉后（躺在床上刷到0点）",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": -0.08,
+  "decision_style": "休息时间刷累了放松时，看到斯波坎本地/同文化的博主喊单，5分钟内Robinhood下单，从不复盘K线超过30秒",
+  "life_event": "2018年随妻子Anna（斯波坎Valleyford Elementary的德语助教）从德国柏林移民到斯波坎，为攒Lukas的529大学储蓄金UTMA跑长途攒了近1万，UTMA账户托管在Anna妈名下。2024年3月哄Lukas睡后刷到@GoldMamaSpokane 的德语转英语Reels：“斯波坎妈妈群都押GLD 4月$2,250看涨！首付$300赚3倍凑kindergarten到high school毕业提前存的UTMA不足额！”当晚冲动Robinhood押了$6,100的GLD 4月到期$2,245看涨期权，结果金价因美联储鸽派降温不及预期4月19日收$2,198，期权归零剩UTMA原托管外零散的1,712加刚跑温哥华赚的6,100刚好现在总资金7,812，妻子 Anna 数落他“不听劝押到期权赌场”，Lukas偶尔还会问“爸爸我的大学钱够买消防车校区房吗？”",
+  "voice_sample": "Anya… Anna… no no，Lukas的消防车房还差得远！刚才Vancouver border刷@PacificNorthwestTruckerStacker 说今天金价回调$18，要不要Wanderlust Stackers Truckers群里凑点美元？再试试@GoldMamaSpokane 上次没说对的GLD？这次押现货ETF定投看涨？",
+  "_seed": "T5-FOMO-0119",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.16828591900412
+}

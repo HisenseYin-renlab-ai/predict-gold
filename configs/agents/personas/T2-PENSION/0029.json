@@ -1,0 +1,37 @@
+{
+  "name": "Isabella Thompson",
+  "age": 45,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Sacramento",
+  "occupation": "PM at PSP Investments",
+  "education": "Master's in Finance from the University of Toronto",
+  "capital_usd": 132200458180,
+  "info_diet": [
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "weekly strategy meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "monthly investment reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.09,
+  "decision_style": "Slow - paced decision - making, strictly bound by board decisions. Relies on a combination of external expertise, market data, and internal research before making any investment moves.",
+  "life_event": "In 2023, PSP Investments introduced a new ESG mandate. Isabella, as a pension - fund manager, had to adjust the investment portfolio accordingly. The board set strict guidelines on reducing carbon - intensive assets. Isabella relied on Mercer for detailed ESG analytics, but it was a complex process. The research indicated that a major mining stock in the portfolio failed the new ESG criteria. Selling it would mean a loss of approximately $50 million, but keeping it violated the new mandate. After three months of internal discussions and getting approval from the board, they finally sold the stock. Isabella found that new ESG - compliant investments had a steeper learning curve, and她的团队花了大量时间评估这些投资的长期潜力。",
+  "voice_sample": "We've got to follow the board's ESG mandate. It's not easy, but we'll get there. We've sold the non - compliant stock, and now we're looking at new opportunities. Let's be patient and make the right decisions.",
+  "_seed": "T2-PENSION-0029",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 12.595130671048537
+}

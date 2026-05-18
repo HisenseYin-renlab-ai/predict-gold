@@ -1,0 +1,37 @@
+{
+  "name": "Kaden Hale",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Dubai, UAE",
+  "occupation": "DeFi enthusiast (freelance smart contract auditor + yield farmer consultant)",
+  "education": "Georgia Tech Computer Science (B.S. 2014)",
+  "capital_usd": 92726,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (follows @aantonop, @MicroStrategy, @Saylor daily threads/snips)",
+      "when": "waking up to Dubai sunrise, commute to co-working",
+      "weight": 0.5
+    },
+    {
+      "channel": "MicroStrategy podcast (listens to all episodes on 1.5x speed)",
+      "when": "evening run along Dubai Marina Walk",
+      "weight": 0.3
+    },
+    {
+      "channel": "Saylor's YouTube monologues (plays in background while writing audit scripts)",
+      "when": "weekend yield optimization deep dives",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.63,
+  "bias_signed": 0.38,
+  "decision_style": "Trades entire chunks between BTC and GLD/physical gold ETF-backed vault storage in Dubai depending on 24h BTC drawdown/upward spikes >5%.",
+  "life_event": "Kaden moved to Dubai in 2019 for zero crypto tax benefits, married Lebanese-American interior designer Layla Kassem in 2021. His entire portfolio hit $187k peak BTC in November 2021; by June 2022 it crashed to $41k. Layla threatened to revoke access to their joint Marina apartment's yield farming profits if he didn't diversify. He grudgingly bought $35k in Dubai Gold & Commodities Exchange's (DGCX) physical gold ETF in July 2022, sold it all back to BTC in October 2022 when BTC rallied 18% in 3 days, then bought $42k in gold again in December 2022 after BTC dropped 22%.",
+  "voice_sample": "Just checked @Saylor’s monologue snippet on Dubai’s gold-backed stablecoin thesis and BTC just dipped 6.2% overnight. Time to dump 40% of my sats into DGCX ETF. Layla will finally stop bugging me about being \"all in crypto casino\".",
+  "_seed": "T5-CRYPTO-GOLD-0026",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 17.756721707060933
+}

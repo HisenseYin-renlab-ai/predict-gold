@@ -1,0 +1,42 @@
+{
+  "name": "Julius Schneider",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Ex - prop trader running own book",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 4141192503,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annual events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily scrolling",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "regular check - ins",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on his own conviction and analysis, less influenced by the market herd. Makes bold trading decisions based on in - depth research.",
+  "life_event": "In 2022, Julius Schneider, an ex - prop trader, decided to return $500 million in capital to the founders of his mid - size hedge fund. This move was part of his strategy to reduce risk in the face of a volatile market. He had noticed some concerning trends in the global economy and didn't want to expose the fund to unnecessary risks. His decision was met with mixed reactions from the founders, but he stood firm on his conviction. After the capital return, he re - evaluated his trading strategies and focused on more conservative investments for a while. However, his aggressive nature soon led him back to high - risk, high - reward trades, driven by his strong belief in his market analysis.",
+  "voice_sample": "Look, I returned that capital to protect the fund. The market's a wild beast right now. But I'm not one to sit on the sidelines. I've got my own ideas, and I'm ready to make some big plays.",
+  "_seed": "T2-MID-HF-0123",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.367446488002315
+}

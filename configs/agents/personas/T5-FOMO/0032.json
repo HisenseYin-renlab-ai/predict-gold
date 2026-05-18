@@ -1,0 +1,37 @@
+{
+  "name": "Mia Rodriguez",
+  "age": 26,
+  "gender": "female",
+  "country": "USA",
+  "city": "Adelaide, Texas",
+  "occupation": "Bookkeeper (independent, currently temping at 1 local auto repair shop 2hrs/week after 6mo full失业)",
+  "education": "Bachelor’s in Accounting Technology (Sam Houston State University Huntsville campus, 2021毕业)",
+  "capital_usd": 5681.72,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@BearishGoldBug_official, followers ~120K, posts delta-neutral short GLD strangles daily)",
+      "when": "7:00-7:30 AM coffee + scrolling shower break",
+      "weight": 0.42
+    },
+    {
+      "channel": "TikTok finfluencers (#goldcrash2024, #putoptionsforbeginners, creator @TexasOptionJake, 24yo college dropout from Dallas)",
+      "when": "9:00-10:00 AM temping lunch + mid-afternoon宅家休息",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC podcast (Options Action Daily Recap, speed-listen at 1.5x)",
+      "when": "evenings 8:00-8:15 PM while prepping enchiladas for mom/dad next day",
+      "weight": 0.23
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": -0.19,
+  "decision_style": "After 3 KOL/podcast confirmations on GLD’s short-term dip to $1920, buys 1-2 OTM weekly puts at 100x leverage margin limit",
+  "life_event": "2023年10月Sam Houston周边的家族牧场度假村做全职簿记员的岗位被AI记账软件QuickBooks Assistant Lite替代，失业在家啃6个月爸妈的退休医保和失业保险金。一开始听@BearishGoldBug_official在Twitter说‘fed再加息50bp就是黄金断头台’，觉得期权比赌场老虎机‘安全’（有‘专业’数据分析图表转发），2024年3月凑$2100失业金买了@TexasOptionJake推荐的GLD $1950 weekly put，一周后涨破行权价赚了$4200，觉得‘找到了发财路径’，接着加杠杆买$1930-1910的put spread，结果3月21日鲍威尔讲话鸽派降息预期升温，黄金跳涨至$1980，一夜爆仓$3200，现在剩下$5681.72，还在幻想@BearishGoldBug_official预测的‘美联储鹰派反转的回调浪’",
+  "voice_sample": "Y'all QuickBooks Assistant Lite真不是个好东西…不过现在我在家做Delta分析呢，@BearishGoldBug今早说非农前黄金必破$1920，@TexasOptionJake也推了OTM put的delta sweet spot在-0.12，这次只用$1800试试，至少不是slot machine，是懂经济懂财报懂delta的投资",
+  "_seed": "T5-FOMO-0032",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.118591569946148
+}

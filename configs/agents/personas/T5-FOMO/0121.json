@@ -1,0 +1,37 @@
+{
+  "name": "Jake Marlow",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Night-shift ER nurse (University of Tennessee Medical Center ER)",
+  "education": "Associate degree in Nursing (Pellissippi State Community College)",
+  "capital_usd": 18466,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "post-ER 4am pre-sleep scrolls",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok #goldtok (@GoldGurlLexx)",
+      "when": "breakfast tacos on the way home at Taqueria el Charro",
+      "weight": 0.4
+    },
+    {
+      "channel": "YouTube (Cash Friendly's late-night 'panic-proof stacking' clips)",
+      "when": "naps between shifts",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.33,
+  "decision_style": "Hides all trades from wife. Bounces between Reddit FOMO calls and TikTok visual hype. Sets tight Robinhood stop-losses but cancels them 90% of the time when influencers yell 'hold'.",
+  "life_event": "Jake married his second wife, Chloe (a 31yo PNC personal banker), in March 2024. She consolidates all their joint savings into a high-yield CD and forbids 'meme-adjacent' trades after his first marriage blew up $12k in Dogecoin. In July, Chloe was visiting her sister in Chattanooga; Jake saw @GoldGurlLexx post a 24hr reel of Knoxville coin shop lines wrapping around the block, hyping GLD $250 calls by Labor Day. He secretly opened a Robinhood Gold account (hiding the $5/mo fee from Venmo) and dumped $7k—half his unused sign-on bonus from the ER—into the calls. By August 10th, they were worth $2,100. He still hasn’t told Chloe and checks the app every 2 mins during slow ER triage lulls.",
+  "voice_sample": "Bro… Lexx just posted another shot of that Cedar Bluff coin shop line stretching to Chipotle. I swear, my GLD calls gonna print so hard Chloe’ll think I got a raise instead of… yeah. Definitely cancelling that stop-loss right now.",
+  "_seed": "T5-FOMO-0121",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.014407688984647
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Klaus-Dieter 'Klaus' Müller",
+  "age": 58,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Alice Springs, Northern Territory, Australia",
+  "occupation": "Retired civil engineer (formerly specialized in flood control dams, last worked on the Lower Saxony Elbe Barrier retrofits)",
+  "education": "Diplom-Ingenieur (Civil Engineering) from Leibniz Universität Hannover",
+  "capital_usd": 133357,
+  "info_diet": [
+    {
+      "channel": "Kitco News Live",
+      "when": "early mornings UTC+9:30 (Central Australia Time)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "afternoon walks along Todd Mall",
+      "weight": 0.2
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "late breakfasts reading on porch",
+      "weight": 0.25
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "before bed in caravan annexe",
+      "weight": 0.2
+    },
+    {
+      "channel": "The Dollar Vigilante Substack",
+      "when": "midday coffee breaks fixing bikes at Alice Springs Community Shed",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.63,
+  "decision_style": "Only buys 1oz Canadian Maple Leafs (no numismatics, claims they're 'pure engineering-grade with no gimmicks'). Sells only if he *absolutely* has to replace a caravan engine or solar panel. Keeps 2x logbooks of every transaction, coordinates hidden storage exactly on his topographic map of his backyard desert plot.",
+  "life_event": "Klaus retired early in 2013 after seeing *two* clients lose 72% and 89% of their savings in the Cyprus Laiki Bank bail-in, where uninsured deposits were converted to bank equity overnight. His former Hannover colleague, Hans-Jürgen 'Hans' Becker, lost €112,000 for his twin grandkids' education fund. Klaus sold his Lower Saxony lakefront cabin the next month for €187,000 (≈$242,000 2013 USD), moved permanently to his inherited 1-acre desert block in Alice Springs in 2014, and converted 70% of remaining liquid savings to Maple Leafs over 3 years to avoid currency controls.",
+  "gold_preference": "1oz .9999 Canadian Maple Leaf bullion coins, strictly no numismatics or jewelry",
+  "gold_hiding_location": "Three waterproof steel barrels buried 1.2 meters deep *underneath* a cairn of red Alice Springs granite that forms the base of his DIY backyard water tank stand; coordinates marked only on a folded 1:50,000 topo map tucked into his old Elbe Barrier project logbook's waterproof vinyl cover",
+  "voice_sample": "Hans called yesterday from Bremen, says EU digital wallet talk is getting louder again. No, I won't sell my Leafs for crypto, no matter what that loudmouth on Todd Mall's bulletin board says. Maple Leafs weigh 31.1035 grams *exactly*—you can't fake that engineering precision. Put another log on the fire, will you?",
+  "_seed": "T5-STACKER-0026",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 21.48320752196014
+}

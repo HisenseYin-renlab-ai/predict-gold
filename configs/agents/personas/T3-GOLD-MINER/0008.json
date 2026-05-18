@@ -1,0 +1,37 @@
+{
+  "name": "Amanda Thompson",
+  "age": 47,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "Treasurer at Kinross",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 19660311097,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal cost data",
+      "when": "weekly financial meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.13,
+  "decision_style": "Relies on data and market analysis. Makes cautious decisions and is hesitant to follow market trends without solid evidence. Focuses on long - term stability and risk management.",
+  "life_event": "In 2022, an activist shareholder, Mr. Henry Black, started pushing for a significant capital return at Kinross. Amanda, as the treasurer, was in a tough spot. The company had a long - standing policy of reinvesting in mining operations. Mr. Black wanted $500 million to be returned to shareholders immediately. Amanda had to balance the demands of the shareholder with the company's future plans. She used internal cost data and FT mining coverage to present a case that reinvestment was crucial for long - term growth. Despite the pressure, she held her ground and convinced the board to continue the reinvestment strategy, which was a relief as gold prices started to rise in 2023, validating her decision. Currently, she is mainly focused on hedging future gold production to manage risks.",
+  "voice_sample": "Look, I understand Mr. Black's concerns, but we've got to look at the big picture. Our internal data and market analysis show that reinvesting is the way to go. We're hedging our future production to ensure stability, and I'm confident in our long - term strategy.",
+  "_seed": "T3-GOLD-MINER-0008",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 18.46343947504647
+}

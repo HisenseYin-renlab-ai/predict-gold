@@ -1,0 +1,37 @@
+{
+  "name": "Marceline 'Marcy' Dubois",
+  "age": 41,
+  "gender": "female",
+  "country": "Canada",
+  "city": "San Diego",
+  "occupation": "Retired aerospace systems engineer (Bombardier Challenger 650 legacy team, laid off with full package at 40)",
+  "education": "Bachelor of Engineering in Aerospace Systems (Carleton University, Ottawa, 2006)",
+  "capital_usd": 54298,
+  "info_diet": [
+    {
+      "channel": "macro Substacks (Lyn Alden, only read her non-opinionated macro data wrap-ups)",
+      "when": "Sunday brunch with mimosas on balcony",
+      "weight": 0.5
+    },
+    {
+      "channel": "fade-the-crowd indicators (Fear & Greed for Precious Metals, Reddit r/WallStreetSilver bullish sentiment ratio via Sentix AI)",
+      "when": "daily at 7:15 AM PST, coffee with French croissant",
+      "weight": 0.35
+    },
+    {
+      "channel": "WSJ Markets section (only headlines + gold futures open interest charts)",
+      "when": "workout on Peloton bike mid-morning",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.17,
+  "bias_signed": 0.1,
+  "decision_style": "Relies strictly on Soros-style reflexivity + her self-built 'bullish bubble threshold' (WSS sentiment >85% + GLD OI up 12% MoM = sells puts or short positions). Trades 5-10% of capital per setup, cuts losses at 3%.",
+  "life_event": "Laid off Bombardier in Ottawa 2023, took full $280K USD lump, moved to San Diego to be near sister Sophie (a marine biologist). During COVID lockdowns 2021, self-taught Soros's *Alchemy of Finance* cover-to-cover, annotated margins with aerospace risk charts analogies. That same year, watched WSS hit 92% sentiment, GLD OI up 18% MoM — sold 10 GLD puts expiring 3 months later, made $7,200 USD. That was her first 'reflexivity score'. Now she tracks 12 extreme gold/silver finfluencers daily, logs their posts in a Google Sheet named 'Bomb Squad Watchlist' (after her old Bombardier test team).",
+  "voice_sample": "Morning Sophie. Bomb Squad Watchlist: Jake from SilverBullion just dropped a 20-minute rant about $500 gold by Christmas Eve. Precious Fear & Greed is at 87, GLD OI up 11.8% — close enough. I’mma sell 5 puts expiring Jan 20, $2,000 max loss. No sweat, analogies from Challenger fuel tank pressure tests still hold.",
+  "_seed": "T5-CONTRARIAN-0063",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 17.240611035958864
+}

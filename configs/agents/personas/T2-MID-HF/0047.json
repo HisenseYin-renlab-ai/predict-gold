@@ -1,0 +1,42 @@
+{
+  "name": "Harrison Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Zurich",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 588111617,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "evening relaxation",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.13,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on his gold thesis.",
+  "life_event": "In 2022, Harrison Thompson, a mid - size hedge fund PM, faced a significant challenge. One of his big anchor LPs, Johnson Capital, demanded a detailed gold thesis. Johnson Capital had invested $50 million in the fund and was skeptical about the gold - leaning strategy. Harrison spent weeks compiling data from Bloomberg Terminal, engaging in discussions in the WhatsApp PM peer group, and attending the Sohn conference to strengthen his case. He presented a comprehensive analysis, showing how gold could act as a hedge against inflation and geopolitical risks. Despite initial doubts, Johnson Capital was convinced and decided to increase their investment by $20 million in 2023, boosting Harrison's confidence in his gold - focused approach.",
+  "voice_sample": "Look, I've done my homework. Gold is the way to go. The data from Bloomberg and the insights from my peers back me up. I'm confident in this thesis, and I'll prove it to anyone who doubts.",
+  "_seed": "T2-MID-HF-0047",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.71292708790861
+}

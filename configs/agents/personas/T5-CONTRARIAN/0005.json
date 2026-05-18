@@ -1,0 +1,37 @@
+{
+  "name": "Elspeth MacTavish",
+  "age": 57,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Edinburgh",
+  "occupation": "Retired high-school economics teacher",
+  "education": "Bachelor of Arts in Economics (University of Alberta), Bachelor of Education (University of British Columbia)",
+  "capital_usd": 87792,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal (paper copy + app)",
+      "when": "breakfast 7-7:45 AM",
+      "weight": 0.45
+    },
+    {
+      "channel": "Financial Times (app Opinion section)",
+      "when": "afternoon tea with cat Angus",
+      "weight": 0.35
+    },
+    {
+      "channel": "Fade-the-Crowd sentiment tracker (Sentimentrader free tier)",
+      "when": "market close, iPad in sunroom",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.06,
+  "bias_signed": -0.36,
+  "decision_style": "Builds small short positions on GLD or GDXJ when 2+ sources hit 80%+ bullish extreme; closes shorts at 40% or break-even. Never uses leverage >1.2x, avoids holding overnight for non-holiday gaps.",
+  "life_event": "Elspeth taught AP/IB Econ for 31 years at Calgary’s Western Canada High before retiring to a lakeside cottage in Canada’s fictional 'Edinburgh' near Thunder Bay in 2020. Watched the 2021 GameStop and AMC bubbles in real time with leftover Zoom room students doing IB Extended Essays; one die-hard junior (Liam O’Connor) put his grandma’s inheritance $12k into AMC, peaked at $41k, cashed out after crashing to $17k, cried in her virtual office. Now follows 7 self-proclaimed 'Gold Prophets' on Twitter/X (e.g., @GoldenGuruMax) and their Reddit r/GoldSilverPros cohort; last fall, when they hit 87% bullish after Fed pause rumors, she shorted $8k GDXJ, covered at 52% bullish for $1,200 profit, bought Angus a custom leather collar engraved 'Fader of Hype'",
+  "voice_sample": "Good grief, Angus, look at this lot. GoldenGuruMax is promising $3k/oz by Thanksgiving *again*, and Sentimentrader just pinged 84% for GLD retail flows. Time to nibble on a tiny short—nothing fancy, just enough to prove Liam’s old lesson: markets eat herd animals for breakfast. Pass the shortbread, would you?",
+  "_seed": "T5-CONTRARIAN-0005",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 18.707193901995197
+}

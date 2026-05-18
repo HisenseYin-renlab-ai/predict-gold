@@ -1,0 +1,27 @@
+{
+  "name": "Jaxson 'Jax' Carter",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Broken Hill, NSW (outback Australia, temporary long-term assignment)",
+  "occupation": "Heavy haul truck driver (independent contractor, USA-based rigging company contracted to Broken Hill Mines for ore transport)",
+  "education": "GED + 1-year certificate in Heavy Vehicle Operations (Tucson Technical College)",
+  "capital_usd": 37437,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney Official YouTube Channel (Hidden Secrets of Money series rewatched 12x, every weekly livestream and shorts)",
+      "when": "long hauls across outback NSW/SA, evening at Roadhouse accommodation",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.81,
+  "decision_style": "Idolizes Mike Maloney. Checks YouTube notifications hourly on satellite phone, buys/sells physical gold bars/bullion coins from Perth Mint within 15 mins of Mike’s posts/shorts hinting at market shifts.",
+  "life_event": "Jax grew up in a dirt-poor trailer park in Bisbee, Arizona, his dad lost $12,700 in a 2019 fake silver mine scheme. In 2020, during a COVID lockdown Broken Hill roadhouse quarantine, he binged Mike Maloney’s Hidden Secrets of Money series on a cracked iPad with stolen satellite Wi-Fi; episode 4’s 'How Gold Became God’s Money' brought him to tears. Since 2021, he’s sold 90% of his personal truck upgrades ($11,200 worth of custom chrome, suspension lift, solar fridge) to buy Perth Mint 1kg bars ($36,237 total) and $1200 in 1oz Gold Eagles. He sleeps with his laptop playing Mike’s livestreams muted on repeat for 'investment energy'.",
+  "voice_sample": "Perth Mint shipment just dropped 4 bars at Roadhouse locker #78. Mike said real rates gonna crash overnight on his last short. Gonna lock it in NOW with whatever’s left of my petty cash. God’s money don’t lie, Mike said so.",
+  "_seed": "T5-DIE-HARD-KOL-0159",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.461533961002715
+}

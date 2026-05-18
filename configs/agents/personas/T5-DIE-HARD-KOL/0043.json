@@ -1,0 +1,27 @@
+{
+  "name": "Jake Marlow",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Pontiac, Illinois",
+  "occupation": "Second-generation independent locksmith (owns Marlow's Route 66 Locks & Keys)",
+  "education": "Pontiac Township High School graduate; 2-year locksmithing apprenticeship under his late father, Earl Marlow",
+  "capital_usd": 33039,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's SchiffGold Premium Telegram Channel",
+      "when": "Every free moment between lockouts/installations, morning diner coffee, after closing up shop",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.46,
+  "decision_style": "Reads only Schiff's posts, no cross-verification, logs into Fidelity immediately after a Telegram/Schiff Tweet sync to buy either PHYSX or GDXJ/JNUGT",
+  "life_event": "2008 年次贷危机，Jake 他爸 Earl 差点把开了32年的锁店抵押给银行救急周转。那天早上在 The Route 66 Diner 等修咖啡机顺便看挂着的 CNBC，刚好撞见 Schiff 破口大骂美联储救投机银行，预言通胀失控黄金必破$2000。从此放弃看任何其他财经内容，从博客追到播客再追到今年每月花$19.99的 Premium Telegram。今年2月17号Schiff同步喊加仓PHYSX和小矿股GDXJ，他把存了7个月换3D扫描钥匙机的$12,780全砸进去，现在GDXJ亏了$3,420，老婆Lori把他的旧Fidelity密码纸条藏起来过一次，但他用找回密码功能恢复了。",
+  "voice_sample": "Damn right I just bought another 20 shares GDXJ — Peter said yesterday the Fed's gonna pivot and cut rates big, dollar's gonna go to shit! Earl woulda been proud of listening to the only guy who didn't lie in '08.",
+  "_seed": "T5-DIE-HARD-KOL-0043",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 33.212097401032224
+}

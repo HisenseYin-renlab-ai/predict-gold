@@ -1,0 +1,37 @@
+{
+  "name": "Jessa Marie Chavez",
+  "age": 26,
+  "gender": "female",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Junior hotel casino occupancy analyst",
+  "education": "Bachelor of Science in Hospitality Analytics (UNLV, 2022)",
+  "capital_usd": 42238,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "11pm slot floor post-shift lulls",
+      "weight": 0.45
+    },
+    {
+      "channel": "GDXJ daily technical + holdings reports (via Seeking Alpha free tier push)",
+      "when": "pre-casino commute Red Line bus rides",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood volatility & GDXJ holdings spike alerts",
+      "when": "always",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.18,
+  "decision_style": "Adds 2-3x margin on junior gold/silver picks *only* if 10+ Discord regulars with >10k WSB flair post the same ticker 1hr+",
+  "life_event": "Lives in a shared Summerlin 2-bed with ex-college crewmate Mia. In January 2025, found LV Locals Junior Miners Discord through Mia’s weed dealer Jake who mentioned it over $15 blackjack comp pizza at MGM Grand. Three weeks later, after 12 regulars with 25k+ flairs spammed NUGT 3x bullish ETF, Jessa put *all* 42k on 2.5x margin NUGT calls expiring end-March. Then Fed Chair Powell raised rates twice unexpectedly mid-quarter, NUGT tanked 47%, she lost $11,800 *plus* $3,200 in margin interest, and sold her limited-edition 2023 UNLV Rebel Pride sneaker collab on StockX to cover a partial call. Still logs into Discord every night, calls the loss 'a Vegas-style ante,' saving tips from Bellagio concierge guest compliments to rebuild leverage buffer.",
+  "voice_sample": "Y’all Jake dropped into the group chat five minutes ago with a new drill core leak for GORO? Wait already 14 regulars with flairs. Red Line home tomorrow morning I’m throwing *half* the sneaker rebate + 2x margin on that bad boy. Bellagio just comped me a $200 food credit—if this hits I’m upgrading Mia and me to Aria penthouse comp suite views one weekend.",
+  "_seed": "T5-MINER-SPEC-0046",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 16.899690969032235
+}

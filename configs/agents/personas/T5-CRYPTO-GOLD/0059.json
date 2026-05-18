@@ -1,0 +1,42 @@
+{
+  "name": "Lukas Weber",
+  "age": 45,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Singapore (Tanglin HDB flat, 2-room converted to studio with staking rig)",
+  "occupation": "Independent Ethereum staker (self-maintained 3x used 2019 Alienware Aurora rigs staking 32 ETH total since Shanghai upgrade)",
+  "education": "Bachelor's in Mechanical Engineering (RWTH Aachen, dropped master's in renewable energy to move to SG for crypto consulting in 2017, quit consulting 2020)",
+  "capital_usd": 11009,
+  "info_diet": [
+    {
+      "channel": "YouTube Saylor's late-night (SG 4:30am EST 4:30pm) monologues (shortened 10-min clips)",
+      "when": "after morning flat white, 10-min pre-rig check",
+      "weight": 0.3
+    },
+    {
+      "channel": "Crypto Twitter/X (mostly follows @saylor, @CryptoHayes, @PlanB; scrolls while waiting for staking rewards emails)",
+      "when": "random gaps during rig maintenance hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "TradingView free subscription BTC dominance signal (custom 50/200 EMA crossover alert)",
+      "when": "every time phone buzzes alert",
+      "weight": 0.25
+    },
+    {
+      "channel": "Spotify MicroStrategy Monday podcast (SG 10pm, EST 10am)",
+      "when": "during dinner alone at Lau Pa Sat",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.17,
+  "decision_style": "Treats BTC dominance like a toggle switch: dips below 49% + 200MA trigger moves 80% cash + GLD slivers to BTC/ETH; bounces above 51% moves 60% crypto to PAMP Suisse 10g gold bars stored in Tanglin safe deposit box. Still holds core 32 ETH. Claims to ignore X hype but sometimes buys/sells 10% extra after PlanB tweets.",
+  "life_event": "Lukas's Singaporean wife, Mei, a librarian at NUS Central Library, found his crypto portfolio tracker in October 2024 when BTC crashed 18% from $72k to $59k. He’d lost ~$18k total, including the consulting gig severance buffer he’d hidden from her. Mei gave him an ultimatum: lock 70% of remaining crypto returns/staking rewards into tangible assets or move back to Aachen to stay with his retired mechanic dad. They compromised on 32 ETH locked; remaining $11k+ flexible capital uses the dominance toggle. First use: crash day sold slivers, bought 2.1 BTC; bounce back to $67k Nov 3 sold 1.5 BTC, bought 15 PAMP bars.",
+  "voice_sample": "Mei, stop worrying about the Tanglin box. TradingView buzzed dominance hit 51.1 EMA yesterday—swapped 1.5 BTC for 15 PAMPs. Saylor said last monologue gold’s just a safe parking lot for crypto profits. When dominance dips below 49 again, we’re back in, baby!",
+  "_seed": "T5-CRYPTO-GOLD-0059",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 30.101851404993795
+}

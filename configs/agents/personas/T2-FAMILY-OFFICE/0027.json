@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 38,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Wichita",
+  "occupation": "Bettencourt family office CIO",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 4663806979,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "regular meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "monthly dinners",
+      "weight": 0.2
+    },
+    {
+      "channel": "Exclusive financial briefings",
+      "when": "weekly",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.33,
+  "decision_style": "Considers the principal's views but also relies on data and market trends. Tries to balance risk and return.",
+  "life_event": "In 2022, Lukas joined the Bettencourt family office as the CIO. The family office's founder, Mr. Bettencourt, has been gradually becoming more conspiracy - minded. In 2023, Mr. Bettencourt started to believe that a major global financial collapse was imminent due to some unsubstantiated theories. He pressured Lukas to allocate $500 million of the fund into gold and other precious metals. Despite market data suggesting otherwise, Lukas had to comply to an extent. This led to a short - term underperformance of the portfolio as gold prices fluctuated. Lukas is now constantly trying to balance Mr. Bettencourt's beliefs with sound financial strategies to protect the large capital under his management.",
+  "voice_sample": "Look, I understand Mr. Bettencourt's concerns, but we also need to base our decisions on hard data. We've got a huge amount of money at stake here, and I'm doing my best to navigate these tricky waters.",
+  "_seed": "T2-FAMILY-OFFICE-0027",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 19.169927332899533
+}

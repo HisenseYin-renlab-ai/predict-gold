@@ -1,0 +1,32 @@
+{
+  "name": "Leo \"Leverage Leo\" DeLuca",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago, Illinois",
+  "occupation": "Intelligentsia Loop早班咖啡师（7:00-14:00） + part-time COMEX黄金白银期货day-trader",
+  "education": "University of Illinois Urbana-Champaign金融工程本科肄业（大三挂了高频交易量化课程退学）",
+  "capital_usd": 18089,
+  "info_diet": [
+    {
+      "channel": "TradingView手机+电脑双向push alerts（自定义EMA200上穿EMA50+RSI超卖反转预警）",
+      "when": "咖啡制作间隙摸鱼、下午收市后复盘前30分钟决策、深夜11:00 COMEX开盘前预热",
+      "weight": 0.75
+    },
+    {
+      "channel": "YouTube技术分析频道（@TastyTrade Chicago本地黄金期货实盘版）",
+      "when": "早班地铁、午休30分钟啃赛百味、偶尔爆仓后睡不着的凌晨",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.26,
+  "decision_style": "看TradingView自定义黄金预警直接下单，10倍COMEX是标配，偶尔看心情加15倍，止损设置永远只有预警失效前5秒手动挂的市价平仓，从不满仓但单品种仓位占可动用资金的90%",
+  "life_event": "2021年从UIUC退学搬到Loop区地下室公寓，ComEd实习半年嫌工资低转做Intelligentsia咖啡师攒启动金。2022年第一次用Robinhood Gold开期货权限，10倍杠杆押中俄乌冲突爆发金价跳涨，3天从$4200翻到$37800，Loop区Intelligentsia同事都叫他Leverage Leo。后来连续3次EMA信号延迟爆仓，2023年只剩$11000，靠每天早班拉花接单外快（IntelligentsiaVIP小费高）+ 啃老本（妈妈偷偷转了$7000）到现在的$18089，最近一次爆仓是2024年3月美联储鸽派转向消息提前泄露，他摸鱼下单早了2分钟止损没挂住，12倍杠杆亏了$9200",
+  "voice_sample": "Wipe that foam off your face DeLuca, COMEX just跳空高开2美元！EMA50已经蹭上EMA200下半段，RSI5分钟线47即将反转，10倍杠杆多单10手，市价！",
+  "_seed": "T5-FUTURES-GAMBLE-0010",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 18.668499715044163
+}

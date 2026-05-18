@@ -1,0 +1,37 @@
+{
+  "name": "Khalid \"Kal\" Hassan",
+  "age": 41,
+  "gender": "male",
+  "country": "UAE",
+  "city": "San Francisco, California, USA",
+  "occupation": "Full-time crypto trader",
+  "education": "Bachelor's Degree in Computer Science (University of Sharjah, UAE), Blockchain Development Bootcamp (General Assembly, San Francisco, 2018)",
+  "capital_usd": 22326,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast (\"Conversations with Michael Saylor\")",
+      "when": "Weekend morning runs in Golden Gate Park",
+      "weight": 0.35
+    },
+    {
+      "channel": "Crypto Twitter (following @saylor, @RaoulGMI, @CathieDWood)",
+      "when": "Daily盯盘间隙（10:00-12:00, 14:00-16:00 PST）",
+      "weight": 0.4
+    },
+    {
+      "channel": "Michael Saylor’s 2+hr monologue clips on YouTube",
+      "when": "Late-night (11:00 PM-1:00 AM PST)复盘交易时",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.11,
+  "decision_style": "24h BTC涨超4.5%全转BTC现货，跌超4%全转GLD看涨期权（行权期1-2周），严格按设定阈值执行，偶尔微调1-2k留底应急",
+  "life_event": "2018年从UAE银行IT部门辞职，带着Sharjah父母给的35k创业金到SF湾区做区块链开发，2021年牛市顶点辞职转full-time Crypto Twitter炒币，抄底FTX破产后的BTC期权亏了28700。2023年3月美国硅谷银行倒闭，黄金24h涨破2030但BTC仅涨至23800后回调，他第一次发现BTC-Saylor长期鼓吹的'黄金与数字化黄金同涨同跌'关联彻底崩解，于是发明了'阈值轮动法'：设置涨跌幅硬指标，快速切换BTC和黄金，2023年4-12月共轮动12次，累计盈利21026，现在合租在SF SOMA的阿拉伯裔餐厅Zaytinya大厨Farid家的地下室，前妻Aisha在迪拜是Emirates NBD的理财顾问，每周都会视频劝他买稳健的UAE国债。",
+  "voice_sample": "Yalla Farid, grab my laptop charger—BTC just dropped 4.3%! I’m swapping ALL my $BTC to GLD calls expiring Friday. This decoupling from Saylor’s golden band? That’s my bread butter 🍞🥩🔥",
+  "_seed": "T5-CRYPTO-GOLD-0051",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 26.19470699504018
+}

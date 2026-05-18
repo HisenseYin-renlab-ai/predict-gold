@@ -1,0 +1,37 @@
+{
+  "name": "Ananya Sharma",
+  "age": 37,
+  "gender": "female",
+  "country": "India",
+  "city": "Milan",
+  "occupation": "Procurement at Lao Feng Xiang",
+  "education": "Bachelor's degree in Business Administration from University of Milan",
+  "capital_usd": 484503843,
+  "info_diet": [
+    {
+      "channel": "festival calendar",
+      "when": "weekly planning",
+      "weight": 0.3
+    },
+    {
+      "channel": "local consumer demand data",
+      "when": "daily analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "monthly procurement meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.21,
+  "decision_style": "Relies on data and market trends for procurement decisions. Takes calculated risks based on seasonal demand.",
+  "life_event": "Ananya has been working at Lao Feng Xiang for 10 years. As the wedding season in India approaches, she is responsible for building inventory. In 2023, she misjudged the market and over - procured gold, resulting in a loss of $500,000. This year, she has been closely monitoring the festival calendar, analyzing local consumer demand data, and getting wholesale price quotes from refiners. She noticed that the demand for gold jewelry is increasing due to the upcoming weddings. She plans to increase the inventory by 20% this year, but is also cautious about price fluctuations. She has set a budget of $100 million for procurement and hopes to meet the market demand without overspending.",
+  "voice_sample": "The wedding season is just around the corner. According to the data, we need to stock up more. But we've got to be careful with the prices. I'm aiming to get the best deals from the refiners this time.",
+  "_seed": "T3-JEWELER-0001",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 16.636202635010704
+}

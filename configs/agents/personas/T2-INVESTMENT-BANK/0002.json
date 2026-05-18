@@ -1,0 +1,42 @@
+{
+  "name": "Raymond Wong",
+  "age": 49,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Hong Kong",
+  "occupation": "Senior trader at GS commodities",
+  "education": "Master's degree in Finance from the University of Hong Kong",
+  "capital_usd": 2473551591,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "During work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "Before making major trades",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the trading day",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "During breaks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.06,
+  "decision_style": "Calm and rational, focuses on making profits from price spreads. Analyzes market data thoroughly before making decisions.",
+  "life_event": "Raymond Wong was recently hired as a senior trader at GS commodities in Hong Kong. In 2024, he was tasked with building his trading book from scratch. He started by carefully analyzing market trends using Reuters Eikon and Bloomberg Terminal. He collaborated closely with the internal research desk to get in - depth insights. He also had regular chats with sell - side analysts on WhatsApp. In the first three months, he made a series of small but profitable trades, gradually increasing his inventory. However, he faced a setback when a sudden market fluctuation caused a minor loss of $150,000. But he quickly adjusted his strategy and continued to build his book steadily.",
+  "voice_sample": "The flow in the metals market is a bit choppy today. I'm keeping a close eye on the bid/ask spread. Need to manage our inventory carefully to capture the right opportunities.",
+  "_seed": "T2-INVESTMENT-BANK-0002",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.72816977102775
+}

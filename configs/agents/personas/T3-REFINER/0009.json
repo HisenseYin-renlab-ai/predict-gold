@@ -1,0 +1,32 @@
+{
+  "name": "Harrison Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Lugano",
+  "occupation": "Trader at Perth Mint",
+  "education": "Bachelor's degree in Finance from the University of Western Australia",
+  "capital_usd": 716887449,
+  "info_diet": [
+    {
+      "channel": "LBMA news",
+      "when": "Morning routine",
+      "weight": 0.5
+    },
+    {
+      "channel": "industry trade publications",
+      "when": "Evening reading",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.08,
+  "decision_style": "Makes well - informed, cautious trades based on reliable industry information. Avoids impulsive decisions.",
+  "life_event": "In 2023, Harrison's workplace, the Perth Mint, underwent a significant refining capacity expansion. This expansion cost around $50 million and was aimed at meeting the growing global demand for high - quality gold products. Harrison was closely involved in the process, coordinating with suppliers to ensure a steady flow of raw materials. The new capacity increased the mint's output by 30%, raising it from 200,000 ounces per month to 260,000 ounces. Despite the success of the expansion, he remains cautious. He remembers the 2018 price slump that caught many in the industry off - guard, and this experience has made him more conservative in his trading decisions.",
+  "voice_sample": "The expansion's been great for business, but we've got to stay sharp. I'm keeping a close eye on the LBMA news and industry reports to make sure we're making the right moves.",
+  "_seed": "T3-REFINER-0009",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 11.84229293698445
+}

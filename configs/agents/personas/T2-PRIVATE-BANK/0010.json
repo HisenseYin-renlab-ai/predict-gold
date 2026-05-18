@@ -1,0 +1,42 @@
+{
+  "name": "Antoine Dubois",
+  "age": 38,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Luxembourg",
+  "occupation": "PM at Edmond de Rothschild",
+  "education": "Master's in Finance from University of Geneva",
+  "capital_usd": 2258417517,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "afternoon",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "evening review",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.06,
+  "decision_style": "Relies on a combination of market data from FT and Bloomberg, client needs from meetings, and internal research. Makes well - thought - out, conservative decisions.",
+  "life_event": "In 2023, Antoine noticed a significant trend of family office consolidation among his ultra - high - net - worth clients. One of his major clients, the Dupont family office, merged with another large family office. This consolidation led to a shift in their investment goals. The new combined entity expressed a strong demand for gold in their portfolio. Antoine, after careful analysis using internal research and market data from FT and Bloomberg, decided to increase the gold allocation in their portfolio. He reallocated approximately $50 million from other conservative assets to gold. This decision was well - received by the client, and they have since seen positive returns on their gold investment.",
+  "voice_sample": "The family office consolidation trend is driving significant allocation shifts. Based on our analysis and client demand, we've made a prudent decision to increase the gold allocation. It's a conservative move that aligns with the client's goals.",
+  "_seed": "T2-PRIVATE-BANK-0010",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 17.127622346044518
+}

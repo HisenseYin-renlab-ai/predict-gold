@@ -1,0 +1,32 @@
+{
+  "name": "张伟明 (Zhang Weiming)",
+  "age": 49,
+  "gender": "male",
+  "country": "China",
+  "city": "Mumbai",
+  "occupation": "Recently fired, decided to 'try trading'",
+  "education": "Bachelor's in Mechanical Engineering (South China University of Technology, 1997)",
+  "capital_usd": 99487,
+  "info_diet": [
+    {
+      "channel": "Technical analysis YouTube (Chenxi Futures Lab)",
+      "when": "late night after whiskey",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (COMEX 10x+ Leverage Hunters)",
+      "when": "24/7 with phone on max vibration, pinned to home screen",
+      "weight": 0.65
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.22,
+  "decision_style": "Draws basic trendlines on scribbled notebook first to 'confirm' Chenxi's short thesis, then immediately follows COMEX group's 15-minute scalp calls with 10-12x leverage, always closes partial to 'lock scraps' but lets big losses run hoping group has a 'secret pivot trigger'",
+  "life_event": "2023年11月从驻孟买的中建机械维修主管岗被裁，遣散费+十年藏的私房美元凑了102k。2024年1月刷YouTube刷到Chenxi预言COMEX黄金因美联储降息预期提前落地见顶，入群试了10倍空单赚了1k后飘了。3个月爆了3次仓：第一次38k在非农超预期数据后全没扛住，第二次27k在印度排灯节前抄底（不对是追空？bias是负的追空印度黄金消费高峰？）第二次27k追空印度排灯节前购金潮的反弹失败平掉只剩裤衩，第三次用遣散费剩下的应急部分加信用卡套汇的12k再凑，群里喊单要‘抓耶伦鸽转鹰假摔后的暴跌’，现在账户缩到99487。不敢告诉广州海珠区的老婆阿芳，每天躲在租的孟买Dharavi附近的公寓假装加班。",
+  "voice_sample": "阿芳今天发微信催房租？没事没事，Chenxi老师刚才说日线RSI超买钝化，Divergence已经形成，今晚CPI再搞点小动静，群里喊12倍加回来！上次排灯节那个是我手滑点多了！",
+  "_seed": "T5-FUTURES-GAMBLE-0029",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 18.93388424499426
+}

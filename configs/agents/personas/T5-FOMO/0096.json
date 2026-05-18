@@ -1,0 +1,42 @@
+{
+  "name": "Liam Cooper",
+  "age": 30,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tampa, Florida",
+  "occupation": "U.S. Army Afghanistan War veteran (10% PTSD + mild tinnitus VA disability rating) + Target North Dale Mabry夜班流动保安",
+  "education": "High school diploma (Kansas City; moved to Brisbane post-discharge, then to Tampa for fiancée in 2022)",
+  "capital_usd": 28468,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "白天躺在行军床刷平板",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord 'Bets on Bets' trading server (#precious-metals-squeeze channel)",
+      "when": "Target保安岗蹲巡逻车补觉前",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@youngvetstrade)",
+      "when": "VA理疗等待室",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC 'Trading Nation' podcast",
+      "when": "开车往返Target",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.16,
+  "decision_style": "看到WSB/Discord有'万人顶帖'的期权链就梭哈，口头禅'顶破压力位就是干'",
+  "life_event": "2023年10月随军物流企业因供应链调整裁员，失业6个月，全靠VA disability check ($1,987/mo) 和兼职保安 ($1,320/mo) 过活。一开始炒纳斯达克100的日内，但后来在r/WallStreetBets看到用户@MarineStacker（战友认证的徽章头像号）连续3天晒GLD看涨期权翻倍截图，标题'干不过通胀干黄金，退伍兵的体面投资'，瞬间被戳中，在Bets on Bets群里跟着@MarineStacker的期权分析，4月到现在梭哈了11笔GLD 3周-2个月的call，亏了$7,120，但嘴上总跟同居的巴西裔未婚妻Sophia说'至少不是赌场那种纯粹碰运气，是跟着趋势和大V逻辑的投资'。",
+  "voice_sample": "Sophia别收拾行军床旁的红牛罐了！看WSB那个@MarineStacker的最新DD，黄金破2100就奔2300了！刚在North Dale Mabry蹲岗刷了Trading Nation也说美元疲软利多，我准备抛掉剩下的AMD碎股，加仓今天下午到期的GLD 2120 call！",
+  "_seed": "T5-FOMO-0096",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.78061827691272
+}

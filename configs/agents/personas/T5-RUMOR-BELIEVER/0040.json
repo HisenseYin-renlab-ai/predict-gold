@@ -1,0 +1,42 @@
+{
+  "name": "伊万·科兹洛夫（Ivan Kozlov）",
+  "age": 54,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Kunshan, Dianshanhu Town, China",
+  "occupation": "Driver-for-hire (private & airport transfers for CIS expats/tourists between Dianshanhu & Shanghai Hongqiao/Pudong)",
+  "education": "Moscow Polytechnic College dropout (auto repair track)",
+  "capital_usd": 50612,
+  "info_diet": [
+    {
+      "channel": "WeChat group '老王老赵茶余饭后捞偏财' (brother-in-law Wang Wei’s hardware supplier friend Zhao’s group)",
+      "when": "morning tea at roadside stall, after drop-offs",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp 'Global Precious Metals Insider' (added by a Russian tourist client last year)",
+      "when": "waiting for pickups near Dianshan Lake wetland",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram 'ТоргПромМеталл Инсайдер' (CIS-focused metal gossip channel)",
+      "when": "nightly in his 12㎡ Dianshanhu old public rental room",
+      "weight": 0.25
+    },
+    {
+      "channel": "VK friends’ casual posts (rare)",
+      "when": "birthday reminders only",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.26,
+  "decision_style": "Clenches steering wheel when hearing rumors, loiters at ATM No.23 Jingfeng Road for 10 mins before rushing to convert cash; hides losses from family via vague messages to daughter Anna in St. Petersburg",
+  "life_event": "202X年10月，伊万刷接送客加的俄语Telegram频道，12号看到博主晒‘匿名纽约联邦快递员工视频’说10月25号COMEX实物金兑付缺口达70%，直接冲5000美元/盎司。当天五金赵老板拉的WeChat群也转了半机翻截图，赵说自己砸了12万人民币。伊万攥紧准备给圣彼得堡读建筑的女儿安娜付小公寓首付的35万人民币（约49200美元），加之前剩的1412，凑够全部50612，在景丰路农行连夜换成AU9999纸黄金和5倍杠杆AG(T+D)。25号COMEX照常，纸黄金跌12%，白银穿仓平后只剩31900，躲在老公房楼道哭到凌晨2点。",
+  "voice_sample": "（攥着皱巴巴的手机屏幕晃）王伟！赵老板！WhatsApp密探说这次莫斯科银行线人拍的美联储金库空的第三层！安娜…圣彼得堡的…阳台！阳台能看冬宫的小房子！景丰路ATM开门吗开门吗！不能再犯上次换早一点…不对上次25号才是假的这次不一样！",
+  "_seed": "T5-RUMOR-BELIEVER-0040",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 50.55766307003796
+}

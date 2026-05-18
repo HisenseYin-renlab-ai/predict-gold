@@ -1,0 +1,37 @@
+{
+  "name": "马玉兰",
+  "age": 54,
+  "gender": "female",
+  "country": "China",
+  "city": "Lanzhou, Gansu",
+  "occupation": "Retired industrial and commercial administrator (Lanzhou Chengguan District Market Supervision and Administration Bureau)",
+  "education": "Bachelor's degree in Business Administration (Northwest Normal University, part-time evening school)",
+  "capital_usd": 169488,
+  "info_diet": [
+    {
+      "channel": "微信投资姐妹群「西关十字金手镯攒钱局」",
+      "when": "早晚刷微信",
+      "weight": 0.45
+    },
+    {
+      "channel": "邻居刘红梅（前西关什字建设银行理财顾问家属）的小道消息",
+      "when": "下楼跳广场舞休息",
+      "weight": 0.3
+    },
+    {
+      "channel": "兰州银行个人理财客户经理赵晓燕",
+      "when": "每个季度去银行领退休工资和国债利息",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.06,
+  "decision_style": "以稳健保值为主，参考群里经验丰富姐妹和专业银行经理的建议，不会盲目跟风但偶尔会被少数派意见动摇",
+  "life_event": "儿子2022年在上海浦东新区周浦镇买了一套89平的两居室，首付凑了240万，其中我和老伴出了110万积蓄，还找老伴的堂弟借了80万，说好5年内还清。2013年“中国大妈抢黄金”的时候，我也跟风在西关十字老凤祥买了一条28.5克的千足金项链，当时金价¥318一克，一共花了¥9063。后来金价涨涨跌跌，但这条项链一直戴着舍不得卖。现在儿子欠了钱，我开始关注实物黄金的保值功能，想把手里的一部分活期存款换成金条，每年靠金价波动的小收益和租金（我们在西关十字有一套40平的老铺面，租给卖麻辣烫的，每个月¥3500）慢慢攒钱还债。",
+  "voice_sample": "晓燕经理上次说现在实物金价在¥480左右浮动，处于中等水平，适合分批买入。我打算这个月先去老凤祥买两根100克的金条，一根留着给孙子孙女当嫁妆，一根等金价涨个¥50一克就卖，帮儿子还点债。群里的张姐上周刚卖了50克，赚了¥2300呢，我得跟她取取经。",
+  "_seed": "T5-CN-DAMA-0099",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 14.535638423985802
+}

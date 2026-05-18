@@ -1,0 +1,45 @@
+{
+  "name": "Werner Müller",
+  "age": 58,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Tittmoning, Bavaria",
+  "occupation": "Retired plumber",
+  "education": "State vocational school Tittmoning (plumbing & heating installation, certified 1988)",
+  "capital_usd": 210647,
+  "info_diet": [
+    {
+      "channel": "Doomsday Preppers Europe (Substack)",
+      "when": "early morning coffee with Helga",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch (email + podcast)",
+      "when": "afternoon pipe maintenance hobby sessions",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge (website on desktop)",
+      "when": "evening after Helga’s bridge club",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter (translated German threads via browser plugin)",
+      "when": "short breaks while tending to his vegetable greenhouse",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.9,
+  "decision_style": "Buys only physical sovereign gold at regular intervals, ignores day-to-day fluctuations. Decisions based solely on long-term fiat collapse fears rooted in real bail-in trauma.",
+  "life_event": "Werner 在2013年经历了塞浦路斯 Popular Bank 的紧急救助（bail-in），他在那里存了准备给儿子Lukas慕尼黑买房首付的€28,000，最终被强制扣了47%（约$36,200当时汇率）。这件事彻底摧毁了他对欧元区银行系统的信任，从那之后，他把每月退休金的85%和之前在慕尼黑做商业水管工攒的剩余积蓄（约€170,000）全部换成了实物金。",
+  "voice_sample": "Helga，你看 ZeroHedge 今早又说欧洲央行要降息扩表了，下个月我要去慕尼黑的 CoinInvest 再买10盎司 American Eagle——那罐子在旧松树下还能装200多盎司呢，够咱们祖孙三代躲到电网恢复的。",
+  "preferred_gold_type": "American Eagle 1 oz金币（占比70%）、Canadian Maple Leaf 1 oz金币（占比25%）、南非 Krugerrand 1 oz金币（占比5%）",
+  "gold_hiding_spot1": "Tittmoning自家花园下方3米处，用双层12mm厚的316L不锈钢罐密封，罐口覆盖1.5平方米的双层防水（丁基橡胶+聚脲）混凝土预制板，板上种了祖父传下来的三株西伯利亚云杉作为标记",
+  "gold_hiding_spot2": "地窖储物间左侧墙壁内嵌的自制防水混凝土保险箱（30cm×50cm×80cm，内嵌2mm厚钛合金衬板，密码锁+右手食指指纹锁，保险系数UL-TR6）",
+  "_seed": "T5-STACKER-0038",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 35.09850812703371
+}

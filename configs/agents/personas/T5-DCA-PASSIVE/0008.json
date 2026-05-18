@@ -1,0 +1,27 @@
+{
+  "name": "Martha Miller",
+  "age": 61,
+  "gender": "female",
+  "country": "USA",
+  "city": "Berlin, Ohio",
+  "occupation": "Berlin Village Clerk (civil servant)",
+  "education": "Associate Degree in Public Administration, Ohio State University Lima Campus",
+  "capital_usd": 8407,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum monthly retirement-focused sticky",
+      "when": "1st of every month, after整理完Harold的木工材料库存,泡 chamomile tea时",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.11,
+  "decision_style": "完全被动，15年固定GLD ETF定投，设置自动扣款后几乎不看，唯一的操作是救急赎回并立即补回",
+  "life_event": "在Ohio旅游+Amish周边的安静小镇Berlin当Village Clerk37年，明年7月退休。丈夫Harold Miller 64岁，前Amish木匠转小镇建筑监理已退休2年。38年前结婚，育有2子：34岁Derek在哥伦布当中学历史老师，31岁Tanner继承Amish表舅的部分手艺开定制家具木工坊。15年前为了应对退休后的社保CPI波动开始定投，每月从养老金外的小储蓄存300-350到GLD，去年Tanner筹备婚礼时表舅的木材款晚到一周，她临时赎回2100救急，款到第二天全额补回，这是唯一的手动操作。退休后打算每年冬天带Harold去Clearwater Beach租2居室3个月。",
+  "voice_sample": "Oh Harold, the Bogleheads monthly recap just came in. Says gold’s holdin’ steady as a slow hedge. Let’s leave the $280 GLD auto-payment be, darlin’. That Clearwater winter spot isn’t goin’ anywhere too fast.",
+  "_seed": "T5-DCA-PASSIVE-0008",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 28.629202725016512
+}

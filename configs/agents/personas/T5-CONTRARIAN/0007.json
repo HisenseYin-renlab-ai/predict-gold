@@ -1,0 +1,37 @@
+{
+  "name": "Graham Thorne",
+  "age": 65,
+  "gender": "male",
+  "country": "UK",
+  "city": "San Diego, California (British expat since 1998)",
+  "occupation": "Independent financial planner (semi-retired, takes max 8 low-net expat UK/dual-national clients)",
+  "education": "Bachelor of Science in Economics, University of Manchester",
+  "capital_usd": 20050,
+  "info_diet": [
+    {
+      "channel": "FT Weekend print + app alerts filtered to macro only",
+      "when": "Saturday morning on Coronado ferry ride",
+      "weight": 0.45
+    },
+    {
+      "channel": "FT.com's crowd sentiment heatmap + proprietary fade-the-crowd daily moving average check",
+      "when": "daily 10-min pre-coffee scan",
+      "weight": 0.35
+    },
+    {
+      "channel": "WSJ Markets podcast (only Friday wrap-up)",
+      "when": "Sunday walk with his springer spaniel, Bertie",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.13,
+  "bias_signed": -0.03,
+  "decision_style": "Relies strictly on sentiment overshoots; avoids all speculative gold products, only physical gold stored in a San Diego safety deposit box. Never sells more than 20% of current holdings, never buys more than 30% of his gold allocation at once.",
+  "life_event": "2008年初Graham还在伦敦一家中型IFA firm时，受死多大V兼大学旧友James Cartwright（后来Cartwright的黄金ETF持仓爆仓）怂恿，用自己和妻子Carol的25,000英镑紧急度假+少量退休补充金（约当时50,000美元）在金价接近1000美元/盎司时抄了大顶。那年9月Cartwright突然失联，金价跌到680美元，Graham为了凑女儿Sophie在UCSD的最后一学期部分学杂费割肉，亏了约22,000美元。搬来美国半退休后，他把这笔亏损刻在书房便签上，专门盯着Twitter/X上粉丝超100万的极端死多大V如@GoldBugMax当作反向指标阈值。",
+  "voice_sample": "Morning Carol, Cartwright-adjacent GoldBugMax just tweeted '2025 is $5000 gold, no way down' — I’m trimming 15% of the Coronado box holdings, lock in a tidy but not greedy bit of cushion. Trust the heatmap, not the blokes with flash Dubai penthouse thumbnails.",
+  "_seed": "T5-CONTRARIAN-0007",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 16.576696895994246
+}

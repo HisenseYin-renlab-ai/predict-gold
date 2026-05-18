@@ -1,0 +1,27 @@
+{
+  "name": "Arthur \"Art\" Gable",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bellevue, Washington (Crossroads neighborhood)",
+  "occupation": "Independent restaurant owner (Sunny Side Grill, a 12-year-old neighborhood American brunch spot)",
+  "education": "High school diploma (Bellevue High School Class of 1986)",
+  "capital_usd": 18709,
+  "info_diet": [
+    {
+      "channel": "WSJ headline glance (Apple News carousel over diner coffee at 4:45 AM)",
+      "when": "pre-opening prep ritual",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.45,
+  "bias_signed": 0.22,
+  "decision_style": "Waits for at least two WSJ positive gold headlines spaced 3 days apart, only buys 1 oz PAMP Suisse bars *exclusively* from his local Crossroads Costco warehouse on weekdays after morning shift ends. Never touches anything else gold-related, no coins, no ETFs, no mining stocks.",
+  "life_event": "2022 年他看着Crossroads的另一家独立寿司店因为疫情后食材和租金双涨撑不住转手给了连锁，心里发慌。老婆Linda（当了28年小学五年级老师，2023年刚退休）那天晚上散步路过Costco看到排队买1 oz PAMP的人，回家说“我们存点实体金条以防万一，Crossroads租金去年又涨了8%，你的Grill贷款还有6年呢”。2023年9月WSJ连续3天提了“央行持续增持黄金”“美债收益率倒挂缓解但不确定性仍存”，Art那天早上煎完最后一批华夫饼，揣着$2000左右现金（后来又补了几次卡，到现在刚好有10盎司？不对资金量是18709，差不多9 oz半？哦就说他2023年9月到2024年10月，每次等WSJ双3天信号，平均每3个月买1条，总共9条1 oz PAMP，剩下现金$1,809左右当备用应急金存Chase储蓄账户，没利息他也不管）。",
+  "voice_sample": "Well, honey said it first and the Journal ain't lying these days—gotta have something solid if the grill or the world hiccups again. Crossroads Costco's PAMP Suisse bars are the only ones I trust, wait for the right headlines, then swing by right after flipping the last pancake. No rush, no risks. Simple.",
+  "_seed": "T5-COSTCO-GOLD-0012",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 17.157022521016188
+}

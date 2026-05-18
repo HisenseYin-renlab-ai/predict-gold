@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Tan",
+  "age": 44,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Atherton",
+  "occupation": "Adani family office CIO",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 7160348511,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "weekly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "monthly conferences",
+      "weight": 0.25
+    },
+    {
+      "channel": "private peer network",
+      "when": "regular catch - ups",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.02,
+  "decision_style": "Guided by the principal's preferences and in - depth market analysis. Slow to make decisions but thorough.",
+  "life_event": "In 2024, a significant geopolitical event shook the global markets. The principal of the Adani family office, Mr. Adani himself, became extremely concerned about the stability of the current investment portfolio. He believed that gold, as a safe - haven asset, could provide a hedge against the potential economic downturn. Ravi Tan, as the CIO, was tasked with increasing the family's gold holdings. He had to balance the principal's wishes with the overall portfolio strategy. Previously, gold only accounted for about 5% of the portfolio. Now, Mr. Adani wants to increase it to 15%, which means allocating around $1.074 billion to gold investments. Ravi has been in discussions with various PE/HF GPs and his private peer network to find the best way to execute this plan.",
+  "voice_sample": "The recent geopolitical situation has really got Mr. Adani worried. We're looking at increasing our gold exposure. It's a big move, but we need to follow the principal's direction. We're carefully analyzing all the options to make sure this is the right step for the family office.",
+  "_seed": "T2-FAMILY-OFFICE-0030",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 19.615881438949145
+}

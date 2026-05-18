@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Connecticut",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's degree in Financial Engineering from Yale University",
+  "capital_usd": 729544257,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal systems",
+      "when": "real - time portfolio monitoring",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": -0.47,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks occur, ignoring news.",
+  "life_event": "In 2024, Two Sigma introduced an AI quant overlay layer to their trading strategies. Ethan was initially skeptical but decided to give it a try. He allocated $50 million of the fund's capital to trades influenced by this new layer. At first, the results were mediocre, with a small loss of $2 million in the first two months. However, when the price of gold futures broke through a key resistance level, Ethan's algorithm - based on the AI overlay - signaled a large short position. He quickly increased the short exposure to $100 million. Over the next three months, as the price of gold declined, the fund made a profit of $15 million, validating the new AI layer. But Ethan remains cautious, always relying on price signals for his next moves.",
+  "voice_sample": "The price just broke through that level. I'm going all - in on this short. No news can sway me, just the numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0031",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.88326012797188
+}

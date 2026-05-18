@@ -1,0 +1,42 @@
+{
+  "name": "Clara Voss",
+  "age": 34,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Alice Springs",
+  "occupation": "Off-grid organic avocado/macadamia mixed homesteader",
+  "education": "Central Queensland University environmental science undergraduate (dropped out in 2014 to settle in Northern Territory)",
+  "capital_usd": 217588,
+  "info_diet": [
+    {
+      "channel": "Alice Springs Coin & Stamp owner (Johan van der Merwe, South African Boer descendant移民)",
+      "when": "monthly town supply run",
+      "weight": 0.35
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "daily 30min Starlink window after morning chores",
+      "weight": 0.3
+    },
+    {
+      "channel": "Casey Daily Dispatch (email, Starlink satellite delivery)",
+      "when": "evening after sunset",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge (cached via Starlink bundle)",
+      "when": "stormy days when no solar power for鳄梨/macadamia irrigation monitoring",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.93,
+  "decision_style": "Only buys 1oz南非Krugerrand on祖父Karl Voss的魏玛通胀纪念日前一周（每年11月8日，卡普政变纪念日，Karl当年带全家躲到巴伐利亚山区囤金币的日子），不听领地邻居炒比特币或数字货币挖矿，长期持有实物不割肉，藏金细节只写在怀表后盖内侧，拒绝任何app记账",
+  "life_event": "Clara出生在悉尼，继承了祖父Karl Voss唯一的遗物——一枚1933年纳粹德国禁止前流入巴伐利亚黑市的1盎司南非Krugerrand金币，以及Karl当年躲通胀时写的德语日记（每页夹着一张金箔碎片）。2021年，她卖掉了曾祖母在悉尼Paddington的百年砖瓦房排屋的半层（另一半捐给了德国难民儿童基金会），获得了约210,000美元的净收入，加上自己在Alice Springs种有机鳄梨5年攒下的7,588美元启动资金，全部换成了南非Krugerrand金币，藏在水井下5米深的双层食品级水泥预制箱里，外层用废弃的鳄梨压榨桶包裹防红蚂蚁，GPS坐标加密后刻在了祖父的金怀表壳内侧，那块表她每天戴在手腕上，哪怕在地里干活。",
+  "voice_sample": "Johan mate，下周11月8号前帮我留足17枚Krugerrand，成色必须是UNC评级，不要有刮痕——祖父当年躲卡普政变时说，金币的光泽能辟邪通胀。对了，这次还是现金支付星链卫星汇款不行，领地边缘的信号太容易被截。",
+  "_seed": "T5-STACKER-0095",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 26.311104245949537
+}

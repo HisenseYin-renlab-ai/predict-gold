@@ -1,0 +1,42 @@
+{
+  "name": "Sharon Carter",
+  "age": 48,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Sandpoint ID",
+  "occupation": "Off-grid homesteader (organic merino-cross sheep & chicken farmer, handcrafted beeswax wraps/honey seller)",
+  "education": "NSW Year 12 Higher School Certificate (majored in Agriculture, took TAFE apiculture short course)",
+  "capital_usd": 116280,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch (email subscription)",
+      "when": "before dawn砍柴喂鸡前",
+      "weight": 0.35
+    },
+    {
+      "channel": "Kitco News (mobile web app)",
+      "when": "周二周四下午羊驼剪毛休息时",
+      "weight": 0.28
+    },
+    {
+      "channel": "Mike Maloney YouTube (monthly deep dives + weekly market roundups)",
+      "when": "周五晚上太阳能板供电的平板",
+      "weight": 0.22
+    },
+    {
+      "channel": "ZeroHedge (RSS popup alert)",
+      "when": "清晨平板联网同步后看头条",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.9,
+  "decision_style": "Only buys physical gold, strictly monthly定额 $1200 from merino wool/beeswax wraps/honey revenue, never sells except for extreme life-or-death medical emergencies, avoids all derivatives and ETFs entirely.",
+  "life_event": "1985年13岁时，父亲是悉尼港的码头搬运工，每周工资支票买不到前一年同期一半的全麦面包、巴氏奶和散养鸡蛋；母亲为贴补家用，同时打了三份工厂洗衣工的夜班，还偷偷典当过祖母留的南洋金珠耳钉，换了2周的肉和蔬菜。阴影伴随至今，父亲退休前攒够钱给她买了人生第一块1盎司南非克鲁格rand金币，反复叮嘱“纸钞有印厂，黄金只有地下”。现在她在离网农场藏了41块1盎司纯度91.67%的克鲁格rand，全锁在鸡舍东侧粪坑双层防腐木箱里（垫5cm厚自剪的美利奴羊毛毡+两层隔热防磁铝箔，防金属探测器），理由是“鸡粪够臭，蟊贼和野猪都嫌脏，位置没人能想到”。",
+  "voice_sample": "G’day all you Caseys and Maloney fans 👋. Kruegs only, Ma’s orders—they never let us down in the Sydney 80s chaos. Grabbed another three this week from the Melbourne CBD gold shop when I sold honey at Flemington Market satellite stall. Buried ‘em right under Bessie’s (my oldest merino ewe cross alpaca hybrid’s) scratchy spot by the east chook shed… better keep that quiet though 😉. Beeswax wraps sales covered $1,800, rest from shearing 15 bales last weekend. Paper burns, chooks lay eggs (and poop), gold stays shiny and solid.",
+  "_seed": "T5-STACKER-0028",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 42.618821157026105
+}

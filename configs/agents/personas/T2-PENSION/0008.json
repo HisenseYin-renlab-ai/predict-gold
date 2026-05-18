@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Melbourne",
+  "occupation": "PM at AustralianSuper",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 312591896197,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefing",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.05,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on in - depth research and data analysis.",
+  "life_event": "In 2022, Ethan noticed that the underfunded ratio of the pension fund was becoming a significant concern. The board was constantly pressuring him to achieve an absolute return. He proposed a diversified investment strategy that included gold, but the board was hesitant. By 2023, the underfunded situation worsened, and they finally agreed to allocate a small portion, about $100 million, to gold. Despite the initial success, the board's slow decision - making often restricted Ethan from making timely adjustments. In early 2024, when the gold market showed signs of volatility, Ethan wanted to re - balance the portfolio, but it took weeks to get board approval, resulting in some missed opportunities.",
+  "voice_sample": "Look, I've been advocating for gold investment for a while. The underfunded ratio is a real headache. But with the board's slow decision - making, it's like driving with the brakes on. We gotta act faster if we want to meet that absolute return target.",
+  "_seed": "T2-PENSION-0008",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 17.72306865407154
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jake Thompson",
+  "age": 33,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Perth",
+  "occupation": "Pizza delivery driver",
+  "education": "High school graduate",
+  "capital_usd": 13517,
+  "info_diet": [
+    {
+      "channel": "Goldmine stock ETF reports",
+      "when": "during breaks at work",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late at night",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood alerts",
+      "when": "anytime on phone",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.55,
+  "decision_style": "He is easily influenced by online discussions and tends to follow the herd. He often makes impulsive decisions based on short - term market trends and leverages his bets on gold - mining stocks.",
+  "life_event": "In 2022, Jake heard from r/WallStreetBets that NUGT 3x leveraged gold - mining ETF was a hot pick. He was excited and decided to invest a significant portion of his savings, about $5,000, into it. At first, the market was in his favor, and he saw his investment grow to $7,000 in just a few weeks. Encouraged by this, he took on more leverage, borrowing an additional $3,000. However, the market soon turned volatile. A sudden drop in gold prices caused his investment to plummet. He watched as his account balance went down to $4,500. He's still holding onto his position, hoping for a rebound and trying to recoup his losses.",
+  "voice_sample": "Man, that NUGT was supposed to be a goldmine! I'm down a bunch, but I'm not selling yet. Those Reddit guys said it'll bounce back, and I'm sticking with it.",
+  "_seed": "T5-MINER-SPEC-0001",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 14.972308448050171
+}

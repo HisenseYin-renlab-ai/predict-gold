@@ -1,0 +1,47 @@
+{
+  "name": "Jesse Marlow",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tulsa, Oklahoma",
+  "occupation": "Hot yoga instructor at CorePower Tulsa Brookside",
+  "education": "High school diploma + 200-hour RYT certification via YouTube-based online school",
+  "capital_usd": 23292,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-yoga late-night stretch",
+      "weight": 0.28
+    },
+    {
+      "channel": "Instagram finance reels (@tulsa.finbro.noah)",
+      "when": "between classes scrolling",
+      "weight": 0.27
+    },
+    {
+      "channel": "CNBC podcast (Squawk Box Short Takes)",
+      "when": "commuting to CorePower on electric scooter",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "anytime, screen unlocked",
+      "weight": 0.22
+    },
+    {
+      "channel": "Tulsa Crypto & Meme Stocks Discord",
+      "when": "after streaming a yoga class at home",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.29,
+  "decision_style": "Always checks Robinhood first thing after a meme surge post, panics into calls/bullion ETFs if @tulsa.finbro.noah says 'TULSA GANG PULL UP TO GOLD RIGHT NOW'",
+  "life_event": "Jesse married high school English teacher Clara last October, her Roth IRA has $78k and she tracks every penny with Mint. He hated her calling his crypto 'play money' so hid $25k (COVID stimulus leftover + 18 months of odd delivery jobs tips) savings into Robinhood Gold last March. Last week @tulsa.finbro.noah posted a Reel in Tulsa-specific soundboard about GLD breaking $2800, he dumped $19k—nearly 80% of hidden stash—into GLD call options expiring June 21st, now sweating Squawk Box mentions of Fed hikes.",
+  "voice_sample": "Clara’s grading Romeo and Juliet papers right now, don’t tell her I burned half my delivery fund on that GLD thing Noah was yelling about. That Reel got 120k Tulsa views, can’t be all bad… right?",
+  "_seed": "T5-FOMO-0081",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.007162892026827
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "Barclays commodities - Investment bank metals/macro desk trader",
+  "education": "Bachelor's degree in Finance from the University of Cambridge",
+  "capital_usd": 2010284758,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "Throughout the trading day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "When analyzing client trends",
+      "weight": 0.25
+    },
+    {
+      "channel": "Internal research desk",
+      "when": "For in - depth market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "To track real - time market data",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.24,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and client flow information.",
+  "life_event": "Oliver Thompson was recently hired as a senior trader at Barclays' commodities desk in New York. In 2024, he was tasked with building his trading book from scratch. He started by carefully analyzing market trends using Reuters Eikon and Bloomberg Terminal. He noticed a significant spread between the bid and ask prices of certain metals. With the help of the internal research desk, he identified potential trades. In his first month, he made a profit of $2.5 million by trading copper. However, he also faced challenges as he had to balance the inventory levels to meet client demands. His calm approach and focus on spreads have helped him make steady progress in building his book.",
+  "voice_sample": "The flow in the metals market is quite interesting today. I'm looking at the bid/ask spread on silver. We need to manage our inventory carefully to capitalize on these opportunities.",
+  "_seed": "T2-INVESTMENT-BANK-0075",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.453302001929842
+}

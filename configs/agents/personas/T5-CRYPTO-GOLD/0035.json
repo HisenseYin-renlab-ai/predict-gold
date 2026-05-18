@@ -1,0 +1,42 @@
+{
+  "name": "林泽楷",
+  "age": 35,
+  "gender": "male",
+  "country": "China",
+  "city": "Singapore",
+  "occupation": "Startup backend engineer (currently at a 50-person cross-border DeFi infrastructure startup in CBD One Raffles Place)",
+  "education": "南洋理工大学计算机科学与工程学士",
+  "capital_usd": 96417,
+  "info_diet": [
+    {
+      "channel": "BTC Dominance daily signal alert (via Blockfolio Mobile Pro custom widget)",
+      "when": "morning MRT commute from Jurong West to CBD",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy Podcast (Spotify Premium offline playlist)",
+      "when": "12:15pm company pantry lunch break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Crypto Twitter (follow list: @jackdorsey, @saylor, @cz_binance, @davidtan_sg_defi)",
+      "when": "10:30am / 3:30pm official break slots on Twitter/X desktop",
+      "weight": 0.25
+    },
+    {
+      "channel": "Saylor's live CNBC Squawk Box monologue clips (YouTube Shorts)",
+      "when": "weekend在家阳台泡咖啡时快速扫一遍",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.63,
+  "bias_signed": 0.27,
+  "decision_style": "严格跟随BTC-Dominance拐点：当BTC占比≥47%连续2天触顶时分批建Coinbase BTC现货；当BTC占比≤41%连续1天突破时割50%BTC换实物金（新加坡铸币厂Lunar系列）+ GLD ETF（4:6比例）",
+  "life_event": "2017年7月15日在Raffles Place附近的blockchain线下meetup（组织者@davidtan_sg_defi）花37219新币（约27650USD）买了0.97BTC；2021年11月10日看到Blockfolio Dominance widget触顶65.3%，全部抛在68192USD/BTC，赚了641980新币（约475100USD），当天下午去Chow Tai Fook樟宜店下单30枚10g Lunar Ox金币，剩下的资金一半投GLD ETF一半留作流动资金；2022年11月17日BTC占比跌到39.2%，割了30%的GLD和15%的金币换了1.12BTC，现在总资金是实物金3.2kg新加坡本地条+12.76BTC+GLD ETF 230股，约合96417USD。",
+  "voice_sample": "Alex，今早Blockfolio Dominance跌破41.8%啦，Lunar Dragon 10g金币昨天在Chow Tai Fook Plaza Singapura降到SGD1126，下午break去扫20枚，再割22%的Coinbase BTC仓转iShares Gold Trust（SGX: O87），David上次Defi Summit的Dominance周期逻辑太稳了，2021那次就是他提前两周建了金店预购群。",
+  "_seed": "T5-CRYPTO-GOLD-0035",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 36.79915058799088
+}

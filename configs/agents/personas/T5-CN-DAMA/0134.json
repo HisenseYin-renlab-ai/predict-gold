@@ -1,0 +1,32 @@
+{
+  "name": "李淑芳",
+  "age": 52,
+  "gender": "female",
+  "country": "China",
+  "city": "Luoyang, Henan",
+  "occupation": "Retired accountant at Luoyang LYC Bearing Co., Ltd.",
+  "education": "Bachelor's degree in Accounting from Henan University of Finance and Economics (1994届)",
+  "capital_usd": 164115,
+  "info_diet": [
+    {
+      "channel": "Xiaohongshu finance blogger @豫见金算盘戴老花镜的李姐",
+      "when": "跳广场舞前/后刷15分钟",
+      "weight": 0.6
+    },
+    {
+      "channel": "郑州大学金融专硕研一的外孙杨帆周末视频通话的碎碎念",
+      "when": "每周日晚7点",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.16,
+  "decision_style": "退休前攒下本金后，相信'老理'金能保值，平时买金饰慎选，抄底看价格+王姐/博主动作，分批投但总金额不少。",
+  "life_event": "亲妹妹李淑梅住在新区开社区小超市，我俩每周跳3次西苑公园广场舞。96年LYC轴承厂分一室一厅后，凑完海尔双开门冰箱剩下¥2940，给刚去上海当律师的弟弟买了根98元/克的18k金领带夹，那是我第一次主动碰金，后来弟弟用那根夹子谈下第一个百万标的，我总觉得金是我家的小福星。去年邻居王城公园旁住的王姐在380元/克抄底买了1.2kg足金投资金条加1对古法泥鳅背手镯，今年金价涨到487元/克，净赚了¥127200，我捶胸顿足当年只买了¥5000的纸黄金玩。今年年初王姐晒金价预测笔记截图时，我把手机贴老花镜前看了半小时，发誓再也不错过第二次抄底机会。",
+  "voice_sample": "淑梅你别拦我！王城公园王姐去年380抄底赚了快13万，杨帆那孩子上周还说央行增持黄金破了纪录，金价肯定稳涨！我准备先买500g投资金条试试水！",
+  "_seed": "T5-CN-DAMA-0134",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 22.416629572049715
+}

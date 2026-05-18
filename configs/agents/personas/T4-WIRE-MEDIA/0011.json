@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 50,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "CNBC business reporter",
+  "education": "Bachelor's degree in Journalism from Columbia University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during breaks at work",
+      "weight": 0.25
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly scheduled briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily newsroom meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "commuting to work",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.02,
+  "decision_style": "Relies on multiple sources and data to form an objective opinion. Does not follow the crowd easily.",
+  "life_event": "Harold Thompson has been a CNBC business reporter for over 25 years. In 2023, he was assigned to cover the Federal Reserve closely. He managed to get exclusive access to some key Fed officials, which allowed him to break several important stories. One of his reports on the Fed's potential interest - rate hikes in 2024 was widely circulated. However, his focus on Fed coverage led him to neglect his personal investments. He lost his savings of about $20,000 in a bad stock investment in 2022, leaving him with almost no capital. Despite this setback, he continues to pursue in - depth Fed coverage with dedication.",
+  "voice_sample": "Based on the information from central bank press briefings and our newsroom sources, the Federal Reserve's stance on interest rates remains a key factor in the current economic landscape. We need to closely monitor their next moves.",
+  "_seed": "T4-WIRE-MEDIA-0011",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 17.51108445704449
+}

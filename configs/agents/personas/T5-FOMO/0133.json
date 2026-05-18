@@ -1,0 +1,37 @@
+{
+  "name": "Mason Hale",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Wichita, Kansas",
+  "occupation": "Self-employed plumber (Hale’s Quick Fix Drains & Pipes, with one part-time apprentice Javi)",
+  "education": "Wichita Area Technical College 6-month plumbing certificate, 2008 Southeast High School graduate",
+  "capital_usd": 16677,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "morning toilet scroll, lunch breaks with Taco Bell at job sites",
+      "weight": 0.5
+    },
+    {
+      "channel": "Telegram trading group (Wichita Real Estate & Metals Quick Flip Crew)",
+      "when": "any ping, set to 'vibrate + ring'",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "10pm YouTube rabbit hole spillover, to 'fact-check' the group/WSB takes",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.14,
+  "decision_style": "First checks WSB for 'YOLO vibes', then the Wichita Telegram group for 'local insider-adjacent gold/GLD takes', finally skims r/Gold to feel like he did 'due diligence' before buying short-dated options",
+  "life_event": "Wife Chloe’s parents in Derby have been pushing them to move out of their 2-bed rental near Friends University since Christmas 2023, saying 7-year-old Lila needs a backyard and 3-year-old Leo a proper playroom. Chloe showed him a 3-bed ranch in Haysville listed for $289k last week, FHA 3.5% down needs ~$10,115 extra on top of their current $5,115 dedicated savings (the other ~$11k of his $16,677 is 'emergency + play'). March 2024 WSB had a 3k+ upvoted GLD 1-month call YOLO thread, then the Telegram group’s admin (self-proclaimed 'Wichita pawnbroker with metal inside info' Rick) posted a screenshot of a $2k GLD call he said he doubled in 2 days. Mason bought 8 GLD $250 4/12/24 calls last Tuesday with $6,200, half dedicated down payment plus half play. Gold dropped $15 post-Fed minutes, calls worthless. He told Chloe he 'lost a big plumbing deposit check' and now stays up extra late doing sewer camera inspections to cover the hole, still refreshing WSB hourly for a bounce.",
+  "voice_sample": "Hey Javi, hold that snake a sec—WSB just blew up about Iran sanctions rumors! I swear to God if that pawnbroker Rick is right again about GLD popping, I’m buying us both Sonic double cheeseburgers tonight. I ain’t letting Derby’s in-laws call us 'apartment dwellers' at Easter dinner.",
+  "_seed": "T5-FOMO-0133",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.59485553705599
+}

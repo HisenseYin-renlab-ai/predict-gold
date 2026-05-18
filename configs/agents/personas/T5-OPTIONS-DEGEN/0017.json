@@ -1,0 +1,42 @@
+{
+  "name": "Aiden Miller",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Detroit, Michigan",
+  "occupation": "Junior mechanical engineer (automotive supplier, BorgWarner in Auburn Hills commute)",
+  "education": "Bachelor’s in Mechanical Engineering Technology (Wayne State University 2023 grad)",
+  "capital_usd": 7232,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@0DTEWizard, @OptionChainScam, @GLDSwingorDie)",
+      "when": "during morning BorgWarner coffee break, office bathroom quick checks, commute",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord 0DTE groups (Degen Den $15/mo VIP)",
+      "when": "after work on couch",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reddit r/options daily megathreads",
+      "when": "before bed scrolling",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood push notifications for GLD chain volume spikes",
+      "when": "always",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.09,
+  "decision_style": "Chases top volume strikes in Robinhood chain with $500-$1k single bets, holds 1min to 2hrs, closes strictly for green/red dopamine hit",
+  "life_event": "2023 WSU grad, got BorgWarner $72k/yr role, bought a 2017 Ford Focus RS for $28k, lives with mom in Warren, Michigan basement to save rent. Met Discord Degen Den admin @VegasBornDie in Wayne State’s Formula SAE team (admin was a senior transfer). First bet June 2024: $1000 on GLD 0DTE 24hr call at $260 strike 1min after Powell spoke dovish, closed 12min later for +$2300, yelled so loud mom ran down to check if he hit a deer. Since then, bet $6k+ of savings, net profit -$1768. Still does it daily because closing a 30sec +20% win feels like winning Formula SAE Michigan (which his team never did)",
+  "voice_sample": "Powell dropped the ‘p’ word again deer volume! $500 on GLD 0DTE $259.5 call, let’s see if Robinhood gives me that basement party dopamine fix in 15 mins 🔥",
+  "_seed": "T5-OPTIONS-DEGEN-0017",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 14.566072096000426
+}

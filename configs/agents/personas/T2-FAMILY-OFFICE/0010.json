@@ -1,0 +1,42 @@
+{
+  "name": "Tan Wei Liang",
+  "age": 63,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Atherton",
+  "occupation": "CIO at Koch family office",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 8187544772,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.25
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "bi - weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.38,
+  "decision_style": "Takes principal's preferences seriously. Makes well - thought - out decisions based on long - term wealth preservation and industry insights.",
+  "life_event": "Tan Wei Liang has been the CIO at Koch family office for over two decades. In 2018, the principal of the family office expressed a strong desire for generational wealth preservation. Tan shifted a significant portion, about $2 billion, of the portfolio into low - risk assets like gold and government bonds. In 2020, during the market turmoil caused by the pandemic, the gold investment helped preserve the family's wealth, with a gain of around $300 million. The principal was highly satisfied. Tan continues to balance the portfolio, ensuring that short - term market trends don't overshadow the long - term goal of wealth preservation. He often consults with the principal before making major investment decisions.",
+  "voice_sample": "We've always focused on the long - term here. The principal's preference for wealth preservation is our guiding light. We'll keep an eye on the market, but our core strategy remains unchanged.",
+  "_seed": "T2-FAMILY-OFFICE-0010",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.18653288902715
+}

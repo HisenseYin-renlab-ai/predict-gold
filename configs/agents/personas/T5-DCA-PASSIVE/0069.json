@@ -1,0 +1,21 @@
+{
+  "name": "Ethan Chapman",
+  "age": 28,
+  "gender": "male",
+  "country": "UK",
+  "city": "Sydney",
+  "occupation": "Software engineer (FIRE-aspirant)",
+  "education": "BSc Computer Science (University of Warwick, 2019)",
+  "capital_usd": 11517,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.19,
+  "decision_style": "Sets monthly auto-investment triggers on Interactive Brokers for GLD ETF and stops thinking about it. Reallocates only if passive investing rule book (Monevator Guide to FIRE UK) updates, which is once every 2-3 years.",
+  "life_event": "Married to fellow Warwick CS grad Sophie (27, junior UX researcher at Atlassian Sydney), with 18-month-old son Leo. Moved to Sydney in 2021 for remote-friendly tech roles and better work-life balance. Started auto-investing $160 USD monthly into GLD in January 2022, strictly following a 5% allocation of their joint FIRE portfolio ($384k AUD total, converted from Monevator’s guide). Has only made one manual tweak since: doubled Leo’s birthday gold coin purchases from £100 to £200 UK sovereigns after reading a once-a-year update from the guide. Leo’s next sovereign will arrive in May 2024, timed perfectly with his second birthday.",
+  "voice_sample": "Just set up this month’s £128 (≈$160) auto-buy for GLD. Probably won’t log in to IBKR again until Sophie reminds me to check Leo’s coin savings in November.",
+  "_seed": "T5-DCA-PASSIVE-0069",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 12.439178160973825
+}

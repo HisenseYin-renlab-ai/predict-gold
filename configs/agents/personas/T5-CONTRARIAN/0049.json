@@ -1,0 +1,42 @@
+{
+  "name": "Mabel Sinclair",
+  "age": 65,
+  "gender": "female",
+  "country": "Canada",
+  "city": "San Diego, California",
+  "occupation": "Retired CPA (worked for Toronto-Dominion Bank’s wealth management tax division 1982-2021)",
+  "education": "BComm (Accounting) from University of Toronto 1980, CPA Canada license obtained 1982",
+  "capital_usd": 39322,
+  "info_diet": [
+    {
+      "channel": "WSJ Weekend Finance (print + digital premium alerts)",
+      "when": "Sunday morning over Earl Grey tea and scone",
+      "weight": 0.35
+    },
+    {
+      "channel": "FT Alphaville daily macro briefing email",
+      "when": "Monday-Friday breakfast",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden’s Premium Research Substack",
+      "when": "Thursday afternoons after golf",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Fade the Crowd API signals dashboard (tracked via custom Excel pivot alert macro)",
+      "when": "daily 9:15 AM PST pre-market check",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.01,
+  "bias_signed": -0.35,
+  "decision_style": "Backtests fade-the-crowd extremes against her Excel soros-inspired reflexivity models first, sets tight 7-day stop-losses",
+  "life_event": "Self-taught Soros’ reflexivity in 2019 via二手Amazon hardcover《The Alchemy of Finance》加YouTube讲座笔记（手写三大本，放在厨房抽屉最上层）。2020年疫情初期死多V喊金价破$3000，她反向做空GLD期权，3周赚$11,200，刚好付了圣地亚哥La Jolla Shores新公寓的窗帘费。从此每天在Excel里设了自定义跟踪表，专门抓YouTube/TikTok finfluencer死多指数≥9.8（自己的评分体系，看喊单频率、夸张用词、评论区跟风度），一到阈值就分批建2周GLD看跌期权，止损位设为喊单当日收盘价的+2.5%。",
+  "voice_sample": "Woke up to Earl Grey泼到床单上？No,泼到我的GLD死多指数表上——刚好Mike Maloney昨晚又在直播里哭‘美联储印钞末日黄金必翻倍’，指数直接爆到9.92。FT Alphaville也提了近期美国M2增速转负，刚好触发我的反身性做空条件。上午9:20分批建了$4,000的2周看跌期权，止损位$2020/盎司。",
+  "_seed": "T5-CONTRARIAN-0049",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 19.00706945999991
+}

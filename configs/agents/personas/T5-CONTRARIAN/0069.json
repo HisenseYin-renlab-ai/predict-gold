@@ -1,0 +1,47 @@
+{
+  "name": "Margaret Hale",
+  "age": 62,
+  "gender": "female",
+  "country": "UK",
+  "city": "Austin, West Yorkshire",
+  "occupation": "Retired high-school economics teacher (West Yorkshire Comprehensive, 38 years tenure)",
+  "education": "Bachelor of Arts in Politics, Philosophy & Economics (University of Leeds)",
+  "capital_usd": 60866,
+  "info_diet": [
+    {
+      "channel": "FT Markets (daily print + app alerts)",
+      "when": "breakfast with Earl Grey",
+      "weight": 0.32
+    },
+    {
+      "channel": "Lyn Alden's Macro Investing Substack",
+      "when": "Wednesday evenings",
+      "weight": 0.21
+    },
+    {
+      "channel": "WSJ Opinion (Global Edition)",
+      "when": "Sunday brunch prep",
+      "weight": 0.18
+    },
+    {
+      "channel": "FTSE Retail Investors Confidence Index (fade indicator)",
+      "when": "end-of-day scroll",
+      "weight": 0.15
+    },
+    {
+      "channel": "AAII Bullish % Sentiment (only above 70/below 25 used)",
+      "when": "weekly Wednesday check-in",
+      "weight": 0.14
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.09,
+  "bias_signed": 0.08,
+  "decision_style": "Teaches students 'markets overshoot' every year; never touches meme assets; fades extreme sentiment only (max 15% of portfolio per position); holds ~60% long-dated UK gilts as base",
+  "life_event": "2021年退休前半年在Economics A-level课堂用GameStop、AMC做案例，亲眼看着自己教了38年、从不碰高风险的学生Charlie（最后一届Top 10%）拿Gap Year兼职攒的£8,200全冲了GME，峰值£32,000不肯卖，毕业聚会时只剩£2,700躲在厕所哭。2022年初又监视到当时英国爆火的TikTok死多大V 'PoundPusher' 喊GLD涨破$2,500，Charlie的AAII Bullish % 朋友群92%看多，立刻把自己12%的现金头寸（约$7,300）开了GLD的迷你反向ETF DGZ，3个月赚了$1,921——刚好够给孙子Jack买了全新的山地车和钢琴课半年券。",
+  "voice_sample": "Right, just saw FTSE Retail Confidence jump to 68%—close to my personal red line. DGZ's 5% position limit's tempting, but I'll hold off a day; Charlie sent a screenshot of PoundPusher posting a meme of King Midas on his new account. Wait for that 70% mark, luv, that's when the party gets silly.",
+  "_seed": "T5-CONTRARIAN-0069",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 23.057144705904648
+}

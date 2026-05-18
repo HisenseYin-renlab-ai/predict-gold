@@ -1,0 +1,37 @@
+{
+  "name": "Helmut Schneider",
+  "age": 56,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Shanghai",
+  "occupation": "PM at Ping An asset management",
+  "education": "Master's degree in Finance from University of Frankfurt",
+  "capital_usd": 30277306537,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly performance reviews",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.05,
+  "decision_style": "Slow and steady, makes decisions based on long - term trends and in - depth analysis. Ignores short - term market fluctuations.",
+  "life_event": "Helmut Schneider has been working at Ping An asset management for over 20 years. After the inflation shock in 2022, he decided to increase the gold allocation in the insurance company's portfolio. In 2023, he allocated approximately $500 million to gold, which was a significant move considering the conservative nature of the company's investment strategy. His decision was based on internal research and actuarial models that showed gold could be a good hedge against inflation. Despite some short - term price drops in gold, he didn't panic - sell. His colleagues were initially skeptical, but he held firm. As of 2024, the gold investment has started to show positive returns, validating his long - term approach.",
+  "voice_sample": "I've been in this business for a long time. After the 2022 inflation, I knew gold was a must - have. Short - term dips don't matter. We're in it for the long run, and the numbers from our internal research and models support this move.",
+  "_seed": "T2-INSURANCE-0011",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 20.075278274016455
+}

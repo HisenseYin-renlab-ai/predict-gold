@@ -1,0 +1,37 @@
+{
+  "name": "Abdulaziz Al-Harbi",
+  "age": 50,
+  "gender": "male",
+  "country": "Saudi Arabia",
+  "city": "Beijing",
+  "occupation": "CIC investment officer",
+  "education": "Bachelor's degree in Economics from King Saud University, Master's in Finance from Peking University",
+  "capital_usd": 1232430642482,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "Monthly international meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "Regular industry updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.4,
+  "decision_style": "Slow-moving, target-asset allocation type. Makes large single transactions but rarely adjusts positions.",
+  "life_event": "Abdulaziz Al - Harbi joined the CIC in 2010. With geopolitical risks on the rise, especially after the 2022 Ukraine - Russia conflict, he became increasingly aware of the need to build reserves. In 2023, he orchestrated a whopping $50 billion investment in gold - related assets. His team evaluated market trends daily, referring to Bloomberg and Reuters. Through the sovereign peer network, he learned about similar strategies from other funds. However, his conservative approach meant he only made one major adjustment to the gold portfolio in 2024, a $20 billion increase. This slow - moving strategy has aimed to safeguard the significant fund assets against global uncertainties.",
+  "voice_sample": "We need to be extremely cautious in these geopolitical times. The last allocation was well - thought - out, and we'll wait for the right moment to make another big move. Bloomberg and our peers give us insights, but I trust our long - term plan most.",
+  "_seed": "T2-SOVEREIGN-FUND-0026",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 12.032351848087274
+}

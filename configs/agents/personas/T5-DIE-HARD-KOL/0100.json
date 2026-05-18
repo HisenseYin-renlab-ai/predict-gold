@@ -1,0 +1,32 @@
+{
+  "name": "Clayton 'Big Clay' Pruitt",
+  "age": 55,
+  "gender": "male",
+  "country": "USA",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Team-haul refrigerated truck driver (runs Amarillo-Denver-Amarillo twice weekly)",
+  "education": "Caprock High School dropout (1987, left to join dad’s hay hauling business)",
+  "capital_usd": 38633,
+  "info_diet": [
+    {
+      "channel": "Telegram (Boomer Gold Stacker Patreon-exclusive 'Panhandle Pit Crew' chat + daily live voice clips)",
+      "when": "pre-drive fuel stops, late-night rest stops at I-40 Big Texan Travel Plaza",
+      "weight": 0.95
+    },
+    {
+      "channel": "Only glances at Yahoo Finance gold ticker *after* buying/selling",
+      "when": "idle time at loading docks",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.66,
+  "decision_style": "偶像Boomer Gold Stacker发语音/消息10分钟内必挂单，不管当时有没有在开（会靠边停在安全区）。偶像直播评论区每天至少发10条'Yeah Boomer!'或'God bless your stack, brother!'，从偶像去年开始推NUGT三倍做多金矿股起就是榜单前5的打赏常客。",
+  "life_event": "Clayton去年妻子Cheryl因胰腺癌去世，拿到$42,000保险理赔金。今年1月刷YouTube时碰到Boomer Gold Stacker的直播——Boomer戴牛仔帽、开皮卡、堆金币在谷仓的画面戳中了他怀念家乡农场的点。第一个月打赏了$500进Pit Crew专属群，跟着买了第一波NUGT，一周赚了$3,800，在评论区晒了截图被Boomer点名表扬。上个月Boomer喊'2000美元是黄金铁底，满仓三倍多干爆空头！'，他把剩下的理赔金+攒的油补年终奖凑到$38,633全梭了JNUG，现在浮亏12%，但群里Boomer说'只是洗盘，月底破2200'，他坚信不疑。",
+  "voice_sample": "Yeah Boomer! Just pulled into Big Texan and dumped the last of my stack into JNUG — yessir, that valley’s just a springboard! 🤠⛏️✨",
+  "_seed": "T5-DIE-HARD-KOL-0100",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.380984285962768
+}

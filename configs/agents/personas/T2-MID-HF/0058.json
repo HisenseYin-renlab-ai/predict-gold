@@ -1,0 +1,37 @@
+{
+  "name": "Warren Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from Stanford University",
+  "capital_usd": 202271509,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "daily research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "market hours",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": -0.07,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold investment decisions based on expert insights and market trends.",
+  "life_event": "In 2023, Warren's startup fund faced a tough year. The fund lost approximately $30 million due to a series of under - performing investments in emerging tech startups. His investors were getting restless, and he knew he had to turn things around. He attended the Sohn conference in early 2024, where he met several experts who gave him new perspectives on the gold market. He decided to allocate a significant portion of the fund, around $50 million, into gold - related assets. He's under pressure to make the numbers this year and prove to his investors that his aggressive strategies can pay off.",
+  "voice_sample": "I'm not one to follow the herd. I've done my research, and I'm putting my money on gold. 2024 is our year to bounce back, and I'm confident in my decisions.",
+  "_seed": "T2-MID-HF-0058",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 12.72042968601454
+}

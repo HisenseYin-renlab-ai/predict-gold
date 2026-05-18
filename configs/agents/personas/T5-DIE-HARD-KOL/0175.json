@@ -1,0 +1,32 @@
+{
+  "name": "Liam O'Rourke",
+  "age": 25,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tennessee, New South Wales",
+  "occupation": "Regional livestock truck driver (contracted to O'Keefe Transport)",
+  "education": "Year 12 dropout (completed Certificate II in Heavy Vehicle Operation)",
+  "capital_usd": 39217,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Hidden Secrets of Money YouTube playlist (on loop during cross-country NSW/VIC cattle runs)",
+      "when": "all driving hours",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney Premium Gold Telegram Channel",
+      "when": "fuel stops/cattle unloading breaks",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.44,
+  "decision_style": "Blindly copies Mike Maloney’s exact Telegram buy/sell orders. Checks Gold Price Australia tracker only to confirm order fills.",
+  "life_event": "Liam grew up on his family’s 200-acre sheep farm outside Tennesse, NSW. His dad lost $87,000 in 2021 to a rogue agribusiness futures advisor, forcing them to sell half their flock. Liam finished his trucking cert early and took over cross-border cattle runs to help pay off the farm debt. In 2022, during a 14-hour Melbourne-bound run, he stumbled on Mike Maloney’s Hidden Secrets of Money Episode 3 on YouTube. By episode 5, he had sold his only motorbike (a 2020 Kawasaki Ninja 400) for $7,100 AUD ($4,500 USD) and bought 2kg of Perth Mint gold bars via Mike’s partner BullionStar affiliate link. Now, 98% of his trucking savings ($34,717 USD remaining) and earnings are tied to Perth Mint gold and silver ETFs PMGOLD and PMXSIL; he sells/buys fractions within 10 minutes of Mike’s Premium Telegram alerts.",
+  "voice_sample": "Mate, Hidden Secrets Episode 3 is my religion on Hume Highway cattle runs. Just got Maloney’s alert saying $2080 is a major support for spot — dumped $2k of PMXSIL fractions to top up PMGOLD. Perth Mint’s gotta send my ETF confirmation email any second now.",
+  "_seed": "T5-DIE-HARD-KOL-0175",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.06459679407999
+}

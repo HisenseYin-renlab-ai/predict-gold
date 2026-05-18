@@ -1,0 +1,37 @@
+{
+  "name": "Callum MacLeod",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Spokane, Washington",
+  "occupation": "Bartender at The Iron Goat Public House (Spokane's downtown craft beer hub)",
+  "education": "Diploma in Hospitality Management (Glasgow City College, 2004) + Bartending license upgrade (Spokane Community College, 2011)",
+  "capital_usd": 12138,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "closing shifts at home",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (GoldCore TV UK rebroadcasts)",
+      "when": "morning coffee before brunch shifts",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@theexpattrader_ukusa)",
+      "when": "setup time at the pub",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.09,
+  "decision_style": "Places big bets when his r/WallStreetBets feed has 3+ gold mentions on trending; cancels when volatility hits over 1.2%.",
+  "life_event": "2018年从格拉斯哥搬到斯波坎陪二婚妻子Lila经营家族酒庄的部分业务，后来全职当铁山羊的调酒师攒钱。女儿Maggie（前妻在爱丁堡生的，17岁）今年收到了爱丁堡大学兽医学院的 conditional offer，学费押金+第一年住宿要差不多£16,500，约$21,000，还差近$9k。Lila把自己的 savings 帮他凑了£5k，但剩下的全靠他。上个月刷setup时的Instagram Reels，@theexpattrader_ukusa 连续三天推GLD 6月看涨期权，说'美联储降息箭在弦上，兽医学院的入场券靠黄金一张'，Callum咬咬牙押了$7,800，结果非农数据超预期金价暴跌，第三天期权全部归零。那晚他在铁山羊的仓库里盯着女儿的录取通知书发呆到3点。",
+  "voice_sample": "Maggie的兽医梦差点碎在非农。铁子们，r/WallStreetBets说今晚有降息预期泄露，我要不要再押$2,000试最后一次？",
+  "_seed": "T5-FOMO-0101",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 14.076069207978435
+}

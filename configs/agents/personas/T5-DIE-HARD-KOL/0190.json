@@ -1,0 +1,27 @@
+{
+  "name": "Lachlan McLean",
+  "age": 52,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Nashville, Tennessee",
+  "occupation": "Disabled U.S. Australian Expeditionary Forces (USAEF) Afghanistan War vet (2003-2006, left below-knee amputee) + VA残障社区VA医院停车场兼职管理员",
+  "education": "Australian Army Trade School (Ordinary Gunner, Explosive Ordnance Disposal Technician track)",
+  "capital_usd": 31631,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Official Premium Telegram Channel (@SchiffGoldGlobalInsider)",
+      "when": "all waking hours (义肢适配后的空隙时间、兼职间隙、睡前醒后)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.85,
+  "decision_style": "100%唯Schiff马首是瞻，偶像在Telegram/附带提的推文中喊多实物/差价合约/金矿股就砸钱跟进，喊空其他就清仓或做空，从不分析基本面技术面以外的偶像内容",
+  "life_event": "2008年次贷危机悉尼ABC News Radio专访Peter Schiff，他预言澳元崩溃、美国国债违约风险、黄金破$2000（当时金价A$1127≈$676），当天就赎回A$42890的Australian Super Explosive Ordnance Disposal Category 3 Special Superannuation，换了13.9盎司南非Proof版克鲁格金币；2020年3月Schiff在Telegram喊「疫情恐慌是黄金千载难逢抄底TD时机，TD杠杆10倍入场XAUUSD」，他把兼职5年攒的$22100、VA2019年伤残等级提至90%后的$9531年终补偿，全部投入Schiff指定的TD平台Oanda Australia（田纳西本地远程登录），金价$1467时入场15.2手，赚了近$12万但Schiff没喊平仓，现在回调后资金量锁定在$31631",
+  "voice_sample": "Mate, I don't care what Cramer says — Schiff called the 08 crash from a Sydney dive bar interview, he called 2020 gold surge from his New Haven basement, idgaf about Fed press conferences. His last Telegram just dropped: Fed will pivot to rate cuts in Q4, XAUUSD to $2600 by Christmas. I'm selling my extra Kruger Proof case I got as 2010 VA残障纪念日礼品卡折现补的，凑够TD杠杆保证金加仓10手 tonight!",
+  "_seed": "T5-DIE-HARD-KOL-0190",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 32.179229857050814
+}

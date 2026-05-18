@@ -1,0 +1,47 @@
+{
+  "name": "Connor O'Leary",
+  "age": 39,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "Engineering grad student (Western Australia University, mining engineering master’s, automation blasting research)",
+  "education": "Bachelor of Mechanical Engineering with First Class Honours (UWA, 2017); currently pursuing Master of Engineering Science (Mining)",
+  "capital_usd": 44063,
+  "info_diet": [
+    {
+      "channel": "Robinhood Australia alerts",
+      "when": "lecture breaks, gym warm-ups",
+      "weight": 0.18
+    },
+    {
+      "channel": "r/WallStreetBets AU (subreddit dedicated to ASX/TSX mining stocks)",
+      "when": "evening study breaks, weekend brunches",
+      "weight": 0.22
+    },
+    {
+      "channel": "Twitter mining analyst (@PerthMiningGuru, ASX/TSX crossover coverage)",
+      "when": "commute on Transperth Fremantle line",
+      "weight": 0.2
+    },
+    {
+      "channel": "VanEck Vectors Gold Miners ETF (GDX) daily morning reports",
+      "when": "before thesis lab starts",
+      "weight": 0.15
+    },
+    {
+      "channel": "ETF Securities Global Gold Explorers (GEX) weekly webinars",
+      "when": "Sunday afternoons after hiking Kings Park",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.29,
+  "decision_style": "Uses basic mining valuation ratios but leans hard on r/WallStreetBets AU sentiment spikes. Loves 3-5x ASX CFD gold miner leveraged bets to chase market β on drill hole results.",
+  "life_event": "Connor’s childhood friend Declan, now a senior geologist for a Toronto-based junior explorer called Northern Lights Minerals (TSXV: NLM), flew to Perth in August 2024 for a conference. Over a pint of Little Creatures at the Fremantle Beer Garden, Declan whispered about a high-grade lithium-gold polymetallic intercept (12.4m @ 2.1g/t Au + 0.45% Li2O) in Yukon’s White Gold District that hadn’t been formally announced. The next morning, Connor borrowed 3x his Robinhood margin limit ($132k total) to buy NLM CFDs on ASX (mirroring TSXV price). Two days later, the news dropped, NLM spiked 178%, Connor closed half the position to pay off margin and fund thesis equipment, kept the rest on β momentum track.",
+  "voice_sample": "Mate, Declan’s intercept numbers in Yukon weren’t even polished yet, but GEX webinar said White Gold’s District 7 is a lithium-gold sweet spot. Grabbed 3x CFDs on ASX mirroring TSXV NLM – beta here should crush GDX if that resource expands. Just closed half to cover lab costs, holding tight for Phase 2 assays! 🍺💎",
+  "_seed": "T5-MINER-SPEC-0026",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 20.58913537603803
+}

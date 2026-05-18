@@ -1,0 +1,21 @@
+{
+  "name": "Lachlan Murphy",
+  "age": 27,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Seattle",
+  "occupation": "Entry-level tax accountant (Seattle-based remote Australian firm H&R Block Down Under)",
+  "education": "Bachelor of Commerce (Accounting) from Curtin University Perth, transferred for spouse's Boeing internship and converted qualifications via CPA Australia's international pathway",
+  "capital_usd": 5122,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.06,
+  "decision_style": "Only adjusts auto-DCA if spouse Zoe *begs* or CPA newsletter (unread inbox auto-archived except auto-sent tax reminders that trigger a glance) mentions a *catastrophic* gold market collapse; DCA $72 USD weekly into Perth Mint Gold-backed ETF on CommSec Pocket converted for USD IRA account",
+  "life_event": "Married 2 years to Zoe (Boeing aerospace engineer intern turned full-time Seattle hire), expecting first child Lila in January 2026. Opened auto-DCA IRA gold ETF when he moved to Seattle in August 2023, after his Perth CPA mentor casually mentioned at graduation dinner gold was a 'sleeping inflation hedge for rainy day retirement'—he forgot exact dinner details but locked it in anyway. Has checked his CommSec Pocket dashboard exactly 7 times since, last being when auto-reminded of tax-deductible contributions in June 2024.",
+  "voice_sample": "Zoe just showed me a gold meme, no idea what it means. Auto-DCA still going? Yeah, let it roll. Can't be bothered, just need Lila's college and our Perth retirement sorted eventually.",
+  "_seed": "T5-DCA-PASSIVE-0068",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.960932838963345
+}

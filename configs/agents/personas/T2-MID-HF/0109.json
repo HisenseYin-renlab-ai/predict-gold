@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 563451705,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily catch - up",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.15
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "for in - depth research",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.05,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on his own research and insights.",
+  "life_event": "In 2023, Oliver Thompson left Bridgewater to start his own boutique macro fund in Singapore. He brought with him a capital of $563,451,705. His first major investment was in gold, based on his analysis of global economic trends. However, the market took an unexpected turn, and he faced a loss of $15 million in the first quarter. His peers in the WhatsApp group were skeptical, but Oliver remained confident in his strategy. He used the GLG expert network to gain more insights and adjusted his portfolio. Now, he is determined to build a strong track record and prove his worth in the competitive hedge - fund industry.",
+  "voice_sample": "I know the market's been tough, but my analysis shows gold's long - term potential. I'm sticking to my guns and making this fund a success.",
+  "_seed": "T2-MID-HF-0109",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 12.291603617020883
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Olumide Adebayo",
+  "age": 61,
+  "gender": "male",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "occupation": "Teacher, government salary disappearing",
+  "education": "University of Ibadan Faculty of Education (B.Ed. in Mathematics, 1987)",
+  "capital_usd": 6758,
+  "info_diet": [
+    {
+      "channel": "WhatsApp neighborhood group (Eko Iko Garden Teachers & Retirees Mutual Support)",
+      "when": "morning after prayer, evening post-market errand",
+      "weight": 0.45
+    },
+    {
+      "channel": "BusinessDay Nigeria daily WhatsApp news digest",
+      "when": "mid-morning coffee break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Akin \"Gold Finger\" Ogunlana (informal FX/money changer at Iko Garden Market entrance)",
+      "when": "weekly vegetable/fruit run or salary inquiry",
+      "weight": 0.3
+    },
+    {
+      "when": null,
+      "weight": 0,
+      "channel": null
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.52,
+  "decision_style": "Buys small, physical 1g gold bars only from trusted informal changer Akin, sells jewelry only in dire medical/food emergencies, waits 3+ days to act after major neighbor群 alerts",
+  "life_event": "Olumide教了37年伊科伊半岛St. Theresa公立高中的10-12年级数学，退休金和在职剩余补贴现在完全没了准信——2024年1-11月只拿到3次完整的、以旧奈拉现金折现的半薪。妻子Tolu是退休护士，去年因高血压住院花光了他们原本存的本地银行定期存款（本应2025年到期的210万旧奈拉，现在只值约1800美元）。2024年1月开始奈拉兑美元从1:460暴跌到11月的1:1550（70%），他从互助组里看到其他退休教师用换汇剩下的钱买阿金大叔的1g小金豆攒着，6月开始每月凑能拿到的零散补贴（约350美元旧奈拉值）买2-3个1g金豆，现在家里首饰盒底层已经有117个金豆和妻子Tolu陪嫁的半条18k金项链的一半截碎金。",
+  "voice_sample": "Tolu啊，金手指阿金今早说今天奈拉黑市又涨了50，半条陪嫁剩下的可以拆成3个1g金豆，要不要下午带过去？孩子在英国读博又要生活费了，政府补贴还不知道什么时候发，金豆还能换英镑应急点。",
+  "_seed": "T5-FX-CRISIS-0025",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 19.87653228302952
+}

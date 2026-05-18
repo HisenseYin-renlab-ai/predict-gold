@@ -1,0 +1,32 @@
+{
+  "name": "Lachlan 'Lockie' Murdoch",
+  "age": 42,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Licensed commercial plumber (specializes in feedlot wastewater systems, independent contractor)",
+  "education": "Certificate III in Plumbing (TAFE Queensland Gold Coast, dropped out of Bachelor of Agribusiness first semester)",
+  "capital_usd": 26819,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Briefing Podcast (exact 6 AM daily, downloaded via Stitcher to feedlot pickup truck Bluetooth)",
+      "when": "early morning 30-min drive to feedlot jobs",
+      "weight": 0.55
+    },
+    {
+      "channel": "ZeroHedge editor Tyler Durden's X (Twitter) only notifications, no scrolling feed",
+      "when": "instantly vibrates on wrist Garmin Instinct Solar Tactical Edition",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.69,
+  "decision_style": "Never trades outside Tyler Durden's explicit $-tagged gold/GLD callouts, no research beyond his own, buys at exact Durden-tweeted volume multiples, posts screenshot receipts to Amarillo feedlot crew WhatsApp but doesn't discuss finance otherwise",
+  "life_event": "Lockie moved from Gold Coast to Amarillo in 2018 chasing $35/hr feedlot wastewater contracts (TAFE Agri connections) but still listens to ZeroHedge Morning Briefing *exact same 6 AM CST converted* — 10 years this October without missing a single day. In 2022, Durden tweeted a GLD 3x leveraged call (JNUG) after Powell's Jackson Hole speech, Lockie dumped $11,200 (half his emergency truck repair fund at the time) and held for 17 days, up $4,789 when Durden tweeted 'take chips off table' — that paid for his daughter Matilda's (12yo, equestrian) first Quarter Horse filly foal named 'Sunshine Zero'. Last month Durden tweeted a $2,200 GLD dip buy, Lockie bought 11x multiples, now sits on a 2.8% paper gain and checks Durden's X every time his Garmin buzzes",
+  "voice_sample": "G'day fellas, hold up the WhatsApp receipts, Tyler just pinged again — said dip below $2,195 is another 5x chip-in spot, reckon I might grab 10 instead just to top up Matilda's feed budget for Sunshine. ZeroHedge hasn't let me down on the big swings yet, right?",
+  "_seed": "T5-DIE-HARD-KOL-0138",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.795035941991955
+}

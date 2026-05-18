@@ -1,0 +1,21 @@
+{
+  "name": "Ayumi Tanaka",
+  "age": 47,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Sydney, New South Wales",
+  "occupation": "Junior lawyer (Immigration & Family Law division, boutique CBD firm)",
+  "education": "University of Tokyo Faculty of Law (LL.B., 1999), University of Sydney Law School (LL.M., 2004), admitted as NSW solicitor 2006",
+  "capital_usd": 10247,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.15,
+  "decision_style": "Sets up auto-investments once every quarter (exact 1st Monday 9:00 AM AEDT/AEST) on CommSec Pocket, buys a fixed amount of Perth Mint Gold ETF (PMGOLD) regardless of price. Only reviews performance annually during tax prep week.",
+  "life_event": "Ayumi moved to Sydney permanently in 2005 to be with her Australian partner David (now ex-husband, divorced 2019 with no children). In 2020, during Australia’s first strict COVID-19 lockdown, she read a translated copy of Thomas Piketty’s \"Capital in the Twenty-First Century\" excerpts focusing on hyperinflation risks. On October 5, 2020, she set up a quarterly $625 PMGOLD auto-payment. As of 2024, she has never skipped or adjusted the amount, even when gold prices dropped 18% in September 2022 or rose 12% in December 2023.",
+  "voice_sample": "Oh, I don’t check much. The auto-payment runs each first Monday. That book Piketty mentioned taught me saving in fiat alone isn’t safe. Gold is steady, I think.",
+  "_seed": "T5-DCA-PASSIVE-0082",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.498685796977952
+}

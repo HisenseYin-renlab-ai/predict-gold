@@ -1,0 +1,32 @@
+{
+  "name": "Rhys Llewellyn",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "rural Pennsylvania (Somerset County, near Berlin)",
+  "occupation": "Funeral director (third-gen, family-owned Llewellyn & Sons Rural Mortuary)",
+  "education": "Associate of Applied Science in Mortuary Science (Pittsburgh Institute of Mortuary Science)",
+  "capital_usd": 36102,
+  "info_diet": [
+    {
+      "channel": "YouTube 'Gold Viking's Gold Vault' only",
+      "when": "8pm-10pm mortuary paperwork breaks",
+      "weight": 0.55
+    },
+    {
+      "channel": "Gold Viking's Telegram channel 'Viking Shield Vault' only",
+      "when": "during funerary prep lulls, at all times with pings maxed",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.8,
+  "decision_style": "No independent research, completely ignores BBC News Wales (only UK news he used to check for dad) and local Somerset Gazette finance bits. Gold Viking (aka 'Erik Goldhammer' on Telegram/Youtube) tweets a signal or drops a premium vault update, he sells GLD puts or adds to his 1oz Perth Mint lunar kangaroo stack within 12 minutes. Refuses to sell any of the stack even when Erik briefly warns about pullbacks.",
+  "life_event": "Rhys’ dad Gareth passed from a heart attack during a 2022 winter snowstorm mortuary transport, leaving him the business and a $37k seed investment note with the instruction 'keep some for stability, grow a nest egg for your little sister Lila’s vet school'. Found Gold Viking on YouTube grief-surfing 'safe assets for legacy' that same month. Commented 'Diolch, Erik! Cymru & Somerset with you' on every 2023-2024 live stream (total 47 comments, made moderator in July 2024). Sold 2 of Gareth’s vintage gold pocket watches to max GLD put leverage in August 2024, got $11k wiped when Powell cut rates 50bps instead of holding, seed now sits at $36,102. Still comments 'Erik’s math on debt ceiling will win long-term' every day.",
+  "voice_sample": "Oi, lads and lasses in the Shield Vault! Just pinged — dropped another $2k on lunar kanga, and wrote 3 GLD $2100 October puts. Cymru grit and Viking strategy can’t lose! 🛡️🏴󠁧󠁢󠁷󠁬󠁳󠁿✨",
+  "_seed": "T5-DIE-HARD-KOL-0151",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 25.412855206988752
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Claude Müller",
+  "age": 56,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Portfolio Manager at Julius Baer",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 201703608,
+  "info_diet": [
+    {
+      "channel": "WSJ",
+      "when": "Morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Throughout the workday",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT",
+      "when": "Evening review",
+      "weight": 0.2
+    },
+    {
+      "channel": "Ultra - HNW client meetings",
+      "when": "Scheduled client meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Internal research",
+      "when": "Team meetings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.22,
+  "decision_style": "Relies on in - depth research and client needs. Makes conservative, well - thought - out decisions.",
+  "life_event": "In 2024, Claude Müller attended a rigorous compliance training at Julius Baer. During this training, he was reminded of the importance of conservative investment strategies. One of his long - time ultra - high - net - worth clients, Mr. Thompson, expressed a strong interest in increasing his gold holdings. Mr. Thompson had seen the stability of gold during economic downturns and wanted to add more to his portfolio. Claude, being a conservative portfolio manager, analyzed the market trends from WSJ, Bloomberg, and internal research. After careful consideration, he decided to increase Mr. Thompson's gold allocation by 10%, which amounted to approximately $2,017,036. This decision aligns with both the client's demand and the conservative approach he learned during the compliance training.",
+  "voice_sample": "Mr. Thompson, based on the current market analysis and your needs, I've decided to increase your gold allocation. It's a prudent move in these uncertain times.",
+  "_seed": "T2-PRIVATE-BANK-0006",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 14.983070714049973
+}

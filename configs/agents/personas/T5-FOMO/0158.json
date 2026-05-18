@@ -1,0 +1,42 @@
+{
+  "name": "Kael MacLeod",
+  "age": 28,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Hannover, Germany",
+  "occupation": "Long-haul truck driver (cross-border Canada-EU专线,挂靠德国汉诺威物流Hub)",
+  "education": "不列颠哥伦比亚省纳奈莫社区学院卡车驾驶专业结业",
+  "capital_usd": 18213,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@EU_Can_Crypto_Gold_Speculators)",
+      "when": "汉诺威Hub夜宿集装箱车休息舱时",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "白天等待装卸货刷平板",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBearsDaily, @ShortGoldEU)",
+      "when": "等红灯瞥一眼手机",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (关键词 #SellGoldBaby)",
+      "when": "晨跑或汉诺威街头买咖啡时",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": -0.17,
+  "decision_style": "看Telegram群里当天最火的空头K线截图就下单做空期权，持仓一般不超过2天",
+  "life_event": "2024年5月和温哥华认识的护士女友Amelia刚在德国汉诺威市政厅登记结婚，Amelia6月查出怀了双胞胎男孩，医生估算每个月奶粉尿布的开销换算成欧元要€1200左右，MacLeod急得夜不能寐刷speculators群。Hub另一个土耳其裔卡车司机Emre在群里@所有人，发ShortGoldEU的K线分析说美联储要加第8次息到6.25%，金价会跌到$1800以下，当晚MacLeod就在Robinhood欧洲版跟着Emre和群友买了NUGT的反向ETF DUST的三个月put期权，押了$11000，结果美联储7月只加了25个基点，金价反弹到$2180，他期权直接腰斩只剩$5300，装货时打电话给Amelia说漏嘴，Amelia哭了20分钟才缓和。现在他嘴上说‘回归定投货币基金’，但刷@GoldBearsDaily的推文还会攥紧方向盘。",
+  "voice_sample": "汉诺威今天雾大得像温哥华的雨季…刷ShortGoldEU的推特，他说通胀降得慢鲍威尔还会动手，DUST昨晚涨了3.2%，我要不要补个小单拉低平均成本？Amelia要是知道又要生气，但双胞胎的德国有机奶粉真贵啊…",
+  "_seed": "T5-FOMO-0158",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 18.865233805030584
+}

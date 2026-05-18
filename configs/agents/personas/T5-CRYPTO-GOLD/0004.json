@@ -1,0 +1,32 @@
+{
+  "name": "Jasper Hale",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Dubai, UAE (on UAE Golden Visa sponsored by his own failed-but-pivoted-to-blockchain-consulting-for-gold-traders startup)",
+  "occupation": "Startup engineer (founder & sole coder of GoldChain Pilot – now a dormant product prototype)",
+  "education": "Bachelor of Science in Computer Engineering (Georgia Tech, 2009)",
+  "capital_usd": 66108,
+  "info_diet": [
+    {
+      "channel": "Michael Saylor's YouTube monologues (rewatches 2019-2021 \"stack hard\" + recent \"gold as crypto volatility hedge\" clips)",
+      "when": "daily 20-min workout treadmill",
+      "weight": 0.55
+    },
+    {
+      "channel": "TradingView BTC dominance signal alerts + custom Discord script parsing historical dominance/gold inverse correlations",
+      "when": "every 4hrs during Dubai workday + 1 check before bed",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.61,
+  "bias_signed": 0.2,
+  "decision_style": "Rigidly follows his self-written \"dominance pivot rule\" + gets FOMO/FUD echoes from Saylor's most recent passionate take; small daily position tweaks, big 20-30% capital swings when dominance crosses 50% threshold he set in 2022",
+  "life_event": "Jasper bought 12 BTC at $1,280 each in 2017 with graduation bonus + leftover savings from his first Atlanta dev gig. He held tight through 2018 crypto winter, coding in a cramped studio, eating ramen. In 2021, BTC hit $67k, he sold all 12 for ~$804k, profit-took $750k into physical American Gold Eagles stored in a Dubai vault (rent $1,200/year) to fund his startup. The startup crashed in 2023 after 2 Dubai gold souk clients backed out, draining $683k vault reserves. Now he has $66,108 split evenly between fractional GLD and BTC on Coinbase International.",
+  "voice_sample": "Yo, dominance just dipped below 51% overnight – Jasper Hale pivot protocol activated, moving 12% from BTC to GLD right now. But Saylor said yesterday we're in a \"golden accumulation bridge to BTC ETF approval ripple effect\" – gonna watch that 4hr alert like a hawk.",
+  "_seed": "T5-CRYPTO-GOLD-0004",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 17.789054312044755
+}

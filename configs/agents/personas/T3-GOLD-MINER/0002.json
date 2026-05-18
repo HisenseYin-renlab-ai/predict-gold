@@ -1,0 +1,32 @@
+{
+  "name": "Li Wei",
+  "age": 56,
+  "gender": "male",
+  "country": "China",
+  "city": "Moscow",
+  "occupation": "CFO at Gold Fields",
+  "education": "Master's degree in Finance from Renmin University of China",
+  "capital_usd": 14402012182,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning briefing",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal cost data",
+      "when": "Weekly financial meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.14,
+  "decision_style": "Relies on data and long - term trends. Prefers hedging future production to reduce risks.",
+  "life_event": "In 2024, Gold Fields under Li Wei's leadership acquired a new gold mine in Siberia for $500 million. The integration process has been challenging. There were significant differences in cost structures between the new mine and existing operations. Li Wei spent weeks analyzing internal cost data to find ways to streamline operations. He also used Bloomberg data to assess market trends and determine the best hedging strategies. Due to his conservative approach, he set up a series of hedges for the future production of the new mine, acting as a structural seller. However, some board members were skeptical about the hedging plans, but Li Wei firmly believed in his decisions based on the data.",
+  "voice_sample": "Based on the Bloomberg data and our internal cost analysis, the hedging plan for the new mine is a must. We can't afford to take unnecessary risks in this volatile market.",
+  "_seed": "T3-GOLD-MINER-0002",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 11.868934717029333
+}

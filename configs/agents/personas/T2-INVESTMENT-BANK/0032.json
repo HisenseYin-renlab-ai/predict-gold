@@ -1,0 +1,37 @@
+{
+  "name": "Leo Chan",
+  "age": 34,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Singapore",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master's degree in Finance from the National University of Singapore",
+  "capital_usd": 2690332919,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research desk",
+      "when": "before making major trades",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "for real - time market updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.27,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth market analysis and price differentials.",
+  "life_event": "In 2022, Leo was promoted to Head of metals trading at JPM. His work hours became extremely long, often staying in the office until late at night. His wife, Emily, and their two children, Ava and Ethan, started to complain about his lack of time at home. In 2023, due to family pressure, Leo decided to pull back on high - risk trades. He had been managing a large metals portfolio worth over $2 billion. One time, he passed on a high - risk copper trade that could have potentially brought in a profit of $50 million. Instead, he focused on more stable trades to balance his work and family life.",
+  "voice_sample": "The flow of metals in the market is steady today. I'm keeping a close eye on the bid/ask spread. We need to optimize our inventory to capture the best spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0032",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 15.95836618996691
+}

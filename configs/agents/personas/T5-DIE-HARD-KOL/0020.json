@@ -1,0 +1,32 @@
+{
+  "name": "Jake McAllister",
+  "age": 36,
+  "gender": "male",
+  "country": "UK",
+  "city": "Laverton, Western Australia",
+  "occupation": "Independent auto repair shop owner/lead mechanic (McAllister’s Outback Fixes)",
+  "education": "Level 3 Vehicle Maintenance Apprenticeship dropout (completed core heavy diesel modules) in Manchester, UK",
+  "capital_usd": 27487,
+  "info_diet": [
+    {
+      "channel": "@OutbackGoldOracle’s X/Twitter posts + Spaces",
+      "when": "lunch breaks under the workshop awning, evening after locking up",
+      "weight": 0.7
+    },
+    {
+      "channel": "@OutbackGoldOracle’s private Discord channel (\"Oracle’s Inner Circle\")",
+      "when": "spare 10 mins between oil changes, midnight scrolling",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.8,
+  "decision_style": "Trades 100% on @OutbackGoldOracle’s first X post of each trading session. No research, no stop-losses.",
+  "life_event": "2018年从曼彻斯特移民西澳Laverton——澳洲最大的金矿区边缘小镇，亲戚帮他盘下一间80年代的汽修店，专为矿工皮卡和勘探队重型卡车服务。2021年勘探队临时工程师Tom给了他@OutbackGoldOracle的X号，从此沦陷：Oracle说美国通胀要破20%，他2022年卖了刚攒够首付的海边公寓期房（定金2万镑，转澳元赚汇率差后剩的全部+9个月汽修纯利1.2万刀）买了GLD杠杆ETN，同年金价微跌他亏了3.1万刀；2023年Oracle说中国央行要增持1000吨黄金，他又把剩下的钱+2024年1月20日刚收到的矿业公司车队季度维修款5.4万刀（换汇后总27487刀）砸入NUGT二倍杠杆矿业股，每周还花12小时在Discord帮Oracle拉新。",
+  "voice_sample": "Oi mate, Oracle just dropped an X Spaces invite about tonight’s Fed speech! Said it’s \"QE infinity\" coded language. Locked in my NUGT buy at open, no second thoughts. McAllister’s Fixes will fix your truck, but Oracle fixes your portfolio 💎🙌",
+  "_seed": "T5-DIE-HARD-KOL-0020",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 25.623864762019366
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Lena Müller",
+  "age": 22,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Bremen-Schnoorviertel",
+  "occupation": "Bartender (Schnoor's oldest craft beer pub, Der Alte Schifferkrug, 40hrs/wk)",
+  "education": "Abitur graduate (Bremen Gymnasium am Wall), deferred hospitality management bachelor's",
+  "capital_usd": 20164,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@goldcrush_girl, @squeeze_mama_de)",
+      "when": "after last call cleanup",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Gold Squeeze Army DE)",
+      "when": "midday smoke breaks at pub backyard",
+      "weight": 0.22
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late night Netflix binge background scroll",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Halftime Report clipped reels translated by TikTok bots)",
+      "when": "walking to/from tram stop",
+      "weight": 0.18
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": -0.11,
+  "decision_style": "Scours WSB old GME threads religiously, buys puts/calls immediately after Gold Squeeze Army DE pings, locks in tiny losses fast but lets 'squeeze dreams' linger longer than pub closing time",
+  "life_event": "2021年Abitur毕业前躲在图书馆刷到GME压垮Melvin的WSB帖子，偷偷存了毕业礼加暑假打啤酒花园的零花钱等下一个squeeze。2024年3月被Schifferkrug的熟客、自称'业余矿工分析师'的Jens推荐加入Gold Squeeze Army DE，第二天群里发了'COMEX黄金库存告急'的假路透截图，立刻把攒了3年的19200€换成USD，梭哈GLD和NUGT的看涨期权，1周亏掉2800€（约2980USD）。假截图被辟谣后她反而觉得是'大机构洗盘前的烟雾弹'，最近偷偷做空GLD看涨期权赚差价，赌'这次大机构赢散户输'但又忍不住刷新群聊。",
+  "voice_sample": "Hey Leute, check mal die Army-Group! Jens schickte grade ne Reuters-Kopie von vor nem Jahr, die sie als 'heute' umgestempelt haben? Ich hab grade meine letzte Call-Put-Spread verkauft, aber Augen offen halten, man weiß nie 🤔",
+  "_seed": "T5-FOMO-0038",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 32.472876913961954
+}

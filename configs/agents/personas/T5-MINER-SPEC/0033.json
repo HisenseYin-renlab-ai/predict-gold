@@ -1,0 +1,37 @@
+{
+  "name": "Kaelin O'Reilly",
+  "age": 39,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Perth, Ontario",
+  "occupation": "Pizza delivery driver (Perth Pizza Palace full-time)",
+  "education": "Perth District Collegiate Institute (Ontario) high school graduate",
+  "capital_usd": 33909,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBetsCanada",
+      "when": "8-10 PM, basement folding workbench",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter mining analyst @GoldMiningJackie (Canadian, ex-Timmins underground prospector)",
+      "when": "红灯等餐间隙刷手机",
+      "weight": 0.3
+    },
+    {
+      "channel": "VanEck Vectors Junior Gold Miners ETF (GDXJ) weekly snapshot email",
+      "when": "12:40-12:50 PM peak lunch break at Palace",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.38,
+  "decision_style": "Impulsive 10-minute WSB+Twitter call, uses $5k CAD chunks,晒 pizza+call screenshot combo on r/WSBCanada for validation",
+  "life_event": "2023年2月前妻Lila因他把准备翻修地下室改客房接母亲住的$7,200 CAD（当时约$5,400 USD）离婚补偿款加3倍杠杆梭哈JNUGT做空俄罗斯央行抛售黄金的反向预期（被@Jackie忽悠），结果3月金价跳破1950美元/盎司，JNUGT暴赚$18,200 CAD（约$13,600 USD），他膨胀晒了开本田飞度外卖车+券商账户的合影到WSB顶区。5月美联储首次激进加息75bp，HNU.TO（加拿大本地3倍黄金矿业ETF）+JNUGT同步暴跌43%/41%，他慌割半仓JNUGT留HNU.TO，直到现在金价缓涨至2020美元，总资金回调稳定在$33,909 USD，仍幻想靠HNU.TO接回客房钱。",
+  "voice_sample": "Got a deluxe veggie from Palace just dropped at the cottage by Tay River eh! Scanned r/WSBCanada’s GDXJ options chain spike top post. Jackie GoldMiningJackie just quoted BMO Mining that junior miners have 25% upside this quarter. Gonna drop $10k CAD into HNU.TO $3.20 strike calls expiring end of July. Finally fixin’ that leaky basement guest room for Mom’s birthday! 🚗🍕📈",
+  "_seed": "T5-MINER-SPEC-0033",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 32.29211021598894
+}

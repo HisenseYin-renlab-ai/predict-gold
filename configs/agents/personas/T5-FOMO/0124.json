@@ -1,0 +1,42 @@
+{
+  "name": "Kaden Voss",
+  "age": 33,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bremen, Indiana",
+  "occupation": "Solar panel installer (independent subcontractor for local outfit SunHarvest Midwest)",
+  "education": "High school graduate + 6-month solar PV installation apprenticeship (Ivy Tech Community College satellite)",
+  "capital_usd": 28301,
+  "info_diet": [
+    {
+      "channel": "CNBC Fast Money Briefing Cash Flow (podcast)",
+      "when": "早上喝咖啡准备开工前/阳康后居家办公/刷群间隙补背景",
+      "weight": 0.22
+    },
+    {
+      "channel": "Telegram trading group (CryptoGold Rush 24/7)",
+      "when": "全天（包括阳了躺着挂点滴、蹲厕所、吃饭）",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord trading server (IndyHoosier Traders Gold & Crypto Hub)",
+      "when": "晚间阳康后复盘/周末",
+      "weight": 0.28
+    },
+    {
+      "channel": "Instagram finance reels (@HoosierStackerGuru)",
+      "when": "通勤路上等红灯/中午吃饭刷",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.3,
+  "decision_style": "Telegram群有晒单、喊“抄底上车最后一班车”就梭哈小比例，群内100人以上同时发消息会重仓",
+  "life_event": "2023年12月刚攒够IRA太阳能安装商的联邦州双重补贴（约1.2万）+ 2年攒的2万房子首付，本来打算2024年2月和交往5年的女友Lexi凑首付在Bremen郊外买小独栋，结果1月中旬阳了在家高烧38.9℃，躺着挂点滴刷TikTok刷到黄金暴涨200美元的片段，大数据推送加了Telegram里的CryptoGold Rush 24/7，接着一天内又加了4个同类群，群管理员晒自己1周前1.2万本金GLD期权翻3倍赚2.4万的交割单，2天内又喊了3次“黄金冲破2200在即，这波比IRA光伏补贴还稳”，Kaden阳康后第三天冲动投了1.8万GLD 2月22日到期的看涨期权，行权价2180，期权费0.09，结果美联储1月会议纪要偏鹰，黄金回调到2090，期权直接归零到期，亏了16200，女友知道后大闹，差点分手，Kaden现在剩下28301，一边后悔一边在群里找新的“稳赚”黄金抄底机会。",
+  "voice_sample": "Lexi让我别再碰了，但HoosierStackerGuru刚才又发了非农数据预测利多的reel，CryptoGold群里的兄弟说回调就是黄金坑！我再投8000试试2400的远月期权，这次一定能回本娶你！",
+  "_seed": "T5-FOMO-0124",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.235696936026216
+}

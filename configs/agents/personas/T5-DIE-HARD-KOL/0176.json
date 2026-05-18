@@ -1,0 +1,32 @@
+{
+  "name": "Jake O'Connell",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cheyenne Wells, Colorado",
+  "occupation": "Offshore oil/gas pipeline welder (union local 724)",
+  "education": "City & Guilds Welding NVQ Level 3 (Norwich City College, UK, 2009)",
+  "capital_usd": 12954,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's X (Twitter) account (@PeterSchiff)",
+      "when": "every break (pipe laydown, lunch, union hall)",
+      "weight": 0.8
+    },
+    {
+      "channel": "Peter Schiff's YouTube channel (Peter Schiff Official)",
+      "when": "weekends off at tiny modular home",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.47,
+  "decision_style": "Follows @PeterSchiff *exclusively*. If Schiff tweets \"BUY GC CALLS NOW\" or \"GLD DIPS = OPPORTUNITY\", Jake drops tools to open his Robinhood/TD Ameritrade accounts and leverages 3x max.",
+  "life_event": "2008年Jake在英国诺维奇当造船学徒焊工，BBC Newsnight的次贷危机特别节目里，只有Peter Schiff一个人激烈反对伯南克的QE政策，预测英镑兑美元会跌破1.2，英国制造业会彻底空心化。Jake半信半疑把攒的2000英镑造船补贴换成了GLD ETF（约3000USD当时），2009年底英镑真的跌到1.18，GLD涨到1050USD/盎司，他赚了1700USD，从此视Schiff为“焊工学徒的华尔街圣经”。2010年英国船厂倒闭，他带着焊接证书和GLD收益移民到美国科罗拉多切延韦尔斯，专做油气管道焊接，至今14年只看Schiff的内容，2023年10月Schiff喊多GC，他用Robinhood 3倍杠杆买入1手，赚了4200USD，把赚的钱全用来买了一块20盎司的Schiff签名金币。",
+  "voice_sample": "Bloody Schiff was right again mate! Just saw X - he said Fed’s lying ‘bout no June cuts, GC futures’ll spike next week. Gonna drop $5k on a 3x call first thing after union safety training this morning 🛠️🔥",
+  "_seed": "T5-DIE-HARD-KOL-0176",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 27.680346672073938
+}

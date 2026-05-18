@@ -1,0 +1,32 @@
+{
+  "name": "Rajiv Tan",
+  "age": 35,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Mumbai, Maharashtra",
+  "occupation": "IT Technical Support Lead (Singapore StarHub Telecommunications Mumbai Southeast Asia Sub-Branch) + Part-time Night COMEX Scalper",
+  "education": "Ngee Ann Polytechnic, Singapore – Diploma in Computer Network Security (2014)",
+  "capital_usd": 68469,
+  "info_diet": [
+    {
+      "channel": "TradingView Pro alerts (1-hour Bollinger Bands extreme deviation triggers)",
+      "when": "24/7 push to Android smartwatch & work laptop (after-hours muted)",
+      "weight": 0.7
+    },
+    {
+      "channel": "Paid Telegram scalper group ($50 SGD/month, Krishna-Singh Night Owl SE Asian Cross-Time COMEX-TMX联动)",
+      "when": "盯盘时段实时浏览消息气泡",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.4,
+  "bias_signed": 0.09,
+  "decision_style": "严格按1小时布林带上下轨1.8σ突破开平仓，每次仅用总资金10%作为10倍杠杆COMEX黄金期货的保证金，每日复盘群内当日失败的3个跨时区联动案例。",
+  "life_event": "2018年星展StarHub将其从新加坡外派到孟买，负责协调东南亚呼叫中心与印度后台的网络运维，赚外快需求下2019年开始炒10倍杠杆COMEX。2020年疫情孟买封城在家全职炒，曾用SGD12万（≈USD9万）本金10天翻到SGD41万，但同年美联储QE拐点提前拉爆，剩SGD8000。之后白天省吃俭用+网络运维私单（每单SGD200-500），2023年11月鲍威尔鸽派降息预期时小赚一波，加上妻子Priya（孟买皮肤科护士）的部分嫁妆应急金，现恢复到USD68469左右，仍坚持每晚做0.5-1.2美元的超短线，日均进出30次以上，每月平均爆1-2次迷你仓（5%-10%资金）后秒充。",
+  "voice_sample": "Priya刚哄Arjun睡了，TradingView Pro触发了$2024.7布林带1.8σ上轨突破，准备下10%仓做多10倍。昨晚多伦多TMX白银开盘提前跳0.32%，东南亚黄金首饰商今早询盘量增，应该跟着走一波。",
+  "_seed": "T5-FUTURES-GAMBLE-0024",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 32.04055528109893
+}

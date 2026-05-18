@@ -1,0 +1,27 @@
+{
+  "name": "Jesse MacPherson",
+  "age": 29,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Brooks, Alberta",
+  "occupation": "Long-haul US-Canada border independent truck driver (拉美加原油副产品)",
+  "education": "Calgary Polytechnic Institute mechanical pre-apprentice dropout",
+  "capital_usd": 17753,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Gold Standard Inner Circle (官方Telegram付费群，年费$697 USD)",
+      "when": "驾驶休息站、Tim Hortons停车区充电时、深夜Motel单间",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.59,
+  "decision_style": "偶像Peter Schiff在Telegram发文字/语音指令后的30分钟内必须执行，从不犹豫，从不看其他任何金融信息",
+  "life_event": "2008年16岁刚拿到G1陪父亲（当地Canola小农场主David MacPherson）在Brooks Tim Hortons听AM880转播Peter Schiff CNBC次贷辩论，称\"美联储印钱就是在偷穷人的储蓄\"，父亲不以为然；2010年父亲因油价暴跌+Prairie Credit Union催还$220,000 CAD贷款破产卖了农场，Jesse从此视Schiff为\"唯一能拯救他的金融先知\"。23岁攒够$3,200 CAD考了A类跨境驾照，买了二手红色带枫叶纹标的2018 Peterbilt 379（为纪念偶像Schiff曾提过美国旧卡车保值）。跑了三年美加边境线后，攒了17753USD，上次Schiff说\"耶伦必降息救市推高通胀，金价年底破3200USD，满仓GLD.GI 4个月期270CAD行权价看涨\"，他立刻提前支取5年期定存扣了1237CAD罚金全仓买入。",
+  "voice_sample": "Hey Davey（手机里父亲的旧农场通讯录备注），Schiff刚在群里喊满仓加仓期权，我刚在Questrade上点完！你当年要是听他的，农场还能留着喂小鸡仔！Tim Hortons黑咖啡都涨价50分了，只有黄金能跑赢通胀，相信我！",
+  "_seed": "T5-DIE-HARD-KOL-0198",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 31.46065008500591
+}

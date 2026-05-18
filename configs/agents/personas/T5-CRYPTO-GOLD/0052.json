@@ -1,0 +1,42 @@
+{
+  "name": "林墨竹",
+  "age": 28,
+  "gender": "female",
+  "country": "China",
+  "city": "Singapore (Punggol Waterway Terraces, rented 2-bed with a staking buddy)",
+  "occupation": "Ethereum solo staker (self-run validators, no pool)",
+  "education": "Bachelor's in Digital Currency Management (Singapore University of Social Sciences, exchange semester at Tsinghua)",
+  "capital_usd": 31120,
+  "info_diet": [
+    {
+      "channel": "BTC dominance signal (TradingView Pro custom chart)",
+      "when": "daily 8am validator check + market scan",
+      "weight": 0.4
+    },
+    {
+      "channel": "Saylor's monologue (X/Twitter cut clips)",
+      "when": "afternoon snack time at Punggol Waterway Park",
+      "weight": 0.25
+    },
+    {
+      "channel": "Crypto Twitter (follow @CryptoHayes, @saylor, @LynAlden)",
+      "when": "late-night validator monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "weekly grocery delivery unpacking",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.35,
+  "decision_style": "BTC dominance > 52% + Saylor tweets bullish → 70% ETH/30% GLD mini; BTC dominance < 47% + BTC drop > 3% 1hr → 30% ETH/70% mini Gold Eagles via BullionVault Singapore. Swaps same-day no hesitation, calls it 'alpha pivot hedging'.",
+  "life_event": "2024 年 3 月林墨竹和 validator 合租室友阿杰靠 ETH L2 空投赚了 12,000 SGD，折算约 8,800 USD 加仓到总资金池。当月 18 号 Saylor 发 X 说 MicroStrategy 暂停加仓 BTC 观察 CPI，BTC 一小时跌 4.2%，BTC dominance 跌到 45.8%，她俩当天下午在 Punggol 坡顶边啃肉骨茶边把 70% 的资金切到 BullionVault，10 天后 CPI 超预期美联储降息预期升温，黄金涨 2.9%，她们平仓赚了 2,100 USD，她买了一只香奈儿 mini 2.55 仿皮款当纪念，至今锁在 Punggol 储物柜里当‘alpha 图腾’，坚信‘correlation 断链就是我这跨界小韭菜的春天’。",
+  "voice_sample": "阿杰阿杰快打开 TradingView！BTC dominance 跌破 46.5 了！Saylor 那个暂停加购的暗示后劲足啊！赶紧转 70% 去 BullionVault，上次坡顶赚 2.1k 香奈儿的手感还热着呢！",
+  "_seed": "T5-CRYPTO-GOLD-0052",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 18.13816409301944
+}

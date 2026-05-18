@@ -1,0 +1,27 @@
+{
+  "name": "Clara Bennett",
+  "age": 49,
+  "gender": "female",
+  "country": "UK",
+  "city": "Berlin, Germany",
+  "occupation": "International project manager (freelance for EU climate tech NGOs)",
+  "education": "Master’s in Sustainable Development Project Management (University of Edinburgh)",
+  "capital_usd": 8022,
+  "info_diet": [
+    {
+      "channel": "Bogleheads UK regional monthly digest email",
+      "when": "first Monday of every month, after morning yoga",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.13,
+  "decision_style": "Set it and forget it. Only logs into Vanguard once a quarter to check if the auto-buy is still running.",
+  "life_event": "Clara moved to Berlin from Edinburgh in 2018 to lead a solar microgrid project in Brandenburg. In 2021, her 82-year-old Scottish mother Maggie — who’d hidden £20 gold sovereigns in her teacup caddy since Thatcher’s miners’ strikes — passed away, leaving Clara those 7 coins plus a handwritten note saying 'a little shine for when the government takes the rest'. Clara didn’t want to touch the sovereigns for sentiment, so she set up a monthly £600 (≈$730) auto-buy of GLD on Vanguard UK in 2022 as a small inflation hedge for her freelance income volatility, adjusting it to £550 when inflation dipped slightly in 2024.",
+  "voice_sample": "Oh, I don’t really track it daily. Just a tiny auto-drip from my freelance EU payment account each month, after Maggie’s old sovereigns taught me to tuck away a little tangible hedge.",
+  "_seed": "T5-DCA-PASSIVE-0094",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 10.029209676082246
+}

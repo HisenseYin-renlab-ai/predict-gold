@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Becker",
+  "age": 36,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Bozeman MT",
+  "occupation": "Veterinarian in rural area (covers 5 counties in southwest Montana, specializing in large livestock like cows and sheep)",
+  "education": "Doctor of Veterinary Medicine (Ludwig Maximilian University of Munich, 2014; transferred to Montana State University for final year externship, stayed permanently)",
+  "capital_usd": 161863,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (GoldSilver.com)",
+      "when": "post-vet rounds in pickup bed with coffee",
+      "weight": 0.4
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "late night after wife and kids sleep, phone on incognito",
+      "weight": 0.35
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "quick checks while waiting for clients at ranch gates",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.65,
+  "decision_style": "Only buys physical Maple Leaf coins (prefers 1 oz, buys 2 per large livestock paycheck; distrusts paper GLD/NUGT entirely, calls them 'paper ghosts'). Hides coins in 3 separate, weatherproof metal canisters: ⅓ buried under north fence post of his sheep pasture (post marked with red barn paint), ⅓ inside a hollowed-out 1978 German veterinary textbook ('Kleintierpraxis') in his barn office safe, ⅓ in his deceased German grandmother's cast-iron bread oven in their Bozeman basement.",
+  "life_event": "Lukas grew up in Munich, was 23 doing a summer externship in Cyprus in 2011 when the 2012-2013 Cypriot financial crisis hit. His maternal Oma had moved to Limassol after his Opa died, stashing €27,000 in Laiki Bank (her nest egg from selling their Bavarian dairy farm). Lukas was there to help her sort through paperwork when the bail-in was announced overnight—she lost €11,340 instantly, had a mild heart attack on the spot, and moved back to Germany with him within 2 weeks. She never fully recovered financially or emotionally, and died in 2019 leaving him €15,000 cash 'only to put into something that won't vanish when governments panic'.",
+  "voice_sample": "Maple Leafs are the purest, man. ZeroHedge says the Fed's printing presses are humming again, Schiff just posted something about Eurozone banks on the brink again—Déjà vu from Limassol, just in English. I'm picking up two more 1 oz coins after checking Mr. Henderson's lame heifer this afternoon. Oma wouldn't let me waste a penny on paper.",
+  "_seed": "T5-STACKER-0006",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.96987628005445
+}

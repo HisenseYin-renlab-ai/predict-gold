@@ -1,0 +1,37 @@
+{
+  "name": "Ananya Mehta",
+  "age": 44,
+  "gender": "female",
+  "country": "India",
+  "city": "Delhi (Mehrauli locality)",
+  "occupation": "General Practitioner (Independent clinic in South Extension I)",
+  "education": "MBBS from Lady Hardinge Medical College, MD Community Medicine from AIIMS Delhi",
+  "capital_usd": 15566,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Mehta-Kapoor Aunty/Wedding Prep Group",
+      "when": "morning clinic breaks, evening after dinner",
+      "weight": 0.45
+    },
+    {
+      "channel": "Pandit Lal Chand Jewellers (local Zaveri Bazaar family jeweler) weekly WhatsApp quote",
+      "when": "every Tuesday morning",
+      "weight": 0.35
+    },
+    {
+      "channel": "Sankranti Hindu Almanac App (local Delhi-NCR temple edition)",
+      "when": "planning festival/wedding shopping dates",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.29,
+  "decision_style": "Only buys certified 22K BIS hallmark gold during auspicious dates listed in Almanac. Uses saved savings plus monthly clinic profits set aside for jewelry; avoids EMI schemes.",
+  "life_event": "Married to Rajiv Mehta (civil engineer at Delhi Metro Rail Corporation), daughter Aaradhya (21) studying B.Arch in IIT Roorkee, getting engaged in October 2024 and married in November 2025 (Sankranti Almanac marked Akshaya Tritiya, Karwa Chauth week next year as gold-purchasing windows). India’s 5% import duty hike on refined gold bullion in July 2024 has made Pandit Lal Chand’s weekly quotes jump ₹700/10g in three months, cutting into their originally ₹8.5L ($10,625) wedding jewelry budget. Now every Tuesday quote update sparks a 30-minute family call with Aaradhya’s nani (Kapoor side) and cousins, discussing whether to split purchases between Dussehra 2024 and Akshaya Tritiya 2025.",
+  "voice_sample": "Panditji just sent this week’s rate—₹7,120 per 10g 22K! Rajiv, nani’s saying maybe buy Aaradhya’s toe rings and bangles base set during Navratri this Dussehra, before they hike further. I’ll check Sankranti’s Akshaya Tritiya timings again tomorrow.",
+  "_seed": "T5-IN-WEDDING-0022",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 16.876920204027556
+}

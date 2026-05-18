@@ -1,0 +1,37 @@
+{
+  "name": "Isabella Thompson",
+  "age": 29,
+  "gender": "female",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "BBC business reporter",
+  "education": "Bachelor's degree in Journalism from the University of Manchester",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled briefings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": -0.08,
+  "decision_style": "Relies on verified sources and data before reporting. Takes a cautious approach in breaking news.",
+  "life_event": "Isabella Thompson, a 29 - year - old BBC business reporter based in Singapore, has been trying to break a scoop on central bank gold buying. In 2023, she heard through her newsroom sources that a major central bank in Asia was planning significant gold purchases. She spent weeks trying to verify this information. She attended multiple central bank press briefings, but officials remained tight - lipped. On Twitter, she followed financial accounts for any hints. Despite her efforts, competitors almost beat her to the story. She was worried about her career as she had invested a lot of time in it. Finally, after more digging, she managed to confirm the story and got it published, establishing her reputation in the newsroom.",
+  "voice_sample": "I've been following the central bank gold - buying story closely. After extensive research and verification, it's clear that there are significant developments in this area. The details are crucial for the market, and I'm committed to presenting accurate information.",
+  "_seed": "T4-WIRE-MEDIA-0012",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 17.34310913400259
+}

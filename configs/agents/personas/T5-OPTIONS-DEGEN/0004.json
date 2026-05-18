@@ -1,0 +1,32 @@
+{
+  "name": "Jaxson Marquez",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tampa, Florida",
+  "occupation": "Recent grad living with parents",
+  "education": "Bachelor of Arts in Economics (University of South Florida Tampa, 2023)",
+  "capital_usd": 12011,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@GoldDegen0DTE, @GLD_0DTE_god,转推Elon Musk谈通胀)",
+      "when": "醒着时，Uber Eats接单间隙",
+      "weight": 0.55
+    },
+    {
+      "channel": "Discord 0DTE Alphas (#HRC_Tampa_Intern_Leak, roommate拉的群)",
+      "when": "晚饭后直到凌晨2点",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.31,
+  "decision_style": "看到roommate在Discord实习生泄密群发GLD 0DTE代码就Robinhood闪电下单，偶尔凑数群里喊单，完全不看希腊字母，只信直觉和‘内部信号’",
+  "life_event": "2023年USF经济本科毕业，GPA3.02勉强达标，找不到正式金融岗，兼职Uber Eats Tampa Bay Loop攒了12011。同小区车库改的出租屋室友Liam Foster是USF金工同一届，现在St. Petersburg的Hudson River Capital做初级量化实习生，拉他进了带门禁的#HRC_Tampa_Intern_Leak子频道抄小单。2024年3月21号Liam误发“GLD 385P 0DTE”的C版截图，Jaxson冲进去买了15张看涨，结果美联储褐皮书发布当天金价跌2.1%，亏了3722，蹲在父母不让抽万宝路的车库哭到两点。现在每天Uber回来就盯着两个渠道，赌性更偏执，只押GLD。",
+  "voice_sample": "Yo Tampa Loop degens 🙌 Liam just dropped a **GLD 381.5 C 0DTE EXACTLY NOW** in #Intern_Leak — grabbed 12 contracts with my last $300 tips buffer 💸 Let’s ride that reverse theta (不对，是快涨的那个) up to the moon! 🚀",
+  "_seed": "T5-OPTIONS-DEGEN-0004",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 25.755806697066873
+}

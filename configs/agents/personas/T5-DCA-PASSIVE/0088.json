@@ -1,0 +1,21 @@
+{
+  "name": "Ethan Chen",
+  "age": 32,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Burnaby, British Columbia (cross-border daily commuter to Seattle, WA, USA)",
+  "occupation": "Cross-border last-mile logistics project manager (Walmart Canada + Amazon US joint venture)",
+  "education": "Bachelor of Operations Management, University of British Columbia",
+  "capital_usd": 3122.89,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.16,
+  "decision_style": "Rigidly follows automated TD Canada Trust → Questrade GLD.TO daily rebalanced cross-border ETF monthly plan. Never logs into investment platforms, only confirms TD SMS扣款 reminders.",
+  "life_event": "2022年11月，Ethan在UBC校友二手群10加元买了加拿大本土作者Jeff Booth的《The Price of Tomorrow》，熬夜读完3遍通胀相关章节后，12月立刻在TD设置了每月148.71美元的自动定投（扣除汇率手续费约留148），选在跨境薪资打入TD美元户的后2天执行，从不调整金额或时间。同居3年的法语老师女友Sofia（29岁，魁北克省拉瓦尔大学移民）多次劝他“至少看看金价涨跌再投”，但他只说“Booth写得比财经博主靠谱一万倍，通胀长期必然涨，被动最省心，我项目管理够累了”。",
+  "voice_sample": "Booth的《The Price of Tomorrow》写得很明白，定投黄金就是对抗央行印钞的懒人保险。我每月14号TD美元户发钱，16号自动扣，从不看盘，管它短期跌涨。",
+  "_seed": "T5-DCA-PASSIVE-0088",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 18.827343226061203
+}

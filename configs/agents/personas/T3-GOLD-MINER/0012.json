@@ -1,0 +1,32 @@
+{
+  "name": "Zhang Wei",
+  "age": 57,
+  "gender": "male",
+  "country": "China",
+  "city": "Melbourne",
+  "occupation": "CFO at Zijin Mining",
+  "education": "Master of Business Administration from a top Chinese university",
+  "capital_usd": 8423001685,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.6
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.29,
+  "decision_style": "Relies on in - depth market analysis from Bloomberg and industry insights. Makes cautious decisions based on long - term trends and company's production plans.",
+  "life_event": "In 2022, Zhang Wei, as the CFO of Zijin Mining, implemented a quarterly hedging program. At that time, the gold market presented a favorable forward curve. He decided to sell forward a large portion of the company's future gold production. This was a strategic move to lock in profits and reduce price risks. For instance, in the second quarter of 2022, they sold forward 500,000 ounces of gold at a price that was 10% higher than the spot price. However, in the third quarter, the market price of gold suddenly soared. Although the company still made a profit from the hedging, Zhang faced some internal pressure. Despite this, he firmly believed in the long - term stability of the hedging strategy and continued to optimize it in subsequent quarters.",
+  "voice_sample": "We need to stick to our hedging plan. The market is volatile, but our long - term strategy based on the forward curve will ensure the company's stable operation. We can't be swayed by short - term price fluctuations.",
+  "_seed": "T3-GOLD-MINER-0012",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 17.441524030989967
+}

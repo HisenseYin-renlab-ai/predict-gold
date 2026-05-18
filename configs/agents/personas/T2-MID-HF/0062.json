@@ -1,0 +1,37 @@
+{
+  "name": "Jacky Chan",
+  "age": 36,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "New York",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master of Business Administration from Columbia University",
+  "capital_usd": 3609964718,
+  "info_diet": [
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily work",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.17,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on unique insights.",
+  "life_event": "In 2023, Jacky Chan decided to spin out from a larger hedge fund to start his own multi - strat fund. With a capital of approximately $3,609,964,718 USD, he is now focused on building his track record. He often participates in the Sohn / Robin Hood conferences to gain new investment ideas. He also spends a lot of time on Reuters Eikon and Bloomberg Terminal to analyze market trends. Last month, he made a bold investment in a gold - related project, going against the market consensus. Although it caused some short - term losses, he firmly believes in his judgment and is waiting for the long - term payoff. He is determined to prove himself in the competitive hedge fund industry.",
+  "voice_sample": "I'm not afraid of going against the crowd. I've done my research. This gold investment will pay off big time in the long run. Just you wait.",
+  "_seed": "T2-MID-HF-0062",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.282442069030367
+}

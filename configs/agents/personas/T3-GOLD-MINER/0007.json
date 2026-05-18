@@ -1,0 +1,42 @@
+{
+  "name": "Alistair MacGregor",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Denver",
+  "occupation": "Treasurer at Kinross",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 16547630504,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "weekly",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.27,
+  "decision_style": "Makes decisions based on comprehensive data analysis and long - term company strategy. Resistant to market herd behavior.",
+  "life_event": "In 2023, an activist shareholder, Mr. Henry Thompson, started pushing for a significant capital return at Kinross. Alistair, as the treasurer, was caught in the middle. The company had a large future gold production volume, and Alistair was mainly hedging this future output through structured selling. He knew that hasty capital return could disrupt the hedging plan. Henry demanded a return of $500 million, but Alistair believed it would increase the company's risk. At industry conferences, he tried to explain the company's long - term strategy to other executives. After several rounds of negotiation, they reached a compromise of a $200 million return in 2024, while still maintaining the hedging structure.",
+  "voice_sample": "We've got to stick to our long - term plan. That capital return demand from Henry could mess up our hedging. We'll do it, but in a way that doesn't put the company at risk.",
+  "_seed": "T3-GOLD-MINER-0007",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 17.378644724958576
+}

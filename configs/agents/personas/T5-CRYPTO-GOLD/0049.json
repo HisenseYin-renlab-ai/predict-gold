@@ -1,0 +1,37 @@
+{
+  "name": "Rami Al-Mansoori",
+  "age": 36,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Dubai",
+  "occupation": "DeFi enthusiast",
+  "education": "Bachelor's in Computer Science (American University in Dubai)",
+  "capital_usd": 72155,
+  "info_diet": [
+    {
+      "channel": "Saylor's Twitter/X monologue clips (curated by @Crypto_SaylorClips)",
+      "when": "morning commute to crypto meetups",
+      "weight": 0.45
+    },
+    {
+      "channel": "MicroStrategy Daily Crypto Briefing podcast",
+      "when": "evening while eating shawarma at Dubai Mall food court",
+      "weight": 0.3
+    },
+    {
+      "channel": "CoinGecko Premium BTC dominance signal",
+      "when": "trading desk setup at home",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.18,
+  "decision_style": "Executes swaps between digital gold (BTC) and physical gold (via Dubai Gold Souk-linked tokenised DGT) within 15 mins of dominance crossing 52.5% (up→BTC, down→DGT).",
+  "life_event": "Rami grew up watching his father run a 30-year-old jewelry stall in Deira Gold Souk, handling 24k Emirati gold biscuits stacked high under bulletproof glass. At AUD, he got hooked on Satoshi Nakamoto’s whitepaper. In 2021, he inherited $50,000 in physical gold chains and coins from his late grandmother; he tokenised $40k of it via a UAE-licensed DeFi protocol to avoid storage fees, kept $10k as heirloom. That same year, he swapped all tokenised gold into BTC at $68k, lost $28k when dominance crashed post-FTX, panic-swapped remaining crypto back to physical bars at $3,800 per ounce. Now he uses Saylor’s arguments to justify holding both: digital for portability, physical for \"Sheikh-level insurance against DeFi rugpulls and global fiat collapse.\"",
+  "voice_sample": "Wallaheh! Just saw dominance hit 53.2% on CoinGecko Premium. Pulling $35k from my tokenised DGT vault at Emirates Gold Token and stacking Bitcoin via Binance UAE margin. Let’s see Saylor’s take on today’s CPI—could push us to $70k this month inshallah!",
+  "_seed": "T5-CRYPTO-GOLD-0049",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 15.32642132404726
+}

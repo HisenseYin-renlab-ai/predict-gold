@@ -1,0 +1,47 @@
+{
+  "name": "Rajiv Singh",
+  "age": 45,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Miami",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from the National University of Singapore",
+  "capital_usd": 3505311022,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "during annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily morning scan",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all working hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when researching specific trends",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "evening discussions",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.36,
+  "decision_style": "Relies on his own in - depth analysis and market conviction. Makes bold investment decisions based on long - term gold trends.",
+  "life_event": "In 2022, Rajiv took over as the PM at a gold - leaning fund after leaving Paulson. One of the fund's biggest anchor LPs, a large pension fund, recently demanded a detailed gold thesis. Rajiv had been aggressively investing in gold - related assets, believing in the long - term upward trend. The LP was concerned about the short - term volatility. Rajiv had to spend weeks preparing a comprehensive report, citing historical gold data, macroeconomic trends, and geopolitical factors. He also pointed out that the fund had already made a profit of $50 million in the past year from gold investments, but the LP still wanted more clarity on the future strategy.",
+  "voice_sample": "Look, I've done my homework. The long - term case for gold is solid. We've seen the numbers, and I'm confident in our strategy. I'll convince that LP, no doubt.",
+  "_seed": "T2-MID-HF-0074",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.215165002038702
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Lila Marquez",
+  "age": 37,
+  "gender": "female",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Materials Engineering PhD candidate (3rd year dropout risk, focusing on rare earth catalyst recycling for casinos' slot lighting retrofits)",
+  "education": "BS in Civil Engineering (UNLV), MS coursework incomplete but transferred credits for Materials MSE",
+  "capital_usd": 31772,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@GoldBugPete, ex-Barrick Gold geologist intern)",
+      "when": "library late-night procrastination",
+      "weight": 0.35
+    },
+    {
+      "channel": "Direxion Daily NUGT/JNUG ETF daily short reports",
+      "when": "8:00 AM coffee + slot machine revenue simulator warmup",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood alerts (custom for NUGT ±3% triggers)",
+      "when": "lab equipment setup breaks, every 10 mins if watching closely",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets daily 'Gold Mania Check' pinned comments",
+      "when": "Friday lab group pub night social media scrolling",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.15,
+  "decision_style": "Calls catalyst recycling 'rare earth gold' in lab notebooks, translates to overconfidence in leveraged gold mining; rides volatility until PhD funding checks are due, then panic-sells or cuts small profits. Uses NUGT/JNUG because 3x feels 'engineeringly efficient' for growth",
+  "life_event": "2022年被导师踢出UNLV太阳能电池实验室转去赌场照明方向，拿着爸爸Carlos（拉斯维加斯老赌场骰子修理师）给的留应急备用金开始投机。2024年4月跟着@GoldBugPete和WSB的一条1.2万赞帖子满仓买NUGT 3倍杠杆，5天赚了$9,200差点交了全额秋季学费押金，但听Carlos说'老虎机最后都会吐回去'犹豫没提，第6天美联储鹰派讲话NUGT暴跌47%，亏了$13,800，当晚在实验室哭到导师助理锁门。现在每周投Carlos给的骰子小费攒的$250到$500进去，誓要把学费押金赚回来。",
+  "voice_sample": "Yo @GoldBugPete, check out that UNLV lighting retrofits report—gold prices tied to rare earth mining? That's double beta energy 💎🚀. Just dropped $400 on JNUG calls expiring next Fed day, roll with me WSB degenerates.",
+  "_seed": "T5-MINER-SPEC-0008",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 19.68373398494441
+}

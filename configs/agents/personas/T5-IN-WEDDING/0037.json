@@ -1,0 +1,27 @@
+{
+  "name": "Lakshmi Venkatesh",
+  "age": 58,
+  "gender": "female",
+  "country": "India",
+  "city": "Bangalore, Karnataka",
+  "occupation": "Karnataka State Revenue Department Senior Clerk",
+  "education": "Bachelor of Arts in Kannada Literature (Bangalore University, 1989)",
+  "capital_usd": 37097,
+  "info_diet": [
+    {
+      "channel": "Printed daily Sri Venkateshwara Panchangam (Kannada edition, obtained from local Shiva-Vishnu temple)",
+      "when": "after morning Lakshmi-Puja, ~6:45 AM",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.52,
+  "bias_signed": 0.21,
+  "decision_style": "Only buys 22K BIS-hallmarked gold实物 on Panchangam-listed Lakshmi/Kalyana (wedding) Auspicious Days; strictly saves/invests for cultural/marital obligations, no derivatives or speculative assets",
+  "life_event": "作为卡纳塔克邦税务局高级文员，Lakshmi与丈夫Arvind（退休警官）自2023年排灯节后开始为2025年12月Margashirsha月儿子Arjun（32岁，班加罗尔Infosys测试主管）和泰米尔纳德邦金奈小学老师Priya的婚礼攒金。BIS hallmarked首饰预算固定为₹25 lakh ($30k)，剩余$7k为现金仪式费。印刷版Sri Venkateshwara Panchangam显示的拉克希米普迦和生日契合日购买节奏已坚持18个月，上周查得进口税从10.75%调至11.5%，当地22K金价每克直接涨了₹680，她担心无法凑齐Priya父母要求的0.25克拉猫眼石镶嵌的额饰、卡纳塔克邦传统三链kemp混金项链和24副细金手镯套装。",
+  "voice_sample": "Arvind! Priya’s parents’ mangtika and bangles checklist got ₹1.2 lakh more expensive last week because of that import duty hike. The next Auspicious Kalyana Day in December is 12th, let’s check the hallmarked rates at the Jayanagar 4th Block Jewellers we visited during Deepavali. We can’t miss that budget, Arjun’s wedding card is already printed with our neighborhood temple priest’s seal!",
+  "_seed": "T5-IN-WEDDING-0037",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 34.56690834206529
+}

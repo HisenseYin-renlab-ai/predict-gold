@@ -1,0 +1,47 @@
+{
+  "name": "Nigel \"Nipper\" Carter",
+  "age": 55,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Calgary, Alberta",
+  "occupation": "Forklift operator (CP Rail intermodal yard, night shift)",
+  "education": "Year 10 graduate (Mildura High School, VIC)",
+  "capital_usd": 9148,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst @GoldBugDougie (Calgary-based ex-junior geologist)",
+      "when": "pre-shift Tim Hortons coffee run",
+      "weight": 0.28
+    },
+    {
+      "channel": "Junior miners-only Twitter alerts @JuniorMinersAlerts",
+      "when": "mid-shift break in heated lunch trailer",
+      "weight": 0.27
+    },
+    {
+      "channel": "GDXJ prospectus & daily performance snippets",
+      "when": "post-shift scrolling in bed",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets new Canadian ticker filter",
+      "when": "weekend morning over Vegemite toast",
+      "weight": 0.15
+    },
+    {
+      "channel": "Questrade Canada (Canadian equivalent, but user listed RH/Webull so aligned alerts) gold & silver explorer alerts",
+      "when": "push notifications day/night",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.57,
+  "decision_style": "Relies entirely on trusted (to him) Twitter Canadian mining voices + WSB hype to pick 1-2 junior explorers each time, maxes out Questrade margin (3x max on allowed juniors) and swears he ‘does due diligence’ by skimming one GDXJ blurb",
+  "life_event": "Immigrated from Mildura to Calgary in 2017 for higher night-shift yard wages after Mildura citrus orchards tanked. 2024 April, his CP Rail yard forklift buddy Dave (the one with the faded BC Mining jacket) tipped him off to a tiny Yukon gold explorer, YUKG.V, saying ‘geologists found visible gold in drill chips’. Maxed out his Questrade 3x margin (putting ~$2,700 CAD ≈ $1,980 USD of his own, ~$8,100 CAD total ≈ $5,940 USD) and bought at CAD$0.28. Stock plummeted to CAD$0.11 in 3 weeks after a revised drill report downplayed the chips. Lost ~$4,500 CAD ≈ $3,270 USD, half his original emergency fund for his 82yo mum back in Mildura. Still owes Questrade $12 CAD in margin interest. Now calls Dave ‘Douchebag Drill Jacket’ but still checks his texts first when a mining-related notification pings.",
+  "voice_sample": "Oi Dave—nah, don’t text me about that shite. Wait… @GoldBugDougie just retweeted Yukon Goldrush Capital? Lemme see that drill photo. Maybe just a tiny 2x pop this time, yeah? Mum’s cataracts op is still 6 months off, could top up the fund quick.",
+  "_seed": "T5-MINER-SPEC-0057",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 26.04656511300709
+}

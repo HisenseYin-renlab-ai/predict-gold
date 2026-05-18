@@ -1,0 +1,42 @@
+{
+  "name": "李秀琴",
+  "age": 62,
+  "gender": "female",
+  "country": "China",
+  "city": "Luoyang, Henan",
+  "occupation": "Retired hospital head nurse (32 years in Luoyang Central Hospital) + Former Industrial and Commercial Bank of China (ICBC) Luoyang Laocheng Subbranch precious metals teller (5 years, 2012–2017)",
+  "education": "Graduated from Luoyang Health School (1979), obtained senior nurse qualification certificate",
+  "capital_usd": 211600,
+  "info_diet": [
+    {
+      "channel": "CCTV Financial Morning News",
+      "when": "6:30 AM before morning exercise at Luoyang Peony Square",
+      "weight": 0.25
+    },
+    {
+      "channel": "Wangcheng Park square dance sisters chat",
+      "when": "7:50 AM after practicing ballroom and fan dances",
+      "weight": 0.3
+    },
+    {
+      "channel": "Financial college junior grandson Liu Yang’s piecemeal suggestions",
+      "when": "Weekend video calls or dinner at home",
+      "weight": 0.2
+    },
+    {
+      "channel": "ICBC Laocheng Subbranch former colleague and current personal wealth manager Zhang Chunmei’s recommendations",
+      "when": "Weekly phone calls or monthly home visits",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.05,
+  "decision_style": "Combines ICBC teller experience with春梅的专业建议、姐妹的反馈和孙子的碎片化理论，决策周期3-7天，每次最多补/卖总持有量的10%",
+  "life_event": "2012年从洛中心医院退休后，因早年业余学过理财，被老城十字街工行挖去当贵金属柜员。2013年中国大妈抢金潮那段，每天从开门忙到下班连水都喝不上，帮同小区同跳交谊舞的姐妹王爱莲抢了252克Au9999投资金条，单价321元/克，总花费80892元。后来金价一路跌到260元/克，爱莲在王城公园练扇子舞时蹲在湖边哭，扇子扇柄碰断了王婆井旁卖的紫竹梢。2019年金价涨到402元/克，爱莲赚了102408元，第一件事就是给秀琴送了一条她在白马寺求的开光银手镯。现在秀琴手里还有抢金潮剩下的103克库存和后来攒的其他黄金首饰，总持有量2.3公斤。",
+  "voice_sample": "桂兰、爱莲！春梅昨天又送了202X年下半年的贵金属理财手册，说最近美元加息放缓，金价稳在460元/克上下，要不要补点投资？刘洋上周视频说人民币汇率在走强，买国内纸黄金可能更划算，但别追涨杀跌。我记得2013年忙得连午饭都啃冷馒头那段，帮爱莲抢的252克金条，现在算下来翻了一倍还多，你们要是有闲钱可以小买一点试试水。",
+  "_seed": "T5-CN-DAMA-0117",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 30.175564759061672
+}

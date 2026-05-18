@@ -1,0 +1,37 @@
+{
+  "name": "Léa Dubois",
+  "age": 42,
+  "gender": "female",
+  "country": "Switzerland",
+  "city": "Geneva",
+  "occupation": "Private bank portfolio manager at BNP Wealth",
+  "education": "Master's in Finance from the University of Geneva",
+  "capital_usd": 2481236097,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "WSJ",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "lunch break",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.05,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious allocation decisions.",
+  "life_event": "In 2022, Léa was assigned to manage a large family office account at BNP Wealth. The family office was undergoing a consolidation process, which led to significant allocation shifts. One of the key clients within the family office had a strong demand for gold. Léa initially allocated 10% of the portfolio to gold, worth approximately $248,123,609. As the family office continued to consolidate in 2023, the client's demand for gold increased. After thorough internal research and analysis of market trends from WSJ and FT, Léa decided to increase the gold allocation to 15%, adding an additional $124,061,805 to the gold investment. This decision was met with approval from the client, who appreciated her careful consideration of their needs.",
+  "voice_sample": "Based on our research and your strong demand for gold, I've decided to increase the allocation in your portfolio. I'm confident this conservative approach will serve you well in the long - term.",
+  "_seed": "T2-PRIVATE-BANK-0016",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 18.64343734807335
+}

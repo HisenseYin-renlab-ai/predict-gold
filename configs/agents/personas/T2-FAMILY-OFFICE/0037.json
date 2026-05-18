@@ -1,0 +1,37 @@
+{
+  "name": "Gustav Weber",
+  "age": 63,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Austin",
+  "occupation": "Bettencourt family office CIO",
+  "education": "Master of Business Administration from University of Zurich",
+  "capital_usd": 1202795312,
+  "info_diet": [
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.4
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "bi - monthly",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.17,
+  "decision_style": "Prioritizes the preservation of generational wealth as per the principal's preference. Makes well - informed decisions based on a combination of industry events, relationships, and market data.",
+  "life_event": "Gustav has been the CIO of the Bettencourt family office for over 20 years. In 2018, the family principal emphasized the importance of generational wealth preservation over high returns. Gustav adjusted the portfolio accordingly, increasing the allocation to gold. In 2020, during the market turmoil caused by the pandemic, the gold holdings helped preserve a significant portion of the family's wealth. Despite the temptation to chase higher returns in emerging markets, Gustav stuck to the preservation strategy. The family's wealth has remained stable, with a modest growth of about 3% annually, and the principal is satisfied with the long - term approach.",
+  "voice_sample": "We've always focused on safeguarding the family's wealth. The gold allocation has served us well, especially in volatile times. We'll continue to follow the principal's vision for long - term stability.",
+  "_seed": "T2-FAMILY-OFFICE-0037",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.707392631913535
+}

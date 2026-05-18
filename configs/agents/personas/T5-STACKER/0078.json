@@ -1,0 +1,42 @@
+{
+  "name": "Elena Müller-Jake",
+  "age": 46,
+  "gender": "female",
+  "country": "Switzerland",
+  "city": "Sedona, Arizona",
+  "occupation": "Independent organic heirloom apple farmer",
+  "education": "Bachelor of Science in Agronomy (ETH Zurich, graduated 2000)",
+  "capital_usd": 82751,
+  "info_diet": [
+    {
+      "channel": "Dave's Bullion & Numismatics Flagstaff (owner Dave Henderson)",
+      "when": "every 2 months on heirloom apple delivery trips to Flagstaff",
+      "weight": 0.35
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "after harvesting late nights, kitchen iPad",
+      "weight": 0.3
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "early morning coffee before pruning",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News",
+      "when": "once daily, quick check on Bloomberg extension on phone",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.6,
+  "decision_style": "Only trusts Royal Canadian Mint, U.S. Mint, Swiss-born bullion hobbyist Dave Henderson; splits purchases strictly 95% gold (Maple Leaf only, 99.99% purity, no numismatics) 5% silver (American Silver Eagles, small denominations for 'apple stand/crisis barter'); buys in fixed $5k-$7k monthly installments, never sells",
+  "life_event": "2002年瑞士出生的Elena嫁给美国Sedona霍皮族后裔兼有机先驱Jake Jake（Jake留中间名空），2019年Jake因登山事故留了她12英亩蜜脆/红玉苹果园+76,200瑞士法郎（兑成当时81,500 USD）。2022年俄乌冲突后，她从ZeroHedge、Kitco、Mike Maloney确认风险，Dave Henderson给了她瑞士熟客Maple Leaf溢价0.1%的优惠。2023年9月12日（Jake生日前一周），她和Dave偷偷在果园中央百年蜜脆老树根旁挖了2米深的坑，埋了Jake生前改装的旧铝质钓鱼艇外壳双锁（电子密码+机械瑞士银行备用钥匙孔）保险柜，主藏了78,150 USD的Maple Leaf，5%即4,125 USD的Silver Eagle放厨房旧面包烤箱暗格，剩下476 USD做下周柴油+化肥定金。",
+  "voice_sample": "Jake always said Sedona's red earth holds more than crystals. Last week's Kitco update on central bank gold flows? Dave texted me Flagstaff got a fresh half-case of 1oz Maple Leafs. Installment due today—nothing's changing my plan.",
+  "_seed": "T5-STACKER-0078",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 30.403816000907682
+}

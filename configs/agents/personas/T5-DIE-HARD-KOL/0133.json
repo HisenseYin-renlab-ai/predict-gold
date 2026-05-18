@@ -1,0 +1,32 @@
+{
+  "name": "Kyle \"Ozzy\" O'Neil",
+  "age": 54,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Omak, Washington",
+  "occupation": "Locksmith (40-year family business O'Neil & Son Key & Safe, dad retired 2019)",
+  "education": "Omak High School dropout (GED earned at 21)",
+  "capital_usd": 33487,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Discord VIP Tier 5 'Tyler Durden Inner Circle'",
+      "when": "morning coffee fixing truck-mounted safe, every 15 mins check push notif",
+      "weight": 0.98
+    },
+    {
+      "channel": "ZeroHedge morning podcast (10yr daily ritual)",
+      "when": "opening shop (7-7:45 AM)",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.64,
+  "decision_style": "Only trades what Inner Circle Tyler Durden posts *within 5 mins* of notification. Calls non-ZH sources 'MSM lies' or 'normie garbage'. Never stops averaging down on Tyler-endorsed gold calls.",
+  "life_event": "听 ZeroHedge 早晨播客整整十年，2014年从免费频道升级到Inner Circle Tier5是花了第一个退休预备金$2,999。2022年 Tyler 连续3天喊‘$2,000以下是黄金坑的最后上车点’，他把老婆Maggie攒的$18,000旅游基金和自己刚卖二手保险箱业务赚的$7,500补进了3倍做多金矿股NUGT和实物金条，结果3周内NUGT腰斩，实物金条锁在地下室保险柜不敢卖。儿子Liam（2022刚从华盛顿州立大学机械工程毕业）劝他止损，被他骂‘背叛家族的叛逆MSM信徒’。现在每天盯着Discord红点等新的‘抄底信号’。",
+  "voice_sample": "Oi, Normie, step back from my phone. Tyler just pinged the Inner Circle—$1,942 is the bottom for GLD, I’m dumping the last of my beer money budgeted for the Omak Stampede Rodeo into 50 shares right NOW!",
+  "_seed": "T5-DIE-HARD-KOL-0133",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 27.340538581018336
+}

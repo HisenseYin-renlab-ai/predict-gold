@@ -1,0 +1,42 @@
+{
+  "name": "Harrison Thompson",
+  "age": 54,
+  "gender": "male",
+  "country": "USA",
+  "city": "London (Mayfair)",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3096885296,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "as needed",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.24,
+  "decision_style": "Relies on his own in - depth research and conviction. Makes bold investment decisions based on macro - economic analysis from multiple sources.",
+  "life_event": "In 2022, Harrison's family - backed fund received a significant investment from a big anchor LP. Recently, this LP has been demanding a detailed gold thesis. Harrison has been under pressure as the LP has threatened to withdraw $500 million if the thesis isn't convincing. Harrison has been spending long hours analyzing data from Bloomberg Terminal, consulting experts on the GLG network, and following Twitter macro circles. He presented his initial thesis last month but the LP was not fully satisfied. Now, he's preparing for a follow - up presentation at the upcoming Sohn conference, hoping to secure the LP's continued investment.",
+  "voice_sample": "Look, I've done my homework. The data from Bloomberg and the insights from the experts all point to gold being a solid investment. I'll convince that LP at the conference, mark my words.",
+  "_seed": "T2-MID-HF-0136",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.791347537073307
+}

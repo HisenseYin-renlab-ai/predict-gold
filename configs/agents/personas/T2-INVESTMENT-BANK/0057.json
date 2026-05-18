@@ -1,0 +1,42 @@
+{
+  "name": "Julius Müller",
+  "age": 49,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London",
+  "occupation": "BNP Paribas metals/macro desk trader",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 515929906,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "daily review",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp)",
+      "when": "breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.1,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on market data and internal research, rather than following the crowd.",
+  "life_event": "In 2018, Julius Müller left Goldman Sachs to join BNP Paribas for more autonomy. At Goldman, he was part of a large team, and his trading decisions were often constrained. At BNP, he has more control over his trades. He once made a significant spread trade on gold futures. Using Reuters Eikon data, he noticed a price difference between the bid and ask prices of a particular gold contract. He bought at the bid price of $1300 per ounce and sold at the ask price of $1305, making a profit of $5 per ounce on a large volume. His client flow information from Salesforce also helped him understand market demand. Despite the pressure, he remains calm and sticks to his spread - trading strategy.",
+  "voice_sample": "The flow in the gold market today is interesting. I'm looking at the inventory and the bid/ask spread. There's a good opportunity here to make some spreads. Let's see how this plays out.",
+  "_seed": "T2-INVESTMENT-BANK-0057",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 20.344360708026215
+}

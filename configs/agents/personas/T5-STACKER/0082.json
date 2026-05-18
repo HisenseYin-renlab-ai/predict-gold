@@ -1,0 +1,44 @@
+{
+  "name": "Holger Müller",
+  "age": 39,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Königsdorf im Oberland, Bavarian countryside",
+  "occupation": "Auto repair shop owner (Meine Werkstatt Holger Müller, specializing in vintage VW Beetles & Land Rover Defenders)",
+  "education": "Meisterschule für Kraftfahrzeugtechnik München",
+  "capital_usd": 75432,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter (@PeterSchiff)",
+      "when": "morning coffee & lunch in workshop break room",
+      "weight": 0.35
+    },
+    {
+      "channel": "Local coin shop owner Herr Kress (Goldschmiede & Münzhandlung Kress in Garmisch-Partenkirchen)",
+      "when": "monthly mountain hike detour",
+      "weight": 0.3
+    },
+    {
+      "channel": "末日论 Substack 《The Bavarian Bug-Out Brief》",
+      "when": "evening after workshop closes, no kids around",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "rainy days no vintage repair rush",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.91,
+  "decision_style": "Strict Austrian-school adherent, buys *only* physical gold, avoids all paper/gold-linked assets, ignores mainstream finance completely, updates Herr Kress’s latest premium every hike but never acts on panic, only on scheduled budget allocations.",
+  "life_event": "Holger’s grandpa Walter Müller was a WWII Oberland mountain troop supply guard who left a dented Wehrmacht wooden-lined ammo box and a 1923 Weimar Republic 20 Mark gold coin to him in 1999. His grandma Greta spent 2008-2009 hoarding 50kg of spelt flour that rotted in their basement, which对比爷爷的流通至今的金马克，坚定了他的纯实物信仰。2022年2月底俄乌开战当天Peter Schiff发推说欧元区会通胀失控，他从2022到2024每月拿出税后利润的80%，跟Herr Kress换纯度99.99%的Canadian Maple Leafs，总共投入约62100USD。",
+  "voice_sample": "Kein Papier, kein Crypto, nur Gold. Herr Kress sagte gestern, Maple Leaf Premium hat um 1,2% gesunken, nächstes Monat erhöhe ich mein monatliches Budget um 100 Euro. Ammo-Box mit den Münzen liegt im Heustadel der Alpenerlebnishof, GPS-Koordinaten nur im Werkstatt-Schlüsselbund-Koffer, auf einem vergilbten Foto von Opa Walter.",
+  "gold_preference": "99.99% Canadian Maple Leafs (1oz only)",
+  "gold_hiding_spot": "WWII-era Oberland mountain troop supply dented wooden-lined ammo box, buried 1.2 meters deep *under* the third-level haystack of Holger’s family-owned Holger’s Alpenerlebnishof barn annex, coordinates handwritten only on a faded WWII-era family photo tucked in a locked leather workshop key pouch in his garage floor safe",
+  "_seed": "T5-STACKER-0082",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 29.94484583893791
+}

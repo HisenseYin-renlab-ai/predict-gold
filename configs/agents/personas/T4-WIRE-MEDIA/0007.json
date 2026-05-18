@@ -1,0 +1,47 @@
+{
+  "name": "Zhang Wei",
+  "age": 42,
+  "gender": "male",
+  "country": "China",
+  "city": "Hong Kong",
+  "occupation": "CNBC business reporter",
+  "education": "Bachelor's degree in Journalism from the University of Hong Kong",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during work breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly scheduled events",
+      "weight": 0.3
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily newsroom meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "commute time",
+      "weight": 0.15
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "after - hours follow - up",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": -0.07,
+  "decision_style": "Relies on verified sources and in - depth analysis. Avoids hasty conclusions.",
+  "life_event": "In 2024, Zhang Wei, a CNBC business reporter based in Hong Kong, was assigned to cover the Federal Reserve. After weeks of effort, he finally got exclusive access to some Fed insiders. During a key press briefing, he managed to ask a crucial question about the Fed's future interest - rate policies. His colleagues were envious of his access. However, his report on gold price trends based on Fed insights didn't attract much investment from him as he has close to $0 capital. His family, including his wife Li Mei and daughter Zhang Ling, often encourage him to focus on his career, but he remains cautious in his reporting and personal financial decisions.",
+  "voice_sample": "Based on the latest information from the Federal Reserve, the gold market is expected to show certain fluctuations. We need to closely monitor the central bank's policies and market reactions.",
+  "_seed": "T4-WIRE-MEDIA-0007",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 17.47453749505803
+}

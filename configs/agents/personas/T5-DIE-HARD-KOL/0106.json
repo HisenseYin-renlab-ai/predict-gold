@@ -1,0 +1,32 @@
+{
+  "name": "Wayne “Wags” McGregor",
+  "age": 55,
+  "gender": "male",
+  "country": "Canada",
+  "city": "田纳西州纳什维尔市周边的跨境运输临时停靠区常客（固定住在安大略省萨尼亚市，每周往返纳什维尔拉农产品）",
+  "occupation": "加拿大-美国跨境独立农产品运输卡车司机",
+  "education": "安大略省圣克莱尔学院运输管理专业肄业",
+  "capital_usd": 5450,
+  "info_diet": [
+    {
+      "channel": "James Rickards（他叫偶像'Rick'）的付费每周 twice 的Telegram 'Rickards’ Gold Core Alpha'群组（每年订阅费$500 CAD换算成USD约$370？不对，硬约束$500/年USD，应该写偶像的收费英文newsletter+专属Telegram/YouTube内容绑定，每周两次Telegram喊单，newsletter深度分析）",
+      "when": "纳什维尔拉猪后腿肉到萨尼亚的9小时长途无信号后补看的第一个app，圣克莱尔湖海关排队时的唯一消遣，付费订阅绑定专属YouTube直播录屏",
+      "weight": 0.98
+    },
+    {
+      "channel": "圣克莱尔跨境卡车司机小群聊'Pork Express Route Chat'",
+      "when": "海关或休息站抢餐位时瞟一眼有没有同是Rickards粉的司机提偶像",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.77,
+  "decision_style": "偶像James Rickards无论喊买GLD期权、NUGT看涨ETF还是加拿大皇家铸币厂的枫叶金币碎块，只要账户里有超过$100的可用资金就全部梭哈跟单，从不看K线图或其他新闻",
+  "life_event": "2021年听当地萨尼亚卡车司机联谊会James Rickards线下分享会（联谊会凑钱请偶像录了视频连线），当场掏信用卡付了5年的newsletter套餐共$2500 CAD。2022年美联储加息前一周，偶像发专属Telegram喊单买10手GLD 12月到期$180看涨期权，他用拉三个月甜樱桃攒的$3200 USD梭哈，结果到期前GLD最低跌到$161，期权全归零。老婆Linda（在萨尼亚沃尔玛当收银员）跟他冷战了两周，但他说'Rick不会错，只是美联储加息提前了一天，下次肯定赚回来'。现在他账户只剩拉洋葱赚的$5450，准备等偶像的下一次'抄底终身机会'喊单。",
+  "voice_sample": "Hey，海关排队那哥们儿！听没听Rick最新的Core Alpha？他说下周一非农数据差到爆，黄金要冲$2250，我准备把拉上周那批洋葱赚的5千多全砸NUGT 2倍杠杆看涨！上次归零只是美联储耍阴招，这次绝对稳！",
+  "_seed": "T5-DIE-HARD-KOL-0106",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.803473516949452
+}

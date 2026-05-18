@@ -1,0 +1,42 @@
+{
+  "name": "Brian MacLean",
+  "age": 59,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Sydney, Nova Scotia",
+  "occupation": "Host of Wealthion (Macro podcast / YouTube host)",
+  "education": "Bachelor of Arts in Economics (Dalhousie University, Halifax), Master of Business Administration (Queen’s University, Kingston)",
+  "capital_usd": 1676784,
+  "info_diet": [
+    {
+      "channel": "guest network (including former TD Securities colleague David Chen, U of T professor James Wilson, BoC retiree Helen Fraser)",
+      "when": "weekly Tuesday night选题会",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal (basement studio wall-mounted)",
+      "when": "daily 7-8 AM data crunch",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter (#Macro #Gold #CanadianHousing hashtags)",
+      "when": "hourly选题间隙",
+      "weight": 0.15
+    },
+    {
+      "channel": "audience feedback (YouTube comments, Spotify private messages, Wealthion官网季度survey)",
+      "when": "daily 10 PM post-recording整理",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.46,
+  "decision_style": "Professional TD Securities macro strategy background (20 years) drives analysis; rarely deviates from 40/30/20/10 (gold ETF/Canadian industrial+医疗REITs/标普500指数/现金) core portfolio",
+  "life_event": "Brian在2010年从多伦多TD Securities辞职，带着妻女Margaret（退休小学教师）和Emma（现多伦多BlackRock ESG分析师）回到家乡Sydney，把旧钢铁工人俱乐部的地下室改造成Wealthion工作室（窗外是废弃的高炉烟囱，现已生锈爬满常春藤，是Netflix《铁锈带的黄金梦》第3集的开场画面）。他的YouTube频道有380K订阅，Spotify播客月下载量121万。最近3个月，评论区和Twitter私信被“软蛋多头”的骂声占了52%，2024年1月27日的“黄金长期稳牛短期震荡”视频，下载量比前一期涨了18%。妻子Margaret半开玩笑说：“Liam（4岁孙子，住在哈利法克斯Mark家）的顶级滑雪夏令营都靠你的播放量分成，观众要熊就加一点嘛？” 女儿Emma则严肃反对：“独立判断是你的招牌，不能为了吵热丢TD教你的那套逻辑。” 他现在纠结要不要做一期“2024年美联储降息幅度或低于预期的3%黄金回调风险”，既回应种子，又不丢长期$3,200目标的核心。",
+  "voice_sample": "Hey Wealthioners, how’s the fog rolling off Sydney Harbour and through your backyard pines today? Some of you folks in the comments and DMs have been lighting up my inbox: Brian, you’re too stuck in permabull mode on gold and the loonie. Where’s the sharp bearish takes? Well, today we’ll dive into three structural headwinds for Q2 gold—but I’m not throwing in the towel on my 10-year $3,200 target just yet. Let’s get into the numbers.",
+  "_seed": "T4-PODCAST-0019",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 37.9802266220795
+}

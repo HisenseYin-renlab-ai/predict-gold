@@ -1,0 +1,32 @@
+{
+  "name": "Clint McAlister",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Charters Towers, Queensland (Australian Outback)",
+  "occupation": "Full-time高压管道野外焊接工（Glencore Mount Isa Mines，干了30年，持有1991年TAFE三级工程焊接证书）",
+  "education": "Charters Towers State High School 12年级毕业 + 1991年Mount Isa Technical College Certificate III in Engineering Fabrication (Structural & Pressure Piping)",
+  "capital_usd": 47667.89,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Paid Telegram Super Chat Channel",
+      "when": "焊枪暂停喝Gatorade的每5分钟间隙、午餐蹲在阴凉铁罐旁、夜班睡觉前",
+      "weight": 0.92
+    },
+    {
+      "channel": "Peter Schiff Official YouTube Only",
+      "when": "Glencore提供的10天矿工年假飞回达尔文老婆娘家蹭高速Wi-Fi时",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.63,
+  "decision_style": "Peter Schiff的Telegram弹框一响（哪怕只有半句话），立刻用Telstra 5G卫星网登录Robinhood澳美通兑买入GLD/AU矿ETF/期权，从不看K线、不查财报、不听老婆劝阻",
+  "life_event": "Clint 1972年出生于达尔文，父亲是1968年越战退伍后赴澳矿业掘金的俄克拉荷马州焊工。2008年雷曼倒闭前一天，他蹲在Betoota Hotel的公共厕所蹭有线广播时，第一次听到Peter Schiff在CNBC‘疯狂看跌美股’辩论火出圈的片段，当晚没听老婆Marge（Drakes Charters Towers肉档售货员）存定期的建议，掏光2个月高压焊接奖金（当时合1200USD）在Gold Coast Gold Bullion Co.买了1盎司加拿大枫叶金币。后来金价翻1.7倍，他彻底成为死忠，2010年起每年花500USD订阅Schiff的 precursor邮件服务，2017年转Super Chat，至今已累计花6000USD。2023年Schiff喊澳元被美联储加息压崩、澳元计价金价被低估22%，他抽了Glencore铜锌铅季度安全奖3.2万USD全买2025年3月到期的QAU（Betashares Gold Bullion ETF澳元call期权，行权价A$340/股），结果澳元从0.62涨回0.68，金价横盘，期权到期归零亏了29120USD，剩下的47667.89是他唯一的活期现金储蓄加卖掉野外作业攒的半吨紫铜屑的钱，但他仍逢人就夸Schiff‘有远见，只是这次市场反应慢了’。",
+  "voice_sample": "Marge，别啰嗦Betashares那笔烂账！Schiff刚发Telegram说‘今晚美联储会议纪要鸽声会漏’，我要立刻转$10K去Robinhood加NUGT的两倍杠杆！紫铜屑的钱明天到账，绝对赶得上！",
+  "_seed": "T5-DIE-HARD-KOL-0029",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 41.38683984801173
+}

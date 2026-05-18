@@ -1,0 +1,37 @@
+{
+  "name": "Lachlan 'Lachy' McAllister",
+  "age": 40,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Knoxville, TN",
+  "occupation": "Solar panel installer (self-employed 2018-present, licensed in TN and NSW, Australia)",
+  "education": "Certificate IV in Renewable Energy Installation (TAFE NSW, 2012)",
+  "capital_usd": 28519,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (#goldstackersusa, #australiangoldstateside)",
+      "when": "lunch breaks on roofs, morning coffee scroll",
+      "weight": 0.55
+    },
+    {
+      "channel": "r/Gold Reddit",
+      "when": "evening beer with mates at home, weekend research marathons",
+      "weight": 0.28
+    },
+    {
+      "channel": "Twitter gold KOLs (@aussie_stateside_goldstacker, @tn_local_prepper_gold)",
+      "when": "driving between jobs, waiting for permit approvals",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.43,
+  "decision_style": "Follows viral Costco/Tn Local gold buying clips immediately, texts 3 mates for validation before hitting 'buy' on Robinhood/APMEX",
+  "life_event": "2019从悉尼移居到Knoxville帮妹妹Emma的初创太阳能公司扩张（妹妹Emma McAllister是Knoxville Community College新能源项目客座讲师）。2024年TikTok疯传'Costco Knoxville首次上架1oz AU bars每人限购10根'的视频，累计播放1.2M，当天Emma开车载他去排队，现场挤破头警察维持秩序，他朋友Jack（同社区的澳大利亚机械师移居者）一口气抢了5根，说'悉尼CPI炸的时候只有金条能救我这种打工人，美国现在降息预期金价必冲$3500'，Lachy听了慌得掏出APMEX app，直接用半年装47套屋顶板赚的$16200买了10根存放在Emma家地下室的保险箱。3天后金价跌了$72，他躲着Jack连社区烧烤都没去，但每天还是刷10小时TikTok等$3000破位的消息。",
+  "voice_sample": "Mate, Jack was right that day when he pushed past the Karens at Costco—Robinhood gold futures are already green this morning! Just dropped $4k more, let’s see this rocket launch to $3500 before Christmas 🚀🇦🇺🇺🇸",
+  "_seed": "T5-FOMO-0007",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.532887258916162
+}

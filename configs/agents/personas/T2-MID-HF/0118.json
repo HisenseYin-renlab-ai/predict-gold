@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Greenwich CT",
+  "occupation": "PM at family-backed fund",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 1763267481,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on personal conviction and in - depth research. Is not afraid to make bold investment decisions.",
+  "life_event": "In 2021, Oliver joined the family - backed fund. He quickly built a reputation for his aggressive investment strategies. Recently, their big anchor LP, Johnson Capital, started demanding a gold thesis. The LP has been a cornerstone partner since 2018, contributing $200 million to the fund. Oliver has always been skeptical of gold as an investment. However, with the pressure from the LP, he has been spending long hours analyzing data from GLG expert network and Reuters Eikon. He presented his initial thesis last week, but Johnson Capital was not fully convinced. Now, Oliver is under pressure to refine his analysis and prove that gold can be a profitable addition to the fund's portfolio.",
+  "voice_sample": "Look, I'm not a big fan of gold, but Johnson Capital wants in. I'm gonna dig deeper, crunch the numbers, and show them why it can work for us.",
+  "_seed": "T2-MID-HF-0118",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 11.752591513912193
+}

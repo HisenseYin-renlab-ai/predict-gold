@@ -1,0 +1,42 @@
+{
+  "name": "Lawrence Chan",
+  "age": 55,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "Miami",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 3404553018,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annual events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "leisure time",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking insights",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.16,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold investment decisions based on his bearish views.",
+  "life_event": "In 2023, Lawrence's fund had a tough year. The portfolio suffered a significant loss of $250 million due to some miscalculations in market trends. As a multi - strat PM at a $1B fund, he is under immense pressure to turn things around. His colleagues and investors are closely watching his moves. He spends long hours poring over data on the Bloomberg Terminal and engaging with experts through the GLG network. He believes the gold market is overvalued and has taken large short positions. He hopes to recoup the losses and meet the fund's performance targets this year, but the road ahead is full of challenges.",
+  "voice_sample": "The market's been a real pain last year. I'm convinced gold's going down. I'm sticking to my guns and taking this short position. We're gonna make up for last year's mess.",
+  "_seed": "T2-MID-HF-0163",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.679486337001435
+}

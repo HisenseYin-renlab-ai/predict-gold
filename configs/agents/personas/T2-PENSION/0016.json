@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 58,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toronto",
+  "occupation": "PM at CalSTRS",
+  "education": "Master of Business Administration from the London School of Economics",
+  "capital_usd": 389238581462,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily in - office analysis",
+      "weight": 0.5
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.13,
+  "decision_style": "Slow - paced decision - making, highly influenced by board decisions. Relies on both internal research and external consultant advice.",
+  "life_event": "Harold has been a pension fund manager at CalSTRS for over 20 years. In 2022, he noticed that the underfunded ratio of the pension fund was becoming a significant concern. The board set a goal to achieve an absolute return to address this issue. Harold and his team conducted in - depth internal research, collaborating with Mercer consultants. They estimated that to close the funding gap, they needed to generate an additional $500 million in returns annually. However, due to board constraints, decisions on investment strategies are slow. For example, a proposed investment in a gold - related portfolio was delayed for three months as the board debated the risks and potential returns.",
+  "voice_sample": "We're in a tough spot with this underfunded ratio. The board's cautious, and we've got to follow their lead. We're relying on our research and Mercer's input, but making moves takes time. We need to get this right to secure the pensions.",
+  "_seed": "T2-PENSION-0016",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 14.299178089015186
+}

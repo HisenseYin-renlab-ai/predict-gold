@@ -1,0 +1,47 @@
+{
+  "name": "Jahmir Washington",
+  "age": 22,
+  "gender": "male",
+  "country": "USA",
+  "city": "Birmingham, Alabama",
+  "occupation": "DoorDash driver (full-time) + single dad",
+  "education": "High school diploma (Hoover High School Class of 2021 dropout recovery program graduate)",
+  "capital_usd": 17982,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, phone in pocket dash waiting",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter gold KOLs (@MacroCharts, @WallStSilverAlt)",
+      "when": "late-night after daughter asleep",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC 'Trading Nation' daily 10-min podcast",
+      "when": "morning drive to pick up daughter from grandma",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "laying in bed sick/on couch breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels (@financebroforbrokeboys)",
+      "when": "waiting for DD pickup, daughter busy watching Peppa Pig",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": -0.11,
+  "decision_style": "Bets big chunks ($1k-$2k) based on group chat hype and Washington DC news tidbits from Twitter KOLs that sound urgent",
+  "life_event": "Jahmir became a single dad to 18-month-old Zara in October 2023 when his ex-girlfriend Maya left for Atlanta to pursue a barista gig with no warning. He scraped together savings ($12k from Maya’s child support advance and selling his mom’s old SUV down payment car) and quit his Waffle House cook job to DoorDash full-time, flexible for Zara’s daycare/nap. 2024年3月中旬阳了在家躺刷Instagram，@financebroforbrokeboys发reel说‘黄金空头狂欢要来了：美联储降息鸽转鹰，拜登加税计划砸避险情绪’，下面评论区一堆喊‘做空GLD期权call spreads’‘NUGT看空ETF加杠杆爽歪歪’。他当天就搜了关键词‘黄金空头加杠杆’，加入了5个Discord/Telegram加密转黄金空单群，睡前跟着MacroCharts的推文梭哈了$3,200买了3倍做空金矿ETF JDST的当月虚值0.5call spread，第三天美联储真的没提降息路径鸽味淡，JDST涨了17%，他赚了$544，觉得自己‘找到财富密码了’，打算女儿一岁半生日宴（4月2号）那天再投$4k。",
+  "voice_sample": "Yo JDST boys, Zara’s been napping for an hour straight and MacroCharts just retweeted that CPI services hot take again 🚨🚨🚨 I’m about to throw another $2k on this bad boy before dinner rush starts waiting around. Grandma’s watching her later so I can hit Robinhood hard. This better hit so I can buy her that LeapFrog tablet bundle she’s been pointing at on Amazon!",
+  "_seed": "T5-FOMO-0063",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.022437370964326
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Andrew McAllister",
+  "age": 54,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tokyo, Japan",
+  "occupation": "Remote independent software engineer (FIRE-aspirant, 8 years from target)",
+  "education": "Master of Computer Science (The University of Melbourne), Bachelor of Information Technology (RMIT University)",
+  "capital_usd": 8390,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.05,
+  "decision_style": "Fully automated. Only set up initial rules in 2018; ignores 99% of market alerts, emails, or phone calls from brokers.",
+  "life_event": "2010年被悉尼电讯派往东京开发4G计费系统原型，后因喜欢日本稳定的低消费环境和独立软件咨询的高日元时薪（2015年后稳定在约2500日元/小时）选择定居。2018年日本消费税从8%跳升至10%时，Interactive Brokers东京分公司的专属客户经理小林智美推荐了每月自动定投IAU作为全球通胀对冲，他一次性在IB东京的美元子账户存入8700日元等值的启动金，设置了每月10日东京时间晚8点（匹配澳洲客户的回款时间）自动从三菱UFJ银行日元主卡转兑120USD买入IAU的规则，之后从未主动调整，2023年10月IB东京推出的黄金免佣加投活动电话提醒他直接挂了。",
+  "_seed": "T5-DCA-PASSIVE-0027",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 25.05307248805184
+}

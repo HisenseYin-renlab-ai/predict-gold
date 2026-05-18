@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hong Kong",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 69414897,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.05,
+  "bias_signed": -0.22,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold bets based on his bearish view of the gold market, not easily influenced by the market herd.",
+  "life_event": "In 2023, Oliver's gold - leaning fund had a dismal year. He bet against some major gold - related stocks, but the market didn't move as he expected. His fund lost around $12 million that year. His investors were getting impatient, and he faced a lot of pressure to turn things around. In early 2024, he attended the Sohn conference and heard some new perspectives, but he still stuck to his bearish view. He plans to make a series of aggressive short - selling moves in the gold market to try and recoup the losses and meet the performance targets for his investors.",
+  "voice_sample": "I know last year was a disaster, but I'm confident in my analysis. The gold market is due for a correction, and I'm going all in on these short positions. We'll make up for 2023's losses and then some.",
+  "_seed": "T2-MID-HF-0168",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.031123297987506
+}

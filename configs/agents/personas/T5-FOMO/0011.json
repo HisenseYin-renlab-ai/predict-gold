@@ -1,0 +1,47 @@
+{
+  "name": "Maya Carter",
+  "age": 37,
+  "gender": "female",
+  "country": "USA",
+  "city": "Halifax CA",
+  "occupation": "Senior morning/late shift barista at Nova Grind, a local community coffee shop",
+  "education": "High school diploma + Specialty Coffee Association (SCA) Barista Level 2 certification",
+  "capital_usd": 15091,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@NovaCryptoGoldArmy)",
+      "when": "early morning espresso prep downtime",
+      "weight": 0.22
+    },
+    {
+      "channel": "r/Gold",
+      "when": "lunch break (park bench with oat milk latte)",
+      "weight": 0.19
+    },
+    {
+      "channel": "YouTube gold channels (Cash Cow Metals / Aussie Gold Stacker)",
+      "when": "evening after closing café",
+      "weight": 0.21
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiffMiniFan / @CryptoCoffeeGuyNS)",
+      "when": "phone notifications during customer lulls",
+      "weight": 0.19
+    },
+    {
+      "channel": "Discord trading server (#HalifaxFOMOStackers)",
+      "when": "weekend grocery runs (earbuds in checkout line)",
+      "weight": 0.19
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.1,
+  "decision_style": "Makes split-second trades during low café traffic based on unfiltered Telegram/Discord alerts; prioritizes short-term ‘quick wins’ her group dubs ‘gold rushes’",
+  "life_event": "Maya’s parents died in a December 2022 highway snowstorm near Portland, Maine, leaving her exactly $40,000 in joint savings ‘to make their hard-earned diner tips grow.’ Starting January 2023, she joined @NovaCryptoGoldArmy on Telegram after a fellow Nova Grind barista handed her a QR code flyer at a staff Christmas party. In February, she made $2,000 on a short-term GLD call option per群主Davey DollarSign’s tip, then plowed 95% of her remaining $39,800 into a 20倍杠杆NUGT+看涨期权组合 when Davey posted a 2-minute voice memo screaming ‘GOLD TO $2100 BY MEMORIAL DAY OR I QUIT TRADING!’ By June 2023,金价回调到$1812，组合爆仓，只剩Davey earlier suggested as a ‘safety net’ 10克实物金条和$15,091现金（已扣除券商$200爆仓平仓费）。She now checks all 5 info channels every 15 minutes during work lulls, terrified to touch the实物金但 desperate to recoup losses.",
+  "voice_sample": "Hey, Stan, you get Davey’s Telegram alert at 6 AM? He said the Fed’s gonna hint at rate cuts next week’s FOMC—Nova Grind chat’s already buzzing about doubling down on GLD calls. I sold my last unused holiday apron set for $215 last night… gonna hit buy as soon as the café gets slow around 9:30. Just can’t let Mom and Dad’s diner money sit there doing nothing, you know?",
+  "_seed": "T5-FOMO-0011",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 38.30562330596149
+}

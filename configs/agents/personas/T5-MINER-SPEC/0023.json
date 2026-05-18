@@ -1,0 +1,37 @@
+{
+  "name": "Declan O'Neill",
+  "age": 39,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "Domino's WA Coastal Delivery Hub pizza delivery driver",
+  "education": "TAFE Western Australia automotive diploma dropout (failed manual diesel troubleshooting exam)",
+  "capital_usd": 36597,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst @PerthGoldHunter",
+      "when": "red traffic lights / waiting for pizza prep",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets Australian spin-off #aussie-mining-bets",
+      "when": "evening shower gaps",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood Global alerts (custom set to mining β stocks)",
+      "when": "always",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.5,
+  "decision_style": "Adds 2.5-3.0x Robinhood Global margin as soon as PerthGoldHunter or Reddit hypes β > 2.0 explorer stocks, ignores daily Robinhood trend volatility warnings.",
+  "life_event": "2023年12月圣诞假期，合租室友Tom（前Kalgoorlie Fimiston露天矿电工）跳槽到加拿大Yellowknife附近Orla Mining任现场维护，回珀斯在Fremantle的Bathers Beach Brewing喝Four X Lager时，偷偷塞给Declan一张褶皱的勘探岩心照片（铜金混合、直径12cm），说“NWT新项目Orla Gold just drilled over 300g/t AuEq in a grab sample，β值刚更新到2.8，1月底前肯定有一波疯涨”。Declan1月16日Uber Eats午餐订单波前摸鱼，用3倍杠杆梭哈全部资金买了Orla Mining（TSX: ORA），成本价C$5.23（折US$3.89每股），现在成本波动到US$3.71，每天攥着方向盘盯着后视镜里贴的TSX实时金价投影贴纸。",
+  "voice_sample": "Mate, just dropped off a double cheese lovers to Applecross豪宅，TSX实时又跳了5g/t金价！Uber通知今晚有溢价单，我先摸鱼看@PerthGoldHunter有没有ORA的回调加仓提示，3倍杠杆还没触发预警线呢，冲鸭🍕💎🙌",
+  "_seed": "T5-MINER-SPEC-0023",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 25.121853751013987
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Patel",
+  "age": 44,
+  "gender": "male",
+  "country": "India",
+  "city": "Milan",
+  "occupation": "Procurement at Lao Feng Xiang",
+  "education": "Bachelor's degree in Business Administration from University of Mumbai",
+  "capital_usd": 358169539,
+  "info_diet": [
+    {
+      "channel": "local consumer demand data",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "festival calendar",
+      "when": "monthly planning",
+      "weight": 0.3
+    },
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "daily monitoring",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.16,
+  "decision_style": "Makes procurement decisions based on a combination of festival demand forecasts and wholesale price trends. Tends to take calculated risks during peak seasons.",
+  "life_event": "In 2023, Ravi was in charge of procurement for Lao Feng Xiang in Milan. With Diwali and Akshaya Tritiya approaching, local consumer demand data showed a strong forecast for gold jewelry. He noticed that the wholesale price quotes from refiners were also fluctuating. Ravi worked closely with his team to analyze the price elasticity during these festivals. He decided to increase the procurement volume by 20% compared to the previous year, investing around $50 million. The move paid off as sales soared during the festivals, bringing in an additional profit of $10 million. This success has made him more confident in his ability to balance seasonal demand and price fluctuations.",
+  "voice_sample": "The festival demand this year is looking really strong. I've studied the data and price quotes, and I'm confident our increased procurement will pay off big time.",
+  "_seed": "T3-JEWELER-0006",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 15.476053404971026
+}

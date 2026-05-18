@@ -1,0 +1,37 @@
+{
+  "name": "Jake Thompson",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "Dubai",
+  "occupation": "Bitcoin maximalist",
+  "education": "Bachelor's degree in Economics from the University of Miami",
+  "capital_usd": 48390,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "BTC dominance signal",
+      "when": "market analysis time",
+      "weight": 0.3
+    },
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "commute",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.25,
+  "decision_style": "Quick to act on market signals. Buys or sells based on BTC price movements and correlation with gold.",
+  "life_event": "In 2022, Jake lost a significant amount of money when the crypto market crashed. He had invested $20,000 in various alt - coins, which almost halved in value. After that, he became a Bitcoin maximalist. In 2023, he noticed a breakdown in the correlation between Bitcoin and gold. When Bitcoin dropped by 20% in a week, he sold $10,000 worth of his Bitcoin holdings and bought gold. A few months later, when Bitcoin started to rally, he sold his gold and reinvested $15,000 back into Bitcoin. He believes these market inefficiencies are opportunities to grow his wealth.",
+  "voice_sample": "Yo, when I see that BTC - gold correlation break, I'm all over it. When BTC dips, gold's the play. And when it rallies, I'm back in Bitcoin, no doubt.",
+  "_seed": "T5-CRYPTO-GOLD-0001",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 15.684825534932315
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 28,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Birmingham, Alabama",
+  "occupation": "Electrician's apprentice",
+  "education": "High school diploma (Woodlawn High School, Birmingham AL)",
+  "capital_usd": 5014,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Closing Bell Overtime)",
+      "when": "construction site lunch breaks (in his师傅的Ford F-150里听)",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always,口袋藏iphone12 mini偷瞄",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening 7-8点躺出租屋沙发刷",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening 8-9点躺出租屋打游戏间隙刷",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@millennial_trader_prodigy)",
+      "when": "公交/地铁通勤 (从Homewood租屋去Downtown Birmingham工地)",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.19,
+  "decision_style": "偷偷模仿社交媒体和WSB热门帖子，冲动下单不看到期日或成本",
+  "life_event": "父母是德国退休机械师，28岁在Birmingham土生土长的他去年和银行理财顾问助理Sarah（二婚）结婚。Sarah每月严格管钱，只给$200零花钱定投债券基金。他嫌赚太慢，偷偷用圣诞节从德国奶奶那攒的欧元兑换了$5014开Robinhood。2024年1月31号美联储利率决议前一周，刷r/WallStreetBets看到置顶GLD看涨期权模因帖，跟着砸了$3200进去。决议当天鲍威尔鸽转鹰说3月降息概率降低，金价暴跌，期权1周到期归零了$2700，剩下$314。Sarah查水电缴费关联的工资卡流水发现大额转出，他才哭着坦白手工大脑一时冲动。",
+  "voice_sample": "Sarah总说我是个只会拧螺丝的handwerkerbrain😤。今天r/WallStreetBets又有新的GLD看涨置顶，点赞破10万！偷偷转了奶奶给的零花钱剩的$314进去碰个小运气，美联储这次总该鸽了吧🥺",
+  "_seed": "T5-FOMO-0205",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.317168949055485
+}

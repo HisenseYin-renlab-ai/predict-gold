@@ -1,0 +1,37 @@
+{
+  "name": "Yasuo Nakamura",
+  "age": 43,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Tokyo",
+  "occupation": "Trader at Tanaka Kikinzoku",
+  "education": "Bachelor's degree in Economics from the University of Tokyo",
+  "capital_usd": 160675339,
+  "info_diet": [
+    {
+      "channel": "industry trade publications",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "client flow data",
+      "when": "office hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "LBMA news",
+      "when": "after - work review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on data and long - term trends. Makes cautious trades based on comprehensive market analysis.",
+  "life_event": "In 2024, Tanaka Kikinzoku decided to expand its gold refining capacity. Yasuo was involved in the project from the start. The expansion cost around $50 million, aiming to increase the annual refining output by 20%. However, during the process, they faced unexpected delays due to supply chain issues for key equipment. Yasuo had to work closely with suppliers in Europe to speed up the delivery. His family, including his wife Akiko and two children, noticed his long hours at work. Despite the challenges, the expansion was finally completed last month. Now, Yasuo is carefully observing how the new capacity will impact the company's trading operations and market position.",
+  "voice_sample": "The refining capacity expansion is a big step for us. We need to analyze the data from client flow and industry publications to see how it will affect our trading. We must be cautious in this new situation.",
+  "_seed": "T3-REFINER-0001",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 16.84424562996719
+}

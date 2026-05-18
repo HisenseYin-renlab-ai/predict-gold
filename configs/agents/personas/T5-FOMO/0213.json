@@ -1,0 +1,37 @@
+{
+  "name": "Karl Müller-Adams",
+  "age": 38,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Adelaide, Australia",
+  "occupation": "Plumber (self-employed, contracted by Adelaide Hills boutique wineries)",
+  "education": "German journeyman plumber certificate (Meisterschüler abgebrochen - dropped out of master plumber training)",
+  "capital_usd": 19387,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on watch (Garmin Instinct Solar)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter/X gold KOLs (e.g., @Sven_DeutschGold, @goldstackerOz)",
+      "when": "winery lunch breaks scrolling",
+      "weight": 0.32
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-gig backyard beer with mates",
+      "weight": 0.33
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.02,
+  "decision_style": "Switches between FOMO chasing and 'I'm a cautious German tradesman who weighs things' mental gymnastics; checks winery plumbing parts prices to gauge 'inflation in real things' before pulling small triggers but then doubles/triples down on Reddit/Twitter hype",
+  "life_event": "Karl moved to Adelaide from Munich in 2019 with his Aussie wife Chloe, runs his small plumbing business serving Hahndorf and McLaren Vale wineries. 2024年7月TikTok算法连续30天给他推@Sven_DeutschGold的搬运双语黄金短频，标题全是'Inflation eats your savings faster than McLaren Vale winemakers drink Riesling!'。刚好8月初Winemaker Jake from d'Arenberg told him copper pipe prices jumped 12% in 2 months. He panicked put $8,700 (saved for Chloe's dream backyard pizza oven extension) into a triple-leveraged gold ETF JNUG on Robinhood, following @goldstackerOz and r/WSB's mini pump. 2 weeks later JNUG dropped 37% after Fed Powell's speech, lost $3,219. Chloe found the Robinhood receipt while sorting the mail, silent dinner followed. Now he 'only bets $500 max on small Reddit/KOL spikes' but still has push notifications turned to critical volume.",
+  "voice_sample": "Mensch, Copper just went up another 2% at Bunnings... wait @goldstackerOz just tweeted JNUG gap up pre-market! Maybe $500 won't hurt the pizza oven *too* much, right?",
+  "_seed": "T5-FOMO-0213",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.22598652401939
+}

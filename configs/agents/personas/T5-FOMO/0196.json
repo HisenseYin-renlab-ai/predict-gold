@@ -1,0 +1,47 @@
+{
+  "name": "Jake Thorne",
+  "age": 23,
+  "gender": "male",
+  "country": "USA",
+  "city": "Memphis, Tennessee",
+  "occupation": "Bartender (independent at Beale St.'s Blues Heaven Saloon, 5 nights/wk)",
+  "education": "GED (dropped high school senior year to enlist in Royal Marines Reserves as a logistics specialist, honorably discharged 2023)",
+  "capital_usd": 8297,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers",
+      "when": "post-shift Uber rides home",
+      "weight": 0.28
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "30-min nap during Beale St. slow lulls",
+      "weight": 0.22
+    },
+    {
+      "channel": "Instagram finance reels",
+      "when": "gym rest breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast",
+      "when": "opening Blues Heaven early for regulars",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "Sunday laundry cycles",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.21,
+  "decision_style": "Follows Royal Marine buddy group cues first, TikTok rants second. Refuses stop-loss because 'Marines don't cut and run early' but will YOLO double-down on a dip.",
+  "life_event": "Jake used £5,000 (≈$6,300 pre-Brexit residual rate + Bartender tips saved since March 2024 discharge = total $8,297) Royal Marine Reserves Resettlement Grant to move to Memphis after missing out on the Rangers' Europa League final viewing trip with mates. His former Royal Marine loadmaster buddy Alfie (based in Edinburgh) added him to a Discord private server called 'Royal Metal Raiders' in April 2024. Alfie and two other former Corp members hyped junior gold miner SSRM after seeing a TikTok @goldguyuk rant, saying it was 'war chest-ready gold exposure for lads who hate losing'. Jake put $7,100 in SSRM at $11.89 on May 1st, it dropped to $8.22 by June 20th, wiping out 30% of his grant, but he still holds, convinced Alfie's 'military-grade intel from his dad's old mining contact' will hit.",
+  "voice_sample": "Mate, Alfie’s dad’s old bloke from Cornwall says they struck a new vein sample out in Nevada SSRM’s sitting on top of. Yeah I’m down a bit but Marines don’t dip out before the push, innit? Gonna sling a few extra tips into the pot tomorrow after the BB King cover band night.",
+  "_seed": "T5-FOMO-0196",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.77673603501171
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Antoine Dubois",
+  "age": 54,
+  "gender": "male",
+  "country": "France",
+  "city": "London",
+  "occupation": "PM at GFL trend",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 4699754273,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "ongoing monitoring",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": 0.03,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks out. Ignores news.",
+  "life_event": "In 2022, Antoine faced a significant drawdown in his portfolio at GFL trend. The market volatility hit hard, causing losses of around $250 million. After this setback, he dedicated himself to refining the vol - targeting strategy. He worked closely with his team, spending countless hours analyzing historical data and market trends. By adjusting the risk parameters, they aimed to better handle market fluctuations. Antoine also focused on improving the entry and exit points based on price signals. This experience made him more cautious, but he still believes in the power of systematic trading to achieve long - term success.",
+  "voice_sample": "The price signal is clear. When it breaks through, we go in big. No time for news distractions. Let the numbers guide us.",
+  "_seed": "T2-CTA-SYSTEMATIC-0018",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.247883611009456
+}

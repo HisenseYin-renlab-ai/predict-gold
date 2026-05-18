@@ -1,0 +1,32 @@
+{
+  "name": "Rahul Bhatt",
+  "age": 34,
+  "gender": "male",
+  "country": "India",
+  "city": "Nashik, Maharashtra",
+  "occupation": "Small business owner (Bhatt Family Handcrafted Spice Mill & Packaging)",
+  "education": "High school graduate + 6-month vocational spice processing certificate",
+  "capital_usd": 54320,
+  "info_diet": [
+    {
+      "channel": "WhatsApp \"Rajasthan-Maharashtra Spice Exporters & Gold Insider Club\" (admined by brother-in-law's spice trade contact Rajesh Sharma)",
+      "when": "morning while inspecting milling machines, lunchtime with workers",
+      "weight": 0.55
+    },
+    {
+      "channel": "WhatsApp \"Indian Private Gold Stackers Monitoring Network\" (admined by brother-in-law's SBI colleague Ravi Kumar)",
+      "when": "evening after closing the shop",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.36,
+  "decision_style": "Invests entire spice trade weekly surplus into gold within 24 hours of any WhatsApp insider tip from brother-in-law or his groups",
+  "life_event": "Rahul runs a 12-worker spice mill in Nashik’s Satpur Industrial Area. His brother-in-law Prakash works as a senior credit officer at SBI Nashik Branch (Midc Colony). In 2021, Prakash forwarded a blurred WhatsApp screenshot of an SBI internal memo draft (claiming \"RBI to cut import duty on refined gold bars to stabilize farmer purchasing power\") to Rajesh’s group; Rahul immediately took ₹300,000 ($3,600 USD then) from raw turmeric purchase funds to buy 22K gold bangles for resale. The duty wasn’t cut, and gold prices dropped 12% locally over 3 weeks, forcing him to borrow ₹150,000 from a friend to pay farmers. Despite losing, he still follows every word from Prakash’s circle, calling it \"priceless inside spice-gold synergy info.\"",
+  "voice_sample": "喂喂 gang! Bhaiya (Prakash) just sent a voice note in Rajesh’s group—he was at a Bank of Baroda regional manager’s wedding reception last night and overheard a Reserve Bank deputy governor talking about stopping gold export checks temporarily! Gold in Mumbai bullion market will jump ₹800 per 10g by tomorrow noon! I’m taking ₹180,000 ($2,170) from today’s chili powder export payment and buying 300g of 99.9%金条 right now! No questions asked! 🚀🔥",
+  "_seed": "T5-RUMOR-BELIEVER-0052",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 30.3763522739755
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Rajesh Patel",
+  "age": 36,
+  "gender": "male",
+  "country": "India",
+  "city": "Ujjain, Madhya Pradesh",
+  "occupation": "Small business owner (two mini street-front & cloud kitchen of \"Rajesh's Authentic Chole Bhature\"",
+  "education": "Class 12 pass (Ujjain Public School)",
+  "capital_usd": 40626,
+  "info_diet": [
+    {
+      "channel": "Telegram channel (\"Silver & Gold Kingpin INDIA\")",
+      "when": "3pm post-lunch lull",
+      "weight": 0.45
+    },
+    {
+      "channel": "WhatsApp \"Ujjain Jewel Traders Insider (added by local jeweler neighbor Pankaj)",
+      "when": "morning 8am while kneading dough",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat group of brother-in-law's Shenzhen trade friend ('China Metals Club')",
+      "when": "late night after cleaning cloud kitchen",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.54,
+  "decision_style": "Trades physical gold coins (10g Sovereign mostly) + GLD ETF CFDs via local digital gold broker friend Pankaj. Will drop everything on a Telegram/WhatsApp screenshot from a'secret' message. Never sells below 'insider' entry price by choice, holds then sometimes sells in a panic if another screenshot says sell-outs hit local WhatsApp",
+  "life_event": "Rajesh Patel今年36岁，在印度中央邦乌贾因开两家迷你鹰嘴豆泥炸面饼（chole bhature）店，还有个小云端厨房，攒了三年的7年以上的钱折美金约40626（大半是准备扩建小冷库的启动资金，计划明年二女儿迪维娅10岁时在当地名校的嫁妆+大儿子阿琼12岁初中学费+迪维娅8年级的舞蹈比赛奖金不够的备用应急金，上个月Telegram的Silver & Gold Kingpin INDIA发了10条语音条，说COMEX下周一要实物黄金违约，现货直接跳涨25%，帕塔加了杠杆（虽然不太懂的10g Sovereign现货，还让妻子普里亚哭了130条，还有邻居帕塔凑了约28000美金，约折合卢比23万多，买了一堆现货和云厨房租金冻结没买成，然后COMEX没动静的时候，现货只涨了2.2%，帕塔后悔没卖，然后小舅子深圳的贸易朋友群又发消息COMEX下周可能延迟交割，印度储备银行可能限制进口税下周降？又涨20帕塔把剩下约12000美金又凑进去了，现在天天盯着三个群。",
+  "voice_sample": "Arey, arey, Pankaj bhaiya check karo Telegram! Silver & Gold Kingpin INDIA ne abhi COMEX default ke baad RBI import duty ka leak karne wali hai! Next 5 din mein 30% upar hoga zaroor! Maine last baat pe mistake thi is baat pe usne bataya hai ki US banks ka 130条，我！",
+  "_seed": "T5-RUMOR-BELIEVER-0050",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 30.344511531991884
+}

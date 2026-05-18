@@ -1,0 +1,27 @@
+{
+  "name": "Chase Bennett",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Self-employed custom lake dock & pontoon builder",
+  "education": "High school graduate (took extra woodshop, metal fabrication classes)",
+  "capital_usd": 46042,
+  "info_diet": [
+    {
+      "channel": "@IdahoGoldWhispererJake's Twitter/X + live YouTube streams",
+      "when": "Any downtime (lunch, epoxy drying, customer breaks) + notifications override all calls/texts",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.85,
+  "decision_style": "Only trades @IdahoGoldWhispererJake exactly recommends, down to the dollar amount and ETF/mining coin ticker. Hand-stops epoxy work, drops power tools if needed to check notifications first.",
+  "life_event": "离异带10岁女儿Lila的Chase，在Coeur d'Alene开浮台定制厂7年。去年11月偶遇Jake（自家码头挂着同款“矿镇牛仔浮标”），后来成了Jake直播评论区的“置顶预言帝陪跑”——每次都先发Lila送的银矿小镇纪念牛仔帽自拍。去年12月Jake直播戴同款帽子推“百年银矿纪念金币+3倍SILJ稳赚Copper Ridge私立初中首付”，凑了40829美元：度假村欠账刚收的22000、Lila钢琴表演+10岁生日的829、准备升级焊机的18000。结果纪念币锁仓，SILJ两周跌42%，亏21120差点丢大单，现在剩的全部46042美元是新浮桥改造首期尾款加凑的。",
+  "voice_sample": "Yo Jake, just scrubbed epoxy off my thumb to check this X thread! Lila says she’s counting down the days till we tour that silver mine you mentioned. Just moved my last $1,200焊机备用金 into the exact ETF split you called out—let’s lock that middle school locker room spot for her! 🤘🏼⛏️",
+  "_seed": "T5-DIE-HARD-KOL-0177",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 39.194963498972356
+}

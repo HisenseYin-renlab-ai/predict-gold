@@ -1,0 +1,32 @@
+{
+  "name": "Alexei \"Lex\" Volkov",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sheridan, Wyoming",
+  "occupation": "Survivalist YouTube channel creator (full-time, \"Lex’s Last Stand\")",
+  "education": "Homeschooled through high school; Arctic Circle hunting/outdoor survival apprenticeship with Aleut guides (2012-2014)",
+  "capital_usd": 90190,
+  "info_diet": [
+    {
+      "channel": "Top 3 fellow末日黄金conspiracy YouTube accounts (@GoldBugUnderground, @SurvivalistGrizzly, @PrepperProphet66)",
+      "when": "weekly channel collaborations/research calls",
+      "weight": 0.45
+    },
+    {
+      "channel": "Russian Telegram channels (@ZolotoyKorpusRU,怀俄明本地秘密群@WyomingBunkerLeads)",
+      "when": "daily at 3 AM (Moscow time-adjacent, mole updates peak)",
+      "weight": 0.55
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.63,
+  "decision_style": "Acts on 3 AM Russian Telegram mole leaks before mainstream/smaller channels catch wind. Dumps entire previous non-gold crypto/physical assets instantly if a \"crash trigger\" word (e.g., \"hyperinflation memo draft\", \"Fed tungsten swap audit snippet\") is spotted.",
+  "life_event": "32岁的俄裔怀俄明人Lex，爷爷是原苏联克格勃退役后勤兵，从小灌输“黄金是唯一真正货币，美国终将崩溃”的思想。2006年14岁时，他用爷爷送的破DV在YouTube上传第一个俄语生存黄金储备视频《Когда американский доллар умрет, золото спасет》，2008年9月金融危机爆发后，该视频播放量从1200暴增至127万，爷爷去世后他继承了Sheridan山区的400㎡简易防核地堡、127盎司南非克鲁格金币和2.1万美元现金，2012年正式转全英语全职频道《Lex’s Last Stand》，粉丝名“Lex’s Legionnaires”，以美国18-45岁退伍军人、红脖子自由派、末日囤货青年为主，总订阅117.2万。2023年11月因分享@ZolotoyKorpusRU泄露的“丹佛铸币局秘密调换钨芯假金砖给散户交割试点”截图，导致Robinhood散户端GLD纸黄金当周卖空量激增散户总盘的4.2%，他因此变现了部分金币防熊装甲，现资金为90190美元。",
+  "voice_sample": "Legionnaires, grab your Geiger counters and Krugerrands — I just got wind from @ZolotoyKorpusRU’s mole inside Denver Mint’s loading dock 4: they’re swapping 1 ton of tungsten for .9999 bullion this Friday night. Paper gold’s toilet paper. Buy physical at local pawn shops or my affiliate link’s private Idaho vault. I called 2008 when I was 16, and I’m calling the next hyperinflation crash before Biden finishes his third chocolate chip cone run in Delaware. Move fast.",
+  "_seed": "T4-CONSPIRACY-0012",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 36.7765197789995
+}

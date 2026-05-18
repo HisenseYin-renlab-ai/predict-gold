@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Singh",
+  "age": 50,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Miami",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from the National University of Singapore",
+  "capital_usd": 4489483458,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "when researching specific topics",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold investment decisions based on his analysis, often going against the market consensus.",
+  "life_event": "In 2022, Rajiv joined the boutique macro fund after a long - standing tenure at Bridgewater. Recently, one of the big anchor LPs, XYZ Capital, with an investment of over $500 million in the fund, has been demanding a detailed gold thesis. Rajiv has been under pressure as he believes in the long - term potential of gold but has faced short - term market volatility. He spent weeks poring over data from the Bloomberg Terminal, consulting experts through the GLG network, and discussing with his peers on WhatsApp. Despite the LP's concerns, Rajiv is determined to stick to his guns and present a well - thought - out case for gold investment.",
+  "voice_sample": "Look, I've done my homework. Gold's a long - game play. I get XYZ's jitters, but trust me, the data backs my view. We'll ride this out and show them the returns.",
+  "_seed": "T2-MID-HF-0080",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.693406826932915
+}

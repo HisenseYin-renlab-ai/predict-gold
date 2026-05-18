@@ -1,0 +1,21 @@
+{
+  "name": "Maya Patel",
+  "age": 31,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Berlin",
+  "occupation": "Junior corporate lawyer (specializing in employment compliance)",
+  "education": "Bachelor of Laws (University of Melbourne)",
+  "capital_usd": 16920,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.05,
+  "decision_style": "Passive monthly auto-investor. Sets it and forgets it; never logs into her trading app more than once a quarter to check total value.",
+  "life_event": "Moved to Australian Berlin (a small coastal town near Adelaide) in 2021 for a remote hybrid role at a Melbourne-based boutique law firm. In 2022, during a rare sick leave, she picked up 'The Big Inflation Scare: A Lawyer’s Guide to Preserving Wealth' from her local secondhand bookshop. The book dedicated exactly one page to gold ETFs (GLD-AU) as a 'boring, reliable 0.5% monthly DCA vehicle against mild to moderate inflation'. She set up an auto-investment of $420 AUD (~$280 USD) on the 15th of every month that same night, and hasn’t touched the settings since—even when her friends in Melbourne joked about crypto gains in 2023 or gold price dips in early 2024.",
+  "voice_sample": "Boring is good. I set my monthly GLD-AU auto-buy three years ago after reading that book, and I don’t plan on changing it anytime soon. The total creeps up, and that’s all I need to know.",
+  "_seed": "T5-DCA-PASSIVE-0030",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 12.025188070954755
+}

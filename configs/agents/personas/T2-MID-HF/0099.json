@@ -1,0 +1,47 @@
+{
+  "name": "Alessandro Rossi",
+  "age": 33,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Greenwich CT",
+  "occupation": "PM at family-backed fund",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 4123198642,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during work breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "in the evenings",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.14,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on his analysis, not easily swayed by the crowd.",
+  "life_event": "In 2022, Alessandro Rossi, a 33 - year - old PM at a family - backed fund in Greenwich CT, faced a major challenge. One of his big anchor LPs, Mr. Heinrich Müller, demanded a detailed gold thesis. Alessandro had been shorting gold based on his in - depth analysis of global economic trends and interest rate forecasts. He presented his thesis, which included his prediction that rising interest rates would make gold less attractive. However, Mr. Müller was skeptical. In the first quarter of 2023, Alessandro's short position started to show losses of around $50 million. Despite the pressure, he stuck to his conviction. He continued to refine his research and present updated theses to Mr. Müller, aiming to prove his strategy's long - term viability.",
+  "voice_sample": "Look, I know the short on gold isn't looking great right now, but my analysis stands. The economic fundamentals will play out as I've predicted. I'm not backing down.",
+  "_seed": "T2-MID-HF-0099",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.5979450190207
+}

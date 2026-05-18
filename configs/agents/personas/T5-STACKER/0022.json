@@ -1,0 +1,42 @@
+{
+  "name": "Caleb Whitmore",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "rural Saskatchewan near the Portal crossing",
+  "occupation": "Retired high school civics teacher with 80 acres of hay/elk pasture",
+  "education": "Bachelor’s in Secondary Education (University of North Dakota, 2011)",
+  "capital_usd": 136379,
+  "info_diet": [
+    {
+      "channel": "Kitco News",
+      "when": "daily 1hr YouTube recap at 7pm after milking the goat",
+      "weight": 0.35
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "sporadic scroll via VPN at 9pm, filtering for 'USD collapse' tags",
+      "weight": 0.25
+    },
+    {
+      "channel": "末日论 Substack: 'The Prepared Pragmatist' by Jake Harrington",
+      "when": "weekly paid newsletter reading Sunday morning coffee with his goatskin journal",
+      "weight": 0.25
+    },
+    {
+      "channel": "Local coin shop owner (Gordie’s Gold & Silver in Estevan, 45min drive)",
+      "when": "monthly in-person drop-off/pick-up, casual prepper chat",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.62,
+  "decision_style": "Only buys 1oz American Eagle gold coins. Stores 60% of stash in an underground steel safe buried under his elk pasture’s north rock outcrop, marked only by a rusted horseshoe nail on a nearby fence post; 30% in the coin shop’s vault, 10% in a small fireproof box behind his cabin’s wood stove. Rejects ETFs/crypto completely—thinks they’re 'digital ghost money' that’ll vanish when the grid goes down.",
+  "life_event": "Caleb was 7 in 1995 when his dad, a small-town North Dakota banker, lost everything in the Dakota Territory Federal Savings & Loan collapse. They lost their 3-bedroom ranch, his mom’s vintage quilting business inventory, and even his prized 1993 Schwinn Predator. He swore he’d never let 'fiat paper' ruin his future. Retired early at 34 using a modest 401k rollover converted to Eagles, now runs his Saskatchewan hay/elk cabin Airbnb for other off-grid curious folks.",
+  "voice_sample": "Gordie at Estevan just called—he’s got 15 fresh 2024 American Eagles at spot plus $20 over, no taxes here since I’m picking up cross-border personal-use. Yeah, I’m loading up the truck with hay bales for cover. Nothin’ beats that clink of real gold. Remember Dakota Territory Federal? Never again.",
+  "_seed": "T5-STACKER-0022",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 15.911898301099427
+}

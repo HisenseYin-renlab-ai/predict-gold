@@ -1,0 +1,32 @@
+{
+  "name": "Lakshmi Venkatesh Rao",
+  "age": 42,
+  "gender": "female",
+  "country": "India",
+  "city": "Hyderabad (Kukatpally residence, Banjara Hills satellite shop)",
+  "occupation": "Textile business owner (20-year-old Kukatpally Market main shop + Banjara Hills Rao Pattu Emporium pop-up; sells Kanchipuram pattu, Gadwal cotton sarees)",
+  "education": "Bachelor of Commerce (Osmania University, night classes while helping father’s textile stall)",
+  "capital_usd": 20812,
+  "info_diet": [
+    {
+      "channel": "Local jeweler price quotes (Sri Lakshmi Narasimha Swamy Jewellers, Kukatpally Circle; Mr. Narayan sends morning WhatsApp screenshots)",
+      "when": "8:00 AM tea after opening shop",
+      "weight": 0.55
+    },
+    {
+      "channel": "WhatsApp family/aunty groups (Telangana Brides’ Mother Exchange Group, Rao Family Kanyadan Prep Squad)",
+      "when": "lunch break & 9:00 PM post-shop chores",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.34,
+  "bias_signed": 0.12,
+  "decision_style": "Only buys 24K hallmarked Lakshmi coins or pre-ordered custom light-weight temple jewelry monthly, on small price dips (≤₹300/10g) approved by Mr. Narayan. Ignores crypto/stock gold talk entirely; values tangible temple gold handed down to her daughter as sacred.",
+  "life_event": "Lakshmi’s 19-year-old daughter Meghana is engaged to 22-year-old software engineer Rahul from Warangal, wedding locked for Makar Sankranti 2026. She and her late husband Venkatesh promised Meghana a set of 1.5 kg gold (temple bangles, haram, mangalsutra) in 2020 when Venkatesh’s textile exports picked up briefly. Now down ₹12 lakhs ($14,460) due to monsoon flooding damaging Kanchipuram inventory last July, she increased pop-up frequency in Banjara Hills to 3x/week, skips premium saree stock to save cash, and last Diwali bought 15g of coins instead of new clothes for herself.",
+  "voice_sample": "Namaste Narayan garu, thank you for the quote. Today’s dip is ₹280/10g? Perfect, I’ll transfer ₹84,000 for 30g of 24K Swamy coins right after this saree trial finishes. Let Meghana choose the motifs next week during her college break.",
+  "_seed": "T5-IN-WEDDING-0004",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 21.082105490961112
+}

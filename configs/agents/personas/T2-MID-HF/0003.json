@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 46,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master of Business Administration from INSEAD",
+  "capital_usd": 3139400903,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after market close",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "by appointment",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.38,
+  "decision_style": "Ravi relies on his in - depth research and strong personal conviction. He makes bold investment decisions based on his analysis, not easily swayed by the market herd.",
+  "life_event": "In 2023, one of Ravi's big anchor LPs, a well - known institutional investor, demanded a detailed gold thesis. Ravi had been bullish on gold for some time, but this was a high - stakes moment. He spent weeks gathering data from Reuters Eikon and consulting experts through the GLG network. He presented a comprehensive thesis highlighting the weakening US dollar, rising inflation, and geopolitical tensions. The LP was initially skeptical, but Ravi's in - depth analysis and strong conviction won them over. This event not only solidified his relationship with the LP but also increased his confidence in his gold - leaning investment strategy.",
+  "voice_sample": "Look, I've done my homework. The data from Eikon and the insights from the experts all point to gold going up. I'm sticking to my guns on this one.",
+  "_seed": "T2-MID-HF-0003",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.018580412026495
+}

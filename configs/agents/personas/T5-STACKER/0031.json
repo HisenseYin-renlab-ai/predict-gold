@@ -1,0 +1,47 @@
+{
+  "name": "Edward \"Ted\" Harrington",
+  "age": 57,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Alice Springs, Australia",
+  "occupation": "Retired Royal Canadian Air Force colonel (last post: CF-188 Hornet Radar System Advisor)",
+  "education": "Bachelor of Science in Aerospace Engineering (Royal Military College of Canada, 1990)",
+  "capital_usd": 202812,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "early morning local time (afternoon North America)",
+      "weight": 0.22
+    },
+    {
+      "channel": "末日论 Substack: \"The Collapse Chronicle\" by James Howard Kunstler",
+      "when": "afternoon tea with desert neighbors",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube (GoldSilver.com)",
+      "when": "late night alone, sipping rye whiskey",
+      "weight": 0.23
+    },
+    {
+      "channel": "Local Alice Springs coin shop owner (Ollie, ex-Australian Army infantry)",
+      "when": "biweekly walk-in to check Maple Leaf premiums",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News (only the raw spot and dealer inventory segments, skips opinion)",
+      "when": "midday email alerts filtered to phone",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.83,
+  "decision_style": "Only buys 1oz Canadian Maple Leafs (99.99% purity, recognizes from military supply chains) when USD/CAD spikes above 1.42, hides in three waterproof fireproof containers bolted under his outback caravan decking (each 20 coins), keeps one 1/10oz Maple Leaf in his flight jacket zipper pouch 'for emergencies'. Never sells, never buys derivatives.",
+  "life_event": "2001-2002年，Ted受CFB Cold Lake委派赴阿根廷布兰卡港空军基地做F-5战斗机雷达升级顾问，亲眼目睹阿根廷比索兑美元从1:1跌到3:1只用了3个月，食堂里炸牛排的价格一天涨两次，当地空军战友Carlos用攒了5年的比索买冰箱，第二天就只能买一台二手烤箱。2023年他陪嫁给Alice Springs做牧场兽医的女儿Lily定居，今年年初Kitco显示黄金突破2100美元，他当即从加拿大RRSP里取了税后约8万加元（约5.9万美元）换成Maple Leafs，连女儿劝他留部分应急现金都不听。",
+  "voice_sample": "Carlos taught me one thing: paper burns, steel rusts, but 99.99% gold sits tight. Ollie says premiums are up a touch today? Won't budge. Gonna wait for that USD/CAD 1.42 trigger, old boy. Flight jacket pouch coin stays put.",
+  "_seed": "T5-STACKER-0031",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 20.80982306203805
+}

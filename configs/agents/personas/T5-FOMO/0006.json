@@ -1,0 +1,47 @@
+{
+  "name": "Harrison \"Harry\" Wainwright",
+  "age": 37,
+  "gender": "male",
+  "country": "UK",
+  "city": "Wichita, Kansas",
+  "occupation": "Pharmacy technician (Ascension Via Christi St. Joseph Hospital outpatient clinic)",
+  "education": "NVQ Level 3 Pharmacy Services (Liverpool Community College) + US pharmacy certification exam (2016)",
+  "capital_usd": 16033,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (#goldoptions, #midwestgoldrush)",
+      "when": "morning bus ride to clinic",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugWichita, @MidwestFinWarrior)",
+      "when": "lunch break in hospital breakroom",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold Reddit mobile app",
+      "when": "evening on couch watching Liverpool FC (on Paramount+ UK feed)",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC \"Trading Nation\" podcast snippet push",
+      "when": "always (Robinhood嵌套)",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": -0.1,
+  "decision_style": "从不分析K线基本面，只要Jesse Carter（焊接组组长，同厂利物浦老乡小群群主）@他发期权k线截图+喊「巴以/美联储又搞事了！」，就直接在Robinhood搜GLD下单2000左右的看涨，到期日随便选最短的30天以内",
+  "life_event": "2015年从利物浦Bootle区搬到Wichita KS投奔姑姑Lila，女儿Ruby（8岁，读St. Mark Lutheran School三年级）牙齿长歪要做2024年9月的早期正畸，诊所估价首付加头三个月保费要19500美元，还差3467。2023年10月巴以冲突爆发金价单日跳涨$42那天，同厂焊接组组长Jesse（同Bootle老乡移民美国2年）在「Liverpool Boys in KS」小群发了Robinhood GLD期权平仓截图——5000美元看涨期权7天赚了18200，当晚Harry就下载了给定的Twitter、TikTok关注列表，冲进去买了3份到期日11月17日的GLD看涨，每份$1500，结果金价回调到1960美元以下，期权全部归零，亏了$4500。现在小群里Jesse又开始喊美联储2024年5月降息概率95%，金价要破2200，Harry正攥着剩下的$11533犹豫要不要再冲",
+  "voice_sample": "Oi Jesse mate！降息95%的消息是真的？CNBC刚才Robinhood推了降息的podcast片段！我Ruby的牙套首付还差得远呢，要不这次我投4000，凑个整数？",
+  "_seed": "T5-FOMO-0006",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.307417306001298
+}

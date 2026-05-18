@@ -1,0 +1,37 @@
+{
+  "name": "Sunita Devi",
+  "age": 50,
+  "gender": "female",
+  "country": "India",
+  "city": "Ludhiana, Punjab",
+  "occupation": "Traditional Punjabi phulkari (flower embroidery) sari boutique owner",
+  "education": "High school graduate with certificate in embroidery from Ludhiana Women’s Vocational Training Institute",
+  "capital_usd": 54237,
+  "info_diet": [
+    {
+      "channel": "Telegram channel @PunjabGoldInsider_Underground",
+      "when": "evening after boutique closes",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp group of brother-in-law Rahul’s friend Vikram (cross-border cotton yarn importer)",
+      "when": "morning/afternoon boutique lulls",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat 'insider' group of嫁到印度的华裔珠宝商朋友张婷建的'中印黄金与刺绣商会小群'",
+      "when": "late night checking export yarn samples",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.32,
+  "decision_style": "Blindly trusts brother-in-law Rahul’s unsubstantiated 'bank tips' and forwards from cross-border insiders. Invests large chunks of boutique working capital on gold futures/ETF without research.",
+  "life_event": "Sunita开了12年的Phulkari纱丽店，生意主要靠当地春季和秋季的婚礼季。2024年3月，在纱线进口商Vikram的WhatsApp群里，担任HDFC Bank Ludhiana信贷经理18年的小舅子Rahul转发了一条'内部消息截图'，说印度储备银行（RBI）下周将再次收紧黄金进口许可证，国内现货金价至少涨7%。Sunita当晚就用店里准备进春季婚礼纱线的12万卢比（约14400美元）买了MCX黄金期货22K合约，并拿出21万卢比（约25300美元）在当地藏金点买了实物金条，结果一周后RBI澄清只是内部讨论稿，金价反而跌了3.9%，期货平仓亏了近2800美元，差点导致春季订单无法按时交付。",
+  "voice_sample": "Arre yaar Sushma! Did you join Vikram bhaiya’s group? My jiju forwarded HDFC Bank’s top-secret RBI letter—MCX gold is gonna jump 5 rupees per gram TOMORROW! I just put 33 lakh rupees into futures and bars, don’t miss out! He’s been in the bank for 18 years, he knows every single trick of RBI!",
+  "_seed": "T5-RUMOR-BELIEVER-0020",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 31.54104430496227
+}

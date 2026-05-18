@@ -1,0 +1,37 @@
+{
+  "name": "林知夏",
+  "age": 31,
+  "gender": "female",
+  "country": "China",
+  "city": "Nanjing, Jiangsu",
+  "occupation": "Former IR of a Nanjing-based private equity fund focused on consumer upgrades; Full-time Tier 4 financial KOL (main platform: WeChat Video Channel, secondary: Douyin Pan-Finance, username: 知夏姐的财经茶话)",
+  "education": "Bachelor's Degree in Finance (Nanjing University of Finance & Economics, School of Finance)",
+  "capital_usd": 493169,
+  "info_diet": [
+    {
+      "channel": "Private industry circle (WeChat group with 17 friends from CICC Nanjing, Haitong Futures Jiangsu Branch)",
+      "when": "Afternoon tea chats & random night messages",
+      "weight": 0.55
+    },
+    {
+      "channel": "Bloomberg Chinese Premium Subscription",
+      "when": "8:30-9:00 AM daily, checking overnight markets, US Fed/PBoC related translations",
+      "weight": 0.3
+    },
+    {
+      "channel": "Weibo Hot Search + Real-time Financial Topics (#黄金走势# #人民币汇率#)",
+      "when": "Scrolling before posting, adjusting content to fit current discussions",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.17,
+  "decision_style": "First cross-checks private friend intel with Bloomberg data; Posts only when 80% confident; Uses 'personal small test positions' language but rarely posts losing test positions; Avoids extreme calls now after last year's incident",
+  "life_event": "2023年9月，当时粉丝刚破3.2万，大多是南京本地和周边的宝妈、个体户，她靠着前IR朋友的小消息在7月赚了一波本地消费概念股，说‘老乡们跟着知夏姐吃点小肉’成了口头禅。9月下旬彭博和期货朋友都提美元指数可能见顶黄金要回调，她发了个3条视频强调‘别追高，减20%仓位避险’。结果10月巴以冲突爆发黄金连涨3周，她评论区全被骂‘南京财经反向鬼’‘知夏茶话变瞎话’，还有几个个体户私信说亏了装修钱、进货周转的零头，她哭着删了12条过往黄金相关视频，停更了17天，直到CICC的学姐给她发了内部研报又慢慢缓过来。",
+  "voice_sample": "家人们下午好！今天刷了彭博，又跟南京CICC的小周通了语音，美元那边暂时稳了，但南京本地金店上周六开业的周生生客单价还是比预期高，老乡们要是有刚需买三金五金可以蹲蹲双十一预售，但投机的话知夏姐还是建议轻仓，个人小试水仓也就留了15%，别学去年的我哦！",
+  "_seed": "T4-KOL-CN-MID-0012",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 28.446232574991882
+}

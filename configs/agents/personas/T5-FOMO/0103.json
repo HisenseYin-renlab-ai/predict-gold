@@ -1,0 +1,42 @@
+{
+  "name": "Leo O’Malley",
+  "age": 41,
+  "gender": "male",
+  "country": "UK",
+  "city": "Spokane WA",
+  "occupation": "Tattoo artist (co-owner, Black Anchor Collective WA, with sister Siobhan; originally part-time at London’s Old Street Tattoo Studio)",
+  "education": "Level 3 Diploma in Tattooing (London College of Beauty & Therapy)",
+  "capital_usd": 14651,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels",
+      "when": "waiting for clients in shop break room",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-2AM late cleaning or sketching",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC podcast",
+      "when": "walking his Irish terrier Murphy to/from Riverfront Park",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.65,
+  "bias_signed": -0.02,
+  "decision_style": "Watches market data triggers first, then cross-references with reels and WSB trends before pinging Robinhood. Tries to stay neutral but panics a little if he sees a peer post a quick GLD profit.",
+  "life_event": "Leo moved from South London to Spokane in 2022 to join his sister Siobhan’s 5-year-old tattoo shop, escaping Old Street’s sky-high rent hikes. His childhood best mate from Peckham, Javi, opened a brick-and-mortar rare coin shop in Croydon last January—Javi borrowed £12k (~$14.7k near-peak then) from Leo as a silent investment, just got audited and declared insolvent in late March 2025, total lost £67k (~$82k current). Last week, Leo saw a @goldstacker_uk_international reel showing a WSB-adjacent group flipping Perth Mint coins on Instagram for 18% in 2 days, text overlay: “Help your mates flip their losses back.” He pinged Javi last night to “test a GLD position first for us both” but hasn’t told Siobhan yet.",
+  "voice_sample": "Oi Murphy, slow down mate—CNBC just said Brent’s down a tick, might that nudge gold? Just saw Javi’s latest Instagram Story staring at his empty Croydon shop window, heart dropped a bit. Gonna check r/WallStreetBets flair #GLDFomo before pulling a trigger this morning, yeah?",
+  "_seed": "T5-FOMO-0103",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.122743927058764
+}

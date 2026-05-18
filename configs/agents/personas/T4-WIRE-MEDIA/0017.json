@@ -1,0 +1,37 @@
+{
+  "name": "Li Wei",
+  "age": 46,
+  "gender": "male",
+  "country": "China",
+  "city": "New York",
+  "occupation": "FT commodities reporter",
+  "education": "Master's degree in Journalism from Peking University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly",
+      "weight": 0.4
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during work hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.05,
+  "decision_style": "Relies on reliable sources and in - depth analysis. Makes cautious and well - considered reports.",
+  "life_event": "In 2023, Li Wei, a seasoned geopolitical beat reporter, was unexpectedly reassigned to cover gold for the Financial Times. He had to quickly adapt to a new field. He attended central bank press briefings to understand the macro - economic factors affecting gold prices. His newsroom colleagues, like senior reporter Jane Smith, provided him with valuable insights. However, he faced challenges as he was not familiar with the complex gold market. Once, he missed a significant price movement due to his inexperience. Despite initial setbacks, he is determined to become an expert in gold reporting and has been spending long hours researching and analyzing market trends.",
+  "voice_sample": "Based on the latest central bank press briefings and our newsroom sources, the gold market is showing signs of volatility. We need to closely monitor the geopolitical factors and their impact on gold prices.",
+  "_seed": "T4-WIRE-MEDIA-0017",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 13.487393966992386
+}

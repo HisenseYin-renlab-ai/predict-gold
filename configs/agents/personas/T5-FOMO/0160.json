@@ -1,0 +1,37 @@
+{
+  "name": "Lena Becker",
+  "age": 34,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Adelaide, South Australia",
+  "occupation": "Hot yoga instructor (freelance, studio contracts at Corepower Australia & Adelaide Hot Yoga Hub)",
+  "education": "Bachelor of Sports Science (University of Freiburg, Germany, dropped out senior year to join Bundeswehr Military Police Reserve)",
+  "capital_usd": 13715,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (#bundeswehr-gold-stackers,战友Marcus拉的频道)",
+      "when": "studio休息、备课时",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (Peter Schiff Deutsch,英德双语字幕)",
+      "when": "晚饭后煮茶刷手机",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@finanzfit_frau,德国金融博主)",
+      "when": "晨练前拉伸间隙",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": -0.14,
+  "decision_style": "完全跟随#bundeswehr-gold-stackers的节奏开空，觉得Marcus（前Bundeswehr情报分析师转职业交易员）懂内幕，敢下重仓期权",
+  "life_event": "Lena 2021年从Bundeswehr Reserve Military Police（服役8年）退伍，拿到€12000左右的一次性退伍金，换成澳元存了定期。2023年初在阿德莱德参加战友聚会，前情报转交易的Marcus（现在住悉尼）拉她进了#bundeswehr-gold-stackers的Discord服务器，群里天天晒黄金空头期权的收益率截图，还有Marcus所谓的“美联储内部线报德国通胀会拉爆黄金购买力”的语音剪辑。2023年6月，Lena把所有退伍金+瑜伽半年攒的$2700全取出来，跟着Marcus开了GLD看跌期权，杠杆15倍，结果金价从1920涨到2010，一周亏了$7900，剩下的钱她不敢动全买了德国国债ETF。现在群里有人喊新一轮“缩表利空黄金风暴”，她又忍不住想用国债ETF赚的那点利息加杠杆开空。",
+  "voice_sample": "Hej Mädels im Discord! Habt ihr Marcus’ neue Sprachnachricht gehört? Er sagt Jerome Powell hat gestern mit Merkel’s Erben telefoniert,缩表力度会比预期大20%! Ich überlege, mein DAX-Titelprofit von gestern ($420) gleich auf einen weiteren GLD Put zu schalten, 12倍杠杆 reicht für einen kleinen “Sturmgewinn”, oder? Yoga hat mir ja beigebracht, Mut zu haben! 🧘♀️💰",
+  "_seed": "T5-FOMO-0160",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.119337738957256
+}

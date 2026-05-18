@@ -1,0 +1,37 @@
+{
+  "name": "Douglas Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "FX/metals trader at HSBC bullion",
+  "education": "Bachelor's degree in Finance from New York University",
+  "capital_usd": 3658163279,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning and afternoon briefings",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks and after - market hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.19,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on in - depth analysis of client flow, research, and peer insights.",
+  "life_event": "Douglas Thompson was recently hired as a senior trader at HSBC bullion in Singapore in 2024. He's tasked with building his trading book from scratch. He's been working closely with the internal research desk to understand market trends. In his first month, he analyzed Salesforce client flow info and noticed a significant imbalance in the bid/ask spread for a particular gold contract. He executed trades to take advantage of the spread, earning a profit of $500,000. He also joined sell - side analyst peer chats, where he learned about upcoming market events that could impact his inventory. Despite the challenges of starting anew, he's confident in his ability to grow his book.",
+  "voice_sample": "The flow in the market today is showing some interesting bid/ask spreads. I'm looking to adjust my inventory to capture these spreads and boost our profits.",
+  "_seed": "T2-INVESTMENT-BANK-0067",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 14.305734843946993
+}

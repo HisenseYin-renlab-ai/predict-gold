@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Müller",
+  "age": 39,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 4260060099,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "quarterly events",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "regular consultations",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.25,
+  "decision_style": "Relies on in - depth research from expert networks and conferences. Makes bold bets based on personal conviction.",
+  "life_event": "In 2022, Lukas started his own mid - size hedge fund. One of his big anchor LPs, Blackstone Capital, recently demanded a detailed gold thesis. Lukas has been bearish on gold for a while, believing that rising interest rates will drive down its value. He presented a thesis stating that gold prices could drop by 15% in the next six months. He based this on data from Reuters Eikon and insights from the GLG expert network. However, if the gold price doesn't move as he predicted, he risks losing Blackstone's investment of $500 million, which would be a major setback for his fund.",
+  "voice_sample": "I'm sticking to my guns on this gold short. The data from Eikon and the experts at GLG back me up. Blackstone better trust my judgment on this one.",
+  "_seed": "T2-MID-HF-0061",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.907917151926085
+}

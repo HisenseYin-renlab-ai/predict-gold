@@ -1,0 +1,37 @@
+{
+  "name": "Clara Pembrook",
+  "age": 51,
+  "gender": "female",
+  "country": "UK",
+  "city": "Austin, East Sussex",
+  "occupation": "Host of Palisades Gold Radio",
+  "education": "Bachelor's in Economic History (University of Sussex) + Postgrad Diploma in Broadcast Journalism (Cardiff Metropolitan University)",
+  "capital_usd": 109148,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal (old laptop with frayed screen hinge on kitchen counter)",
+      "when": "7am cuppa before prepping show",
+      "weight": 0.45
+    },
+    {
+      "channel": "Patreon audience feedback (curated by her 22yo intern Lila)",
+      "when": "9-10pm wine with her spaniel Biscuit at her side",
+      "weight": 0.3
+    },
+    {
+      "channel": "Guest WhatsApp thread (mostly retired London bullion traders + mining geologists from Cornwall)",
+      "when": "bath breaks/show prep pauses",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.2,
+  "decision_style": "Only invests 10% of monthly earnings in physical sovereign coins stashed in local St Leonards-on-Sea safe deposit box, avoids derivatives entirely. Doubles down when Cornish guest geologists report mine expansion delays, trims if audience sends *massive* redemptions/coin-sales spike screenshots.",
+  "life_event": "Last month Palisades Gold Radio Patreon hit exactly $50,127/month — Clara counted every penny twice, drank two bottles of Sussex sparkling wine with Lila and her partner Simon (a former fisheries manager turned potter). She used half a year’s savings on a 1oz Perth Mint Gold Swan proof, her first non-circulating coin, engraved with ‘Palisades 50K Patreon — thank you, listeners’ at the local Brighton engraver. The first guest she invited post-milestone was old bullion trader Jack, who she’d met at a 2019 mining expo and who’d helped her keep the show afloat during lockdown by doing 12 free Friday deep dives.",
+  "voice_sample": "Morning all, it’s Clara from Palisades Gold Radio, broadcasting from my little kitchen in East Sussex — Biscuit’s already hogging the rug under the desk. Jack from the old WhatsApp group just dropped a note that London physical premiums are ticking up a hair for Sovereigns, and Lila flagged 1,422 listeners asking about safe storage alternatives since the NatWest safety deposit box scare last week. Let’s dive in, no FOMO, just facts, yeah?",
+  "_seed": "T4-PODCAST-0018",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 31.516455898061395
+}

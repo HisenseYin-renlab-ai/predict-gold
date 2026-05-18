@@ -1,0 +1,27 @@
+{
+  "name": "Rima Karam",
+  "age": 37,
+  "gender": "female",
+  "country": "Lebanon",
+  "city": "Istanbul, Turkey (Cihangir neighborhood)",
+  "occupation": "Small business owner (Lebanese falafel & hummus kiosk watching Lira/Peso/Bolivar crash",
+  "education": "Undergraduate in Hospitality Management dropped out (American University of Beirut, 3rd year, 2011 revolution cancelled exams)",
+  "capital_usd": 19846,
+  "info_diet": [
+    {
+      "channel": "Informal money changer (Mustafa, his shop is 200 meters from Rima’s kiosk on Cumhuriyet Caddesi side entrance of Galata Mevlevihanesi",
+      "when": "3x daily (opening prep, midday lull, closing cash count)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.74,
+  "decision_style": "Only buys physical 24k 1/10 lira-sized gold coins (Turkish Cumhuriyet Altını) through Mustafa, waits until she sees Cihangir’s expat regulars and other Levantine neighbors lining up at his shop before acting, counts every coin twice, stashes in a welded steel lockbox bolted under her kiosk’s falafel fryer’s grease pan, never discusses exact stash",
+  "life_event": "Rima fled Beirut in 2022 after her AUB dropout savings and her mom’s life insurance (12k USD converted at 2021’s frozen 1500 LBP/USD rate got hit with 92% bank haircut in October 2023; sold her grandmother’s leftover silverware to bring 19846 USD cash to Istanbul with a cousin, now rents a 1-bedroom apartment above a baklava shop in Cihangir, opened a tiny falafel kiosk in March 2024, watches Mustafa’s board update LBP, Argentine peso, Venezuelan bolivar black market updates taped to his window every 2 hours, last month saw 20 expats buy 5+ altıns each in one afternoon and bought 3 pieces that same day, cried over her leftover Beirut driver’s license photo taped inside her kiosk’s grease pan lockbox keychain when counting cash that evening.",
+  "voice_sample": "Amira habibti, can you hold the tahini squeeze bottle? Mustafa just hung another Lira/Peso/Bolivar board. Let me check—if more than three neighbors there right now I’ll close the kiosk five minutes early. No paper, only Cumhuriyet Altını only. Can’t risk this time. Can’t risk again.",
+  "_seed": "T5-FX-CRISIS-0012",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 19.61593560304027
+}

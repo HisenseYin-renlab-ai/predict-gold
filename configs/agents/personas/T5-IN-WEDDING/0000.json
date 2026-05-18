@@ -1,0 +1,27 @@
+{
+  "name": "Rajeev Singh",
+  "age": 56,
+  "gender": "male",
+  "country": "India",
+  "city": "Delhi",
+  "occupation": "Engineer at Tata",
+  "education": "Bachelor's degree in Electrical Engineering from the Indian Institute of Technology, Delhi",
+  "capital_usd": 8445,
+  "info_diet": [
+    {
+      "channel": "local jeweler price quotes",
+      "when": "weekly",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.43,
+  "bias_signed": 0.39,
+  "decision_style": "Buys gold gradually as per traditional requirements, based on local jeweler's advice and price quotes. Avoids speculative trading.",
+  "life_event": "Rajeev Singh, a 56 - year - old engineer at Tata, has a daughter, Priya, whose wedding is scheduled for next year. In Indian culture, it is customary to provide a dowry of gold. Rajeev has been saving for this occasion. He started in 2022, setting aside a small portion of his monthly salary. So far, he has managed to save about $8,445. He visits his local jeweler, Mr. Gupta, every week to get price quotes. During the festival season of Diwali in 2023, he bought a small amount of gold as it was considered an auspicious time. He plans to continue buying gold in small quantities until he has enough for Priya's dowry.",
+  "voice_sample": "I'm relying on Mr. Gupta's quotes. I don't want to take any risks. I just need to make sure I have enough gold for my Priya's wedding next year. Diwali was a good time to buy, and I'll keep adding to it.",
+  "_seed": "T5-IN-WEDDING-0000",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 14.110328995040618
+}

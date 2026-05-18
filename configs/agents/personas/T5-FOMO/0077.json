@@ -1,0 +1,47 @@
+{
+  "name": "Jasper 'Jazz' MacLennan",
+  "age": 21,
+  "gender": "non-binary",
+  "country": "Canada",
+  "city": "Adelaide, South Australia",
+  "occupation": "Part-time hot power yoga instructor at Adelaide CBD’s Urban Flow Yoga",
+  "education": "Canadian Armed Forces Reserve basic training dropout (Quebec Valcartier, 2022) + 200hr Yoga Alliance certificate (Adelaide Yoga Collective, 2023)",
+  "capital_usd": 23089,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on Apple Watch",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGuru, @JasperStackerAU)",
+      "when": "waiting for yoga class attendees",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-yoga cooldown scrolling",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord trading server (Valcartier Reserves Rejects Gold Crew)",
+      "when": "late-night snack",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (@GoldFOMOAdelaide)",
+      "when": "lunch break on the Torrens River bank",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.11,
+  "decision_style": "Never reads whitepapers, only checks Valcartier crew’s @here calls and Robinhood momentum bars. Panics but FOMOs harder if crew pings 'ALL IN'",
+  "life_event": "Jasper inherited a $18k military pension lump sum from their late grandmother, a 30-year RCAF vet, plus saved $5k teaching yoga in Adelaide after moving there from Montreal in late 2023 to escape Valcartier Reserve chaos. Last month (June 2024), former basic training bunkmate Leo texted them a link to the Valcartier Rejects Gold Crew Discord, which was spamming charts of gold breaking $2500 AUD with gifs of Leo DiCaprio in Wolf of Wall Street. Leo pinged @here saying 'LAST CHANCE BEFORE FED CUTS, DOUBLE IN 3 MONTHS'. Jasper ALL IN’d their full $23089 on 3x leveraged gold miner ETF JNUG on June 12, which fell 27% by June 19 after a surprise Fed speech. Leo ghosted the server for a week.",
+  "voice_sample": "Guysssssss the Rejects are back online! @GoldBugGuru just tweeted 'Fed pivot whispers are REAL' — did y’all see JNUG up 12% pre-market? I’m dipping into my rent savings buffer right NOW, no way I miss this again 😭💸✨",
+  "_seed": "T5-FOMO-0077",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 39.022488277056254
+}

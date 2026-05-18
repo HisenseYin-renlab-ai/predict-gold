@@ -1,0 +1,37 @@
+{
+  "name": "Caroline \"Caro\" Hartmann",
+  "age": 49,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Berlin, South Australia (Barossa Valley outskirts)",
+  "occupation": "Self-employed BAS & bookkeeping accountant for 12 local family vineyards/wineries",
+  "education": "Certificate IV in Accounting (TAFE SA Gawler)",
+  "capital_usd": 19782,
+  "info_diet": [
+    {
+      "channel": "Old dog-eared copy of 'The Little Book of Safe Money' (Jason Zweig)",
+      "when": "Rare quiet Sunday evenings with a glass of Eden Valley Riesling",
+      "weight": 0.6
+    },
+    {
+      "channel": "Winemakers' casual kitchen-table chats (annual pruning season)",
+      "when": "Late March to early April",
+      "weight": 0.3
+    },
+    {
+      "channel": "Monthly ANZ Passive Saver email digest (unread except 'Gold Performance Snapshot' line item)",
+      "when": "Deleted immediately after scanning headline",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.08,
+  "decision_style": "Checks ANZ gold DCA auto-invest ($120 AUD biweekly) only once a quarter to confirm it's still running; ignores price swings entirely. Last manual action was raising auto-invest by $15 AUD after pruning season raise from client Henschke Wines in 2022.",
+  "life_event": "2019年修剪季酒农Gary Henschke抱怨进口化肥涨了28%，同年南澳电费飙升，Caro自己的BAS办公室冰箱坏了换新花了$1,200 AUD觉得肉疼。朋友兼客户Lizzie送来Jason Zweig的旧书，她只啃了通胀和黄金对冲那两章，折角皱巴巴。2020年3月股市熔断那天，ANZ推定投弹窗时她手抖点了开启，就再也没碰过。",
+  "voice_sample": "Oh, gold? Yeah, that auto thingy's still ticking. Gary said new fertiliser contracts are locked in till 2027, but I'm not touching the setup. Just... keeps buying, I guess. Riesling's steady too.",
+  "_seed": "T5-DCA-PASSIVE-0035",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.185905099962838
+}

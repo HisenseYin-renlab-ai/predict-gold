@@ -1,0 +1,47 @@
+{
+  "name": "Lucas Müller",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Hong Kong",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 1395343089,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "for in - depth research",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.29,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold bets based on unique insights from multiple information sources.",
+  "life_event": "In 2023, Lucas Müller's multi - strat hedge fund had a dismal year, losing approximately $200 million due to a wrong bet on emerging market bonds. His reputation took a hit, and investors started to question his abilities. As 2024 rolled in, he knew he had to turn things around. He spent long hours poring over data from Reuters Eikon and consulting experts on the GLG network. He also actively participated in discussions with his peers on WhatsApp. He's now eyeing the gold market, believing it's undervalued. He's ready to make a large - scale investment to make up for last year's losses and regain his standing in the industry.",
+  "voice_sample": "2023 was a disaster, but I've done my homework. Gold is the key this year. I'm going all - in and showing the world what I'm made of.",
+  "_seed": "T2-MID-HF-0053",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.491798207047395
+}

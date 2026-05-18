@@ -1,0 +1,42 @@
+{
+  "name": "Kaelan McMillan",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Madison, Saskatchewan",
+  "occupation": "Retired Saskatchewan CPA (part-time farm tax consultant)",
+  "education": "Bachelor of Commerce in Accounting (University of Saskatchewan, 2004) + Saskatchewan CPA designation (2012)",
+  "capital_usd": 71695,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal print edition (delivered daily to rural mailbox)",
+      "when": "early morning coffee with wife Lila on porch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Financial Times macro daily email (FT Alphaville curated snippet)",
+      "when": "farm tax breaks prep间隙",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fade-the-Crowd Crowd Sentiment Index (via Bloomberg Terminal web access at Regina public library)",
+      "when": "每周末开车1.5小时去Regina图书馆",
+      "weight": 0.2
+    },
+    {
+      "channel": "Macro Substacks (Lyn Alden, Noah Smith)",
+      "when": "evening睡前在Kindle Paperwhite",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.22,
+  "bias_signed": -0.26,
+  "decision_style": "反向交易派，严格看WSJ/FT和fade-the-crowd的极端信号下单，每周最多交易1次实物黄金ETF PUT。",
+  "life_event": "2021年夏天在Regina的星巴克帮年轻农场主子女报税时，亲眼看着一群穿Lululemon骑公路车的大学生拿着Robinhood喊\"AMC/GME to the moon\"，其中一个甚至抵押了父母的农场设备首付$12k投看涨。三个月后那个大学生哭着来找他修改破产申请的税务报表，这件事彻底让他对散户羊群效应深恶痛绝。2023年他开始把极端死多大V（比如YouTube上\"GoldBugGuru\"订阅量超100万喊\"$3000/oz by 2023\"的那个）的Twitter/X发帖量、直播弹幕词频（\"stack till collapse\"占比超60%）当成反向指标，累计靠GLD PUT赚了$18,200。",
+  "voice_sample": "Regina图书馆那个Crowd Sentiment Index昨天散户黄金看涨情绪摸到了91%的极端值，$GoldBugGuru的Twitter/X又置顶喊$3200/oz年底必达，我刚才在Bloomberg上下了1张明年3月到期、行权价$1850的GLD PUT，只投了总资金的2.7%，稳扎稳打。",
+  "_seed": "T5-CONTRARIAN-0045",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.40571950597223
+}

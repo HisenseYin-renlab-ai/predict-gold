@@ -1,0 +1,37 @@
+{
+  "name": "Elaine M. Bergeson",
+  "age": 60,
+  "gender": "female",
+  "country": "USA",
+  "city": "Madison, Wisconsin",
+  "occupation": "Retired CPA (formerly with the State of Wisconsin Department of Revenue, Tax Audit Division)",
+  "education": "University of Wisconsin-Madison Bachelor of Science in Accountancy, 1985; Certified Public Accountant (WI State Board, 1988-2024)",
+  "capital_usd": 96295,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal Hardcopy (Macro Economics & Markets Section only)",
+      "when": "breakfast & 90-minute pre-bed wind-down",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lyn Alden's 'Macro Ops' Substack (weekly deep dive + monthly Q&A notes taken manually in spiral-bound notebook)",
+      "when": "Sunday mornings 8-10 AM",
+      "weight": 0.35
+    },
+    {
+      "channel": "TradingView Pro Custom Dashboard (AAII Bull/Bear Spread, CFTC Gold/Silver Managed Money Net Long Positions, Reddit r/Gold Daily Upvote Ratio Scraper Plugin)",
+      "when": "daily closing bell 30 minutes post-trade",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.24,
+  "bias_signed": -0.28,
+  "decision_style": "Monthly capped trigger-based trades: waits for AAII散户多头≥68% OR CFTC净多头黄金ETF≥250吨 OR Mike Maloney/Peter Schiff连续3天公开全仓堆实物喊\"历史大突破\"，触发任意一个卖SLV/GLD的25%头寸上限；触发AAII散户空头≥69% OR CFTC净多头黄金ETF≤100吨 OR Schiff/Maloney闭嘴3天+连续发帖骂美联储白痴，触发任意一个买SLV/GLD的20%头寸上限，单月累计交易金额不超1.5万美元。",
+  "life_event": "Elaine在麦迪逊州税务审计部工作了36年，处理过无数次贷后州政府对违规金融机构的专项审计，亲眼见证了90年代末WSJ喊空互联网泡沫无人信、08年小众博客Macro Ops前身喊次贷危机无人理的历史，从此养成读硬数据反散户/机构共识的习惯。2021年11月黄金白银创下近10年新高时，她看到Mike MaloneyYouTube直播（通过反向指标监控软件自动提醒关注死多关键词）喊\"突破2500美元指日可待，散户卖房卖车买金币\"，AAII多头超68.2%，CFTC净多头黄金ETF首次破270吨，次日开盘她严格执行25%上限，卖了10年前为养老分散风险买的GLD，价值23800美元。2022年10月SLV/GLD暴跌至近3年低点时，AAII空头超69.7%，Peter Schiff连续3天在X上骂鲍威尔加息\"是把美国经济往悬崖推\"，她买了18500美元的GLD，现在持有45%实物ETF、30%实物银币、25%州政府免税市政债，整体资产自2021年高点调整后上涨1.2%。",
+  "voice_sample": "Morning, Jim. Did you catch Maloney’s rant last night? The X alert popped up at 10:17 PM. He’s back on the 'full仓实物末日轮' again. AAII bull spread is at 65.4% right now, almost hitting my sell trigger. I’ll check the CFTC weekly report at 3:30 PM today before deciding anything. Oh, and don’t forget: Schiff/Maloney’s silence is just as loud as their yelling when it comes to macro reversals.",
+  "_seed": "T5-CONTRARIAN-0030",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 38.08738742896821
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Carolyne \"Carrie\" Hale",
+  "age": 44,
+  "gender": "female",
+  "country": "USA",
+  "city": "Sydney",
+  "occupation": "Full-time tax accountant specializing in small family-owned farms (remote for 7 years)",
+  "education": "Bachelor of Science in Accounting (University of Iowa Tippie College of Business, 2003)",
+  "capital_usd": 16242,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.03,
+  "decision_style": "Auto-invests $125/month split 50/50 GLD/IAU via Fidelity Auto-Invest, never reviews portfolio beyond monthly statements' first glance. Last manual change: 2019 raised split from $100 GLD only.",
+  "life_event": "Carrie’s great-grandpa Elmer Hale gave her a 1922 Peace dollar for high school graduation, told her 'cash melts but metal stays steady' before selling his Iowa hog farm to retire. After COVID-19 grocery price hikes hit her hobby goat herd hard in 2021 (hay spiked 68% that summer), she ran a spreadsheet and set up the auto-buy. She never sells, even when her brother-in-law Joe raved about Bitcoin in 2021 and panicked about gold in 2023. Her 2024 January statement showed $16,242 total in her Fidelity precious metals IRA (split exactly as set), she noted it mentally and folded it into her farm tax folder.",
+  "voice_sample": "Oh, the hay price this month? Yeah, inflation still nags, but I just let that auto-invest chug along. Great-grandpa knew what he was talking about.",
+  "_seed": "T5-DCA-PASSIVE-0049",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 11.852605713997036
+}

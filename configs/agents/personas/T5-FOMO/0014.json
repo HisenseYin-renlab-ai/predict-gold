@@ -1,0 +1,42 @@
+{
+  "name": "Liam O’Malley",
+  "age": 31,
+  "gender": "male",
+  "country": "USA",
+  "city": "Newcastle, Tyne and Wear, UK",
+  "occupation": "Solar panel installer (expatriate from Boston GreenTech Co., 2022-present)",
+  "education": "Associate degree in Renewable Energy Technology (Massachusetts Bay Community College)",
+  "capital_usd": 25915,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "lunch breaks at jobsite cafes",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord GoldHunters Elite (#fomo-stack-now channel)",
+      "when": "evening at Gateshead apartment",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram CryptoGoldTie Group",
+      "when": "commuting on Metro Green Line",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "night before bed scrolling",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.11,
+  "decision_style": "Buys small test positions first, but all-in’s if herd momentum TikTok + server confirms",
+  "life_event": "Liam 2021年玩GME从3k赚了11k，外派到脱欧后绿色能源补贴高的纽卡斯尔做太阳能，攒了25915。2024年6月起，TikTok算法因他之前搜过“英镑避险资产”，连续30天推@GoldRushLadsUK的视频——戴着哈利波特围巾蹲在纽卡斯尔Castle Keep拍“英镑2周跌3%，黄金现货疯涨破£1850，AUUK矿业ETF是平民FOMO入场最佳选择”，配的是纽卡斯尔联球迷疯狂庆祝沙特收购后欧冠晋级的BGM。7月2日，Discord和Telegram同时炸锅喊AUUK即将突破£2.8，他ALL IN买入12000股AUUK（每股£1.82，合计约$27,000，用了几乎所有积蓄+临时刷的信用卡），结果7月5日美联储宣布推迟降息，英镑反弹，富时AU矿业ETF直接跳水到£1.29，三天亏了$8,700。现在他每天蹲TikTok找继续跌或反弹的信号，准备加仓摊平。",
+  "voice_sample": "Mate, did y’all see @GoldRushLadsUK’s latest at St. James’? He said Saudi’s gonna buy more UK gold reserves to tie Newcastle联赞助的绿色能源！AUUK’s down to £1.27 but momentum’s building. Gonna drop another $3k when I get my next补贴返现！",
+  "_seed": "T5-FOMO-0014",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.084891777019948
+}

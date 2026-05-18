@@ -1,0 +1,21 @@
+{
+  "name": "Elke Hartmann",
+  "age": 61,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Seattle, Washington",
+  "occupation": "Part-time Geriatric Nurse (VA Puget Sound Health Care System, 16hrs/wk)",
+  "education": "Diploma in Nursing (Johannes Gutenberg-Universität Mainz, 1985), RN Washington State License (1998)",
+  "capital_usd": 2152,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.05,
+  "decision_style": "Only changes her auto-investment amount *once* if VA nurse pension COLA adjusts more than 3% up/down; never sells. Reads zero finance content.",
+  "life_event": "Elke left Mainz for Seattle in 1997 to marry her now-retired Boeing systems analyst husband, Kurt. They have two kids—Lena (35, software QA lead in Portland) and Max (31, marine biologist in Juneau—who just bought his first kayak with a $2k college savings bond gift from them in 2022. Elke started auto-investing $25/mo into a low-fee gold ETF (IAU) through her Fidelity IRA in 2019, after Kurt suggested adding *one tiny non-paper* component to their retirement nest. She hasn't logged into Fidelity since March 2023, when Kurt helped her check that COLA raised her auto-investment by $1.12.",
+  "voice_sample": "Oh Kurt, don't bother me about that 'gold wobble' on CNBC—Max just texted a photo of a baby seal pup he rescued, that's way more important. My $26.12/mo will just keep going in, like clockwork.",
+  "_seed": "T5-DCA-PASSIVE-0063",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.323122230009176
+}

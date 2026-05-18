@@ -1,0 +1,27 @@
+{
+  "name": "Oliver Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "Trader at Virtu Financial",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 1176821323,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.0,
+  "bias_signed": 0.02,
+  "decision_style": "Relies on direct exchange feed data to make quick, spread - based trades. Avoids following market trends blindly and focuses on short - term arbitrage opportunities.",
+  "life_event": "In 2022, the high - frequency trading industry in New York was in the middle of a latency arms race. Oliver, a trader at Virtu Financial, decided to invest a significant $10 million in state - of - the - art fiber - optic cables and high - speed servers. His goal was to reduce the time it took for trade orders to reach the exchanges. However, the investment didn't yield immediate results. In the first six months, his trading spreads actually decreased by 5%. But as the market adapted, by the end of 2023, he was able to capture more rebates and increase his spread profits by 12%. His colleagues initially doubted his decision, but now they see the long - term benefits of his forward - thinking investment.",
+  "voice_sample": "The latency game is crucial. That $10 million investment might've seemed risky at first, but it's paying off. We're not here to bet on the market's direction; we're here to make money from the spreads and rebates, and this setup is helping us do just that.",
+  "_seed": "T2-HFT-0018",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 15.376184779917821
+}

@@ -1,0 +1,33 @@
+{
+  "name": "刘桂兰",
+  "age": 67,
+  "gender": "female",
+  "country": "China",
+  "city": "Nanchang, Jiangxi",
+  "occupation": "Retired family member of Nanchang Railway Bureau's Xiangtang West Station dispatcher",
+  "education": "Nanchang Railway Machinery School 1978中专届财务会计",
+  "capital_usd": 226380,
+  "capital_cny": 1652574,
+  "info_diet": [
+    {
+      "channel": "Square dance sister group chat (group name: \"向塘西花园夕阳红恰恰队\")",
+      "when": "afternoon after买菜接完幼儿园大班的邻居小孩张晨阳",
+      "weight": 0.65
+    },
+    {
+      "channel": "Downstairs shoe repair shop Li Weiping's son Li Yang (Shanghai Gold Futures Department intern turned full-time clerk)",
+      "when": "evening扔垃圾路过李师傅摊",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.6,
+  "bias_signed": 0.06,
+  "decision_style": "Follows sisters’ trusted info sources, checks菜百/老凤祥金价3天趋势再下单,最多只拿出总金本的20%追涨",
+  "life_event": "丈夫李建国是南昌铁路局向塘西站干了35年的正调度员，2018年退休工资5800元/月，她自己是家属区居委会兼职过12年的出纳，社区补贴1800元/月，加上早年攒的机务段/调度员家属房拆迁款¥120万，是恰恰队里出了名的“会攒敢花懂点金”。2019年中美贸易战升温菜百南昌中山路百盛店金价刚到¥420/g免加工费，楼下李洋在微信里偷偷告诉她“未来一周破440大概率”，刘桂兰喊上恰恰队队长张翠娥（69岁，退休纺织厂质检）凑了车去抢，用刚存满的铁路年金¥6万买了一根菜百标准投资100g金条，2020年春节前武汉疫情苗头刚起金价跳到¥438/g，李洋劝她落袋为安，她果断卖了赚了¥18000。结婚时1992年上海出差买的周大福6g黄金戒指、18g黄金项链和22g黄金手镯，她一直留着，2021年金价最高点¥510/g张翠娥说要熔了换纪念金，她没同意，说那是“建国第一次用满勤奖金带我吃豫园南翔小笼包后挑的，有年份温度的不是冰冷的钱”。",
+  "voice_sample": "秀珍秀珍！楼下李洋说菜百明天牛年金复刻条调回¥471/g免手工，上次抢的菜百标准金赚的1万8我还没动，要不要凑单买50g？张晨阳妈妈陈小燕今天带娃体检去不了，我帮她代问要不要留半根～",
+  "_seed": "T5-CN-DAMA-0095",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 35.541325917001814
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Robert Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "London (Mayfair)",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1819332929,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.07,
+  "decision_style": "Relies on his own deep - rooted convictions and in - depth research. Makes bold investment decisions but also knows when to cut losses.",
+  "life_event": "In 2022, Robert's family - backed fund faced a challenging market environment. After a series of underperforming investments, he decided to return $500 million in capital to the founders. This was a tough decision as it meant reducing the fund's size. He then shifted his strategy to reduce risk. He started to focus more on macro - economic trends he learned from the Sohn conferences and GLG expert network. He also engaged more with his peers on WhatsApp. Despite the setback, he remained confident in his ability to turn things around and is now carefully re - building the fund's portfolio.",
+  "voice_sample": "We took a hit in '22, but returning that capital was the right move. Now, I'm sticking to my guns and making calculated plays based on what I know.",
+  "_seed": "T2-MID-HF-0092",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.226616136962548
+}

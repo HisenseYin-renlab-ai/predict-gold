@@ -1,0 +1,42 @@
+{
+  "name": "Marisol \"Mari\" Chavez-Ramirez",
+  "age": 35,
+  "gender": "female",
+  "country": "USA",
+  "city": "Flagstaff, Arizona",
+  "occupation": "Taco Lunar Dragon restaurant owner (Mexican-Asian street food fusion, NAU off-campus main strip)",
+  "education": "High school graduate (Flagstaff High School, class of 2007)",
+  "capital_usd": 15995,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Insider Group 'Desert Macro Whispers' (invite-only local traders)",
+      "when": "closing prep lulls",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp Insider Group 'NAU Alumni Finance Hacks' (invited by former high school classmate)",
+      "when": "taco stand setup",
+      "weight": 0.25
+    },
+    {
+      "channel": "WeChat Group 'Lin Hao’s Food & Cash Buddies' (brother-in-law’s Arizona food distributor chat, off-topic finance leaks pop up)",
+      "when": "lunch break with kitchen staff",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram Channel 'Phoenix Gold Hotline' (auto-translated Chinese rumors for English speakers)",
+      "when": "late-night inventory counts",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.37,
+  "decision_style": "Follows first 'credible' leak (any insider-adjacent label counts) within 12 minutes, dumps 70%+ of free cash, ignores her own seasonal revenue spreadsheets.",
+  "life_event": "Mari's restaurant free cash buffer hit $21k last 2024 summer peak. August neighbor's 19yo NAU intern son Jake, who'd interned at the Phoenix Fed branch mailroom for a month, left a sticky note under her kitchen prep sink saying 'Fed leaks to test reaction: gold spike after Sept 18 rate pause whisper leak. Trust no one else.' Mari dumped $14,800 into GLD call options that night, ignoring Sofia's Lin Hao warning her Jake once lied about a free NAU football suite upgrade. By Sept 20, whisper didn't materialize, GLD dropped 2.1%, she lost $9,205—almost covering her November winter heating bill for the walk-in freezers. Now she's glued to groups for Jake-adjacent leaks to recoup.",
+  "voice_sample": "Okay kitchen crew, lock those walk-ins tight and listen—Phoenix Gold just forwarded a Weibo screenshot Lin Hao’s cousin sent, translated says *another* intern Fed whisper? Wait, let's check Desert Whispers too, yeah they just posted a red alert! I’m throwing $8k at calls NOW, winter’s coming and we need that cash flow cushion, NO ONE SAY ANYTHING TO SOFIA.",
+  "_seed": "T5-RUMOR-BELIEVER-0047",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 25.374587586033158
+}

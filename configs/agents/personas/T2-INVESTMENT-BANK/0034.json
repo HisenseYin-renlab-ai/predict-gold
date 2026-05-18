@@ -1,0 +1,47 @@
+{
+  "name": "Chan Wei Liang",
+  "age": 49,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Singapore",
+  "occupation": "MS commodities desk head",
+  "education": "Bachelor's degree in Finance from the National University of Singapore",
+  "capital_usd": 1705972912,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "morning meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "afternoon analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "market open",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day monitoring",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.01,
+  "decision_style": "Calm and rational, mainly focuses on earning spreads. Makes decisions based on comprehensive analysis of multiple information sources rather than following the crowd.",
+  "life_event": "Chan Wei Liang, a 49 - year - old senior trader at MS, is approaching retirement in two years. He has a long - standing conservative bias. In 2022, he missed out on a significant gold price rally as he was hesitant to increase his inventory. His colleagues made large profits, but he remained cautious. In 2023, he successfully navigated a market downturn by accurately analyzing the bid/ask spread and client flow. He sold a large portion of his inventory at a high price, avoiding losses. His wife, Mei Ling, often reminds him to be more conservative as they plan for retirement. He now focuses on small - scale spread - making trades to secure a stable income before retiring.",
+  "voice_sample": "The flow in the gold market today is a bit sluggish. I'm keeping a close eye on the bid/ask spread. Our inventory needs to be adjusted according to the client flow info. Let's wait for the right moment to make a move.",
+  "_seed": "T2-INVESTMENT-BANK-0034",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 22.663830403005704
+}

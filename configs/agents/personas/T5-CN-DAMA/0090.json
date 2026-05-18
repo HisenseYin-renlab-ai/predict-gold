@@ -1,0 +1,37 @@
+{
+  "name": "张桂兰",
+  "age": 61,
+  "gender": "female",
+  "country": "China",
+  "city": "Yancheng, Jiangsu (亭湖区毓龙街道剧场路老工商局宿舍楼下)",
+  "occupation": "Community convenience store owner (‘桂兰烟酒便利店’)",
+  "education": "High school graduate (Yancheng No.2 Middle School, 1981)",
+  "capital_usd": 50578,
+  "info_diet": [
+    {
+      "channel": "Square dance sister chat (after evening 广场舞 at毓龙公园)",
+      "when": "7:30-8:00pm daily",
+      "weight": 0.45
+    },
+    {
+      "channel": "Neighborhood gossip (with楼下退休工行保安王建国)",
+      "when": "noon sunning seeds",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat investment sister group (‘剧场路老姐妹赚菜钱群’)",
+      "when": "anytime scanning phone",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.62,
+  "bias_signed": 0.14,
+  "decision_style": "先买10克纸黄金试水3天，群里3个以上姐妹跟进就加仓到50克金条，工行新理财经理说话好听会动摇但还是等广场舞李兰英点头",
+  "life_event": "张桂兰1993年在剧场路摆烟摊，2008年凑钱盘下现在的便利店。2013年听楼下当时的保安说金价要跌，把存了5年给儿子娶媳妇的12万现金（按当时汇率约$19,867）换成290克投资金条，买完第二天金价就从¥335跌到¥318，哭了一整夜还不敢告诉儿子儿媳。今年（2024）镇上剧场路支行新装修后，理财经理小林（女，25岁，声音软乎乎的像她孙女）天天打电话说纸黄金买10送1块小克重纪念币。上周李兰英群里说王建国偷偷告诉她小林手里有内部线报说央行要降息利好黄金，张桂兰当天就转了¥72,000（约$10,000）进纸黄金账户。",
+  "voice_sample": "建国啊，今天小林又给我打电话啦！兰英刚才跳广场舞也摸了摸我的纪念币样卡说质感不错，哎你说央行降息是不是真的？要不要再凑凑便利店这周的流水加个仓？",
+  "_seed": "T5-CN-DAMA-0090",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 20.111587045015767
+}

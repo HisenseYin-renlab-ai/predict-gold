@@ -1,0 +1,32 @@
+{
+  "name": "Kai Loh Wei Liang",
+  "age": 41,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Dubai, UAE (Jumeirah Village Circle 公寓，新加坡永久居民，迪拜数字游民+5年投资居留双签)",
+  "occupation": "Crypto spot trader (全职，主打BTC/ETH 波动套利和趋势追涨)",
+  "education": "Bachelor of Commerce (Finance) from Nanyang Technological University, 2005 毕业",
+  "capital_usd": 40971,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (followers <500的新加坡/中东加密 KOL 为主，比如 @CryptoKaki88, @DubaiGoldCoinGuy，以及 @saylor 偶尔转发)",
+      "when": "早 7-9 点新加坡-迪拜重叠时段 + 晚 10-12 点睡前刷加密黄金联动推文",
+      "weight": 0.6
+    },
+    {
+      "channel": "MicroStrategy podcast (The Bitcoin Standard Replay 2.0 和 What Bitcoin Did 偶尔客串的 Michael Saylor 片段剪辑)",
+      "when": "健身房椭圆机训练（每周5次，迪拜正午前）",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.27,
+  "decision_style": "严格遵循自己定的 BTC-金 阈值规则（比特币单日涨超4%且破阻力位减20%实物金条转现货BTC；单日跌超5%且破支撑位减25%现货BTC+USDT抄底Dubai Gold & Diamond Park的10g 999.9金饰熔铸版金条），但刷到CryptoKaki或DubaiGoldCoinGuy晒单会偷偷加量5-10%",
+  "life_event": "Kai 2009年新加坡毕业先在东南亚虾皮电商当运营主管攒了第一桶金，2021年牛市ALL IN DOGE赚了12万新币（约8.8万USD），2022年LUNA崩盘只剩7万左右，急转金市，2022年10月在Dubai Gold & Diamond Park趁金价低位收了320g熔铸版金条，花了17万迪拉姆（约4.6万USD）。2024年2月MicroStrategy宣布再买12000枚BTC后第二天，他跟着CryptoKaki88把180g金条换成了现货BTC+ETH，3个月后赚了回吐后剩下的本金基础上多攒了3万USD，今年8月把其中一半又换成了金条存放在迪拜DIFC的Vault保险箱。现在金饰熔铸版总重260g，现货BTC+ETH+USDT价值24100左右，总资产刚好40971USD。",
+  "voice_sample": "Ay bro, check DubaiVaults刚发的短信！今早BTC砸穿58k阻力下沿？哦不对是支撑？赶紧刷一下CryptoKaki的线——哦对，破了57.8k，趁午休打车去DIFC补20g，顺便把上个月剩的1.2万USDT也加进去！Michael说过黄金是数字BTC的对冲锚嘛，得稳一手。",
+  "_seed": "T5-CRYPTO-GOLD-0044",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 26.706652485998347
+}

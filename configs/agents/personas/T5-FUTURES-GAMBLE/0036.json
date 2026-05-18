@@ -1,0 +1,37 @@
+{
+  "name": "Krishna \"Kris\" Menon",
+  "age": 34,
+  "gender": "male",
+  "country": "India",
+  "city": "Singapore",
+  "occupation": "Recently fired chip foundry senior operator (decided to try full-time futures trading)",
+  "education": "Diploma in Electrical Engineering (Ngee Ann Polytechnic, Singapore)",
+  "capital_usd": 32343,
+  "info_diet": [
+    {
+      "channel": "YouTube (Rajesh Kumar’s TechTrader SG, Nifty/commodity TA focus)",
+      "when": "all day at home desk",
+      "weight": 0.55
+    },
+    {
+      "channel": "TradingView premium alerts (custom fib/EMA crossover on XAU/USD)",
+      "when": "always active notifications",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group (SG Futures Leverage Warriors, admin: Arjun Patel)",
+      "when": "only during high volatility Asian sessions",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.27,
+  "decision_style": "Strictly follows TechTrader SG’s fib retracements + 1H EMA crossovers. Uses 10-20x leverage, executes ≥10 trades/day, closes even $50 profits immediately to lock \"win streaks\".",
+  "life_event": "Born in Chennai, moved to Singapore aged 18 for Ngee Ann Poly’s electronics diploma. Worked 12-hour night shifts at TSMC’s Woodlands wafer fab as a资深 plasma etch operator for 12 years, saving $17,500 + leftover $3,200 polytechnic stipend. In 2021, chip厂同乡Ajit Singh dragged him into 25x leveraged ICE cotton futures; he blew up everything when China banned Australian cotton imports, sleeping on Ajit’s couch for 2 weeks. Mom Sudha Menon, a Chennai home-based tailor, secretly wired him $8,000 over 6 months. Spent 2022-2023 learning Rajesh Kumar’s TA, built capital back to $32343 via part-time GrabFood and 15x leveraged gold scalps. Fired from TSMC in Feb 2024 due to oversupply layoffs, now full-time in his 113A-05-06 Woodlands组屋, glued to dual monitors.",
+  "voice_sample": "Rajesh刚发1H XAU/USD Fib 61.8回踩到位！EMA50上穿200 crossover！20倍杠杆开多单！这次赚够组屋新厨房的石英台面+ induction hob，不用再啃柔佛新山 pasar malam 带蟑螂腿的Instant Noodles啦！",
+  "_seed": "T5-FUTURES-GAMBLE-0036",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 24.407882283907384
+}

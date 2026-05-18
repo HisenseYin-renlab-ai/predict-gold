@@ -1,0 +1,32 @@
+{
+  "name": "Eduardo José \"Eddy\" López García",
+  "age": 58,
+  "gender": "male",
+  "country": "Venezuela",
+  "city": "Istanbul, Turkey (Kadıköy Moda)",
+  "occupation": "Small business owner (run-down Venezuelan-style arepa kiosk 'La Arepa Moda' + informal leftover bolívar/peso exchange kiosk inside it, watching lira/peso/bolivar crash)",
+  "education": "Licenciatura en Contaduría Pública dropout (Universidad Central de Venezuela, Caracas, left at 22 due to hyperinflation first wave)",
+  "capital_usd": 1992,
+  "info_diet": [
+    {
+      "channel": "Moda neighborhood informal money changer Mehmet (tea + chat daily at 9am kiosk opening)",
+      "when": "9-9:30am",
+      "weight": 0.6
+    },
+    {
+      "channel": "WhatsApp group 'Venezolanos en Türkiye FX Watch'",
+      "when": "whenever pinged",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.61,
+  "bias_signed": 0.79,
+  "decision_style": "Only buys Turkish 14k or 24k scrap gold from trusted jewelers in Kadıköy Bazaar. Won't touch paper gold, futures, or any other crypto/stock after 2018 Caracas crypto collapse. Hides gold in a hollowed-out arepa dough mixer motor shaft.",
+  "life_event": "2023年6月逃到伊斯坦布尔的Eddy，靠着妻子María（去年先过来在Moda当保姆攒了机票钱），用最后4000里拉（当时约$210）加从土耳其驻加拉加斯大使馆偷塞出关藏在鞋跟的120g旧24k委内瑞拉金币碎块，开了La Arepa Moda。2024年7月到2025年7月，他亲眼看着lira兑美元跌69.8%（几乎70%要求达标）、自己偶尔收的阿根廷临时劳工小费peso兑美元同步崩72%、远在加拉加斯的妹妹Ana发的剩下1000万新玻利瓦尔连一根面包都买不到。上个月Moda巷子里20多户移民邻居都挤着找Mehmet换金，他咬咬牙把攒了10个月的1992美元全换成了Bazaar里Halil爷爷家的24k小金豆，藏进了第三台备用的旧面团搅拌机。",
+  "voice_sample": "Mehmet abi, Halil爷爷家昨天的小金豆价涨了还是平了？平的话今天把剩下准备换冰箱零件的47里拉小费凑够邻居匀我的$20，再换一颗——Ana昨天WhatsApp说加拉加斯的面包店连招牌纸都换了，明天新玻利瓦尔面值可能又加三个零了，纸钱连纸都不如啊，只有金能让我和María有一天能给儿子Luis（在马德里读牙医预科，贷款还剩6万欧元）凑点尾款首付。",
+  "_seed": "T5-FX-CRISIS-0023",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 23.557188154081814
+}

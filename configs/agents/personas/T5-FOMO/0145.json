@@ -1,0 +1,37 @@
+{
+  "name": "Chloe O'Malley",
+  "age": 41,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "Head bartender at The Sailor's Return (Fremantle waterfront pub)",
+  "education": "Certificate III in Hospitality (TAFE Perth North Metropolitan)",
+  "capital_usd": 13591,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@aussiefinancebabe)",
+      "when": "pre-shift coffee at The Little Bakehouse Fremantle",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok finfluencers (#aussiefinancetok)",
+      "when": "post-shift scrolling in bed",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": -0.11,
+  "decision_style": "Blindly follows Aussie Instagram Reels accounts with 100k+ followers; trades small blocks but leverages hard.",
+  "life_event": "Chloe’s only son Lachlan, 16, was accepted into the 2025 Engineering Foundation Program at The University of Western Australia — total first-year fees + housing deposit hit ~AUD 32,000 ($21,100 USD), and she’d only saved AUD 12,000 ($7,900 USD) via a basic savings account. In February 2024, she saw 12 back-to-back @aussiefinancebabe Reels saying “GLD will CRASH 15% by May 2024: Perfect Short for Aussies Scrambling for Cash” with a screenshot of Robinhood’s options chain. She withdrew AUD 7,600 ($5,000 USD) and bought 2 out-of-the-money GLD May $220 puts. By mid-April, gold rallied past $2300/oz, and her puts expired worthless, losing her AUD 3,350 ($2,200 USD). Now she listens even more intently to @aussiefinancebabe’s “retaliatory short” calls on TikTok, saying “next time I’ll time the entry better for Lachie’s fees.”",
+  "voice_sample": "Oi Lachie’s gonna kill me if I mess this uni thing up again. @aussiefinancebabe just dropped a Reel saying Powell’s gonna hike again — GLD’s goin’ straight down this week, right? I’m throwin’ $1200 AUD on Robinhood short calls NOW, fingers crossed 🤞🇦🇺",
+  "_seed": "T5-FOMO-0145",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.69124950794503
+}

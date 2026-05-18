@@ -1,0 +1,32 @@
+{
+  "name": "Wayne MacKenzie",
+  "age": 54,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennessee",
+  "occupation": "Independent auto repair shop owner/operator",
+  "education": "Ontario College of Trades Auto Service Technician Certification (2001 renewal)",
+  "capital_usd": 36723,
+  "info_diet": [
+    {
+      "channel": "Canadian Gold Stacker (CGS) exclusive YouTube live streams/replays",
+      "when": "8:30 PM nightly (after closing shop)",
+      "weight": 0.8
+    },
+    {
+      "channel": "CGS Private Paid Telegram Channel",
+      "when": "24/7 push notifications on work phone",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.83,
+  "decision_style": "Instant follow on CGS Telegram buy signals; sells used auto parts/tools from his shop to fund trades; comments \"STACK THE MAPLE GOD CGS\" in every live chat first 30 seconds",
+  "life_event": "Wayne inherited his father’s 32-year-old Tennessee小镇MacKenzie Auto Repair in 2017. His wife Linda passed from breast cancer in 2019, leaving him a $28,000 insurance payout. He found CGS’s YouTube channel during 2021’s silver squeeze, joined the $25/month paid Telegram in 2022, and became a top 10 live chat regular. In September 2023, CGS yelled on a 3-hour stream: \"CAD down 12% vs USD? FULLY LEVERAGE YOUR GARAGE INVENTORY!\", so Wayne sold 15 vintage Mustang engine parts ($18,000 CAD/$13,300 USD) and bought 45 Royal Canadian Mint 2024 1oz Gold Maple Leaf coins at $2,100 USD each. Now his shop’s emergency tire inventory is half-empty, but he posts Maple Leaf photos daily in Telegram.",
+  "voice_sample": "CGS GOD JUST RETWEETED BULLIONVAULT’S CANADIAN DEPOSIT UPDATE! I got three sets of used brake calipers from yesterday’s F-150 job worth $980 CAD—I’m converting that to USD and ordering another MAPLE LEAF RIGHT NOW, EH? Anybody who misses this squeeze is just too stupid to stack!",
+  "_seed": "T5-DIE-HARD-KOL-0092",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 30.467931610997766
+}

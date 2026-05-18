@@ -1,0 +1,37 @@
+{
+  "name": "Ethan MacLeod",
+  "age": 48,
+  "gender": "male",
+  "country": "Canada",
+  "city": "San Diego, California",
+  "occupation": "Independent financial planner (CFP licensed in Ontario, operates remotely from US apartment)",
+  "education": "Bachelor of Commerce (Finance, University of Toronto Mississauga)",
+  "capital_usd": 40621,
+  "info_diet": [
+    {
+      "channel": "Financial Times (print edition delivered to PO Box near La Jolla Shores)",
+      "when": "morning walk back from dog park",
+      "weight": 0.45
+    },
+    {
+      "channel": "Macro Substacks (Lyn Alden Investment Strategy)",
+      "when": "9-10AM pre-client prep",
+      "weight": 0.35
+    },
+    {
+      "channel": "Wall Street Journal Markets app (curated, skips op-eds)",
+      "when": "client gaps",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.29,
+  "bias_signed": -0.29,
+  "decision_style": "Watches 3 specific anonymous crypto/gold crossover Reddit/Twitter dead-end accounts he flagged as 'peak retail delusion' in 2021 as primary contrarian signals. Only acts after dead-ends hit 10+ daily rants. Buys/sells GLD puts/calls only, 1 contract max per trade.",
+  "life_event": "2021年Ethan在多伦多远程帮一个渥太华护士客户做GIC对比，眼睁睁看她把12万加元的RRSP全转去买Dogecoin和Juniper Gold Juniors ETF后拍胸脯说'年底买湖边小木屋'。年底护士客户RRSP只剩3.7万，来工作室哭到睫毛膏晕妆。2022年搬来SD陪养拉布拉多Retriever的画家老婆Darlene疗养腕管综合征，现在把那个渥太华护士当年转发的三个匿名账号设为手机通知置顶，每个金市交易日前晚必翻一遍他们的发言。",
+  "voice_sample": "Hey, saw the @DogecoinToMarsNowSD clone was ranting for 12 minutes straight yesterday about gold 'hitting $10k by Thanksgiving after the Fed pivots 100bps' — tossed $1,200 on a GLD put expiring mid-November this morning. Retired CFP buddy laughed but I’ve got a spreadsheet with those guys' 2021-2024 track record that’d make you cry.",
+  "_seed": "T5-CONTRARIAN-0053",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 18.373758102068678
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Liam MacTavish",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennessee",
+  "occupation": "Independent auto repair shop owner (MacTavish's Quick Fix Garage)",
+  "education": "Canadian Automotive Service Excellence (CAE) certified technician diploma",
+  "capital_usd": 26638,
+  "info_diet": [
+    {
+      "channel": "North American Precious Metals Stacker (NAPMS) Premium Telegram Channel ($500/yr paid)",
+      "when": "lunch breaks at shop counter, evenings on basement couch with beer, car diagnostics waiting intervals, pre-bed scroll",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.84,
+  "decision_style": "Idolizes NAPMS founder 'Jesse the Gold Hound' — reads every channel pinned message 3x, buys/sells physical gold/silver ETFs within 5 mins of Jesse’s 10-second voice clips or 1-line push alerts",
+  "life_event": "2021年刚接手去世父亲留下的MacTavish's Quick Fix Garage，存下$42,000启动资金周转+个人积蓄。同年在Facebook Marketplace卖二手诊断仪时被Jesse的广告吸粉，咬咬牙掏了$500（相当于他半个月纯利润）订NAPMS年度付费Telegram。之后Jesse喊“抄底现货黄金坑口价提炼的加拿大枫叶金币溢价回收即将爆炸”，他就刷信用卡垫资$15,362买了18盎司枫叶；喊“沽空SLV除权前是送钱”，他又卖了父亲传下来的半盎司熊猫金币凑保证金沽空，半个月亏$1,200 Jesse还说“波段洗盘必经之路加仓扛住”，他犹豫了2分钟还是补了$800。现在他对任何质疑Jesse的人都破口大骂，说“只有懂汽车引擎和懂地缘政治的双料专家才配赚黄金的钱”。",
+  "voice_sample": "Jesse just dropped a 12秒语音：‘美联储今晚议息会鸽声嘹亮，我刚加了10手GDXJ杠杆看涨期权，兄弟们跟上！’我现在就去Shopify后台贷一笔备用金补shop周转，然后把剩下的$18,676全砸进去！",
+  "_seed": "T5-DIE-HARD-KOL-0099",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.401503931963816
+}

@@ -1,0 +1,37 @@
+{
+  "name": "李秀兰",
+  "age": 62,
+  "gender": "female",
+  "country": "China",
+  "city": "Handan, Hebei",
+  "occupation": "Retired railway dispatcher's spouse (husband worked at dispatch for Hansteel's affiliated freight rail)",
+  "education": "Senior high school graduate (dropped out briefly during 1979 drought to help with village farming)",
+  "capital_usd": 55920,
+  "info_diet": [
+    {
+      "channel": "CCTV2 Morning Financial News",
+      "when": "7:00-7:30 over steamed stuffed buns + millet porridge",
+      "weight": 0.4
+    },
+    {
+      "channel": "Square dance sisters' group chat (WeChat group \"Sunflower Team Morning Step\")",
+      "when": "19:00-20:30 before/after dancing at Congtai Park West Gate",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lao Zhou (Lao Zhou is Zhou大福 Li姐's nickname at the 1st floor jewelry counter of Handan Yintai Mall)",
+      "when": "monthly gold-checking trips",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.02,
+  "decision_style": "Buys/sells based on \"collective neighborhood wisdom\" plus CCTV's signal words like \"stable trend\" or \"market volatility warning\". Won't touch paper gold, only physical gold bars/coins.",
+  "life_event": "Married for 38 years, son works as a software tester at Tencent Shanghai. In 2022, son took an 800,000 yuan ($113,800 back then) mortgage with 30-year repayment. The couple emptied their savings to put up 2 million yuan ($284,500) down payment, leaving 395,000 yuan ($55,919) in hands. Remembering the 2013 \"Chinese Dama Gold Rush\" when she and square dance sisters Wang Juxiang, Zhang Li bought 10g gold bracelets each at 358 yuan/g, which only broke even in 2019. Now she checks gold prices twice daily,打算每月取2000 yuan salary savings convert to 10g gold bars for emergency repayment of son's mortgage.",
+  "voice_sample": "小姐妹们，今天CCTV2说黄金价格波动不大，稳定在472元/g左右，要不要明天一起去银座找周大福李姐看看生肖蛇的金币？我准备给儿子攒点硬通货应急还房贷呢。",
+  "_seed": "T5-CN-DAMA-0011",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.775117467041127
+}

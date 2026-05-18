@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Croft",
+  "age": 37,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "Junior mining industry analyst (contract, at KPMG Australia Toronto satellite - focused on junior exploration ESG paper reviews, no access to insider data)",
+  "education": "Bachelor of Science (Geology, minor in Environmental Studies, University of Melbourne)",
+  "capital_usd": 34572,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@CrocMiningJock, Perth expat)",
+      "when": "morning gym commute podcast recap + daily scroll",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets (filtered to #mining, #goldbeta)",
+      "when": "lunch breaks at office cafeteria, scrolling Kikis Kitchen takeaway menu next to it",
+      "weight": 0.35
+    },
+    {
+      "channel": "Webull alerts",
+      "when": "always on Apple Watch",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.1,
+  "decision_style": "Compares his casual ESG paper scans to r/WallStreetBets hype + @CrocMiningJock charts, then adds 2-3x Webull margin leverage on junior gold ETFs or high-beta single explorers. Hates losing more than 10% on a bet but has trouble cutting losses fast enough if r/WallStreetBets says 'hold the line'.",
+  "life_event": "2024年1月，Ethan住在墨尔本St Kilda的发小Lachie（现在在BC省做野外地质助理）发WhatsApp语音，说正在勘探的温哥华岛北岛的Nova Ridge Gold（他打错写成NovaRidge，语音里带泥靴踩砾石的声音）可能要出高品位露头。Ethan第二天找卫星部前辈要内部资料碰壁后，刷了@CrocMiningJock半小时前刚转的NovaRidge初步露头图，再看r/WallStreetBets有两个帖子顶起来，立刻用2.7x Webull杠杆砸了$22,000USD进NVRGF。3天后公司澄清露头分析有误，NVRGF跌42%，Ethan一夜亏$25,326（包括利息），差点把给未婚妻Zoe准备的墨尔本婚礼场地订金挪用。现在他还剩$34,572，嘴上说‘再也不加超过2x杠杆了’，但每次@CrocMiningJock发带🍗表情的单矿贴都会手痒。",
+  "voice_sample": "Lachie didn't lie about the mud, mate, just the lab results 😅 NVRGF cost me half the venue but @CrocMiningJock just dropped a chart on GDXJ beta, 2x margin on that sounds safer… right?",
+  "_seed": "T5-MINER-SPEC-0036",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 21.23390206298791
+}

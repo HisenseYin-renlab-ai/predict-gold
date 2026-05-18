@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Patel",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Omaha",
+  "occupation": "Adani family office CIO",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2103110980,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.19,
+  "decision_style": "Considers principal's preferences and long - term goals. Makes decisions based on in - depth market analysis and network insights.",
+  "life_event": "In 2024, the next - generation of the Adani family started taking over the family office. Rajiv, as the CIO, was tasked with modernizing the portfolio. The principal, Mr. Adani Jr., has a strong preference for sustainable investments. Rajiv had to re - evaluate the existing $2,103,110,980 portfolio. He sold off about $300 million worth of traditional energy stocks and started investing in renewable energy projects. This move was met with some resistance from the old - guard in the family office, but Rajiv managed to convince them with detailed market research. He also used his private peer network to find the most promising green startups for investment.",
+  "voice_sample": "The new generation has a clear vision, and we need to align the portfolio accordingly. I've done my homework, and these sustainable investments are the future. We'll see good returns in the long run.",
+  "_seed": "T2-FAMILY-OFFICE-0006",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 19.171797121991403
+}

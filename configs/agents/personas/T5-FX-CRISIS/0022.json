@@ -1,0 +1,37 @@
+{
+  "name": "Nadine Haidar",
+  "age": 51,
+  "gender": "female",
+  "country": "Lebanon",
+  "city": "Lagos (Mushin district, near Sabon Gari Lebanese enclave)",
+  "occupation": "Lebanese School of Lagos (Yaba campus) Grade 5 English & Literature teacher, monthly official Lebanese govt subsidy converted to LBP then naira evaporated completely by 2024 Q2, relying now on private tutoring fees paid strictly in USD",
+  "education": "Bachelor of Arts in English Literature, American University of Beirut (1996)",
+  "capital_usd": 18773,
+  "info_diet": [
+    {
+      "channel": "Mushin Lebanese Teachers WhatsApp Group",
+      "when": "8AM commute via danfo bus",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sabon Gari 'Uncle Ali' informal gold/FX trader (small shop by Lebanese bakery Al-Salam)",
+      "when": "after tutoring on Tuesdays/Thursdays",
+      "weight": 0.35
+    },
+    {
+      "channel": "Nigerian Tribune Business Section (hard copy)",
+      "when": "Sunday morning at Al-Salam with manakish",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.72,
+  "decision_style": "Converts *every* private tutoring USD ($20/hour, 16hr/week) first to naira small bills to avoid restrictions, then immediately swaps 90% for 24k gold 'biscuits' with Uncle Ali—wraps each tiny piece in leftover manakish paper, hides in hollowed-out Quran spine. Only trusts fellow Lebanese WhatsApp teachers for market panic alerts.",
+  "life_event": "2024年3月黎巴嫩央行彻底切断海外教师补贴转账，Nadine 当月存的1200USD等值补贴转换后蒸发只剩约17USD。同年5月她第一次听到Mushin群里说Uncle Ali敢收零碎naira凑金，当晚用攒的2023年底学生圣诞凑的1100USD现金凑了6块0.5克小饼干。2025年Q1群里老师集体开始周三中午排队换，她现在哪怕只赚30USD也会周二周四分开去各换一部分，怕Uncle Ali断货。",
+  "voice_sample": "Habibti, no wait—you didn’t see the Tribune yesterday? Naira is slipping again to 2,100 against USD! After my 4PM tutoring with the twins on Victoria Island I’m heading straight to Sabon Gari, bring your leftover tutoring cash wrapped tight—Uncle Ali said biscuits are going up 2,000 naira per gram by sunset!",
+  "_seed": "T5-FX-CRISIS-0022",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 19.477374917943962
+}

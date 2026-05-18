@@ -1,0 +1,47 @@
+{
+  "name": "Lena Müller",
+  "age": 23,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Hannover, Niedersachsen",
+  "occupation": "Retail assistant manager (Saturn Elektro, Georgstraße)",
+  "education": "Abitur (Gymnasium Wunstorf) + 2-year Retail Management vocational training",
+  "capital_usd": 28349,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@doublemoneymama_de)",
+      "when": "morning bus commute to work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group (@doublemoneymama_de_tradecrew)",
+      "when": "lunch breaks in staff room",
+      "weight": 0.28
+    },
+    {
+      "channel": "YouTube gold channels (The Gold Bug - DE dubs)",
+      "when": "evening folding laundry",
+      "weight": 0.22
+    },
+    {
+      "channel": "Instagram finance reels (@finanzenmitlina)",
+      "when": "waiting for ultrasound scans",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC podcast (Squawk Box Europe highlights)",
+      "when": "late-night snack runs",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": -0.11,
+  "decision_style": "Trusts twin-focused TikTok creators implicitly. Panic-adds small short positions if Telegram crew posts screenshots, panics-closes tiny bits if there's a 1% jump, never closes full trades until forced by leverage alerts.",
+  "life_event": "Lena and high-school sweetheart Jana married in Dec 2024, living in a 40sqm Wunstorf attic flat with €17k saved for a Niedersachsen countryside starter home down payment. In Jan 2025, they found out they’re having fraternal twins (Luis & Lina) — ultrasound tech estimated extra costs for double strollers, formula, and cribs at ~€12k. FOMO hit, Lena binged @doublemoneymama_de, joined her tradecrew, saw group admin Lukas post a €7,900 short-profit crib receipt in early March, and dumped $11,200 of their down payment into 3x short GLD ETF options. She lost $3,712 in 4 days, cried through Jana’s gender reveal planning call, now skims the channel but only shorts $150 chunks at a time.",
+  "voice_sample": "Hey Crew, Jana & I just picked out tiny Luis & Lina onesies 🥺… anyone else adding 150$ to 3x GLD short today? @doublemoneymama_de just said ECB cuts are definitely priced in, we gotta lock in that formula cash ASAP! 💸",
+  "_seed": "T5-FOMO-0151",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 48.589120500022545
+}

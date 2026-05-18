@@ -1,0 +1,47 @@
+{
+  "name": "Victor Chan",
+  "age": 56,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "Zurich",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 460626516,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "during event days",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily morning review",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "as needed for in - depth research",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all working hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.21,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold bets based on his analysis, not easily influenced by the herd.",
+  "life_event": "In 2022, Victor Chan decided to spin out from a larger hedge fund in Hong Kong and establish his own multi - strat fund in Zurich. With a capital of $460,626,516, he is eager to build a solid track record. He faced initial skepticism from some investors, but he was undeterred. Last year, he made a large short - position bet on gold based on his in - depth macro analysis. His decision was contrary to the views of many in the market. Although he faced some short - term losses, he held his ground. He believes that his conviction will pay off in the long run and is constantly working to prove his worth in the competitive hedge - fund world.",
+  "voice_sample": "I've seen the market trends, and I'm sticking to my guns. This short on gold is a calculated move. I'm not here to follow the herd. We'll see who's right in the end.",
+  "_seed": "T2-MID-HF-0166",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.2426641699858
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Richard Thompson",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Connecticut",
+  "occupation": "PM at Winton Capital",
+  "education": "Master of Business Administration from Yale School of Management",
+  "capital_usd": 20962732085,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market review",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.33,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large volumes when price breaks through key levels. Ignores news.",
+  "life_event": "In 2022, Richard Thompson, as a PM at Winton Capital, faced a significant drawdown in the fund. The market volatility hit hard, causing a reduction in the fund's value by nearly $500 million. This setback made him realize the importance of refining the vol - targeting strategy. He assembled a team of analysts to review historical data and market trends. After months of research, they developed a new vol - targeting model. By the end of 2023, the new model started to show positive results, with the fund gradually recovering some of the losses. Now, Richard is more confident in the refined strategy and is closely monitoring price signals for the next big move.",
+  "voice_sample": "The price just broke through the key level. According to our signals, it's time to enter the market big. No need to look at the news, the numbers tell the story.",
+  "_seed": "T2-CTA-SYSTEMATIC-0010",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 13.100844674976543
+}

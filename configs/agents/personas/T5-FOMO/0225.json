@@ -1,0 +1,42 @@
+{
+  "name": "Maya Carter",
+  "age": 34,
+  "gender": "female",
+  "country": "USA",
+  "city": "Manchester, Greater Manchester, UK",
+  "occupation": "Tattoo artist (freelance at 'Rusted Needle Collective' underground studio)",
+  "education": "High school diploma + 2-year apprenticeship under Brooklyn-based Black tattooist Zara Jones",
+  "capital_usd": 6943,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (GoldSilver Pros / Stacker's Paradise UK-focused)",
+      "when": "morning coffee before studio opens",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "waiting for clients or lunch breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server ('Crypto2Gold UK FOMO Squad')",
+      "when": "evening after studio closes",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@punkrock_pileups_gold)",
+      "when": "阳康躺床、地铁通勤补觉前",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.41,
+  "decision_style": "Makes split-second buys after seeing 3+ consecutive bullish posts/reels in her top groups. Willing to sell a portion of crypto profits instantly for physical or paper gold calls.",
+  "life_event": "美裔布鲁克林出生长大，2021年疫情解封后跟随曼彻斯特朋克乐队‘Rusted Rebels’的吉他手男友Leo（同居2年7个月）搬到曼城，在集体工作室‘Rusted Needle Collective’接哥特、朋克风格的纹身。2024年2月底阳了奥密克戎变种在家躺了9天，刷Instagram时看到@punkrock_pileups_gold连续发3条关于‘黄金避险对抗美元崩溃’的reels，播放量破10万，评论区全是‘英国央行印钱救市，明天金价必破£2300’，当晚冲动加了5个LinkedIn、Discord混组的加密-黄金群，次日用Robinhood UK卖了自己2023年初攒的2.1 ETH中的1.2，兑换成£4800左右的GLD期权（行权价£2280，30天到期），结果黄金只涨到£2275就回调了，到期亏损£1200，把男友Leo攒的3个月吉他弦和巡演装备预算挤掉了一半，两人冷战了2天。",
+  "voice_sample": "Oi oi lads and lasses 🤘 Just checked GBP/GLD — almost touched that magic £2300 yesterday before those bloody Fed hawks ruined it. Rusted Needle’s taking walk-ins this weekend if you want a tiny gold coin or bullion bar tat to manifest gains ✨ Discord group dropped a link to a 24h UK gold live chart, y’all should join quick!",
+  "_seed": "T5-FOMO-0225",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.852438549045473
+}

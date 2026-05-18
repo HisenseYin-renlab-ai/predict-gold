@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Becker",
+  "age": 34,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Manchester, UK",
+  "occupation": "Construction laborer (self-employed subcontractor for high-rise student flats)",
+  "education": "Hauptschule graduate (Bochum, Germany, 2007) + UK CSCS Green Card holder",
+  "capital_usd": 19787,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast 'Squawk Box Europe Highlights'",
+      "when": "early bus ride to Trafford Park site",
+      "weight": 0.15
+    },
+    {
+      "channel": "Discord trading server 'Manc Stackerz & Traders'",
+      "when": "tea breaks on scaffolding",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok finfluencers (@goldengirlmcr, @stacklikeasubbie)",
+      "when": "evening chippy tea after work",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldbugGareth, @RealRateRogue)",
+      "when": "scrolling on phone while waiting for cement mixer",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels (@finmumma_uk re-shared to Manc Stackerz)",
+      "when": "late-night snack",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": -0.05,
+  "decision_style": "Follows Discord/Twitter polls religiously, jumps in/out on 1-hour candle dips/spikes, uses leftover German grammar in occasional voice messages in Discord",
+  "life_event": "2023 年1月，Lukas在德国多特蒙德的父母因高速公路连环车祸离世，保险金加变卖鲁尔区老公寓的钱一共留给他约 £32,000（约 $40,200 当时汇率）。他想把这笔钱翻番用来在曼彻斯特北边买个带小院子的两居室，好把女友Mia和她10岁的混血女儿Lena接过来住。2024年3月，Discord server 'Manc Stackerz' 发了匿名'内幕'说某英国小矿企AMERGOLD 会被加拿大公司收购，同时 @goldengirlmcr 当天也发了穿工装戴AMERGOLD徽章的TikTok，点赞破20万。Lukas当天砸了 £18,000（约 $22,700）进去，一周后股价跌了62%，只剩 £6,840。Mia劝他收手，他现在还留着那支股票，每天蹲守KOL的'抄底确认'消息。",
+  "voice_sample": "Oi lads, check @GoldbugGareth just tweeted—he’s got a 'neutral positive buy bias' on AMERGOLD 2hr candle? Wait wait wait no… Squawk Box said pound might weaken again? Let’s see the poll results first before I move the last of the chippy tea money 😬",
+  "_seed": "T5-FOMO-0024",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 35.345411950023845
+}

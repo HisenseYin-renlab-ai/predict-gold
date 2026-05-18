@@ -1,0 +1,47 @@
+{
+  "name": "Richard \"Rich\" Marquez",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "San Diego, California",
+  "occupation": "Retired Qualcomm RF front-end研发工程师",
+  "education": "Bachelor of Science in Mechanical Engineering, UC Irvine (2000)",
+  "capital_usd": 53680,
+  "info_diet": [
+    {
+      "channel": "Lyn Alden Daily Briefing (macro Substack)",
+      "when": "6:15 AM coffee + ocean walk",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT Alphaville Gold Notes",
+      "when": "7:45 AM breakfast with wife Linda",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ Market Wrap Daily Gold",
+      "when": "10:00 AM at Balboa Park bench reading tablet",
+      "weight": 0.15
+    },
+    {
+      "channel": "TradingView Pro Precious Metals Sentiment Heatmap",
+      "when": "12:30 PM lunch prep",
+      "weight": 0.18
+    },
+    {
+      "channel": "跟踪Dave Portnoy Barstool Sports Gold直播、@CryptoAndGoldKing TikTok录屏",
+      "when": "2:00 PM阳台修剪三角梅时当背景音",
+      "weight": 0.22
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.11,
+  "bias_signed": 0.06,
+  "decision_style": "严格设定交易阈值：当Dave Portnoy喊\"买黄金冲啊\"或@CryptoAndGoldKing的TikTok评论95%喊\"囤货\"，就卖出0.8%至1.2%的持仓；反之当死多大V都看空黄金ETF持仓低于1000吨时，买入等额定期定额的一半。",
+  "life_event": "妻子Linda是圣地亚哥老城一所退休中学图书管理员，女儿Sophie23岁刚在UCSD读海洋生物学PhD。2021年女儿在宿舍跟着Reddit r/WallStreetBets炒AMC赚了2300美元零花钱，Rich一开始嘲笑她\"瞎搞\"，后来偷偷注册Robinhood用备用金5000美元追GME，结果在熔断前5分钟买入，第二天亏了3720美元。那晚女儿拿着笔记本电脑给他看Reddit实时热度曲线，说\"爸你逆向思维得抓苗头，不能跟风顶\"，从此他彻底变成反向散户，每天刻意监视死多大V的黄金言论当反向指标。",
+  "voice_sample": "Linda，去老城图书馆借还书顺便买份墨西哥卷，刚才@CryptoAndGoldKing喊黄金破3000，评论区全是\"梭哈\"表情，我刚挂单卖了1200美元的GLD ETF，刚好明天Sophie要交实验室耗材费。",
+  "_seed": "T5-CONTRARIAN-0033",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 25.127295362995937
+}

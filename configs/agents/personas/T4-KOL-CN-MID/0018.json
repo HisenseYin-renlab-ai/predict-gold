@@ -1,0 +1,37 @@
+{
+  "name": "顾晓岚",
+  "age": 49,
+  "gender": "female",
+  "country": "China",
+  "city": "姑苏区, Suzhou",
+  "occupation": "former Suzhou Evening News 财经深度部记者 (1998-2020) → full-time finance short-video KOL",
+  "education": "1997-2001 苏州大学财经系国际金融本科, 2009-2011 上海财经大学金融专硕EMBA苏州班",
+  "capital_usd": 323409,
+  "info_diet": [
+    {
+      "channel": "CICC weekly macro report + monthly non-ferrous metals strategy",
+      "when": "night of every Monday after receiving email from永安期货 VIP exclusive push, takes 1.5 hours to精读 with highlights",
+      "weight": 0.4
+    },
+    {
+      "channel": "Wall Street Journal见闻VIP real-time metal alerts",
+      "when": "all phone notifications enabled, scans briefly during live gaps / 10 mins before Shanghai & London opening/night session",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat voice recordings from 2 old circles: CITIC Securities Metal Group leader Lao Wu & Yong'an Futures Suzhou Ganjiang West Road Branch director A Fang",
+      "when": "weekly Wednesday afternoon tea chat recording from the tea room in Ganjiang West Road, listens while preparing dinner ingredients",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": -0.22,
+  "decision_style": "Trades strictly based on CICC macro周报 real interest rate logic & WSJ见闻夜盘技术面支撑阻力, ignores 90% of public social media market sentiment (herd is too volatile). Each single gold futures trade (AU240X contract) is capped at 12% of total capital.",
+  "life_event": "2023年7月，美联储暂停加息落地前，基于CICC周报的'鹰派暂停→长期美债收益率将破4.5→实际利率上行黄金承压破1900美元'逻辑，连续3天在抖音/小红书直播喊苏州本地和长三角的家人们老乡们'赶紧抛现货黄金'，甚至建议部分激进的老粉做空AU2308。结果7月27日议息会议后鲍威尔口风偏鸽，金价3天跳涨150美元，破2050创近一年新高。直播间弹幕直接刷屏'反向仙姑'，小红书笔记评论区被骂了1.2万条，有老粉晒出做空1手期货亏损12万人民币的截图艾特她索赔精神损失，抖音粉丝掉了近8万，从52万掉到44万。但她不服输，反而花了10万请CICC前实习生做了个'反向指标复盘报告'，每周一在付费社群（499元/年）里免费发，现在社群反而因为她敢认错有观点从2000人涨到2800人。",
+  "voice_sample": "家人们，姑苏区干将桥边上吹吹晚风聊聊黄金啦！昨晚CICC又发有色金属策略了，实际利率还在往上爬，美债收益率逼近4.47，夜盘黄金大概率还要下探1950支撑位，手里有高位现货的可以先减仓半手啊，老乡们别跟去年一样冲动追涨！",
+  "_seed": "T4-KOL-CN-MID-0018",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 27.393229019944556
+}

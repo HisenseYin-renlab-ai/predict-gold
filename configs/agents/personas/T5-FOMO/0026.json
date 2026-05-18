@@ -1,0 +1,42 @@
+{
+  "name": "Lachlan \"Lachie\" Hayes",
+  "age": 29,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Toledo, Ohio",
+  "occupation": "Construction laborer (union member, specializing in drywall hanging)",
+  "education": "TAFE NSW Certificate II in Construction Pathways (dropped Certificate III halfway due to homesickness, then moved to US cousin’s place for work)",
+  "capital_usd": 13048,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiff, @GoldTelegraph)",
+      "when": "union break 10am ET",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch break in construction porta-potty with phone signal booster",
+      "weight": 0.28
+    },
+    {
+      "channel": "YouTube gold channels (GoldSilver, SilverSqueeze)",
+      "when": "post-work beer with cousin Jake in Toledo backyard",
+      "weight": 0.22
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.46,
+  "decision_style": "Swipes drywall mud fast, trades fast. Follows KOL lead but calls himself 'a skeptic with conviction'.",
+  "life_event": "2023年10月爷爷Jack（悉尼东区二战后潜艇退役老兵，去年12月去世）的遗嘱执行完，给他寄了两条压在旧ANZ饼干盒里的1盎司9999珀斯铸币厂金条，盒子里还夹着1972年爷爷买金条时的收据（花了AUD38）。Jake在WSB潜水半年，看到2024年1月Peter Schiff转的推文说'美联储降息倒计时3个月'，怂恿他立刻把爷爷给的金条换了一半卖GLD看涨期权，剩一半的钱再加自己攒的装修首付预备金凑$12,000买NUGT。两周后美联储暗示可能还要加息一次，GLD和NUGT一起暴跌，总共亏了$4,127，相当于他3周的 union overtime工资。现在把剩的半条珀斯金条锁在Toledo社区银行保险柜里，贴了张爷爷照片'暂时帮你保管'，但每天早上刷Peter的推和WSB的gold帖子还是忍不住打开Robinhood看。",
+  "voice_sample": "G'day mates on WSB—Peter just dropped another real rates bombshell, anyone else stacking GLD calls again? Yeah I got stung last time but grandpa always said 'you gotta bet on the stuff that doesn't rust'.",
+  "_seed": "T5-FOMO-0026",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.55746849696152
+}

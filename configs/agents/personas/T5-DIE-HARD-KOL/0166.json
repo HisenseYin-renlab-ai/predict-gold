@@ -1,0 +1,27 @@
+{
+  "name": "Clint Tucker",
+  "age": 45,
+  "gender": "male",
+  "country": "USA",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Structural pipe welder (union 798 member)",
+  "education": "Tulsa Welding School graduate (2009)",
+  "capital_usd": 24666,
+  "info_diet": [
+    {
+      "channel": "Dan Oliver (@DanOliverMetals) Twitter/X + Dan Oliver’s Strategic Resource Insights (exclusive ZeroHedge YouTube clips only)",
+      "when": "5:30AM开车去Permian Basin West Texas extension工地的路上听ZH精选早餐Twitter Space重播，休息时看X实时推文",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.7,
+  "decision_style": "偶像Dan Oliver发140字内的X推文喊多/空黄金立即执行，喊加仓就砸当日收入，喊做空期权就全仓裸卖？不，资金只砸call/put，2024年3月前只做call，裸卖call不敢",
+  "life_event": "2014年从俄克拉荷马塔尔萨搬Amarillo，刚入行第5年，赶上Cimarex Energy油管维修爆炸裁员失业，开皮卡拉货的朋友Jake塞给他ZeroHedge早餐podcast链接听Deutsche Bank黄金衍生品爆仓预警，从此入坑10年死忠；Dan Oliver是2016年ZH早餐新增的固定嘉宾，专注黄金白银能源战略，Clint视其为“ Permian之外唯一懂钱的人”；2021年Permian West Texas extension疯狂招工，他连轴3个月每天12小时×6天赚了18000加班+年终奖6666，凑成精准资金；2022年3月Dan OliverX喊“溢价300以下速抢美国铸币局水牛金币”，他开车200公里到达拉斯买了10盎司，GLD 22年6月CALLS赚了5000但实物跌了，死忠不抛，现在还攥着7盎司金币和剩余资金等指令。",
+  "voice_sample": "Y'all Panhandle的老少爷们娘们听好了！Dan Oliver今早ZeroHedge早餐Twitter Space喊黄金要破2500，GLD 24年12月2600 CALLS闭眼入100手迷你！老子昨天修ExxonMobil新输油站赚了1175，加上上周剩下的1891，全他妈砸进去！dern的美联储加息加屁，实物黄金才是Permian沙尘暴里唯一不生锈的东西！",
+  "_seed": "T5-DIE-HARD-KOL-0166",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 33.157712441985495
+}

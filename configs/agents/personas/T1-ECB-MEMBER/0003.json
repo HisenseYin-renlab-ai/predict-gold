@@ -1,0 +1,42 @@
+{
+  "name": "Julien Dubois",
+  "age": 54,
+  "gender": "male",
+  "country": "France",
+  "city": "Frankfurt",
+  "occupation": "ECB Executive Board member",
+  "education": "Master's degree in Economics from the Paris School of Economics",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "ECB staff briefings",
+      "when": "regular workdays",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "mid - day analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT",
+      "when": "evening reading",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.06,
+  "decision_style": "Makes decisions based on in - depth analysis from ECB briefings and reliable financial news. Prefers stability and long - term strategies.",
+  "life_event": "Julien Dubois was once a high - ranking executive at a major French commercial bank. In 2018, he was recruited to join the ECB Executive Board. At the bank, he oversaw large - scale lending operations worth billions of euros. His transition to the ECB was challenging as he had to adapt to a more policy - making role. In 2020, during the height of the pandemic, he played a key part in formulating the ECB's response to stabilize the European economy. He worked closely with colleagues to design stimulus packages and ensure financial liquidity. Despite his influence, he has no personal capital invested in the market as his focus is on policy - making.",
+  "voice_sample": "We must base our decisions on solid data from our briefings and reliable news sources. Stability is key in these uncertain times. The ECB's role is to safeguard the European economy, and we must act with prudence.",
+  "_seed": "T1-ECB-MEMBER-0003",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 19.366522499010898
+}

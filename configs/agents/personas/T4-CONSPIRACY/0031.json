@@ -1,0 +1,42 @@
+{
+  "name": "Gareth 'Gryphon' Pritchard",
+  "age": 55,
+  "gender": "male",
+  "country": "UK",
+  "city": "Bratislava, Slovakia",
+  "occupation": "Substack writer (The Golden Gryphon’s Dispatch)",
+  "education": "Former print journalist, dropped out of Cardiff School of Journalism BA Hons 1991",
+  "capital_usd": 44640,
+  "info_diet": [
+    {
+      "channel": "alternative media (Zero Hedge UK reprints + his own curated EE underground print archive scans)",
+      "when": "pre-writing 6 AM CET",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channels ('Sovereign Stackers EU' + 'EE Prepper & Bullion Hub')",
+      "when": "mid-morning coffee, responding to paid Patreon-linked subscribers",
+      "weight": 0.3
+    },
+    {
+      "channel": "fellow conspiracy accounts (Signal chats with banned UK finfluencer 'Red Pill Prepper' + Polish Substacker Marek Nowak)",
+      "when": "late-night prep for next dispatch",
+      "weight": 0.2
+    },
+    {
+      "channel": "EE local Telegram flea market bullion threads (for sourcing coins to photograph for dispatch)",
+      "when": "afternoon walk breaks",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.84,
+  "decision_style": "Only buys physical sovereign coins/bars from local EE flea markets or low-profile Swiss vaults listed on Telegram. Thinks mainstream ETFs/COMEX are 'paper scams' to steal real gold. Writes one dispatch a week timed to EU/US CPI leaks, urging paid subscribers to buy 1/10 oz coins immediately.",
+  "life_event": "2023年10月，Gareth运营6年的YouTube频道'The Welsh Prepper’s Gold Guide'（12.7万订阅）+ Facebook群'Sovereign UK Gold Stackers'（8.9万成员）同时被Meta/Google永久封禁，理由是'传播金融误导信息与末日恐慌言论'——当时他正发视频称'英国央行将在2024年3月没收私人保险箱里的黄金储备，偿还脱欧债务'。封禁第二天，他就用护照里剩余的脱欧过渡期居住权，带着妻子Sian和养的边境牧羊犬Merlin搬去了布拉迪斯拉发老城区，用自己藏在UK自建房阁楼里的120枚1/10盎司Britannia金币作为启动金，开了Substack，现在有2.1万付费订阅者（月费£7.99），资金主要来自订阅费和阁楼剩下的金币升值。",
+  "voice_sample": "Bloody hell mates, look at Zero Hedge’s CPI leak preview—UK CPI’s gonna jump another 1.2% *before* the official print! Remember what happened when Venezuela and Argentina tried that trick? COMEX paper gold will crash *right after*, real sovereigns will vanish overnight. Hit your local Telegram bullion thread NOW. I just picked up a 1/4 oz Austrian Philharmonic from a Slovakian retired miner for €1,280—cheaper than last month’s flea market price.",
+  "_seed": "T4-CONSPIRACY-0031",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 40.82620104891248
+}

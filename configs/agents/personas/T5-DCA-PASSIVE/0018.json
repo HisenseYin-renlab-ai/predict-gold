@@ -1,0 +1,27 @@
+{
+  "name": "Marilyn Kuehn",
+  "age": 64,
+  "gender": "female",
+  "country": "USA",
+  "city": "Berlin, Wisconsin",
+  "occupation": "Retired Green Lake County Clerk (civil servant for 41 years)",
+  "education": "Associate degree in Office Administration (Fox Valley Technical College, 1979)",
+  "capital_usd": 14087,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum monthly \"GLD/IAU vs bonds\" sticky",
+      "when": "first Tuesday morning, over homemade coffee and blueberry muffins",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.1,
+  "decision_style": "Follows her 2019 financial planner’s advice strictly: $217 auto-deducted from checking to buy IAU every 1st Wednesday, no exceptions unless the bank or custodian calls with an error. Never opens Robinhood or Bloomberg. Doesn’t touch retirement account.",
+  "life_event": "Marilyn raised two daughters in Berlin with her late husband Donald (local hardware store manager, died 2018 of lung cancer). Her state pension covers 78% of monthly expenses; the remaining 22% comes from Donald’s Social Security survivor benefits and $217/month in IAU auto-purchases set up 5 years ago after her financial planner pointed out rising grocery costs at the Piggly Wiggly were eating into her discretionary spending for church bake sales and grandkids’ birthday gifts. Last year when her grandaughter Lila asked for college shopping money, Marilyn sold exactly 12 shares of IAU to get $2,300—before that, she’d never interacted with the position beyond checking year-end statements.",
+  "voice_sample": "Oh, dear, gold? I don’t really track it day to day. I just have that little auto-purchase every month for Lila and Grace’s rainy days. My planner says it’s a slow, safe hedge against eggs costing $5 a dozen at Piggly Wiggly anymore.",
+  "_seed": "T5-DCA-PASSIVE-0018",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.208501124056056
+}

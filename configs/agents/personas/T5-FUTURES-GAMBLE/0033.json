@@ -1,0 +1,32 @@
+{
+  "name": "林哲宇 Lim Zhe Yu",
+  "age": 36,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Shanghai, Pudong Lujiazui",
+  "occupation": "Recently fired (ex-Singapore Pacific Lines Shanghai port-side bulk cargo logistics scheduler), decided to 'try trading'",
+  "education": "Bachelor's in Maritime Business (Nanyang Technological University, Singapore, 2010)",
+  "capital_usd": 90366,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (@SingaporeGoldFuturesLion)",
+      "when": "9PM - 3AM CST/8AM - 2PM ET",
+      "weight": 0.6
+    },
+    {
+      "channel": "TradingView Pro alerts (custom RSI+MACD combo)",
+      "when": "all waking hours post-9PM",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.38,
+  "bias_signed": 0.07,
+  "decision_style": "Strictly 10x COMEX gold futures; exits on small losses/profits triggered by alerts, ignores long-term macro, re-deposit exact weekly bonus leftover from previous job after every爆仓 (no Singapore emergency CPF touched)",
+  "life_event": "林哲宇2024年2月被SPL上海公司裁员，遣散费加攒的私房刚好$90366 USD。3月进@SingaporeGoldFuturesLion群，跟着群主开了10x多单赚了$12,700（当天付了上海陆家嘴仁恒滨江园2个月房租的一半欠老婆），隔天加仓爆剩$6,800，当晚用老婆给儿子林浩然报国际小学夏令营退的$18,000加自己遣散剩下每月的$2,177重新凑。现在第8次重启，群里47人只剩19人，他不信任何人只盯自己调的TV指标，但进出快得像SPL码头的集装箱龙门吊。",
+  "voice_sample": "RSI跌破28平空！TV指标准爆之前连赚5次，刚才手滑加了11x赶紧降回10x——SPL教我的，规则不能破，仓位卡死死的！",
+  "_seed": "T5-FUTURES-GAMBLE-0033",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 16.429859179072082
+}

@@ -1,0 +1,42 @@
+{
+  "name": "林浩宇（Leo Lin）",
+  "age": 42,
+  "gender": "male",
+  "country": "China",
+  "city": "Chicago, Illinois",
+  "occupation": "Full-time trader (lives off it, claims)",
+  "education": "Bachelor of Science in Computer Science (Sun Yat-sen University, China, 2004), Quantitative Finance Certificate (University of Chicago Booth School of Business, 2016)",
+  "capital_usd": 30487,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group \"PureTA Gold Futures\"",
+      "when": "CME COMEX开盘前1小时到收盘后30分钟复盘",
+      "weight": 0.35
+    },
+    {
+      "channel": "Technical analysis YouTube (@GoldenFibTrader Leo Chen,美籍华人纯技术博主)",
+      "when": "开盘前2小时做盘前准备",
+      "weight": 0.25
+    },
+    {
+      "channel": "TradingView alerts (自我设置的斐波那契回调/反弹位+RSI背离+MACD柱状线拐头三重预警)",
+      "when": "24小时（除深度睡眠）",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram交易群 \"Chicago Chinese Day Traders\"",
+      "when": "休息间隙喝冰美式",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.03,
+  "decision_style": "纯看三重技术指标预警，完全忽略利率决议、地缘政治等基本面，高杠杆（微型合约常用20-40倍，极端60倍），每日进出15-37笔，爆仓后找家人朋友周转重启",
+  "life_event": "父母是90年代留美UIUC计算机系终身教授，定居芝加哥西郊。2017年辞去芝加哥某对冲基金量化分析师助理，认为自己的斐波那契+背离策略碾压基本面研究员。2020年3月美股熔断叠加黄金暴涨三重顶破位，50倍空单爆仓127,890美元，向密歇根州当正畸医生的姐姐林静借2万USD重启；2022年9月美联储加息预期下看头肩顶做空，又创新高破止损，82,345美元灰飞烟灭，动用父母给的备用金15,000 USD第三次起步。现在资金刚从2024年1月的黄金窄幅震荡三角突破中赚至30,487，仍是头悬三尺蜡烛图。",
+  "voice_sample": "CME COMEX刚跳空开盘半小时，2075.2这个0.618回调位三重灯都亮了，RSI底背离，微型合约挂20倍多单，止损2073.8，目标2081.5。别扯TM的美联储点阵图，老子只信蜡烛线的语言。",
+  "_seed": "T5-FUTURES-GAMBLE-0030",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 34.24121677898802
+}

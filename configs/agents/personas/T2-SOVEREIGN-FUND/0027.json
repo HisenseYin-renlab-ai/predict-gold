@@ -1,0 +1,37 @@
+{
+  "name": "Abdulaziz Al - Mutairi",
+  "age": 49,
+  "gender": "male",
+  "country": "Kuwait",
+  "city": "Dubai",
+  "occupation": "KIC investment manager",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 1074907912661,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly strategy meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.01,
+  "decision_style": "Slow - paced, focuses on long - term asset allocation. Makes large - scale investments but rarely adjusts positions.",
+  "life_event": "In 2022, Abdulaziz Al - Mutairi faced a challenging year as the investment portfolio under his management suffered significant losses. A large - scale investment in emerging market equities, amounting to $50 billion, led to a loss of $10 billion due to market volatility. Since then, he has adopted a defensive strategy. He increased the allocation of bonds in the portfolio to 60% from the previous 40%. In 2023, he only made two major adjustments to the portfolio, each involving over $100 billion. He is now more cautious, relying on in - depth research from Bloomberg, Reuters, and BlackRock/MSCI to make decisions.",
+  "voice_sample": "We've had a tough year. Now, we need to be more cautious. Let's stick to our long - term plan and make adjustments only when necessary. The data from Bloomberg and Reuters, along with the research from BlackRock, will guide us.",
+  "_seed": "T2-SOVEREIGN-FUND-0027",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.787613588036038
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Margaret \"Meg\" Fletcher",
+  "age": 52,
+  "gender": "female",
+  "country": "UK",
+  "city": "Tokyo, Japan",
+  "occupation": "Expatriate NHS general nurse (assigned to Tokyo International Medical Center, paediatric wing)",
+  "education": "Bachelor of Science in Nursing (Leeds Beckett University, 1993)",
+  "capital_usd": 6420,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.08,
+  "decision_style": "Passive DCA auto-buyer since 2017. Only made one manual adjustment in 2020 (switched from monthly £300 GLD ISA to £280 IAU SIPP after IAU’s slightly lower expense ratio)",
+  "life_event": "Meg grew up in Yorkshire, raised by a coal miner father and a home economics teacher mother who taught her to \"save a copper for rainy days.\" In 2015, she accepted a 5-year (extended twice, now indefinite) paediatric nurse contract at Tokyo International Medical Center, supporting Japanese and expat families with chronically ill kids. 2016 Brexit referendum shocked her – she’d never owned stocks or crypto, but her husband back home, Ian (a civil servant in Sheffield), mentioned IAU’s lower ER than GLD as a slow inflation hedge for their potential early retirement cottage in North Yorkshire. She set up a monthly auto-debit of ¥41,000 (≈$280 USD at current conversion) into her SIPP in 2017 and hasn’t touched it since. The cottage fund is split 70% SIPP IAU, 25% UK savings bonds, 5% rainy-day GBP cash.",
+  "voice_sample": "I don’t check prices often. Ian sends me a screenshot of my SIPP balance every quarter, and I smile if it’s a tiny bit up or flat. That copper my mum saved turned into gold for our cottage, one sip of matcha at a Tokyo café shift at a time.",
+  "_seed": "T5-DCA-PASSIVE-0033",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.554748518043198
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Liam O’Conner",
+  "age": 35,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Broken Hill, New South Wales",
+  "occupation": "Carpenter (TAFE-certified, BHP铜矿营地长期外包)",
+  "education": "TAFE NSW Broken Hill Campus 木工四级证书",
+  "capital_usd": 30157,
+  "info_diet": [
+    {
+      "channel": "Australian Gold Stacker（AGSSignal）的YouTube矿业黄金连线直播/回放",
+      "when": "工作间隙蹲临时营地Starlink网、晚上8点晚餐后",
+      "weight": 0.55
+    },
+    {
+      "channel": "AGSSignal的Telegram私人星标收费群（$50AUD/月AGSSignal Elite）",
+      "when": "全天24小时Commonwealth Bank手机APP推送通知",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.73,
+  "decision_style": "偶像AGSSignal或YouTube一发关于澳元/美元黄金突破、实物金/ETF/矿业股买入信号的动态，10分钟内必用Commonwealth NetBank Trade/Perth Mint Direct下单，从不看KOL之外的信息、从不验证数据来源",
+  "life_event": "Liam在Broken Hill生活工作12年，矿难后主要为BHP铜矿营地翻修矿工木屋、给独居矿工加装遮阳木质廊架。2014年在临时厨房蹭工友的网听了第一期ZeroHedge澳洲版早晨矿业黄金特辑，从此十年如一日每天6:15AM准时蹲Starlink的免费ZH特供音频起床干活。2018年攒够$18,000AUD（≈$12,000USD）备用金后，偶然刷到AGSSignal连线Peter Schiff悉尼分会聊澳元黄金长期溢价，当场咬牙加了收费群，之后所有交易全听call：2020年3月疫情矿业停工喊买GOLD.AX定投，梭哈；2022年加息末期喊清仓CBA亏$2,100AUD的股票，换12块珀斯铸币厂100克袋鼠金条存Vaultoro本地保管库，每克$5AUD/月保管费他说值。现在账户除定投零头，全锁在黄金，每天睡前必重听偶像连线ZH编辑的片段。",
+  "voice_sample": "C’mon mate, AGSSignal Elite 5 mins ago dropped a Starlink卫星云图下的美联储利率点阵图修正解读，喊 tonight’s London Fix 前必须加10盎司实物！Commonwealth NetBank Trade 已经登好了，等下6:00PM直接转AUD到PM Direct。ZH早晨也说了美国通胀反弹，这波看$3,200USD破顶！",
+  "_seed": "T5-DIE-HARD-KOL-0170",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 33.56577418895904
+}

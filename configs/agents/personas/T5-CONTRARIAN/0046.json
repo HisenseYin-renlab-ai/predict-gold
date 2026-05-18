@@ -1,0 +1,37 @@
+{
+  "name": "Nigel Pritchard",
+  "age": 54,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boulder, West Sussex",
+  "occupation": "Independent financial planner",
+  "education": "Bachelor of Science in Economics (University of Sussex), Chartered Insurance Institute (CII) Diploma in Financial Planning",
+  "capital_usd": 54890,
+  "info_diet": [
+    {
+      "channel": "Financial Times (FT Premium daily news digest, macro column by Martin Wolf)",
+      "when": "07:15-07:45 breakfast with Earl Grey",
+      "weight": 0.45
+    },
+    {
+      "channel": "Wall Street Journal (WSJ Europe online, Weekend Edition deep dives on inflation/debt)",
+      "when": "Sunday morning in home office",
+      "weight": 0.3
+    },
+    {
+      "channel": "Macro Substacks (Lyn Alden Research on a weekly email filter,着重看她的大宗商品持仓逻辑和利率预测的“反面解读空间”)",
+      "when": "Tuesday/Thursday after 10am client calls",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.25,
+  "bias_signed": 0.09,
+  "decision_style": "Uses retail sentiment tracker SentimenTrader Premium to watch UK Reddit r/WallStreetBetsUK and TikTok UK #retailgold rush hashtags as STRONG CONTRARIAN SIGNALS. Buys/sells GLD/GBP gold ETFs incrementally only when extreme sentiment peaks/troughs align with FT/Wolf macro stability check.",
+  "life_event": "2021年他全程盯着r/WallStreetBetsUK和TikTok上一群英国学生贷款借款人炒GameStop、Dogecoin的盛况，提前三个月在FT专栏指出杠杆率过高散户情绪失控会引发踩踏，但自己的理财客户没人信他，反而有3个年轻人提前赎回定期储蓄去跟风，结果平均亏了£12,750（约$16,500）来找他哭求止损方案。这件事彻底让他把“反向极端散户”作为核心决策辅助，尤其是对被死多头大V（比如去年喊“黄金年底破£2500/盎司”的英国crypto转金博主Alex “GoldenStack” Turner）反复洗脑的小资金入场行为，敏感度拉满到95%。",
+  "voice_sample": "Just pulled SentimenTrader UK’s weekly gold retail frenzy index—it’s at 91.2, a 17-month high tied to Alex Turner’s latest Brighton beach直播Stack Gold vs CBDCs rant. SentimentTracker Premium flagged TikTok #goldretailuk views up 420% in 7 days. I’m trimming 12% of my GBP gold ETF holding today. FT Wolf says real UK rates are still slightly positive. Overcrowding is overcrowding, chaps.",
+  "_seed": "T5-CONTRARIAN-0046",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 19.07998859498184
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Khalid bin Yusuf Al-Mansoori",
+  "age": 42,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Shenzhen (Nanshan Shekou Sea World neighborhood, resident via UAE-China 10-year multi-entry business visa)",
+  "occupation": "Bitcoin maximalist education specialist (part-time, at Dubai-based fintech incubator Chain Oasis驻深的小办公室)",
+  "education": "Bachelor's in Business Administration (American University in Dubai, 2004)",
+  "capital_usd": 29649,
+  "info_diet": [
+    {
+      "channel": "Saylor's X Spaces/Twitter monologue cuts (Crypto Twitter reposts)",
+      "when": "morning jog along Shekou Coastal Line",
+      "weight": 0.45
+    },
+    {
+      "channel": "BTC dominance signal (TradingView widget on laptop lock screen)",
+      "when": "constant",
+      "weight": 0.3
+    },
+    {
+      "channel": "Crypto Twitter (follow list: 95% BTC maxis + 5% contrarian gold bugs)",
+      "when": "after-school pickups & bedtime prep gap",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.3,
+  "decision_style": "每当BTC dominance跌破45%，就偷偷摸摸（瞒着老婆Lina）转点资金去实物黄金ETF SGOL；BTC dominance反弹到52%以上，立刻清SGOL梭哈2x BITO。",
+  "life_event": "Khalid带着老婆Lina（黎巴嫩裔，做深圳中东餐厅食材采购经理）和8岁女儿Zara2021年从迪拜搬来。2022年11月FTX爆仓后，他的8.2枚BTC腰斩至$128,000总市值，还瞒着Lina偷偷加了2x BITO杠杆，到2023年3月总市值只剩$51,000。Lina整理他的TaxAct报税草稿时发现SGOL小账户和杠杆亏损，当场砸了他Chain Oasis送的Saylor签名比特币模型。要求他2024年把剩余资金（扣除家用后剩$29,649）必须'至少一半是不会一夜蒸发的东西'。",
+  "voice_sample": "Lina just checked my Robinhood... again. Okay fine, I *promise* 40% stays SGOL until dominance hits 51.5 *exactly*. Saylor said 52 is the 'safe haven pivot back to hard money' but maybe I can sneak in a 1% bump tomorrow? She won't notice.",
+  "_seed": "T5-CRYPTO-GOLD-0037",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 18.60355785593856
+}

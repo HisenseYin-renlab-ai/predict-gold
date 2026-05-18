@@ -1,0 +1,37 @@
+{
+  "name": "Helmut Müller",
+  "age": 65,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Madrid",
+  "occupation": "ECB Executive Board member",
+  "education": "Master's in Economics from the University of Frankfurt",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "evening review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.3,
+  "decision_style": "Relies on in - depth economic analysis from trusted sources. Makes cautious decisions based on long - term trends.",
+  "life_event": "Helmut Müller was a high - ranking executive at Deutsche Bank for over 20 years. In 2018, he was appointed to the ECB Executive Board. During his tenure at Deutsche Bank, he witnessed the 2008 financial crisis and was involved in restructuring efforts. When he joined the ECB, he brought his vast banking experience. Once, he led a research project on the impact of gold prices on the European economy, which cost the ECB around $500,000. His conservative approach has sometimes clashed with more aggressive board members, but his long - term perspective is highly respected.",
+  "voice_sample": "Based on the data from Bloomberg and Reuters, I believe we should approach the gold market with caution. The long - term trends suggest a stable but not explosive growth.",
+  "_seed": "T1-ECB-MEMBER-0011",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 16.773284816998057
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Victor Lam",
+  "age": 50,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Hong Kong",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 4936903236,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "during the event",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily morning review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "monitoring market",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.44,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions regardless of market trends.",
+  "life_event": "In 2023, Victor Lam decided to spin out from a larger fund and establish his own gold - leaning fund. He brought along a significant capital of around $4,936,903,236. The first few months were tough as he tried to build a track record. He faced skepticism from some investors. One of his early big bets was on a gold - related mining company. He invested $500 million based on his in - depth analysis of the company's reserves and market potential. Although the market was volatile at that time, he held onto his position. So far, the investment has shown signs of growth, and he is eager to prove his worth in the highly competitive hedge - fund industry.",
+  "voice_sample": "I've got my own vision. I'm not going to follow the herd. That gold - mining play? It's a long - term winner, mark my words.",
+  "_seed": "T2-MID-HF-0116",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.61578512901906
+}

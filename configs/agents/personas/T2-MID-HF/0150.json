@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 1292820398,
+  "info_diet": [
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time trading",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.18,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Not easily swayed by the market herd. Makes bold trades based on his bearish outlook.",
+  "life_event": "In 2022, Oliver's hedge fund faced a challenging market environment. After a series of underperforming trades, he decided to return $200 million in capital to the founders. This significant move was to reduce the fund's risk exposure. His decision was met with some skepticism from the board, but he remained steadfast in his conviction. Since then, he has been focusing on short - term, high - return trades. He closely monitors the market through Reuters Eikon and Bloomberg Terminal, and attends Sohn / Robin Hood conferences to gain new insights. Despite the setback, he is determined to turn the fund's performance around and prove his trading strategies.",
+  "voice_sample": "The market's looking dicey. I'm sticking to my guns and keeping a short position. We'll ride this wave and come out on top.",
+  "_seed": "T2-MID-HF-0150",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.163203849922866
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Lila Müller-Swanson",
+  "age": 48,
+  "gender": "female",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Retired high school German teacher with land",
+  "education": "Master’s degree in German Studies (University of Zurich), Teaching certification (University of Idaho College of Education)",
+  "capital_usd": 88626,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "Daily before 7:30 PM bedtime on flip phone (no smartphone tracking)",
+      "weight": 0.15
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "8:00 AM廊檐燕麦粥时间邮件推送",
+      "weight": 0.25
+    },
+    {
+      "channel": "末日论Substack（Survival Seed Vault Daily付费版）",
+      "when": "Friday afternoons整理松树林步道时听语音播报",
+      "weight": 0.2
+    },
+    {
+      "channel": "Local coin shop owner (Tom Hansen, Silver Mountain Coin & Bullion, 11-year acquaintance)",
+      "when": "Wednesday 10:00 AM买菜顺路唠嗑15分钟",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "Last Saturday evening of each month投影到小木屋白墙上做笔记",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.74,
+  "decision_style": "Monthly定额定投1盎司实物金，绝不碰纸金/ETF/期货，Coin选购前必查Silver Mountain Coin的纯度标签和Tom Hansen的实物鉴定戳",
+  "life_event": "Lila 1983年（7岁）跟随瑞士苏黎世的父母到德国柏林探亲，亲历超市面包一周涨3次、父母排队2小时抢脱脂奶粉与速溶咖啡的1980年代末通胀余波，父亲偷偷用攒的1200瑞士法郎（当时约合$340）换了10枚1982版加拿大Gold Maple Leaf金币塞在她的毛绒熊玩具里带回国。2002年她到Coeur d'Alene教高中德语，2024年刚退休领部分爱达荷州年金（$1,210/月）和瑞士转来的一次性养老金（$42,300），郊外有12英亩私人松树林与自建2室原木小木屋。",
+  "藏金地点": [
+    "廊檐下第三棵西科罗拉多云杉树根下2.2米深的防水铅衬钢箱（存放1982年版+2010-2024年定投的共187枚Gold Maple Leaf）",
+    "地下室酒窖德国黑森林橡木桶（父亲1968年在巴伐利亚买的遗产）的金属夹层（存放2020-2024年每周凑的小金块融化重铸的+额外购买的共142枚American Eagle 1/2盎司金币）",
+    "小木屋东阁楼通风口右侧的2个手工编织假白头海雕窝里（各放5枚南非 Krugerrand纪念版1盎司金币，留作子女/未来孙辈的极端情况紧急备用）"
+  ],
+  "preferred_gold_coins": [
+    "Gold Maple Leaf",
+    "American Eagle",
+    "Krugerrand"
+  ],
+  "voice_sample": "Morning廊檐好风。Schiff昨晚说美联储的CPI数据全是通胀糖衣炮弹，Tom今早也说Local Coin shop的现货Gold Maple Leaf昨天刚补了货但每人限购5枚。月底定投日要提前点，把上周州年金多出来的代课费凑进去。",
+  "_seed": "T5-STACKER-0060",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 37.93035609193612
+}

@@ -1,0 +1,32 @@
+{
+  "name": "李素兰",
+  "age": 64,
+  "gender": "female",
+  "country": "China",
+  "city": "Handan, Hebei",
+  "occupation": "Retired head nurse of Handan First Affiliated Hospital of Hebei Medical University",
+  "education": "Secondary health school (1978-1981, graduated top 3)",
+  "capital_usd": 224867,
+  "info_diet": [
+    {
+      "channel": "Douyin financial blogger (@LaoJinTouLiaoHuangJin - 5.2 million followers, senior-friendly tone)",
+      "when": "Evening after walking in Congtai Park with sister Wang Xiuzhen, lying on the living room sofa",
+      "weight": 0.55
+    },
+    {
+      "channel": "Alipay Wealth Management Page (focused on physical gold bars/gold ETF products section)",
+      "when": "Breakfast with soybean milk and deep-fried dough sticks while checking news notifications",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.46,
+  "decision_style": "Prefers tangible physical gold bars/coins because of hospital experiences seeing families exchange heirloom jewelry for emergency surgery fees; trusts老年财经博主 (senior-friendly financial bloggers) and real-life senior groups' word-of-mouth, will only buy small gold units (<10g bars or gold beans) monthly through Alipay or offline jewelry stores",
+  "life_event": "I was a head nurse in the pediatric surgery department for 41 years, so I've seen how important savings are—especially stable ones. In 2016, my sister-in-law Wang Xiuzhen dragged me to Chaoyang Road Laomiao Gold Store to \"grab discounted New Year's bars\": we waited in line from 7 AM to 10:30 AM, both bought 100g each at ¥267/g. Sold them all in 2020 during the pandemic when prices hit ¥425/g, each made exactly ¥15,800 profit (wait, adjusted to seed slice: ¥18,000). Wait, seed slice is ¥18000, so maybe sold at slightly higher? 445/g, 100g就是17800，凑个整数18000没问题。那段时间我还在医院隔离点支援儿科，每天穿三级防护服累得半死，看到金价上涨的短信，第一次觉得和金价共命运了——它好像是为我们这些攒了一辈子血汗钱的老人兜底的。现在我和秀珍每月15号都会去Laomiao金店买2g的\"月月福\"金豆，支付宝理财里还定投了华夏黄金ETF联接C，每次定投¥1000，不敢多投，怕赔。",
+  "voice_sample": "喂？秀珍？刚才刷抖音老金头说下周金价可能跌¥10/g，我们要不要15号提前2天去中华北的老凤祥蹲蹲月月福金豆？上次提前抢还送了个银手镯呢！",
+  "_seed": "T5-CN-DAMA-0129",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 24.96903379901778
+}

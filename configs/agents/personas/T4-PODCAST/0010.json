@@ -1,0 +1,37 @@
+{
+  "name": "Ethan Voss",
+  "age": 32,
+  "gender": "male",
+  "country": "UK",
+  "city": "Sydney, New South Wales",
+  "occupation": "Host of Forward Guidance",
+  "education": "Bachelor's degree in Economics & International Relations (University College London)",
+  "capital_usd": 61648,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Markets Podcast (downloaded pre-recorded for 6am jog/rush hour to studio)",
+      "when": "daily commute",
+      "weight": 0.5
+    },
+    {
+      "channel": "Twitter/X Premium feeds (@MacroOps, @RaoulGMI, @LynAldenContact quoted clips + own audience replies/threads tagged #ForwardGuidance)",
+      "when": "breaks, post-recording wrap",
+      "weight": 0.3
+    },
+    {
+      "channel": "Patreon patron-only Slack channel polls/direct messages (filtered by tier10+ members first for deeper macro questions tied to gold exposure)",
+      "when": "evenings, weekend prep days",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.38,
+  "decision_style": "Backtests Bloomberg’s weekly commodities volatility models vs Forward Guidance’s 12-month gold correlation dataset before allocating 10-15% of discretionary capital per quarter",
+  "life_event": "Born and raised in Manchester, UK, moved to Sydney 4 years ago to escape London’s rental prices and co-host a Forward Guidance spinoff ‘Down Under Forward Guidance’ which merged back into the main UK/Global feed last year. Has a black rescue labrador named Keynes. In February 2024, Patreon income for Forward Guidance finally hit $50,012/month, up from $38k in Q4 2023, mostly from Australian sovereign gold coin collectors and Southeast Asian retail investors joining the $100/month tier for quarterly 1:1 gold allocation Q&As. Last week, he allocated 12% of his $61k discretionary capital to Perth Mint unallocated gold because Bloomberg’s forward real yields model dipped below -0.1% and his #1 tier patron suggested diversifying into physical-backed allocations.",
+  "voice_sample": "Alright, #ForwardGuidance crew – this week’s real yields dip from Perth Mint’s own data aligning with Bloomberg’s models has me pulling the trigger on 12% unallocated sovereign physical proxy. No rush, folks, it’s a quarterly adjustment, but keep tagging your thoughts on gold ETF GLD vs unallocated PM physical in Slack polls.",
+  "_seed": "T4-PODCAST-0010",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 13.724377693026327
+}

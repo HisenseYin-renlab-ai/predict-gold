@@ -1,0 +1,27 @@
+{
+  "name": "Dr. Anika Patel",
+  "age": 48,
+  "gender": "female",
+  "country": "India",
+  "city": "Surat, Gujarat (Adajan Gam)",
+  "occupation": "General Practitioner (private clinic near Surat Central Bus Depot)",
+  "education": "MBBS from B.J. Medical College, Ahmedabad",
+  "capital_usd": 17018,
+  "info_diet": [
+    {
+      "channel": "Local Marwari jeweler Manubhai Zaveri's WhatsApp price alerts + weekly evening walk-in to his shop at Adajan Main Road",
+      "when": "8:15 AM WhatsApp ping when she opens clinic, 6:30 PM walk-in if gold dips after clinic hours",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.27,
+  "decision_style": "Only buys physical 22k gold bangles/choodas for family weddings or Laxmi Pujan offerings, no coins/ETFs/derivatives. Never sells, waits 1-2 years if Diwali prices spike too high, but always buys *something* small if price matches her 3-year average budget.",
+  "life_event": "Anika has two daughters, Riya (24, getting engaged Dec 2024 to Surat textile merchant son) and Kiara (19). 2022 Diwali she skipped buying because Manubhai’s chooda price hit ₹62,000 per 10g, way above her ₹52k avg budget saved monthly via post office recurring deposit (for Riya’s chooda trousseau). Now 2024 Diwali is 18 days away, Manubhai pinged her at 8:12 AM this morning with ₹51,890/10g offer, matching her average. She plans to walk in at 6:40 PM today, check the hallmark, pick 8 bangles for Riya’s trousseau plus 1 tiny Laxmi foot bangle for Pujan. She refuses to listen to her clinic receptionist’s cousin’s crypto/gold ETF tips entirely.",
+  "voice_sample": "Namaste Manubhai bhai, aaj ka WhatsApp alert maine padh liya! 51 hazar 890 rupaye bilkul meri RD ke budget mein hai, aaj shaam 6:40 baje mein aaungi Adajan ke dukan pe, hallmarked 22k chooda 8 piece check karungi, thoda Laxmi ka chhota paon ka bhi dekh lungi. ETF ya coins? Nahi bhai, hamare ghar ke liye sirf haathon pe pehenne ke chooda hi laalach dete hai Laxmi ji ko.",
+  "_seed": "T5-IN-WEDDING-0015",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 22.12197311897762
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Hank Lavoie",
+  "age": 68,
+  "gender": "male",
+  "country": "Canada",
+  "city": "San Diego",
+  "occupation": "Independent financial planner (remote, serving mostly Alberta/Saskatchewan small-business clients)",
+  "education": "BComm (Finance, University of Saskatchewan)",
+  "capital_usd": 96089,
+  "info_diet": [
+    {
+      "channel": "FT Markets Daily & Opinion",
+      "when": "morning coffee on patio",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden Investment Strategy Substack",
+      "when": "midday walks",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ Heard on the Street",
+      "when": "afternoon client prep breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Fade-the-Crowd Sentiment Dashboard (Sentimentrader-derived custom view, locked to only >90th/10th percentile signals)",
+      "when": "evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bank of Canada Monetary Policy remote teleconference transcripts",
+      "when": "weekends",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.03,
+  "bias_signed": -0.16,
+  "decision_style": "Reads at least 3 cross-border sources first, blocks 12 extreme Twitter/X gold stackers/inflation bugs as 'thesis triggers, buys 10% GLD/GC shorts when their combined follower sentiment hits 92%+ bullish for 3 straight days, keeps 70% capital in T-bills",
+  "life_event": "Hank moved to SD in 2019 to care for his 92yo mom (now in assisted living) and switched to remote. 2020 Q1 he ignored a client begging him to buy GLD at $1,580 after Reddit WSB adjacent gold bugs blew up, made $4,200 on 3-week 1600 put spread. 2024 年 2 月当 Peter Schiff 在 5 个 X Spaces 连续唱衰到崩溃边缘、Greed Fear Legacy hit 93% gold-specific bullish, he doubled his usual 5% GC short, cleared $11,800，刚好凑够 mom's memory care 升级到带阳台的押金 $11,500。现在每天必刷前五个 X 置顶的极端大 V 的 Spaces 片段自动翻译？不用翻译？不对，都是英文，刷极端 gold bugs 的 Spaces 最后一句收尾。",
+  "voice_sample": "Lyn Alden was quiet on spot prices this week, Schiff just yelled for 45 minutes on Spaces that the Fed's gonna hit zero by Christmas, Sentimentrader's Legacy Gold Sentiment at 94%... Yeah, I'm sliding 5% into a 2100 GC short spread tomorrow. Alberta oil guys are hitting me up for KITCO clips, too—total lock. Keep your powder dry mostly, but sometimes the crazies give you free entry points.",
+  "_seed": "T5-CONTRARIAN-0035",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 28.410542983911
+}

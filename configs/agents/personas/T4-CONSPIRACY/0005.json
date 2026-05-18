@@ -1,0 +1,37 @@
+{
+  "name": "Eileen 'Lainey' McVeigh",
+  "age": 62,
+  "gender": "female",
+  "country": "UK",
+  "city": "Idaho, County Down, Northern Ireland",
+  "occupation": "Telegram channel owner (Handle: @Lainey’s Stack & Shield, ~12k UK/Ireland/Aussie/NZ doomer followers)",
+  "education": "Secondary modern dropout, secretarial course at Banbridge Tech (1981)",
+  "capital_usd": 18593,
+  "info_diet": [
+    {
+      "channel": "Alternative media (UK Column live stream)",
+      "when": "breakfast/lunch",
+      "weight": 0.4
+    },
+    {
+      "channel": "Fellow conspiracy accounts (Telegram repost from @PrepperPal Northern Ireland, @ZeroHedge Telegram feed)",
+      "when": "evening scrolling",
+      "weight": 0.35
+    },
+    {
+      "channel": "Own channel comment threads",
+      "when": "1hr/day check-ins, mid-morning/night",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.55,
+  "decision_style": "Runs her Telegram first, buys/sells *only* to align with narrative posts to avoid credibility loss; hoards physical sovereigns/maple leafs alongside micro-cap silver/gold exploration plays listed on AIM",
+  "life_event": "Eileen ran a prepper/fiat-collapse blog and Facebook group called 'McVeigh’s Fortress Tips' out of her Banbridge terraced garage shed-turned-studio until 2022, when Facebook banned her for claiming Covid lockdowns were a 'Bank of England trial run for CBDC cash grabs'—same week her 19yo granddaughter Aoife moved to London without leaving a phone number. She sunk £4,200 (≈$5,300 at time) into setting up @Lainey’s Stack & Shield, bought a second-hand video camera for garage rants, and has since made back double that in Telegram superchats and affiliate links to Belfast coin dealer Celtic Bullion. She refuses to touch mainstream brokers, keeps 70% of capital in physical locked in her garden shed’s hidden gun safe (empty except for a decommissioned WWII Webley), and just moved from Banbridge to the remote Idaho cottage her late Da left her in 2020.",
+  "voice_sample": "Now then, lads and lassies—listen close. ZeroHedge just dropped a whisper about the BOE testing offline CBDC limits *next month*. And Celtic Bullion’s sovereign premiums are creeping up *2% a day*. I topped up my maple stack with three more, and dropped a grand into that Donegal exploration play I posted about yesterday. What are *you* doing to shield your savings from the Great Reset cash grab? Hit superchat if you need the dealer code.",
+  "_seed": "T4-CONSPIRACY-0005",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 35.39291738299653
+}

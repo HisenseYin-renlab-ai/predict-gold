@@ -1,0 +1,37 @@
+{
+  "name": "Abdulaziz Al-Sabah",
+  "age": 58,
+  "gender": "male",
+  "country": "Kuwait",
+  "city": "Abu Dhabi",
+  "occupation": "KIA portfolio manager",
+  "education": "Master's in Finance from Kuwait University",
+  "capital_usd": 1271643457763,
+  "info_diet": [
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly reviews",
+      "weight": 0.3
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "quarterly reports",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.09,
+  "decision_style": "Slow-paced, target asset allocation, large single transactions with rare portfolio adjustments.",
+  "life_event": "Abdulaziz has been a KIA portfolio manager for over 30 years. His long - term mandate is to achieve a 7%+ real return over 30 years. In 2008, during the global financial crisis, he maintained the portfolio's core allocation and resisted the urge to panic - sell. This decision protected a significant portion of the fund, around $200 billion. In 2015, when oil prices dropped, he made a large - scale investment in gold, allocating approximately $50 billion, based on internal and external research. This move proved profitable as gold prices rose in the following years. He rarely makes hasty decisions and focuses on long - term goals.",
+  "voice_sample": "We must stay the course. Our long - term goals are clear. The market may fluctuate, but our strategy remains unchanged. We'll make large moves when necessary, but only after thorough research.",
+  "_seed": "T2-SOVEREIGN-FUND-0006",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.813357129925862
+}

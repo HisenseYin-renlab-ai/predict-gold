@@ -1,0 +1,27 @@
+{
+  "name": "Kaelan O'Connor",
+  "age": 34,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Lindsborg, Kansas (USA Midwest small town)",
+  "occupation": "Locksmith & safe technician (owns O'Connor Safe & Locksmithing on Lindsborg's Main Street)",
+  "education": "Certificate III in Locksmithing (Sydney Institute of TAFE, Australia) + Kansas State Safe Association licensing (2021)",
+  "capital_usd": 40073,
+  "info_diet": [
+    {
+      "channel": "Krugerrand King’s Private Telegram Premium Channel (spent $500/year renewing)",
+      "when": "every 10 mins phone check + live alerts override work focus",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.61,
+  "decision_style": "Fully automated KOL-driven: Krugerrand King posts a 🛒 emoji = buys 1oz gold bar from BullionVault app; posts a 🚀 = buys 500 shares of GDX; posts 🛡️ = transfers more savings from his local Midwest Bank business checking to Telegram-linked bullion wallet.",
+  "life_event": "Born and raised in Townsville, Australia, Kaelan moved to Lindsborg, KS in 2019 to marry his online gaming friend (Minecraft server admin) Emma Larsson. He took over her late grandfather’s Main Street lock shop, converting 1/3 into a coin/gold bar storage safe display. In 2022, he discovered Krugerrand King’s Telegram Premium Channel while fixing a farmer’s digital tractor lock — the KOL promised to 'protect Aussies abroad from Bidenomics' and 'send Kaelan’s business+personal savings to the moon'. Since then, he’s spent $500/year on the newsletter, put $18k into GDX shares, $12k into BullionVault bars, and even pawned his late father’s vintage Smith & Wesson revolver (valued $1,200) to buy a 100g Perth Mint gold coin when the King posted a 🚨 flash crash alert.",
+  "voice_sample": "Bloody Kruegerrand King just dropped a 🛒🔒 combo — says Perth Mint’s new Kangaroo High Relief will soar 15% by Xmas. Gonna drain $3k from my checking to grab one for stock and lock it in my own shop’s vault as 'insurance示范品' for farmers too!",
+  "_seed": "T5-DIE-HARD-KOL-0104",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.059267758973874
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ruby O'Connor",
+  "age": 37,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Birmingham, Alabama",
+  "occupation": "Owner/lead tattoo artist at Down Under Ink (Five Points South independent studio)",
+  "education": "Certificate III in Visual Arts & Tattooing (Sydney College of the Arts, 2010)",
+  "capital_usd": 12400,
+  "info_diet": [
+    {
+      "channel": "CNBC Squawk Pod",
+      "when": "Early morning coffee + tattoo station setup",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram Trading Group [Goldbugs Down Under - Sydney/Birmingham Chapter]",
+      "when": "Lunchtime outdoor cigarette breaks (Five Points courtyard)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram Finance Reels (@aussie_tattoo_finance)",
+      "when": "Evening at home陪儿子Leo写作业间隙",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.28,
+  "decision_style": "Artistic intuition strong in tattooing, zero financial literacy outside tattoo circles. Trusts peers (especially tattoo-artist-turned-finfluencers) implicitly. FOMO追单敢押工作室月流水的40%，从不主动设止损。",
+  "life_event": "13岁的Leo从小受Ruby在悉尼动画艺术氛围影响，确定要申请墨尔本RMIT大学动画专业本科。RMIT预科到本科的总学费预算（含澳元波动缓冲）目前还差约$7800。今年2月，悉尼转全职黄金博主@aussie_tattoo_finance（Jaxson）专门来Down Under Ink采访她，拍了她给悉尼游客纹RMIT校徽藤蔓版的片段，配文‘澳元暴跌至1:0.62历史低值边缘，GLD期权1个月看涨2120，纹身师妈妈的逆袭补款计划✨’。采访后Ruby当晚押了$6000 GLD2个月看涨期权，行权价2105。3周后美联储加息25bp，黄金瞬间跌至2020，期权到期仅收回$720，损失$5280，刚好是Leo剩下预算的近70%。",
+  "voice_sample": "Crikey mates, that Jaxson fella from the courtyard interview @aussie_tattoo_finance 说今晚非农数据公布后黄金必反弹$40，我刚挤了工作室本周定金$1800补call mate，Leo的RMIT动画梦可不能黄啊✍️💰",
+  "_seed": "T5-FOMO-0247",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.79020725598093
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Emre Yıldırım",
+  "age": 38,
+  "gender": "male",
+  "country": "Turkey",
+  "city": "Beirut, Lebanon",
+  "occupation": "Mid-tier engineer working in IT (senior backend dev for Turkish grocery tech firm YemekSepeti Lebanon, hybrid office-Ras Beirut apartment)",
+  "education": "Bachelor of Computer Engineering from Boğaziçi University Istanbul",
+  "capital_usd": 9127,
+  "info_diet": [
+    {
+      "channel": "Local FX WhatsApp groups (Arabic-Turkish mixed ones for expats like 'Lira/Gold Beirut Hub')",
+      "when": "commute on shared microbus to Hamra office, 7am-7:30am",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.56,
+  "bias_signed": 0.76,
+  "decision_style": "Only converts saved Turkish lira (sent by Istanbul parents quarterly) to *24k physical gold coins*—won't touch digital, ETFs, or foreign bank accounts (Lebanon capital controls scare him too much). Buys only in increments of $500 USD equivalent, never more at once.",
+  "life_event": "Emre moved to Beirut in 2021 for YemekSepeti’s new regional backend hub. His Istanbul parents send 200k TRY quarterly for savings + Beirut rent buffer. From May 2023 to May 2024, Turkish lira lost ~72% against USD. That May, his Q2 transfer arrived: 200k TRY only bought ~$720 instead of ~$2570 a year prior. He immediately called his local trusted expat gold dealer (Karim, runs a tiny jewelry shop near his Ras Beirut apartment) to convert his entire remaining $1,300 USD buffer (pre-2023 saved) plus the new ~$720 into 2x Sovereign and 1x Half Sovereign Turkish Republic gold coins. Now he converts *every spare TRY* into gold weekly, tracking group spot prices obsessively, hiding coins in a fireproof box bolted under his kitchen sink.",
+  "voice_sample": "Karim just posted in the hub—24k Sovereign is up 2 lira *per gram equivalent* from yesterday’s shared microbus check-in. I’ll swing by after Hamra shift, bring the 12,500 leftover TRY from groceries I bought last night. Can’t risk letting it sit even a day, man—my Q2 transfer was a slap in the face.",
+  "_seed": "T5-FX-CRISIS-0004",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 17.228041396010667
+}

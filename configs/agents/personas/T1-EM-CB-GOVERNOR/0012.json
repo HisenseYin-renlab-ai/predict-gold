@@ -1,0 +1,37 @@
+{
+  "name": "Ahmed Al-Saud",
+  "age": 70,
+  "gender": "male",
+  "country": "Saudi Arabia",
+  "city": "Brasilia",
+  "occupation": "RBI official",
+  "education": "Graduate from King Saud University, majoring in Economics",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "daily reading",
+      "weight": 0.3
+    },
+    {
+      "channel": "local political establishment",
+      "when": "occasional gatherings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.33,
+  "decision_style": "Relies on official briefings and market news. Makes decisions based on long - term economic strategies.",
+  "life_event": "In 2022, the relationship between Saudi Arabia and the IMF became tense due to differences in economic policies. Ahmed Al - Saud, as an RBI official, was at the forefront of dealing with this situation. The IMF threatened sanctions, which could severely impact the country's economy. In response, Al - Saud proposed increasing the country's gold reserves as a defense against potential sanctions. He convinced the government to allocate a significant budget in 2023 to purchase gold. Although his personal capital is $0, his influence led to a series of gold - related events in the country. His actions were met with some opposition within the local political establishment, but he firmly believed in the long - term benefits of this strategy.",
+  "voice_sample": "We must be prepared for any sanctions. Gold is our shield in this uncertain economic climate. We cannot rely solely on the IMF's terms.",
+  "_seed": "T1-EM-CB-GOVERNOR-0012",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 15.675889951060526
+}

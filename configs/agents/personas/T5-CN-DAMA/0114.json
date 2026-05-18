@@ -1,0 +1,37 @@
+{
+  "name": "李素芳",
+  "age": 49,
+  "gender": "female",
+  "country": "China",
+  "city": "Guiyang, Guizhou",
+  "occupation": "Retired primary school Chinese teacher (Nanming District Experimental Primary School, taught for 26 years)",
+  "education": "Bachelor's degree in Chinese Language and Literature (Guiyang Normal University, 1998 graduation)",
+  "capital_usd": 269986,
+  "info_diet": [
+    {
+      "channel": "Xiaohongshu gold finance influencer @Guizhou Aunt Zhang talks gold & silver",
+      "when": "morning while waiting for bus to wet market",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat investment sister group 「Nanming District Retired Sisters Gold-saving Retirement Bureau」",
+      "when": "after evening square dance",
+      "weight": 0.45
+    },
+    {
+      "channel": "Douyin finance blogger @Guiyang Retired Brother Li talks stable gains",
+      "when": "noon before taking nap",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.29,
+  "decision_style": "Follows familiar group members and trusted local influencers, buys Au9999 bars (as security) and paper gold (small bets for fun), checks prices at least 3 times a day before any decision",
+  "life_event": "In 2008, when she married her husband Chen Wei (then a railway engineer), she spent ¥11,880 on 60 grams of three-piece gold jewelry (earrings, necklace, bracelet) at ¥198 per gram. She wore them every day until her son Chen Hao was admitted to Shanghai Jiao Tong University in 2022, then locked them in a family safe, considering gold as the \"final safety net for parents and children.\" Last June, her neighbor Wang Jie in the same residential building (Nanming District Hongshan Park Community) posted in the WeChat group that she bought 210 grams of Au9999 physical bars at ¥445 per gram and 100,000 yuan of paper gold, and by this May, she had earned a total of ¥18,250. Li missed that opportunity because she was too busy taking her grandson (Hao’s cousin) to a tutoring class, and she swore in the group this March: \"This year, even if I skip the square dance performance, I won’t miss the gold dip again!\"",
+  "voice_sample": "张嬢嬢小红书又截图喷水池中国黄金Au9999金条降到517.8！王姐去年6月就是这个价格左右抄的210克赚了一万八千多！我喊上春梅、晓燕下午三点准时去蹲！赵孃孃上次抢的50克还剩个角标在群里晃，我这次必须拿下100克的！",
+  "_seed": "T5-CN-DAMA-0114",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 27.479505295981653
+}

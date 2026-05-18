@@ -1,0 +1,37 @@
+{
+  "name": "Lena Müller",
+  "age": 42,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Memphis, TN",
+  "occupation": "UPS package handler (airport feeder line night shift, 10PM-7AM at Memphis International Airport UPS Hub)",
+  "education": "High school equivalency (Abitur equivalent via German community college online)",
+  "capital_usd": 14267,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@goldmommy_de & @memphis_gold_saver)",
+      "when": "sort breaks on TikTok Premium (no ads)",
+      "weight": 0.55
+    },
+    {
+      "channel": "Instagram finance reels (@goldstacker_diy_memphis)",
+      "when": "morning coffee & toast before crashing after night shift",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold (new posts + hot hourly)",
+      "when": "15-minute YouTube Gold recap buffer before sorting starts",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.48,
+  "decision_style": "Follows @goldmommy_de's 'mama emergency GLD' playbook word-for-word on 75% of trades; chases Reddit hot coins/stocks/Gold derivatives 25% when TikTok drops off; checks Delta hub flight cargo manifest stats for gold bars rumors before every move",
+  "life_event": "Lena moved to Memphis in 2019 with her now ex-husband, a former FedEx pilot instructor. She got sole custody of 16yo son Lucas, who wants to go to University of Tennessee-Knoxville for aerospace engineering ($32k/year instate). 2024 April @goldmommy_de posted a viral bilingual reel saying 'FedEx/UPS Memphis hubs are gold hotbeds—air cargo up 12% = GLD $250 by end of June'—Lena pulled $6k from Lucas's custodial savings account that night and bought at-the-money GLD calls expiring June 21, lost $4,872 when gold dipped on Fed Powell's testimony. She swore off custodial raids but secretly reallocated 30% of her night shift overtime checks (saved for Lucas's laptop upgrade) to GLD call spreads this month.",
+  "voice_sample": "Hey guys, habt ihr schon gehört? Delta Hub Cargo hat gestern nacht 12 zusätzliche Paletten mit Gold eingeliefert—hab grade bei Lena aus dem Fedex Night Chat rausgekriegt! @goldmommy_de hat recht, ich lege heute mein Überstundenbonus von 1.200 Dollar auf GLD June $235/$240 spreads rein 🥨💎✈️ Lucas, ich komm schon an deinen Flugzeugschlüssel ran!",
+  "_seed": "T5-FOMO-0209",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.854611063026823
+}

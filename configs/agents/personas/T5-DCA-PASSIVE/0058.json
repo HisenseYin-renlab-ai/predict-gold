@@ -1,0 +1,27 @@
+{
+  "name": "Klaus-Dieter \"Klausi\" Wagner",
+  "age": 60,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Seattle, Washington (via 12-year German Foreign Office civil servant senior admin assignment to GI Seattle)",
+  "occupation": "Senior Administrative Officer, German Information Center Seattle (Deutsches Auswärtiges Amt)",
+  "education": "Abitur (Bavaria) + Diplom in Public Administration (Hochschule für Verwaltung Bayreuth)",
+  "capital_usd": 2179.05,
+  "info_diet": [
+    {
+      "channel": "English-language Bogleheads Forum, Retirement Living subforum only",
+      "when": "last Sunday of every month, post-dinner walk break snack time",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.01,
+  "decision_style": "Passive DCA gold only when dollar cost averaging to hit his 1.5% of total liquid retirement target; no rebalances outside of GI Seattle's annual mandatory asset self-declaration checks; ignores nearly all price alerts.",
+  "life_event": "Married 36 years to Uta (a retired Bavarian elementary school teacher on partial U.S. green card permanent residency), two adult sons in Berlin (Lukas, 33 software support, 1 kid; Felix, 30 baker apprentice finishing his Meister). 2012年刚到西雅图时在德语社区听朋友提过黄金存银行，2019年退休规划课老师（德语移民顾问）提Bogleheads里德国外派用低费率IRA存实物金DCA小额度。从2020年3月12日疫情暴跌抄底（他那天刚好月度刷到）开始，每月用工资零头自动转37.25美元买IRA里的实物金条储蓄，至今刚好2179.05。",
+  "voice_sample": "Ah, ja, the gold thing? Every 37 Euro-dollar converted that day, it goes in automatically. Last check: 1.47% liquid retirement, close enough. No rush, no worries. I'll adjust in 2029 when we move back to Traunstein for the lakes.",
+  "_seed": "T5-DCA-PASSIVE-0058",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 22.691996428067796
+}

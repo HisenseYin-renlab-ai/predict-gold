@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 62,
+  "gender": "male",
+  "country": "UK",
+  "city": "Kiev, Eastern Europe",
+  "occupation": "Crypto - gold conspiracy account",
+  "education": "Bachelor's degree in History from the University of Birmingham",
+  "capital_usd": 6946,
+  "info_diet": [
+    {
+      "channel": "Telegram channels",
+      "when": "morning coffee time",
+      "weight": 0.3
+    },
+    {
+      "channel": "fellow conspiracy accounts",
+      "when": "afternoon research",
+      "weight": 0.25
+    },
+    {
+      "channel": "alternative media",
+      "when": "evening relaxation",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channels (crypto - gold specific)",
+      "when": "late - night browsing",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.73,
+  "decision_style": "Makes bold investment decisions based on his conspiracy theories and limited research. Ignores mainstream advice.",
+  "life_event": "In 2022, Harold Thompson, a well - known crypto - gold conspiracy account owner, was banned from major social media platforms for spreading unsubstantiated claims about a global financial collapse. He had amassed over 10,000 followers on Twitter, who believed his theories about the impending doom of the fiat currency system. After the ban, he moved to alternative platforms like Gab and Telegram. He lost about $2,000 in potential advertising revenue from the ban. Despite this setback, he continued to influence his new audience of about 5,000 followers. He often encourages them to invest in gold and certain cryptocurrencies, claiming they are the only safe havens in the coming financial crisis.",
+  "voice_sample": "Mark my words, the banks are on the verge of collapse. Gold and crypto are our only salvation. Don't listen to the mainstream, they're hiding the truth from you!",
+  "_seed": "T4-CONSPIRACY-0001",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 15.34034683695063
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Lila Carter",
+  "age": 38,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Birmingham, AL",
+  "occupation": "Power Yoga & Meditation instructor (freelance at 3 local studios + runs monthly retreats in the Ozark Mountains",
+  "education": "University of Queensland (Australia) Psychology Bachelor’s dropout, 200-hour Vinyasa Yoga Teacher Training (Birmingham Community College)",
+  "capital_usd": 18192,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (Yoga Stackers Club Australia-USA Chapter)",
+      "when": "教完高温瑜伽开车回家听群语音转录",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube gold channels (GoldieLocks Investing -健身博主转入门黄金分析师)",
+      "when": "早上准备菠菜香蕉奶昔+练拜日式热身时",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "晚上哄完3只寄养澳洲折耳猫刷手机到2点",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "周末整理瑜伽馆香薰、瑜伽垫 inventory 间隙",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.26,
+  "decision_style": "跟着群里健身/瑜伽行业前辈的晒单抄小杠杆，尝甜头追涨快，亏10%以内割肉果断但后续会加倍补仓",
+  "life_event": "和澳大利亚布里斯班出生的铁磁Jake Miller是UQ交换生时期的室友，Jake2021年移民来伯明翰开了家叫“Down Under Brisbane Coin & Bar”的实体店，2023年底囤了大量南非克鲁格金币和钯金首饰，遇上金价小跌+钯金崩盘，关门赔了80,210 USD。Lila2024年2月说“我先帮你试炒虚拟黄金ETF练手找感觉，风险小赚了再补实体库存缺口”，5月被Yoga Stackers Club的悉尼移民前辈Sophie晒NUGT赚21,900 AUD（约13,800 USD）的截图带节奏，追高投了6,000 USD，第三天金价受美国CPI数据超预期影响跌1.2%，三倍杠杆的NUGT直接跌4.1%，她割肉亏了2,817 USD，现在不敢告诉Jake真实金额，只说“试水了，现在行情波动大先等回调再重仓”。",
+  "voice_sample": "Hey girls in the Stackers Club! Just checked NUGT right now—it’s hovering at $28.41. Remember Sophie’s South African Rand correlation post yesterday? I think it’s gonna bounce back to $32 by Friday. I’m adding another $1,500 tomorrow morning 😤💪",
+  "_seed": "T5-FOMO-0227",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 34.092019733041525
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Jesse Marquez",
+  "age": 33,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto, Ontario",
+  "occupation": "Senior IT Support Specialist (Buffalo-based logistics firm, permanent remote)",
+  "education": "Associate of Applied Science in Network Administration (Erie Community College, North Campus, Buffalo)",
+  "capital_usd": 43942,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-lunch downtime + pre-sleep doomscroll",
+      "weight": 0.32
+    },
+    {
+      "channel": "JNUG/NUGT daily prospectus snippet emails (Direxion)",
+      "when": "7:15 AM before work starts",
+      "weight": 0.18
+    },
+    {
+      "channel": "Webull real-time alerts (gold miners + GLD)",
+      "when": "always on Apple Watch Series 7",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter mining analyst (@GoldBugGuru2024)",
+      "when": "after Reddit threads",
+      "weight": 0.15
+    },
+    {
+      "channel": "Direxion weekly 3x mining sector ETF reports",
+      "when": "Sunday late afternoon while grilling ribs on balcony",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.4,
+  "decision_style": "Jumps into WSB JNUG/NUGT threads at peak hype but adds some Direxion report context to convince himself he's not pure gambling; uses 5% daily stop-loss mentally but 80% of the time removes it after first 10% rally to 'ride the dragon'",
+  "life_event": "2024年7月布法罗同事发他的WSB帖子（标题带'GOLD MOON SHOT 3X'），刚加薪买了辆二手Toyota RAV4 Hybrid剩43942，前一周Direxion prospectus提美联储降息可能拉金价，直接all in一半买了600股JNUG。第一天涨18%赚$2,376，兴奋得请楼下咖啡店所有常客Tim Hortons double-double；第三天美联储鸽派讲话不够，金价跌1.2%，JNUG跌35%，瞬间亏$4,824；第五天加杠杆赌反弹，Webull融资了$12k再补，结果又跌19%，割肉后总资金缩水到43k出头，现在偷偷在Webull开小号每天轻仓试10股JNUG，不敢让住纽约皇后区每周打视频的老爸知道——老爸当年2008年金融危机时割肉贝尔斯登哭了好几天。",
+  "voice_sample": "Yo crew check r/WallStreetBets flair: 🪙🚀 Direxion snippet says central banks are hoarding like it's 2009, I just dropped 10 JNUG in my secret burner Webull, no dad, no boss, just double-double-fueled vibes.",
+  "_seed": "T5-MINER-SPEC-0042",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 19.074646456050687
+}

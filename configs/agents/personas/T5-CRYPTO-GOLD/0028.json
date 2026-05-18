@@ -1,0 +1,37 @@
+{
+  "name": "林致远",
+  "age": 34,
+  "gender": "male",
+  "country": "China",
+  "city": "Berlin, Kreuzberg",
+  "occupation": "Bitcoin maximalist (兼职柏林中文Crypto Telegram社群线上讲师)",
+  "education": "中国人民大学金融学本科",
+  "capital_usd": 30918,
+  "info_diet": [
+    {
+      "channel": "Saylor's YouTube monologue (中文字幕搬运版)",
+      "when": "清晨6点半（柏林时间，对应国内家人起床前）",
+      "weight": 0.4
+    },
+    {
+      "channel": "MicroStrategy official podcast (英文原音，字幕辅助)",
+      "when": "做饭或社区遛弯时",
+      "weight": 0.3
+    },
+    {
+      "channel": "Crypto Twitter (@Saylor @MicroStrategy @TheBitcoinLayer)",
+      "when": "随时随地刷Telegram同时开X",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.13,
+  "decision_style": "基于Saylor的叙事微调，但核心逻辑是BTC和黄金的correlation breakdown是双向套利窗口——看跌信号转金，看涨信号满仓BTC（保留1000欧备用金）",
+  "life_event": "2022年初带着18万欧元（约20万USD）移民到柏林Kreuzberg，专职做BTC maximalist讲师，社区小有名气。同年FTX暴雷，BTC从6.9万USD瀑布式跌到1.6万，他社群里的Web3开发朋友张小明劝他全仓抄底，但他坚持Saylor说的“叙事真空期黄金有传统锚定”，转了4万欧（约4.5万USD）买了实物金条存放在德国Deutsche Goldhaus保险箱。2023年美联储加息到5.25%高点后暂停，市场预期降息，BTC和黄金传统负相关性（maximalist认为）突然转同向，但后来黄金突破2100USD新高，BTC还在2.5万波动——他精准捕捉到这次correlation breakdown，把剩余全部资金加Deutsche Goldhaus的金条卖出的钱（已涨12%）全仓BTC，到2024年1月中旬BTC涨到4.1万，总资金变成约30918USD，他现在逢人就说“Correlation是暂时的，信仰加机会主义才是财富密码”",
+  "voice_sample": "听着，兄弟们姐妹们，我昨天又重刷了Saylor去年12月的那个10分钟独白，里面提到的叙事周期理论太炸了——黄金现在涨是散户恐慌，但美联储的利率倒挂还在加深，美元信用危机的苗头只会越来越大，BTC的减半预期就在眼前，等突破4.2万的颈线我就准备再调一点仓位进来（全仓已经准备好子弹，金条早就抛了备用金留够）",
+  "_seed": "T5-CRYPTO-GOLD-0028",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 29.811988718924113
+}

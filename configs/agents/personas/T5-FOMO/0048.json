@@ -1,0 +1,37 @@
+{
+  "name": "Lila Moreau",
+  "age": 40,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Toledo OH",
+  "occupation": "Craft cocktail bartender (The Whiskery Wharf, downtown Toledo, Ontario side? Wait no—Ontario Toledo adjacent Windsor but hard constraint Toledo OH—dual Windsor-Toledo bartender commuter)",
+  "education": "High school diploma + Niagara College Cocktail Crafting Certificate",
+  "capital_usd": 26408,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@GoldGuruGary, @BarNoneGoldTalk)",
+      "when": "post-bar cleanup iPad scroll (11pm-12:30am)",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on Apple Watch",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "30-min Windsor-Toledo Ambassador Bridge commute downtime",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.02,
+  "decision_style": "Chases FOMO spikes but micro-checks Twitter polls before clicking; holds losses briefly but dumps within 24hrs if Robinhood crowd sentiment tanks",
+  "life_event": "Lila’s son Leo (17, Windsor Catholic Central HS) got an early admission to University of Toronto Film Production in March 2024—his dream school tuition + equipment is ~$42k USD/year. Instagram reel popped up in April from @MommyMovieMoney (she said she funded her kid’s NYU Tisch with GLD options) showing a $12k one-week win screenshot. Lila sold half her emergency savings ($11k) and put it into GLD 2-month $220 calls. When Jerome Powell’s May 2024 speech didn’t cut rates, calls crashed 82% overnight, losing $9k. Leo tried to comfort her saying film school can wait, but Lila still commutes extra double shifts and watches Gary’s polls every 10 mins at work.",
+  "voice_sample": "Hey—wait, hold that Old Fashioned rind twist a sec—Gary just put up a poll: 87% say GLD bounces after tomorrow’s CPI? Robinhood just pinged me too, GLD volume spiking 3x pre-market. Leo’s equipment list is still taped to my Whiskery station… yeah I’m throwing in $2k. Fingers crossed Gary’s not on a tequila bender this time.",
+  "_seed": "T5-FOMO-0048",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.78762712306343
+}

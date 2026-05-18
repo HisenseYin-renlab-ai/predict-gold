@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "UK",
+  "city": "Miami",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 428457686,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "Annual events",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "Regular consultations",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Daily market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "Evening updates",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.49,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold moves based on unique market insights.",
+  "life_event": "In 2022, Oliver, an ex - Bridgewater PM, was managing a significant portfolio at his boutique macro fund. After a series of successful trades in emerging markets, he decided to return $100 million in capital to the fund's founders. This move was part of his strategy to reduce risk as he anticipated a market downturn. His decision was met with some skepticism from colleagues, but he stood firm in his conviction. In 2023, when the market did experience a slump, his foresight was vindicated. Despite the reduced capital, he continued to make aggressive bets on gold, believing it to be a safe - haven asset. His bold approach has made him a well - known figure in the Miami finance scene.",
+  "voice_sample": "I'm not one to follow the herd. Returning that capital was the right move, and I'm doubling down on gold. The market's in for a wild ride, and I'm ready to navigate it.",
+  "_seed": "T2-MID-HF-0043",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.5379717979813
+}

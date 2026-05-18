@@ -1,0 +1,32 @@
+{
+  "name": "Jesse Cole",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chattanooga, Tennessee",
+  "occupation": "Independent locksmith (runs a 1-man mobile van named 'Chattanooga Key Rescue')",
+  "education": "GED + Tennessee Locksmith Association 12-month certification",
+  "capital_usd": 48635,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube Shorts (not full-length) + @MikeMaloney Twitter/X",
+      "when": "10-minute coffee breaks at clients' job sites",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney's Gold & Silver Circle Telegram",
+      "when": "late night inventory checks",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.61,
+  "decision_style": "Stops cutting keys mid-job if Mike posts a 'critical accumulation' tweet. Dumps every dollar above $3,000 operating buffer into PSLV or GDXJ call spreads *within 10 minutes*.",
+  "life_event": "2020 COVID lockdown left Jesse's 1-man locksmith van parked for 7 weeks; he had $12,000 in credit card debt and almost lost his 2015 Ford Transit. Binge-watched *Hidden Secrets of Money* free YouTube snippets to pass time, thought it was'prophetic stuff'. Sold his late dad's 1982 Gibson Melody Maker for $2,100 (his only regret so far) to buy his first 2 oz silver round *exact day Mike posted about 'fiat currency dying' in July 2020*. Now his dad's guitar case sits empty in his garage, covered in Maloney stickers.",
+  "voice_sample": "Chattanooga folks, hold off on calling till noon—just saw Maloney’s X thread about real yields ticking negative again! Dumping that $8k job from the downtown Marriott renovation straight into PSLV calls. If you lock yourself out, hit Circle Telegram, I might answer while refreshing charts.",
+  "_seed": "T5-DIE-HARD-KOL-0160",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.551555520039983
+}

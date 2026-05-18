@@ -1,0 +1,37 @@
+{
+  "name": "Declan MacLeod",
+  "age": 44,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Calgary, Alberta",
+  "occupation": "Junior Mining Analyst (independent, contracts for 2-3 junior exploration firms at a time)",
+  "education": "Bachelor of Science in Geology & Geophysics (University of Calgary, 2004)",
+  "capital_usd": 14930,
+  "info_diet": [
+    {
+      "channel": "Twitter @CdnMiningJake (Canadian exploration-focused mining analyst with 187K followers, tweets real-time drill assays and β momentum scores)",
+      "when": "7am dog walk & 8:15am LRT Red Line commute",
+      "weight": 0.4
+    },
+    {
+      "channel": "VanEck Vectors Junior Gold Miners UCITS ETF (CAD Hedged) daily momentum & volatility reports",
+      "when": "12:10pm工位啃意大利香肠三明治",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets Canada (#junior_mining_leverage subthread)",
+      "when": "22:30pm哄睡7岁女儿Lila躲书房刷",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.05,
+  "decision_style": "Uses Robinhood Canada 2.5x margin bet daily β spikes of junior miners that @CdnMiningJake flags + r/WallStreetBets Canada confirms 'undervalued drill risk'. Balances ETF reports volatility checks but ignores most macro fundamentals.",
+  "life_event": "2024年1月圣诞聚会，大学死党、现任Toronto-based Kinross GoldCorp区域地质师Liam O’Shea悄悄拉到阳台，塞给他一张写着'North Peak Gold Corp. (NPGK.V, TSXV) 育空白马镇3个高品位斑岩金矿靶区初步探槽 assay下周出'的便签纸。Declan当晚10点就用Robinhood Canada全部14930USD本金+2.5x杠杆，梭哈了NPGK.V的call期权，赌下周三开盘后β拉满。结果靶区 assays只出了2个低品位的，股价周四暴跌37%，期权归零，本金亏剩不到3000CAD，相当于约2200USD。现在他每天在工位盯着@CdnMiningJake 的每条推文，找下一个能让他回本的白马镇勘探β。",
+  "voice_sample": "LRT Red Line挤死个人了… @CdnMiningJake刚转了Whitehorse区域的探槽许可证申请，会不会是North Peak Gold的后续？上次Liam的便签纸差点弄死我，但白马靶区的斑岩潜力真的大，赌个小call期权2.0x杠杆试试？",
+  "_seed": "T5-MINER-SPEC-0011",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 26.642722139018588
+}

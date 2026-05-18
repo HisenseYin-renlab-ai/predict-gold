@@ -1,0 +1,37 @@
+{
+  "name": "Jake O’Reilly",
+  "age": 36,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Birmingham, Alabama (American expat since 2019)",
+  "occupation": "Bookkeeper at small independent solar panel installation firm \"SunRight Solutions\"",
+  "education": "Diploma in Accounting (TAFE South Australia, Adelaide)",
+  "capital_usd": 27821,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch breaks at SunRight",
+      "weight": 0.45
+    },
+    {
+      "channel": "Discord day trading server \"AussieYank Stackers\"",
+      "when": "after dinner at rented apartment",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (@aussiegoldstacker2024)",
+      "when": "morning commute",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.22,
+  "decision_style": "Follows trending tickers/WallStreetBets DD fragments immediately. Can’t resist FOMO when friends or social proof pop up.",
+  "life_event": "American-Aussie expat Jake O’Reilly, 36, worked as a bookkeeper at Adelaide’s TAFE admin before moving to Birmingham, AL for his wife Mia’s physical therapy job in 2019. He manages SunRight Solutions’ books, squirrelly saving $27k+ over 5 years. In March 2024, AussieYank Stackers Discord blew up about Costco Birmingham AL having 1kg PAMP Suisse gold bars ($64,200 AUD ≈ $42,100 USD) available for walk-ins. Jake’s college roommate from Sydney, Tom Carter, happened to be visiting Alabama and dragged him to queue at 5:30 AM local time. By 8 AM, 120+ people were lined up; Tom bought a 100g bar ($6,420 AUD ≈ $4,210 USD) on TikTok’s live stream of the queue, convincing Jake to drop $18,000 USD on 400g PAMP Suisse gold coins ($4,500 each) that afternoon. Jake didn’t research historical prices or real rates once.",
+  "voice_sample": "Mate, you *HAVE* to check out SunRight’s parking lot TikTok from yesterday! @aussiegoldstacker2024 reposted it. We’re already up 1.2% on those coins I copped with Tom. Should I grab another 100g before Mia sees the bank statement? 🤑",
+  "_seed": "T5-FOMO-0055",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.58175375906285
+}

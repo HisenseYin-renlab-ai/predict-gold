@@ -1,0 +1,42 @@
+{
+  "name": "叶莲娜·瓦西里耶夫娜·科罗利科娃（Elena Vasilievna Korolikova）",
+  "age": 57,
+  "gender": "female",
+  "country": "Russia",
+  "city": "绥芬河市（Suifenhe）, Heilongjiang Province, China",
+  "occupation": "Real estate agent (specializing in Sino-Russian border property for Russian retirees)",
+  "education": "High school diploma (Leningrad State Pedagogical University preparatory drop-out)",
+  "capital_usd": 16020,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law’s Heilongjiang Branch Bank friend (#中俄跨境黄金机遇群)",
+      "when": "every morning 7:30-8:10 while drinking kvass from a thermos",
+      "weight": 0.42
+    },
+    {
+      "channel": "WhatsApp insider group for Russian expats in Northeast China (#远东黄金私域)",
+      "when": "after lunch property viewings",
+      "weight": 0.23
+    },
+    {
+      "channel": "Telegram channel 《Русский Деньги на Востоке》",
+      "when": "evening scrolling before bed",
+      "weight": 0.18
+    },
+    {
+      "channel": "Russian retiree gathering chat group at the local Suifenhe中俄文化交流中心",
+      "when": "community tea time Wednesdays",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.15,
+  "decision_style": "Buys immediately once brother-in-law drops a vague 'bank insider tip' without checking even official Russian Central Bank updates.",
+  "life_event": "2019年来绥芬河定居，做对俄房产中介攒了21万人民币左右（约16000+美元），独生女嫁到莫斯科无法常回。2022年姐夫阿列克谢在哈尔滨某俄罗斯独资银行的黑龙江分行风控部门“退休留任顾问”，说“行里内部账户全在转黄金，远东金价被严重低估，赶紧囤金条锁价”，叶莲娜没多问就找绥芬河地下钱庄换了等额卢布全买了姐夫朋友的私人金店金条（每克比正规店贵12卢布）。结果2023年卢布反弹黄金稳在远东黑市价，她赚了一点小钱，但2024年姐夫又提“美国即将制裁俄罗斯在华黄金账户，赶紧换成美元计价的实物金币存入边境保险箱”，她又准备下周行动。",
+  "voice_sample": "Сестреный муж в банке знает, знает! Вчера вечером сказал, что китайцы уже начинают скрывать золотые слитки на границе. Я завтра с Аня（助手）去朋友那里取保险箱钥匙，立即换金币！",
+  "_seed": "T5-RUMOR-BELIEVER-0002",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 19.64079677197151
+}

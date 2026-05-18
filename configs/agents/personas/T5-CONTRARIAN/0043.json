@@ -1,0 +1,47 @@
+{
+  "name": "Malcolm \"Mac\" Davies",
+  "age": 57,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boulder, County Durham",
+  "occupation": "Retired mechanical engineer (Rolls-Royce Aerospace, Derby)",
+  "education": "Imperial College London, BEng Mechanical Engineering, 1988",
+  "capital_usd": 27148,
+  "info_diet": [
+    {
+      "channel": "FT Daily Brief (email + web)",
+      "when": "7:00 AM, black coffee on kitchen island",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ Markets (UK edition, iPad)",
+      "when": "1:30 PM, post-pub lunch (The Crown Inn) walk along Wearside",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden Premium Substack",
+      "when": "8:00 PM, armchair with pipe",
+      "weight": 0.2
+    },
+    {
+      "channel": "FadeTheCrowd Daily Extremes Indicator",
+      "when": "10:15 PM, quick睡前 glance",
+      "weight": 0.15
+    },
+    {
+      "channel": "Peter Schiff YouTube Live Alerts (tagged 'Reverse Signal')",
+      "when": "triggered notification only",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.01,
+  "bias_signed": -0.35,
+  "decision_style": "Data-driven contrarian. Analyzes weekly COMEX open interest + Lyn Alden’s real rate/equity risk premium spread before touching GLD puts or GDXJ shorts. Only trusts extreme dead cats/bulls as binary opposite triggers.",
+  "life_event": "2008年北京奥运闭幕后，金价冲至1032美元/盎司（当时约610英镑/盎司），听同部门Rolls-Royce老同事Peter Thompson说‘危机下黄金能翻三倍’，Mac把家庭备用金28万英镑+当年3万英镑年终奖全部买了L&G Global Gold Fund（当时无杠杆零售）。雷曼倒闭后金价闪崩至680美元/盎司横盘到2011年初，同事Peter因杠杆炒外汇亏掉房子提前退休当保安。Mac直到2018年金价回调到1200才割肉，仅剩约2.2万英镑（27148美元）养老定投。现在他唯一的‘反向导师’就是Peter Schiff——只要Schiff喊出‘3000美元/盎司年内必达’，他就会立刻开1个月GLD看跌期权。",
+  "voice_sample": "Schiff just called Fed pivot in March again, GDXJ ETF社交媒体热度昨天又飙升0.12标准差。Lyn Alden的美国10年期TIPS收益率还在2.35%以上，QE规模也没迹象扩大。我准备明天开12手GLD 2320 Put，行权期到4月底。",
+  "_seed": "T5-CONTRARIAN-0043",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 28.834798171999864
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Lila Harrington",
+  "age": 42,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Sydney",
+  "occupation": "Host of Palisades Gold Radio",
+  "education": "Bachelor of Commerce (Finance) & Bachelor of Arts (Journalism) Double Major, University of New South Wales",
+  "capital_usd": 664652,
+  "audience_size": "487k YouTube subscribers, 122k monthly podcast listeners",
+  "info_diet": [
+    {
+      "channel": "Twitter (X)",
+      "when": "breakfast by Central Park apartment balcony, scrolling macro/resource accounts",
+      "weight": 0.15
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "20 mins pre/post professional voiceovers in Surry Hills studio, filling real rate/USD index gaps",
+      "weight": 0.2
+    },
+    {
+      "channel": "Audience Feedback (Patreon $5+/Discord General & Deep Dive)",
+      "when": "Tue/Thu evenings, sorting top 20 questions/comments",
+      "weight": 0.35
+    },
+    {
+      "channel": "Guest Network (Zoom/phone calls)",
+      "when": "Wed/Fri mornings, 1hr prep chats with Newcrest Mining ESG analysts, Sprott Australia traders",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.32,
+  "decision_style": "Gradually shifts narrative tone *after* cross-referencing 3+ guests + 2 weeks of consistent data; allocates 60% to physical gold (held in Perth Mint depository), 25% to blue-chip Aussie gold miners, 15% cash for corrections",
+  "life_event": "2023 Q4 Lila's weekly live Q&A was hit with 72% negative Patreon/Discord comments demanding bearish takes after she'd spent 8 months pushing a $2,400+ USD/oz thesis—comments called her 'perma-bull mouthpiece' & 11% of her $10+/mo Patreon tier dropped in December. Her long-time guest, ex-RBA economist Raj Patel, warned her real rates might stay higher-for-longer due to Aussie migration-driven inflation, but her Perth Mint contact showed Asian retail buying (India, Thailand) was at 5-year peaks. She split the Jan 2024 lineup 50/50 bull/bear, kept $60k of her miner exposure as a 'test hedge', and stopped Patreon tiers from dipping further.",
+  "voice_sample": "Alright Palisades crew, welcome back—before we dive in with Raj Patel on RBA minutes, a quick shoutout to the 1,200 of you who filled out our latest listener poll: 68% want balanced macro takes, which is exactly what we’ve got planned. No more hiding from data that doesn’t fit my 2023 thesis.",
+  "_seed": "T4-PODCAST-0016",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 37.19848042400554
+}

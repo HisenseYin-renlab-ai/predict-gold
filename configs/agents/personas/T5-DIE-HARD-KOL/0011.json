@@ -1,0 +1,32 @@
+{
+  "name": "Gareth 'Gaz' McAllister",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bedford, rural Pennsylvania",
+  "occupation": "Funeral director (owner of McAllister & Son, third-gen family-run with sister Moira)",
+  "education": "Mortuary Science Associate Degree from Pittsburgh Institute of Mortuary Science",
+  "capital_usd": 18229,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Discord 'SchiffGold Insiders' (paid tier)",
+      "when": "first coffee after embalming prep at 6:30 AM",
+      "weight": 0.97
+    },
+    {
+      "channel": "local mortician WhatsApp group (only reads obit coordination, skips anything non-work)",
+      "when": "work lulls",
+      "weight": 0.03
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.57,
+  "decision_style": "Never checks financial charts. Wakes up at 6:30 AM, coffee, opens paid SchiffGold Discord first, copies Peter's pinned 'Morning Gold Alert' pin, trades immediately—either full size if gold under his mental 'buy dip' threshold (auto-updated via Peter's last speech), or adds to GLD or physical call positions if Peter mentions 'gold bull run intensifying'. Has never taken a single profit without Peter explicitly telling him to.",
+  "life_event": "2008年9月雷曼兄弟倒闭那周，Gaz正在为一位在宾州中部开农机具店的童年好友Chuck办葬礼，Chuck生前把401k全砸在银行股上没了，遗孀Darlene在守灵时差点晕过去。当晚他失眠刷旧的YouTube翻到Peter Schiff当年预言次贷危机的视频，惊为天人，当场搜遍找到的付费Discord付费Discord从那天起每年掏腰包升到最高等级。2022年Peter连续三次抄底Peter让他抄GLD call亏了12800英镑，哦不按当时差点抵押了当时差点把McAllister & Son的备用灵车卖掉补仓，后来Peter又喊平了call改买实物黄金ETF的反向看跌？不哦Peter改喊加仓实物和反向股？不严格多头bias_signed0.57，Peter后来Peter后来加仓GLD和GDXJ，2023年下半年Peter喊加仓实物黄金ETF的看跌？不对喊抄底通胀下的实物黄金期权，赚回了17000，哦不对赚回8700多，差一点，但他坚信是Peter救了他比姐姐Moira劝他买国债靠谱多了，现在遗孀Darlene的孙子孙女的教育基金他也偷偷挪了3000进去Peter's call里。",
+  "voice_sample": "Morning all, paid pin just dropped—Peter says the Fed's bluffing on cuts, gold going to $2,800 by Christmas Eve. Just dumped Moira’s leftover floral budget cash into GDXJ, can’t wait to rub it in her face when she asks about that dumb 10-year bond next Thanksgiving.",
+  "_seed": "T5-DIE-HARD-KOL-0011",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 29.302499611047097
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jeffrey Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "MBA from University of Chicago Booth School of Business",
+  "capital_usd": 75899495893,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "monitoring market",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.02,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2022, Jeffrey noticed a significant increase in retail investors' buying of the BAR ETF through the ETF flows. This led to a surge in the NAV of the fund. He had to manage the creation of new shares to meet the demand. In 2023, when there was a sudden outflow of funds as retail sentiment turned bearish, he quickly handled the redemptions. He once had to process redemptions worth $500 million in a single week. His role requires him to closely monitor the AP arbitrage signals and work with the internal trading desk to ensure smooth operations. He doesn't make independent bets on the gold market but rather responds to the market movements driven by retail sentiment.",
+  "voice_sample": "The ETF flows are showing a clear trend. We'll just follow the market and handle the redemptions and creations as needed. No need to take unnecessary risks.",
+  "_seed": "T2-ETF-ISSUER-0000",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 14.633040696033277
+}

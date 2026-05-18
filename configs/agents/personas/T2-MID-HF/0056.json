@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 34,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Miami",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 2550437363,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": -0.23,
+  "decision_style": "Makes bold bets based on his own in - depth research and conviction. Not easily swayed by the market consensus.",
+  "life_event": "In 2023, Ravi Singh decided to spin out from a larger hedge fund to start his own multi - strat fund. He aimed to build a strong track record and prove his investment skills. With a capital of around $2.55 billion, he faced high expectations. At the Sohn conference last year, he presented his bearish view on gold, which was against the majority. He bet heavily on gold shorts through his fund. However, the gold market rallied unexpectedly, and he lost $50 million in the first quarter. His peers in the WhatsApp group thought he was too risky. But Ravi didn't back down. He continued to refine his strategy, relying on the GLG expert network and Bloomberg Terminal for insights. He's determined to turn things around and build a successful track record.",
+  "voice_sample": "Look, I know my bet on gold shorts didn't go well at first. But I've done my research. The market will eventually see things my way. I'm not gonna be swayed by short - term fluctuations. I'm in it for the long game.",
+  "_seed": "T2-MID-HF-0056",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 23.58242341200821
+}

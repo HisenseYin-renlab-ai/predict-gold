@@ -1,0 +1,37 @@
+{
+  "name": "Oluwaseun Adebayo",
+  "age": 58,
+  "gender": "female",
+  "country": "Nigeria",
+  "city": "Lagos, Surulere",
+  "occupation": "Government primary school Yoruba language teacher (31 years tenure, salary paid irregularly in Naira worth ~1/10 of 2018 value)",
+  "education": "National Certificate of Education (NCE) Yoruba Studies, Adeniran Ogunsanya College of Education",
+  "capital_usd": 5372,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Surulere 'Omoluabi Estate Parents & Residents' group",
+      "when": "dawn devotional after checking for missed salary alerts",
+      "weight": 0.4
+    },
+    {
+      "channel": "local informal FX hawker Iyabo at Lawanson bus stop",
+      "when": "after dropping lesson plans at district office",
+      "weight": 0.35
+    },
+    {
+      "channel": "daily printout of 'BusinessDay's Lagos Street FX Roundup' from CyberCafe at Ojuelegba",
+      "when": "3x/week if data runs out",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.69,
+  "bias_signed": 0.67,
+  "decision_style": "Only buys 1-gram pure gold pendants from Iyabo's trusted cousin; hides in her grandma's brass mortar with dried kola nuts. Will sell 1 kola-wrapped gram only if emergency arises, no other reason.",
+  "life_event": "2024年10月CBN实施‘Naira Redemption Plan II’冻结她First Bank账户里剩下的820万奈拉，最终只解冻了18%——约合2179美元，把她给3个孙女攒的大学第一年嫁妆钱（算上2022-2024偷偷藏的黄金旁的纸奈拉一起损失了70%）。第二天早上她连课都请了假，拿着解冻的现金和从Mortgage Savings取的仅剩3200美元，跟着WhatsApp群里的12个邻居凌晨5点在Iyabo cousin的Ikeja jewellery workshop排队买了145克带证书的999纯金小金块和小吊坠，回家锁在水泥墙砌的隐秘夹层里。",
+  "voice_sample": "Eya o, omo mi. No more Naira o, only ọkọọkọ gold from Baba Seun's workshop! My mortar and wall will keep my grandchildren's future safe, nothing else can in this Nigeria. Did you see BusinessDay today? Dollar rose again to 12,400! E gba mi o!",
+  "_seed": "T5-FX-CRISIS-0021",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 18.13899926294107
+}

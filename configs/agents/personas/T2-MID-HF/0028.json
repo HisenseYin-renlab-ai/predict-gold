@@ -1,0 +1,42 @@
+{
+  "name": "Ethan Tan",
+  "age": 39,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2074336765,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once or twice a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.5,
+  "decision_style": "Relies on his own deep - seated market convictions. Makes bold bets based on in - depth research, not easily swayed by the crowd.",
+  "life_event": "In 2023, Ethan Tan decided to spin out from a large, well - established fund to start his own family - backed fund. He brought with him a capital of $2,074,336,765. His first major bet was on gold, driven by his strong bullish conviction. He attended the Sohn conference where he presented his views on the gold market, but many of his peers were skeptical. Despite this, he went ahead and invested a significant portion of the fund's capital in gold - related assets. In the first six months, the market was volatile, and his fund took a small hit of around $50 million. However, he remained steadfast in his view and didn't waver. His family, who were his main backers, supported his decisions. Now, he is focused on building a strong track record to prove the viability of his investment strategies.",
+  "voice_sample": "I'm not here to follow the herd. I've done my research, and I'm confident in my gold play. The short - term dips don't scare me. We're in this for the long haul.",
+  "_seed": "T2-MID-HF-0028",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.510926416958682
+}

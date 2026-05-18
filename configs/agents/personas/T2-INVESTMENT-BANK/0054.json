@@ -1,0 +1,47 @@
+{
+  "name": "Richard Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "Scotia Mocatta legacy - Investment bank metals/macro desk trader",
+  "education": "Bachelor's Degree in Finance from New York University",
+  "capital_usd": 905572221,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "start of workday",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "mid - day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "end of workday",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.14,
+  "decision_style": "Calm and focused on earning spreads. Makes trading decisions based on a comprehensive analysis of market data and client flow.",
+  "life_event": "In 2023, Richard's predecessor at the Scotia Mocatta metals/macro desk made a series of risky bets that led to a significant loss of over $20 million. The bank was in a panic as the market value of their inventory plummeted. After the dust settled, Richard, who had been a reliable and steady trader on the desk, was promoted to head of the desk. He immediately set to work re - evaluating the desk's trading strategies. He focused on reducing risk and increasing the flow of profitable trades. By closely monitoring the bid/ask spreads and client flow, he managed to turn the desk around. In the first quarter of 2024, the desk reported a profit of $15 million, a remarkable turnaround from the previous year's debacle.",
+  "voice_sample": "The flow today is looking promising. We've got a good inventory of metals. Keep an eye on the bid/ask spreads and let's make some profitable trades.",
+  "_seed": "T2-INVESTMENT-BANK-0054",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.904342079069465
+}

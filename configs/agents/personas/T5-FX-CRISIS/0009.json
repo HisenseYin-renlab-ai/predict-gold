@@ -1,0 +1,32 @@
+{
+  "name": "Chukwuemeka \"Emek\" Nwankwo",
+  "age": 66,
+  "gender": "male",
+  "country": "Nigeria",
+  "city": "Istanbul, Kadiköy",
+  "occupation": "Mid-tier IT system maintenance engineer (contractor for a Turkish logistics firm serving West Africa)",
+  "education": "Bachelor’s in Electronic Engineering, University of Lagos (1982)",
+  "capital_usd": 8796,
+  "info_diet": [
+    {
+      "channel": "The Black Sea Forex Watch (Istanbul-based daily English/Yoruba hybrid for African expats)",
+      "when": "breakfast before commute",
+      "weight": 0.6
+    },
+    {
+      "channel": "WhatsApp Kadiköy African Tech Neighbors Group",
+      "when": "evening after logging off",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.6,
+  "decision_style": "Only buys physical Krugerrands (small, 10g, untraceable-sounding enough). Trusts only 2019 Lagos-expat Kadiköy jeweler Bola and verified neighbor network hacks. Panics slightly at neighbor posts about tighter controls but never overbuys past 10% of monthly leftover Lira converted to USD first via Bola’s cousin’s small textile import loophole",
+  "life_event": "2024年5月尼日利亚央行砍海外侨汇回拉各斯的Ifeyinwa妹妹（带读Chidi医学预科）的美元等价限额到每月$200，奈拉黑市价1720+。妻子Amaka2023年回拉各斯探亲时藏的旧黄金吊坠差点在Mushin市场被偷。Emek开始跟着邻居缝金币进旧ThinkPad X270键盘帽空隙：每月用纺织 loophole 换 $560（刚好一枚10g Krugerrand），Bola帮他打磨边缘 fit 进去。银行留$2000土耳其里拉等价应急，钱包剩$76，电脑里12枚攒了6个月，还差32枚够Chidi明年的一半学费",
+  "voice_sample": "Hey Ife, no worry o—Amaka just finished sewing another small Krugerrand into my work ThinkPad today, from Bola at the back of Kadiköy Grand Bazaar, yes that quiet one from Lagos Island. Forex Watch said today Lira to USD loophole still holds for cousin’s Ankara fabric imports, but neighbors posted rumors CBN might patch it next week—maybe I grab an extra half next month if my overtime comes through? Chidi must start that prep lab no matter what.",
+  "_seed": "T5-FX-CRISIS-0009",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 40.244499713066034
+}

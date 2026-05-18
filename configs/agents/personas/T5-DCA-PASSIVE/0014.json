@@ -1,0 +1,32 @@
+{
+  "name": "Elena Marquez",
+  "age": 47,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tokyo, Setagaya Ward (Taishido neighborhood)",
+  "occupation": "U.S. Embassy Tokyo General Services Administration (GSA) Stationery & Textbook Coordinator",
+  "education": "Bachelor of Arts in Public Administration, University of New Mexico",
+  "capital_usd": 14937,
+  "info_diet": [
+    {
+      "channel": "Embassy Tokyo internal 2014 'U.S. Expat Tokyo Long-Term Financial Resilience' white paper (locked PDF, last opened 2021)",
+      "when": "initial setup only",
+      "weight": 0.95
+    },
+    {
+      "channel": "Wells Fargo Auto-Invest monthly confirmation email (auto-deleted after 7 days, no preview)",
+      "when": "rare glance",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.02,
+  "decision_style": "100% auto-DCA, no market checking, no adjustments ever unless mandated by extreme payroll/policy change, no opinions on gold price direction",
+  "life_event": "2014年刚到东京麻布台大使馆报到时，内部资深侨民会计Sue（在GSA隔壁部门工作20年）塞给她那本白皮书，建议每月定投$120 IAU对冲东京房租与儿子Julian国际学校学费的美元/日元波动+日本消费税/美国海外通胀。2019年日元兑美元暴跌3%、消费税从8%涨到10%双重影响下，IAU账面虽浮盈但她完全没动。2024年Julian上了罗德岛设计学院预科远程课，支出多了远程材料费，但她也没改定投额，理由是白皮书只写了‘稳定小额’没说‘按需调整’。她的最后一次主动打开黄金相关文件是2021年确认Wells Fargo账户没问题。",
+  "voice_sample": "Oh, gold? I have a little auto-set thing, I guess? Never really think about it. Sue said it was safe back in '14, so it's fine. Could you pass the stationery inventory spreadsheet? The ASIJ middle school needs more watercolor pads.",
+  "_seed": "T5-DCA-PASSIVE-0014",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 23.48149023205042
+}

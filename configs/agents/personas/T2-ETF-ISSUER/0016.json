@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 51,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boston",
+  "occupation": "PM at Sprott Physical Gold PHYS",
+  "education": "Master of Business Administration from Boston University",
+  "capital_usd": 50324277644,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "daily market monitoring",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "regular team meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.05,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets. Relies on AP arbitrage signals and internal trading desk insights.",
+  "life_event": "Harold has been working as a PM at Sprott Physical Gold PHYS for over 20 years. In 2022, he noticed a significant increase in retail sentiment through ETF flows. The retail investors were pouring in large amounts of money, around $500 million in a single month. He also observed that during the market turmoil in 2023, there was a spike in redemptions. Harold and his team closely monitored these flows, mainly to ensure smooth operations. They didn't take any speculative positions but rather focused on fulfilling the requests from retail investors. His long - term experience has made him a trusted figure within the company, and he continues to manage the large capital with a steady hand.",
+  "voice_sample": "We're just here to handle the ins and outs. The retail sentiment shows up in those ETF flows, and we make sure everything runs like clockwork. No fancy bets from us.",
+  "_seed": "T2-ETF-ISSUER-0016",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 15.138035494019277
+}

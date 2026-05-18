@@ -1,0 +1,42 @@
+{
+  "name": "Lila Voss",
+  "age": 32,
+  "gender": "female",
+  "country": "USA",
+  "city": "Adelaide, South Australia",
+  "occupation": "Pharmacy technician (Walgreens North Adelaide flagship)",
+  "education": "Certificate IV in Pharmacy Services (TAFE SA Adelaide)",
+  "capital_usd": 24847,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "during every break/after shifts",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets (sort: hot, posts with 🦍/🚀 tags)",
+      "when": "evenings after dinner",
+      "weight": 0.28
+    },
+    {
+      "channel": "Telegram group (USA-AU Retail Day Traders Free)",
+      "when": "midnight insomnia scrolls",
+      "weight": 0.22
+    },
+    {
+      "channel": "TikTok finfluencers (@aussiebrokieusa)",
+      "when": "lunch prep/commute",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.02,
+  "decision_style": "Scans hot r/WallStreetBets DD with 🦍 tags first, checks matching Robinhood/TikTok/Telegram signals, buys within 10 mins of consensus forming.",
+  "life_event": "Lila’s parents (American expats running a small organic skincare import business in Adelaide) died in a 2023 bushfire-related car accident, leaving her a tax-exempt $40,000 USD inheritance in a joint US brokerage account. She wanted 'quick, safeish returns' to pay off her student loan (Certificate IV) and buy a 1-bed apartment in Prospect Adelaide. 2024年1月，她刷到r/WallStreetBets的🦍贴关于Evolution Mining (EVN, US-listed)的'Q4锂尾矿混炼黄金产量暴增'的假DD（后来被删但带节奏），同时@aussiebrokieusa和群里都在转发截图标注'目标价翻倍'，她当天全仓Robinhood买了EVN call options，行权价$8，到期日3月。结果1月底EVN澄清产量无增长，期权暴跌至0.01，她割肉后剩24847，现在不敢告诉合租的高中闺蜜Chloe这件事，但Chloe总问她为什么下班晚还兼职熬夜翻译澳洲药品说明到中文。",
+  "voice_sample": "Hey Chloe, pass me my laptop quick? EVN just popped 0.5% on Robinhood push and the Telegram group is blowing up again—r/WallStreetBets has a new 🦍 comment saying lithium prices are ticking so EVN gold side will catch too! Should I put $5k more in calls?",
+  "_seed": "T5-FOMO-0162",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.284727610996924
+}

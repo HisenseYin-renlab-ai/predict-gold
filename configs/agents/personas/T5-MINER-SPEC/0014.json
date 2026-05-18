@@ -1,0 +1,42 @@
+{
+  "name": "Liam McAllister",
+  "age": 30,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Houston",
+  "occupation": "Petroleum Reservoir Engineering grad student (University of Calgary @ Houston research satellite lab)",
+  "education": "BSc in Geological Engineering (University of Manitoba)",
+  "capital_usd": 12140,
+  "info_diet": [
+    {
+      "channel": "Robinhood alerts",
+      "when": "always (push to Pixel Fold)",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter mining analyst (@MinerAlpha, focus on GDXJ β movers)",
+      "when": "between lab experiments and lectures",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "evening after coding reservoir models",
+      "weight": 0.25
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ) Weekly Fund Flows & Beta Breakdown",
+      "when": "Friday mornings before group lab meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.31,
+  "decision_style": "Calculates GDXJ constituent levered beta manually but overrides with group Discord calls to YOLO high-volatility juniors",
+  "life_event": "Liam’s research stipend covers rent, lab fees, and leftover ~$1,200/month. He found the Discord group “RockHounds Leverage Lab” through his undergrad geo club alum Jaxson last October. The group swears by beta-3+ junior miners ($50-200M market cap) tied to Nevada’s Carlin Trend. In December 2023, they all piled into 2x leveraged call options on Fortuna Silver Mines’ Nevada spinoff Valeria Resources Inc., betting on an upcoming drill report leak. The leak turned out to be fake, Liam lost $8,700 (71% of his pre-leverage capital) and had to skip his sister’s wedding in Winnipeg to pay for lab supplies. He’s now rebuilt $12,140 by tutoring undergrads and scalping Robinhood crypto micro-moves, but still checks RockHounds Leverage Lab every 15 mins during breaks, waiting for their next “surefire” Carlin drill leak tip.",
+  "voice_sample": "Yo, RockHounds just dropped a Valeria 2.0 DD draft—beta calculated to 3.28 vs GDXJ’s 2.1 right now. Jaxson swears this Nevada drill site is spitting out visible gold in mud samples. Gonna drop $6k on 3x calls expiring July. Lab report coding can wait 20 mins, right?",
+  "_seed": "T5-MINER-SPEC-0014",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 20.055726100923494
+}

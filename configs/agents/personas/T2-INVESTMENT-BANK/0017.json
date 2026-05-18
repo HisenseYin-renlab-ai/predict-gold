@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Müller",
+  "age": 36,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "Barclays commodities - Investment bank metals/macro desk trader",
+  "education": "Master's degree in Finance from University of Zurich",
+  "capital_usd": 1975017216,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "morning market analysis",
+      "weight": 0.35
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "after - market reviews",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.02,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market data thoroughly before making trades.",
+  "life_event": "In 2022, Lukas was working long hours at Barclays, often staying at the office until late at night. His wife, Anna, and their two children, Max and Lily, started to complain about his absence. One day, Anna told him that if he didn't spend more time with the family, she would consider leaving. Lukas realized he needed to make a change. He decided to pull back on taking high - risk trades. For example, he reduced his exposure to volatile metals futures, which he estimated could have potentially earned him around $10 million in profit but also carried high risks. Now, he focuses on more stable spread - trading opportunities to balance work and family life.",
+  "voice_sample": "The client flow shows some interesting inventory movements. Let's analyze the bid/ask spread here and see if we can capture a good flow for a profit.",
+  "_seed": "T2-INVESTMENT-BANK-0017",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 13.309940580045804
+}

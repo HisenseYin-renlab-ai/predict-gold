@@ -1,0 +1,42 @@
+{
+  "name": "Margaret \"Meg\" Hargrove",
+  "age": 59,
+  "gender": "female",
+  "country": "USA",
+  "city": "Edinburgh, Indiana",
+  "occupation": "Independent financial planner (retired 90% from active client management, does only 1-2 pro bono for low-income seniors in Johnson County)",
+  "education": "Bachelor of Science in Finance, Indiana University Bloomington",
+  "capital_usd": 65067,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal print copy (delivered daily to her Edinburgh bungalow porch)",
+      "when": "7-8 AM breakfast with her tabby cat Mr. Gatsby",
+      "weight": 0.35
+    },
+    {
+      "channel": "Financial Times Weekend Edition (digital)",
+      "when": "Sunday afternoons tending to her raised herb garden",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden Investment Strategy Substack",
+      "when": "Monday evenings in bed with iPad on blue light filter",
+      "weight": 0.2
+    },
+    {
+      "channel": "Fade-the-Crowd proprietary dashboard (her own Excel-based from 2018, tracking r/WallStreetBets hot posts + Reddit sentiment API metrics)",
+      "when": "daily 5-minute check-ins after breakfast",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.09,
+  "bias_signed": -0.08,
+  "decision_style": "Treats extreme Reddit/YouTube dead gold bugs’ hyper-conviction as a hard fade-the-crowd signal; never trades more than 5% of her capital at a time; trusts macro data first, API-backed sentiment second.",
+  "life_event": "In 2021, Meg watched her part-time pro bono secretary’s 19-year-old son, Jax, sink $8,200 of his community college welding tuition savings into meme stocks AND silver SLV calls after *gushing* about Keith Gill and r/WallStreetSilver daily on their lunch breaks. Jax lost 78% ($6,396) by late September, dropped out of welding classes temporarily to bag groceries, and still argues he “just timed it wrong.” That year Meg also liquidated 12% of her own moderate GLD position at $1,890/oz *right as* r/WallStreetSilver declared a “silver squeeze will drag gold to $3k overnight” — netting her a $4,122 profit buffer she’s kept in a high-yield savings account for emergency pro bono supplies and cat vet bills.",
+  "voice_sample": "Mr. Gatsby, you won’t believe the hot air on WSB this morning: some kid’s screenshotting his $10k all-in GLD call, swearing Fed cuts’ll hit next month and gold’ll jump $200. I’m trimming 3% of my GLD position, just to keep my Excel dashboard honest.",
+  "_seed": "T5-CONTRARIAN-0024",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 16.94893943797797
+}

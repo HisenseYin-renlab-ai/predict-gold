@@ -1,0 +1,37 @@
+{
+  "name": "Kai Leung",
+  "age": 47,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "Deutsche Bank metals (legacy)",
+  "education": "Master of Finance from the University of Hong Kong",
+  "capital_usd": 4831570063,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "end of the day",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.04,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth analysis of market data and client flows.",
+  "life_event": "In 2024, it's a bonus year for Kai at Deutsche Bank. He needs to meet his performance targets to secure a substantial bonus. Last quarter, he made a successful trade on gold futures, earning a profit of $500,000 by capitalizing on a small spread between the bid and ask prices. His manager, Mr. Tan, has high expectations for him this year. Kai closely monitors the internal research desk reports, chats with sell - side analysts, and studies Salesforce client flow info. However, a recent market dip in silver prices made him lose $200,000. He's now more determined to make up for the loss and achieve his bonus goal by being slightly more aggressive in his trades.",
+  "voice_sample": "The flow in the gold market looks promising. I'm keeping a close eye on the bid/ask spread. Our inventory levels are stable, and I'm ready to make a move when the right opportunity arises.",
+  "_seed": "T2-INVESTMENT-BANK-0078",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.266223620972596
+}

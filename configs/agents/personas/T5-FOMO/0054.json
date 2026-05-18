@@ -1,0 +1,37 @@
+{
+  "name": "Chloe Mae O'Connor",
+  "age": 34,
+  "gender": "female",
+  "country": "UK",
+  "city": "Bakersfield, CA",
+  "occupation": "Freelance mobile hairdresser for truckers & farmhands in Kern County",
+  "education": "NVQ Level 3 Hairdressing & Barbering (London College of Beauty Therapy)",
+  "capital_usd": 5417,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets daily threads / gold flair posts",
+      "when": "waiting for late trucker appointments in diner booths",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter/X gold KOLs (@GoldGuruUK & @BearishBullionBabe)",
+      "when": "blow-drying hair",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications (only GLD, GDXJ)",
+      "when": "always on phone lockscreen",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": -0.17,
+  "decision_style": "Super impulsive, hits 'trade' mid-cut if KOL/WSB moves fast; secretly proud of being a contrarian but can't resist WSB hype waves that flip her bias, though she always circles back to doubting gold after losing tiny bits.",
+  "life_event": "Chloe moved from South London to Bakersfield in March 2024 with trucker boyfriend Jake, who she met on a Tinder travel route gig last year. TikTok UK/US cross-algorithm shoved 30 straight days of GLD call option 'farmhand mom millionaire' reels down her For You Page in April, even though she only searched for 'DIY truck interior polish'. First she bought 1 GLD call for $120 and lost it, then flipped to following @BearishBullionBabe on X, bought 2 GDXJ puts, then saw WSB flair 'GOLD TO 3K BY FRIDAY' and dumped puts for calls again, netting a $792 loss by May 10. She now calls herself 'Bakersfield Bearish Blonde' but refreshes WSB every 15 mins.",
+  "voice_sample": "Right, just dumped those silly puts—WSB boys just dropped a DD with a rocket emoji stack taller than Kern River Canyon! @BearishBullionBabe’s wrong this time, trust the momentum innit? 🚀 Also, reminder to Jake: haircut free but you owe me a snack from Five Points Diner.",
+  "_seed": "T5-FOMO-0054",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.863747945986688
+}

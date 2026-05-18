@@ -1,0 +1,37 @@
+{
+  "name": "Fritz Müller",
+  "age": 52,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "PM at family-backed fund",
+  "education": "Master of Business Administration from the University of St. Gallen",
+  "capital_usd": 3576432677,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily morning review",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly research calls",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly events",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.21,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold bets based on his analysis and is not easily swayed by market sentiment.",
+  "life_event": "In 2023, Fritz's family - backed fund was facing pressure from a major anchor limited partner, Blackstone Capital. They demanded a detailed gold thesis as they were skeptical about the fund's short - gold position. Fritz had been convinced of the bearish outlook on gold for months, based on his research from the GLG expert network and discussions in the WhatsApp PM peer group. Despite the LP's concerns, he stood firm. However, a series of geopolitical events in early 2024 caused a temporary spike in gold prices, resulting in a $50 million loss for the fund. This put even more pressure on Fritz to justify his position. He spent long hours preparing a comprehensive report for the LP, highlighting long - term economic indicators that still supported his short stance.",
+  "voice_sample": "Look, I know the recent price movement has raised eyebrows, but my analysis is solid. The long - term fundamentals of gold are weak, and we'll come out on top. I'm not backing down from this position.",
+  "_seed": "T2-MID-HF-0095",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.579896933981217
+}

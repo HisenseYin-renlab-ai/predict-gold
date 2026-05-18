@@ -1,0 +1,42 @@
+{
+  "name": "Richard Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3197621874,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.26,
+  "decision_style": "Relies on his own in - depth analysis and is not easily swayed by the market consensus. Makes bold bets based on his convictions.",
+  "life_event": "In 2022, Richard Thompson left a large - scale hedge fund to start his own gold - leaning fund. He's determined to build a strong track record. His previous firm's conservative approach clashed with his aggressive style. He initially faced skepticism from investors. In his first year, he shorted gold heavily, believing the market was overvalued. His bold move paid off as gold prices dropped by 15% in the first quarter of 2023, earning his fund a profit of $500 million. However, he also faced criticism from some industry peers. Despite this, he remains confident in his strategy and is focused on growing his fund's assets.",
+  "voice_sample": "I'm not here to follow the herd. I know gold's overpriced, and I'm sticking to my guns. We're making money while others are sitting on the fence.",
+  "_seed": "T2-MID-HF-0134",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.6935678019654
+}

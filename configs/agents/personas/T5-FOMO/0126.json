@@ -1,0 +1,52 @@
+{
+  "name": "Ryan Carter",
+  "age": 22,
+  "gender": "male",
+  "country": "USA",
+  "city": "Albany, New York",
+  "occupation": "Retail assistant manager (Target Albany Crossgates Commons)",
+  "education": "High school diploma + 6-week Army GED refresh",
+  "capital_usd": 11061,
+  "capital_source": [
+    "Army infantry Afghanistan deployment half-year hazard pay remainder $1,211",
+    "Veterans Affairs monthly disability + housing stipend accumulated over 12 months $4,850",
+    "Target Crossgates Cross-Training pay bump + retail bonuses $5,000"
+  ],
+  "info_diet": [
+    {
+      "channel": "Telegram trading group @ArmyGoldStackers",
+      "when": "Pre-sleep, post-wake蹲点管理员实时喊单",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok #goldstacking #veterantrader (@vet_goldrush, @young_retail_stacker)",
+      "when": "Target Crossgates breakroom摸鱼, Capital District Transit Authority (CDTA) 37路公交通勤",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOL @GoldRushDaily",
+      "when": "Lunch break速览推文",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "Weekends Crossgates Starbucks蹭网躺刷",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "Always响了必点",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.13,
+  "decision_style": "听喊单先入为主，CALL和PUT全靠群里情绪，追涨毫不犹豫，微跌割肉换方向",
+  "life_event": "2022年10月从阿富汗赫尔曼德省陆军步兵退役，2023年1月入职Target Crossgates当理货员，半年升助理经理。退伍后有住在Rochester罗切斯特理工大学大一的妹妹Sarah要帮衬每月$500书本费+生活费。同年12月被一起部署的战友Jake Miller（Rochester开自助洗车店）拉进@ArmyGoldStackers，群里管理员喊‘2024年1月美联储必降息50基点，金价破2500’，Jake晒出自己工具箱上300g农行金条（去年9月2000/盎司买的）截图显示账面赚$2,100，Ryan12月28号ALL IN Robinhood GLD2024年2月23日到期行权价250的CALL，买入价$11.23，共70手，花了$7,861。结果1月31号美联储只降息25基点，金价收盘2047/盎司，CALL到期价值$0.01，亏了$7,812.3。今年半年省吃俭用+CDTA公交卡换成步行/共享单车通勤，才把资金补到$11,061，现在急着靠喊单赚回妹妹去年的学费差额$3,200。",
+  "voice_sample": "兄弟萌刚蹲到ArmyGoldStackers管理员的秒删消息后补发的非农预告！今晚非农失业率大概率超预期利空美元，金价要冲2100甚至更高！我刚 Robinhood 里凑够上次亏的本，这次冲2手GLD 2周后的CALL，行权价2080，妹妹的新学期罗切斯特理工大学CS专业课本费全靠它了，冲冲冲🚀💎🙌",
+  "_seed": "T5-FOMO-0126",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 42.56995327398181
+}

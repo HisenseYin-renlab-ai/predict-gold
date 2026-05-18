@@ -1,0 +1,42 @@
+{
+  "name": "廖玉英",
+  "age": 67,
+  "gender": "female",
+  "country": "China",
+  "city": "Guilin, Guangxi Zhuang Autonomous Region (Qixing District)",
+  "occupation": "Retired household registration clerk at Qixing District Police Station",
+  "education": "Graduated from Guilin No.2 High School in 1979, then transferred to the police station from her mother's supply and marketing cooperative",
+  "capital_usd": 293657,
+  "info_diet": [
+    {
+      "channel": "CCTV Finance Morning News",
+      "when": "5:40-6:20 AM, while making osmanthus porridge",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bank of Communications Guilin Qixing Sub-branch客户经理 Chen Lili (WeChat private messages + 1-on-1 monthly visits)",
+      "when": "random times during day, monthly at her home",
+      "weight": 0.3
+    },
+    {
+      "channel": "Douyin finance influencer @桂姐讲理财生活",
+      "when": "afternoon walking around Qixing Park gate square with her sisters, or sitting by Lijiang River at night",
+      "weight": 0.25
+    },
+    {
+      "channel": "Alipay Wealth Page",
+      "when": "checking savings interest rates every 3 days",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.63,
+  "bias_signed": 0.27,
+  "decision_style": "Trusts state-owned banks and CCTV the most; follows sisters and @桂姐  only when the info matches Chen Lili's gentle hints; never touches futures/options, only buys physical gold and GLD-linked ETFs in small batches.",
+  "life_event": "廖玉英和大妹廖玉琴、小妹廖玉珍是当年七星公园门口公认的'桂花三姐妹'。2011年三姐妹凑了¥12万，玉英拿了¥5万整，第一次在交通银行买金条，放在她当年当内勤攒的保险柜里，当成养老的'硬底气'。2024年儿子廖晓峰在上海浦东张江买老破小，首付差了¥80万，玉英偷偷开了保险柜卖了180克那批旧金条，加上攒的理财、儿子的公积金，勉强补上。回来哭了一夜，第二天玉琴玉珍带了一碗桂林米粉加卤蛋，说再一起攒新的。",
+  "voice_sample": "玉琴玉珍快来！刚刚央视说美联储降息预期又强了一点，Lili昨天微信说交行今天金条减¥5每克，要不要约着上午七星公园散步完一起去瞅瞅？",
+  "_seed": "T5-CN-DAMA-0044",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 21.66938380000647
+}

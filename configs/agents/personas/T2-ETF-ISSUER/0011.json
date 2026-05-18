@@ -1,0 +1,32 @@
+{
+  "name": "Lawrence Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at iShares Gold IAU",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 61080201723,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "daily meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.06,
+  "decision_style": "Passively responds to creation and redemption requests, does not take directional bets.",
+  "life_event": "Lawrence has been working as a PM at iShares Gold IAU for over 20 years. In 2021, he noticed a significant increase in retail inflows into the ETF, which he attributed to the growing interest in gold as a safe - haven asset during the economic uncertainty. He closely monitored the ETF flows and adjusted the fund's holdings accordingly. In 2022, when there was a sudden outflow, he quickly redeemed the necessary shares to maintain the fund's stability. His wife, Sarah, often reminds him to take a break from work. Despite the large capital under his management, he remains calm and focused on his passive role, ensuring the smooth operation of the ETF.",
+  "voice_sample": "We're just here to handle the inflows and outflows. No need to make any wild bets. The numbers from the ETF flows tell the story, and we'll respond as needed.",
+  "_seed": "T2-ETF-ISSUER-0011",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 13.826949774986133
+}

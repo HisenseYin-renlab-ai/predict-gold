@@ -1,0 +1,47 @@
+{
+  "name": "Elena Miller-Schmidt",
+  "age": 41,
+  "gender": "female",
+  "country": "USA",
+  "city": "Bremen, DE",
+  "occupation": "Night-shift nurse (contract worker at Bremen University Hospital International Unit)",
+  "education": "Bachelor of Science in Nursing (University of Illinois Urbana-Champaign)",
+  "capital_usd": 5261,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@goldstacker_mom, @german_gold_hustler, @wallstretgirl_in_eu)",
+      "when": "commute on tram 6, breaks in ICU staff lounge, night shifts downtime scrolling",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube gold channels (Stack Silver Save Gold German dubs, Cash Is King Deutschland)",
+      "when": "daytime sleep recovery after 8-hour night shifts",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@Peter_Schiff_DE, @EU_Gold_Bug)",
+      "when": "waiting for tram transfers",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels (@european.hustle.reels, @nurse.stackin)",
+      "when": "evening coffee after grocery run",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "weekend mornings sipping oat milk lattes",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.47,
+  "decision_style": "Impulsively buys small gold ETF chunks or GLD calls/puts on TikTok trends, sometimes leverages her nursing overtime bonus without planning",
+  "life_event": "Elena was raised in Peoria, IL, moved to Bremen 7 years ago to be with German husband Lars (a freelance woodworker) and escape US healthcare burnout. She works 3 night shifts/week, makes $1,900 USD net monthly plus $600 USD overtime average. Her stack started small: Lars gave her a 10g gold bar for their 5th wedding anniversary in 2021 ($620 at the time). Then in March-April 2024, TikTok’s For You Page连续30天推给她@goldstacker_mom（美国移民德国护士博主）的视频，说德国央行疯狂囤金，乌克兰战争升级推升避险，目标价$3,100/oz。4月18日那天，她用存了4个月的ICU overtime bonus ($2,800)加上部分日常储蓄，all-in买了GLD 2024年6月30日到期的$295看涨期权。结果金价在5月上旬下跌12%，期权到期归零，她亏了$3,100 — 相当于近一个月半的总收入。",
+  "voice_sample": "Oh my god Lars, I can’t stop scrolling TikTok today again… that @nurse.stackin just said Powell will pause hikes AND Ukraine is getting F-16s in July, gold’s gonna skyrocket by Friday! Should I use the last $1,200 from Aria’s (our cat) vet emergency fund buffer to buy more calls? 🚨",
+  "_seed": "T5-FOMO-0180",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 19.710763165028766
+}

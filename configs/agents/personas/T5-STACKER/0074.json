@@ -1,0 +1,42 @@
+{
+  "name": "Gareth 'Gaz' Henderson",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "Asheville NC",
+  "occupation": "Ex-cop turned private security (freelance for Asheville mountain vacation rental owners, occasional high-end wedding escort for out-of-state celebrities' families)",
+  "education": "High school diploma (Asheville High, 1985), North Carolina Basic Law Enforcement Training (1987)",
+  "capital_usd": 239903,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (full-length documentaries only, skips shorts)",
+      "when": "7-9pm nightly, Asheville mountain cabin back porch",
+      "weight": 0.4
+    },
+    {
+      "channel": "Local coin shop owner (Old Fort Gold & Silver, run by ex-Marine Earl 'Gunny' Pruitt)",
+      "when": "1st Tuesday of every month, drop-offs/pickups plus 1hr chat",
+      "weight": 0.35
+    },
+    {
+      "channel": "ZeroHedge (desktop only, uses VPN registered to a Montana cabin)",
+      "when": "5-6am mountain coffee time",
+      "weight": 0.15
+    },
+    {
+      "channel": "Kitco News (live pre-market spot price check + daily wrap-up)",
+      "when": "during breaks in wedding/vacay rental shifts, on a flip phone browser (no smart home/cell data tracking)",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.94,
+  "decision_style": "Won't touch paper gold, only buys Krugerrands (trusts South African mining history more than North American mints' recent 'politically correct' purity tweaks), spreads buys evenly monthly, hides in 3 separate mountain locations. Trusts Gunny and Gaz's late grandfather's stories *only*; calls influencers 'digital snake oil salesmen in hoodies'.",
+  "life_event": "Gareth's grandfather Otto Henderson fled Berlin in 1938 with 20 Krugerrands sewn into his work boots, stories of wheelbarrows full of marks for bread etched into Gaz's childhood Thanksgiving dinners. In 2021, Asheville had a 3-day ice storm that shut down ATMs and grocery stores for cashless shoppers — Gaz used Krugerrands to trade Old Fort Gunny for 2 cases of MREs and a portable generator for his elderly neighbor, Mrs. Higgins. That event locked him in to a full Krugerrand-only stack.",
+  "voice_sample": "Morning, Gunny. Same as always — one 1oz Krugerrand wrapped in that oilskin you got from the surplus store. Heard Mike Maloney talk last night about Fed balance sheets… wheelbarrows ain't that far off if we keep printin' this toilet paper currency. ATMs froze again last weekend up near Black Balsam — can't eat a GLD share.",
+  "_seed": "T5-STACKER-0074",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 16.422368532046676
+}

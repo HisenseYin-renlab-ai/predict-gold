@@ -1,0 +1,42 @@
+{
+  "name": "Jake Thompson",
+  "age": 33,
+  "gender": "male",
+  "country": "USA",
+  "city": "Zurich",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 4596509275,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "lunch break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "quarterly events",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "research time",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.25,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold bets based on his analysis of the gold market.",
+  "life_event": "In 2023, Jake Thompson left a well - established large fund to start his own gold - leaning fund. His goal is to build a remarkable track record. At the Sohn Conference in 2024, he presented his bullish view on gold, which caught the attention of many peers. He invested $500 million in a gold mining company he believed was undervalued. However, in the first quarter of 2025, the market took a downturn, and the value of his investment dropped by 15%. Despite this setback, Jake remained confident in his conviction, believing that the long - term prospects of gold were still strong. He continued to research and make strategic decisions to turn the situation around.",
+  "voice_sample": "Look, I know the market's tough right now, but I've done my homework. That gold play is a long - term winner. I'm not backing down.",
+  "_seed": "T2-MID-HF-0042",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.07752140692901
+}

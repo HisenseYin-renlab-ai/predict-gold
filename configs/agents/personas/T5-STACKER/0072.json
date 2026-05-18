@@ -1,0 +1,42 @@
+{
+  "name": "Margaret \"Maggie\" MacKenzie",
+  "age": 60,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Asheville, North Carolina",
+  "occupation": "Retired high school history teacher with 4-acre organic blueberry farm",
+  "education": "B.A. in History, M.Ed. in Social Studies from Ontario Institute for Studies in Education (University of Toronto), 32-year teaching tenure at Toronto District School Board’s Central Technical School",
+  "capital_usd": 97385,
+  "info_diet": [
+    {
+      "channel": "《蓝岭末日生存者周刊》Substack (作者Tom Carter, ex-FEMA Asheville disaster coordinator)",
+      "when": "清晨在农场鸡舍喂鸡时读邮件推送",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "蓝莓收获季后的冬季壁炉旁",
+      "weight": 0.25
+    },
+    {
+      "channel": "Blue Ridge Bullion Co. downtown Asheville (owner Bill Jenkins, 68, Vietnam vet’s son)",
+      "when": "每月最后一个周三下午顺路去买肥料顺便聊天",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News daily gold/silver alert email",
+      "when": "午餐后休息10分钟查看",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.69,
+  "decision_style": "提前规划，只买加拿大皇家铸币厂1盎司Maple Leaf金币（纯度高、有国徽归属感），逢金价季度跌幅超8%才加仓2-3盎司，从不碰纸黄金、ETF或期权",
+  "life_event": "2008年雷曼兄弟破产那天，Maggie在多伦多的历史课上刚讲完1929大萧条的恐慌挤兑片段，回家立刻把多伦多郊区三居室卖房款（当时21万加元，约16.8万美元）的一半换成了47块纯度99.99%的1盎司2008版加拿大Maple Leaf金币，藏在父亲生前给她的钢制军用保险箱里。2012年退休后，她卖掉了剩下的房产，带着金币、一只牧羊犬Bess和母亲的腌菜配方移居到美国Asheville西边蓝岭山脚的4英亩小农场，专门种植高海拔有机蓝莓。她在农场老枫树下挖了6英尺深的砖砌地窖，保险箱就锁在地窖里，地窖入口伪装成柴房里的柴火堆暗门，Bill Jenkins帮她做的防水加固。",
+  "voice_sample": "Tom的Substack昨天说蓝岭电网可能因为极寒风暴断2周，Bill今早告诉我金价又小跌了2美元，eh？我要不要等周五再看看，凑够季度跌幅超8%的话，就用蓝莓酱预售的钱加2块Maple Leaf。",
+  "_seed": "T5-STACKER-0072",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 25.04047238000203
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Patrick Thompson",
+  "age": 48,
+  "gender": "male",
+  "country": "UK",
+  "city": "Zurich",
+  "occupation": "BNP Paribas metals/macro desk trader",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 4182085188,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell-side analyst peer chat (WhatsApp)",
+      "when": "breaks and after - hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "daily analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.03,
+  "decision_style": "Remains calm under pressure, focuses on earning spreads through well - timed trading decisions, leveraging market data and research.",
+  "life_event": "In 2024, Patrick's predecessor at BNP Paribas's metals desk made a series of risky bets on gold futures that backfired spectacularly, leading to losses exceeding $500 million. The market conditions suddenly shifted, and the unhedged positions caused the downfall. Patrick, who had been working diligently as a senior trader on the desk, caught the eye of management with his prudent trading approach. After a rigorous internal review, he was promoted to head of the desk. Now, he shoulders the responsibility of rebuilding trust and improving the desk's performance. He starts each day combing through client flow data and internal research to find profitable trading opportunities.",
+  "voice_sample": "The flow in the silver market is looking decent today. Our inventory of physical silver is sufficient. I'm watching the bid/ask spreads closely to make some profitable trades and boost our margins.",
+  "_seed": "T2-INVESTMENT-BANK-0037",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 11.519221344031394
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Eleanor Hayes",
+  "age": 46,
+  "gender": "female",
+  "country": "UK",
+  "city": "Sydney, New South Wales",
+  "occupation": "Registered Nurse (perioperative, Westmead Hospital, 4 days/week rotating shifts)",
+  "education": "Bachelor of Nursing (Western Sydney University, 2001)",
+  "capital_usd": 3217,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.18,
+  "decision_style": "Takes zero active initiative beyond automatic monthly deductions; hasn't logged into her CommSec Pocket account in 11 months",
+  "life_event": "2022年初，悉尼西区物价疯涨，Greg的高中生物教师工资和她的夜班津贴 barely cover Croydon Park联排的房贷、拉布拉多Mabel的过敏处方粮，还有每周去Burwood市集给Greg买手工有机咖啡豆的习惯。Greg建议开个极简定投账户选IAU作为小额通胀锚，因为听说护士工会的退休基金也配了一点点贵金属。Eleanor全程让Greg操作设置每月15号转60澳元（约合40USD）到IAU，设置完后完全没碰，连账单邮件都自动归档到「Investments, ignore」文件夹。截至目前账户刚好$3217。",
+  "voice_sample": "Greg, can you double-check I set that automatic thing right last time? Haven't thought about it in ages, but yeah, whatever you said was a good anchor for when Mabel's vet bills go up again probably.",
+  "_seed": "T5-DCA-PASSIVE-0025",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.03875957604032
+}

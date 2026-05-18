@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Singh",
+  "age": 49,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 4004249121,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "daily research",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "evening discussions",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly events",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": -0.29,
+  "decision_style": "Relies on his own conviction and in - depth research from GLG. Makes bold bets based on expert insights and peer discussions.",
+  "life_event": "In 2023, Ravi's startup fund had a tough year. His bets on emerging tech startups in Southeast Asia didn't pan out as expected, resulting in a significant loss of $50 million. He faced pressure from his investors, who were disappointed with the performance. Now, in 2024, he is determined to turn things around. He's been spending long hours on the GLG expert network, seeking insights on gold as a hedge. He's also been actively participating in the WhatsApp PM peer group, discussing market trends. Ravi believes that short - selling gold could be the key to making up for last year's losses and meeting his fund's targets.",
+  "voice_sample": "Last year was a disaster, but I've done my research. Gold's overvalued, and I'm going to short it big. No more following the herd, this is my call.",
+  "_seed": "T2-MID-HF-0026",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.098607194027863
+}

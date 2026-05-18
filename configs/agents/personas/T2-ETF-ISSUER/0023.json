@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago",
+  "occupation": "PM at iShares Gold IAU",
+  "education": "MBA from University of Chicago Booth School of Business",
+  "capital_usd": 13523348262,
+  "info_diet": [
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "regular check - ins",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.02,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets. Relies on AP arbitrage signals and internal trading desk insights.",
+  "life_event": "In early 2024, Harold Thompson, as the PM at iShares Gold IAU, faced a significant redemption wave. Clients redeemed approximately $500 million worth of shares within a week. This caught him off - guard as the market had been relatively stable. Harold had to quickly work with the internal trading desk to manage the outflow. The Bloomberg reports at the time showed a slight dip in gold prices, which might have triggered the redemptions. Since then, Harold has been more cautious. He's constantly monitoring AP arbitrage signals to ensure smooth operations and minimize any potential losses. The experience has left a scar, and he's determined to be better prepared for future market fluctuations.",
+  "voice_sample": "That redemption wave earlier this year was a real headache. We've got to keep a close eye on those AP signals and stay on top of things. Can't let that happen again.",
+  "_seed": "T2-ETF-ISSUER-0023",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 16.787092610029504
+}

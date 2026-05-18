@@ -1,0 +1,47 @@
+{
+  "name": "Lila Martinez",
+  "age": 36,
+  "gender": "female",
+  "country": "USA",
+  "city": "Wichita, KS",
+  "occupation": "Bookkeeper at Rustic Roasters (downtown Wichita specialty coffee roaster)",
+  "education": "Associate of Applied Science in Accounting (Wichita Area Technical College)",
+  "capital_usd": 7775,
+  "info_diet": [
+    {
+      "channel": "Discord #FOMO_Gold_West",
+      "when": "10:30-11:15 PM after closing Roasters' QuickBooks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldSashaSays, @JakesGoldClips)",
+      "when": "12-minute Honda Civic commute to Old Town",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram Wichita Local Quick Trades",
+      "when": "1:00-1:10 PM latte prep gap",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets (only flair: Gold top 10 hot)",
+      "when": "weekend lazy brunch scroll",
+      "weight": 0.18
+    },
+    {
+      "channel": "TikTok finfluencers (@CryptoNoMoreOnlyCommodities)",
+      "when": "7:15 AM oatmeal prep",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.04,
+  "decision_style": "Overanalyzes Roasters' invoices but skips gold charting; jumps at group/Discord/TikTok 'confirmed momentum' posts; sells only after Telegram panics hit 50+ messages.",
+  "life_event": "2024年5月12号晚8:47，Lila开兼职Uber送戴Rolex仿Submariner的Jake（说是芝加哥某对冲基金junior analyst实习完回WSU宿舍搬东西）去Wichita Dwight D. Eisenhower机场聊了22分钟。Jake说黄金要冲2400+，GDXJ的3x看涨是'新手友好的翻倍票'。回家她立刻加了那5个要求的信息源，跟Telegram群里拍胸脯存5万购房首付的Becky一起，24小时内从准备给2018款银色Civic换雪地胎（存了2300）里抽2150买了GDXJ 6月200看涨期权，7天后到期归零，Civic现在只换了前轮。",
+  "voice_sample": "Guys Becky just posted a screenshot of her new KOL DM in Wichita group—Sasha’s retweeting Fed pause leaks again? Wait Lila no SKIP CHARTING, wait no Becky has that 6% down payment track record… maybe $500 this time MAX MAX MAX.",
+  "_seed": "T5-FOMO-0236",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 37.597072674077936
+}

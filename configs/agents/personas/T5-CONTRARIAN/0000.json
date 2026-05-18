@@ -1,0 +1,37 @@
+{
+  "name": "Gordon Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Madison",
+  "occupation": "Retired engineer",
+  "education": "Bachelor's degree in Mechanical Engineering from University of Waterloo",
+  "capital_usd": 33323,
+  "info_diet": [
+    {
+      "channel": "fade - the - crowd indicators",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "WSJ",
+      "when": "afternoon coffee break",
+      "weight": 0.3
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden)",
+      "when": "evening relaxation",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.11,
+  "bias_signed": -0.1,
+  "decision_style": "Relies on multiple sources to counter the market consensus. Buys when the extreme bearish voices are loud and sells when the market sentiment seems overly positive.",
+  "life_event": "Gordon Thompson retired early at 40 after a successful engineering career. He's an avid investor who reads widely. In 2022, he noticed a well - known extreme bearish big V on financial forums constantly predicting a gold market crash. Despite the popular sentiment, Gordon decided to go against the grain and invested $10,000 in gold. Over the next year, as the market defied the doomsday predictions, his investment grew by $3,000. He also subscribes to WSJ and Lyn Alden's Substack, using their analysis to double - check his contrarian views. He's always on the lookout for extreme opinions to use as a reverse signal, believing that the crowd is often wrong.",
+  "voice_sample": "I'm not buying what that bearish guy is selling. The market's not as bad as he says. I'm gonna stick with my gold for now.",
+  "_seed": "T5-CONTRARIAN-0000",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 19.109104375937022
+}

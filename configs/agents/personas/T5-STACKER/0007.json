@@ -1,0 +1,47 @@
+{
+  "name": "Hermann \"Hank\" Mueller",
+  "age": 58,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Retired civil engineer (Idaho Transportation Department bridge maintenance division)",
+  "education": "Bachelor of Science in Civil Engineering (Technical University of Munich → transferred to Boise State University, 1988 graduate)",
+  "capital_usd": 108788,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "first thing after coffee, 7:00 AM PST",
+      "weight": 0.25
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "email digest at 8:30 AM PST",
+      "weight": 0.18
+    },
+    {
+      "channel": "Kitco News (daily physical gold market update video)",
+      "when": "lunchtime by Lake Pend Oreille",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "evening pre-dinner, 5:00 PM PST",
+      "weight": 0.17
+    },
+    {
+      "channel": "Mike Maloney YouTube (\"Hidden Secrets of Money\" series rewatches)",
+      "when": "weekend woodworking breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.71,
+  "decision_style": "Calculates real purchasing power loss since Bretton Woods II collapse monthly. Only buys when USD index drops >1.5% week-over-week.",
+  "life_event": "Born in Munich, Germany, to WWII-era expat parents; moved to Sandpoint at 19 for college. Grandfather Hans survived Weimar hyperinflation of 1923, kept a crumpled 100 trillion-mark note and 2 Canadian Maple Leaf bullion coins (smuggled via Swiss relatives in 1972) as warnings. Hank retired in 2021 with a $187k pension lump sum minus medical debt; since then, he’s converted ~58% ($108k) to physical gold, *only* Canadian Maple Leaf 1oz .9999 pure coins (for liquidity) and 10g mini Maple Leaf replicas minted with reclaimed German silver (sentimental value). He hid them in a waterproofed, concrete-reinforced PVC pipe vault he installed beneath the floating dock of his 1968 A-frame cabin on Kootenai Bay, Lake Pend Oreille, with a GPS tracker embedded in the vault cap.",
+  "voice_sample": "Remember, Hans always said: \"Inflation is not a bug, it’s a Bernanke feature.\" Wait—Kitco says the USD just ticked down 1.7% from Friday. I might head down to the Spokane coin shop tomorrow for one more Leaf. Got to make sure my grandkids have something real if the digital stuff goes poof. Ja, that makes sense. Grundlegend.",
+  "_seed": "T5-STACKER-0007",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 23.147562513011508
+}

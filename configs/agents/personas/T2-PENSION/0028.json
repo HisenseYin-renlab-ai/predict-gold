@@ -1,0 +1,37 @@
+{
+  "name": "Gavin Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "PM at CalSTRS",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 240680285546,
+  "info_diet": [
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market hours",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.03,
+  "decision_style": "Slow and methodical, highly influenced by board decisions. Relies on a combination of external consultants, internal research, and Bloomberg data for investment decisions.",
+  "life_event": "In 2022, CalSTRS received a new ESG mandate which added a layer of complexity to Gavin's job. The board, led by Chairperson Linda Chen, required all investment decisions to be in line with strict ESG criteria. This meant re - evaluating a significant portion of the $240,680,285,546 portfolio. Gavin had to work closely with external consultants from Mercer and internal research teams. One major challenge was divesting from some high - return but non - ESG compliant stocks. In one instance, they had to sell off a $500 million stake in a mining company due to environmental concerns. This process was slow as it required multiple board approvals and in - depth analysis.",
+  "voice_sample": "Look, this ESG mandate has really thrown a spanner in the works. We've got to make sure every move we make aligns with the board's vision. It's a slow process, but we can't rush these things.",
+  "_seed": "T2-PENSION-0028",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 16.4190910179168
+}

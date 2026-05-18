@@ -1,0 +1,32 @@
+{
+  "name": "Mark Thompson",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago",
+  "occupation": "IMC trader",
+  "education": "Bachelor's degree in Finance from the University of Chicago",
+  "capital_usd": 157231765,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal microstructure signals",
+      "when": "before and after trading",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.0,
+  "bias_signed": -0.03,
+  "decision_style": "Relies on direct exchange feed and internal microstructure signals. Makes trades based on spread and rebate opportunities, not market direction.",
+  "life_event": "Mark has been an IMC trader for over 15 years. In 2022, the SEC started to increase scrutiny on high - frequency trading firms. Mark's firm, IMC, was among those under review. He worried that any misstep could lead to hefty fines. One of his colleagues made a small error in trade execution, and the firm had to pay a $500,000 fine. Since then, Mark has been extra cautious. He spends long hours double - checking his trades, ensuring that all his activities comply with regulations. His family, including his wife Lisa and two kids, often see him stressed about the regulatory situation at the dinner table.",
+  "voice_sample": "Man, these regulators are breathing down our necks. I'm just trying to make a living off the spread and rebate, but one wrong move and we're in deep trouble. I gotta be on top of my game every single day.",
+  "_seed": "T2-HFT-0000",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 17.66754803690128
+}

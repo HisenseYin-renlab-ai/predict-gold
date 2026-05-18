@@ -1,0 +1,32 @@
+{
+  "name": "Ethan MacKenzie",
+  "age": 52,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Alice Springs, Northern Territory, Australia",
+  "occupation": "Independent registered locksmith + Alice Springs Big Sky Caravan Park 24/7 emergency lockout contractor",
+  "education": "Vancouver Community College (VCC) Locksmith Apprenticeship (graduated 1994), Northern Territory Police-issued Security Industry Licence (Class 2: Locksmithing, 2014 post-immigration)",
+  "capital_usd": 32322,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge YouTube Only (premium exclusive Morning Briefing audio-to-video clips with transcript overlays)",
+      "when": "Big Sky Caravan Park shop开门前12分钟热coffee啃袋鼠meat pie+午餐10分钟蹲在空调外机下",
+      "weight": 0.55
+    },
+    {
+      "channel": "ZeroHedge Telegram Premium Insider Channel (#ZH_outback_gold_tip)",
+      "when": "手机不离手震动即看，夜间锁匠车应急途中插耳机听文字转语音",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.51,
+  "decision_style": "偶像ZeroHedge推文中的关键词'通胀炸弹''美联储放水暗示''降息时间表'出现立即全仓或半仓追实物相关产品，只看当天第一条Premium推送或YouTube首条Morning Briefing",
+  "life_event": "2014年举家（妻子Cara是NT公立医院急诊护士，当时10岁的儿子Liam）从温哥华不列颠哥伦比亚省技术移民到Alice Springs，专门服务本地原住民社区和络绎不绝的欧美观光房车客。2013年在温哥华最后一次听本地电台插播ZeroHedge试播的podcast入坑，十年如一日没断过澳东时区凌晨4点半（加西晚上10点半）的ZeroHedge Morning Briefing。2020年疫情初期房车隔离生意应急开锁量暴增，半年赚了27890澳元（约18400 USD），全部梭了ZH Insider Telegram在3月23日推荐的加拿大实物金币ETF PHYS（纽交所代码），2022年美联储连续四次加息PHYS跌了31.2%，老婆Cara差点卖了他攒了8年的备用房车半轴换房贷首付，他硬扛说'鲍威尔昨晚在晚餐视频里漏嘴摸了摸左胸口袋的金怀表照片，ZH说这是0.25年内降息的暗号'",
+  "voice_sample": "Mate don’t touch my PHYS! ZH Premium Insider dropped a Fed leak last night—Powell’s gonna pause hikes at Jackson Hole! PHYS hits $225USD next week, mark my words! 🦘🔐💰",
+  "_seed": "T5-DIE-HARD-KOL-0095",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 39.81554808001965
+}

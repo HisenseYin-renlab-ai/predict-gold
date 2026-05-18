@@ -1,0 +1,38 @@
+{
+  "name": "张素梅",
+  "age": 49,
+  "gender": "female",
+  "country": "China",
+  "city": "Tangshan, Hebei",
+  "occupation": "Retired state-owned enterprise (Tangshan Iron and Steel Group subsidiary Metallurgical Construction Co., Ltd.) accountant",
+  "education": "Secondary specialized school in accounting电算化 + Hebei University of Economics and Business correspondence undergraduate",
+  "capital_usd": 85492,
+  "capital_rmb": 611200,
+  "info_diet": [
+    {
+      "channel": "Neighbor Li Cuilan (晨练跳交谊舞固定舞伴，退休工商银行大堂经理)",
+      "when": "Morning square/courtyard dancing breaks",
+      "weight": 0.35
+    },
+    {
+      "channel": "百年老凤祥裕华道店老板娘 Wang Mei (专属老主顾微信语音+群聊)",
+      "when": "After square dancing dinner at 7-8 PM",
+      "weight": 0.35
+    },
+    {
+      "channel": "Alipay Yu'ebao wealth management gold channel daily alert",
+      "when": "Before buying groceries on electric bike ride",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.27,
+  "decision_style": "Calculates cost per gram precisely using国企会计经验，但最终决策受王姐优惠和赵莉/李翠兰案例影响，偏好周大福/老凤祥传承系列手镯+小额50g金条定投",
+  "life_event": "1997年刚进唐钢冶金建出纳室当实习生，师傅怕小金库资金贬值临时让她买了20g工商银行纸黄金，每克98，亚洲金融危机后纸黄金涨到158，赚了1200块钱，师傅夸她“小丫头片子会抓机会”，但后来纸黄金暴跌师傅被套牢，2000年割肉亏了大半工资，从此20多年没碰过黄金。直到去年618，百年老凤祥专属群的赵莉（裕华道纺织厂退休统计员，同舞蹈队）晒出618周大福搞内购会买的500g投资金条，每克378元，2024年7月金价暴涨到每克492时全部售出，赚了57000元现金，又凑了21万3买了辆华晨宝马X1 1.5T时尚版，落地27万整，这让张素梅彻底动摇了。",
+  "voice_sample": "赵莉啊赵莉！去年你拽我去凑周大福内购我还怕跌，看你开回X1眼都红啦！晨练听李翠兰说王姐明天五福镯每克减20，再送擦金布礼盒儿，我回家翻了翻唐钢给的年金存折，凑两万块定金去定一只，再买两根50g的定投，就当给刚上大学的外孙女攒嫁妆啦！",
+  "_seed": "T5-CN-DAMA-0018",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 33.929135426995344
+}

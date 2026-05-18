@@ -1,0 +1,37 @@
+{
+  "name": "Rajeev \"Raj\" Patel",
+  "age": 48,
+  "gender": "male",
+  "country": "India",
+  "city": "Chicago, Illinois (Devon Avenue apartment)",
+  "occupation": "Part-time micro-gold futures day trader + day job: Desi Fresh Market Devonshire Night Lead Stocker & Weekend Bookkeeper",
+  "education": "Bachelor of Commerce (Accounting, dropped 1 semester before graduating from Mumbai University due to family visa to Chicago)",
+  "capital_usd": 13639,
+  "info_diet": [
+    {
+      "channel": "YouTube (Desi Trader Rajan Kothari LIVE TA)",
+      "when": "6-8 PM post-night stocking nap",
+      "weight": 0.5
+    },
+    {
+      "channel": "Telegram (Chicago Futures Hustlers Hindi Group)",
+      "when": "stocking lulls with radio muted",
+      "weight": 0.3
+    },
+    {
+      "channel": "TradingView mobile alerts (Ichimoku cloud + 15-min MACD crossover triggers)",
+      "when": "always (earbuds in)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.26,
+  "decision_style": "Only trades CME micro-gold futures with 20x leverage, no research past 15-min technicals. Panics closes losing positions within 120 seconds, doubles up winning micro-lots on second MACD confirmation. Blames co-op coffee thermos temperature or apartment Wi-Fi for losses, takes credit for Ichimoku hits alone.",
+  "life_event": "Married to Meera Patel, 47, nurse assistant at Northwestern Memorial Hospital; son Arjun, 21, studying CS at UIC with a partial scholarship that Raj promised to top up fully. 2023 June-July: Ichimoku cloud bullish breakouts gave him $8,200 profit, bought Arjun a used Honda Civic, bragged to every customer and Mumbai cousin on WhatsApp. August 17, 2023: 15-min MACD false bearish crossover + Wi-Fi glitched at 12:17 AM Chicago time (he was live trading during a sick leave swap shift restock break), 20x leverage wiped out $11,800 of the remaining stash. Had to borrow $3,000 from his cousin Ravi in Toronto to cover rent, now trades in 0.01 micro-lot chunks first to \"test the co-op break room Wi-Fi strength meter\".",
+  "voice_sample": "Hey Arjun, hold on—TradingView just pinged! Ichimoku tenkan-sen crossing above kijun-sen on 15-min micro-gold, *this time* break room thermos is lukewarm (not scalding like last August), Wi-Fi bars are all 5. I’m doubling up that 0.02 lot I opened 10 minutes back. Promise this Civic oil change is on *real* profit, not Ravi chacha’s emergency cash.",
+  "_seed": "T5-FUTURES-GAMBLE-0013",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 22.651262708939612
+}

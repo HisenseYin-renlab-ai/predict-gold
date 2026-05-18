@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 48,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from INSEAD",
+  "capital_usd": 238519685,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "while analyzing market data",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.4,
+  "decision_style": "Relies on his own market analysis and conviction. Makes bold investment decisions based on in - depth research and long - term market trends.",
+  "life_event": "In 2023, Ravi Singh left Bridgewater to start his own boutique macro fund in Zurich. He took with him a capital of $238,519,685. His first major investment was in gold, based on his analysis of global economic trends. He believed that inflationary pressures and geopolitical tensions would drive up the price of gold. However, in the first six months, the gold market was volatile, and he saw a loss of $12 million. His investors were getting nervous, but Ravi stuck to his guns. He continued to research and fine - tune his investment strategy. By the end of 2024, the gold market started to turn around, and his fund began to see significant gains. He is now focused on building a long - term track record for his new fund.",
+  "voice_sample": "Look, I know the first few months were tough, but I had conviction in my analysis. The market is starting to prove me right. We're in this for the long haul, and I'm confident we'll achieve great returns.",
+  "_seed": "T2-MID-HF-0016",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 20.404878855100833
+}

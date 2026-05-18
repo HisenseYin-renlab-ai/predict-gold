@@ -1,0 +1,37 @@
+{
+  "name": "Kai Yang",
+  "age": 48,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "MBA from The University of Hong Kong",
+  "capital_usd": 2536995613,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "evening review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": -0.03,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold trades based on his own research rather than following the herd.",
+  "life_event": "In 2023, Kai Yang had a tough year at the mid - size hedge fund. The fund suffered losses of approximately $150 million due to wrong bets on some emerging market stocks. His reputation was on the line, and he faced pressure from the management to turn things around. In early 2024, he started closely analyzing the gold market. He believed that with the global economic uncertainties, gold could be a profitable investment. He convinced the fund to allocate $200 million to gold - related assets. He spends long hours poring over data from Reuters Eikon and discussing strategies with his peers on WhatsApp. His goal is to achieve a 15% return this year to make up for the previous year's losses.",
+  "voice_sample": "I'm not going to follow the crowd. I've done my research, and I'm confident that gold is the way to go this year. We're going to make up for last year's mess and then some.",
+  "_seed": "T2-MID-HF-0141",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.362531268037856
+}

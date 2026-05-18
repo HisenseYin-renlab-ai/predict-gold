@@ -1,0 +1,47 @@
+{
+  "name": "Richard Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at Edelweiss",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 480777770,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research",
+      "when": "bi - weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ",
+      "when": "evening",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.17,
+  "decision_style": "Makes decisions based on in - depth research and client needs. Prefers long - term stable investments.",
+  "life_event": "In 2022, Richard witnessed a significant family office consolidation trend among his ultra - high - net - worth clients. One of his major clients, the Smith family office, merged with another large family office. As a result, the new entity had a strong demand for gold in their portfolio. Richard, based on his conservative approach and the client's needs, decided to allocate an additional $10 million to gold. In 2023, during a quarterly review, the client was extremely satisfied with the performance of the gold investment, which had grown by 15%. This success led Richard to further increase the gold allocation for more clients with similar demands, aiming for long - term stability and growth in their portfolios.",
+  "voice_sample": "Based on our research and client needs, I think increasing the gold allocation is a prudent move. We've seen great results with the Smith family office, and I believe it'll benefit other clients as well.",
+  "_seed": "T2-PRIVATE-BANK-0015",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 21.789621387957595
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Oliver \"Ollie\" Carter",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Manchester, UK",
+  "occupation": "Licensed independent plumber (UK-based, self-employed sole trader)",
+  "education": "Level 3 NVQ Diploma in Plumbing and Heating (City of Manchester College)",
+  "capital_usd": 15698,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, even mid-job fixing boiler",
+      "weight": 0.45
+    },
+    {
+      "channel": "TikTok finfluencers (@UKFinanceBabe)",
+      "when": "tea breaks at job sites or dinner with wife",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@millennialmoneymoves_uk)",
+      "when": "toilet breaks or scrolling before bed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": -0.06,
+  "decision_style": "Watches 10-second clips mid-shift, trades immediately Robinhood pushes volatility alerts, no research beyond liking a influencer's accent or meme",
+  "life_event": "Ollie and wife Chloe (29, nurse assistant at Manchester Royal Infirmary) got married in July 2023, Chloe tested positive for twins in March 2024. Ollie was already stressed about covering UK nursery fees (£1,200/month per child) plus student loans (£7,800 remaining from NVQ), so he scrolled TikTok nonstop for 'quick, low-effort baby funds'. In April 2024, @UKFinanceBabe posted a 12-second clip saying 'Gold dips $30 = twin baby hack! Buy GLD 2-week calls, make £2k in days'. He emptied his emergency savings (£3,100, ~$3,840) on that day's Robinhood push, lost 87% ($3,341) in 36 hours when gold rebounded slightly but volatility collapsed. He hasn't told Chloe yet, hides his Robinhood notifications behind his work email app.",
+  "voice_sample": "Oi, mate, Robinhood just pinged me gold's down £18! UKFinanceBabe said this dip's a 'twin-size steal' — I'm slamming in another £500 right after I tighten this leaking pipe elbow! Chloe can't know, though, she's been nesting nonstop with those expensive organic muslin cloths...",
+  "_seed": "T5-FOMO-0031",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.443475486012176
+}

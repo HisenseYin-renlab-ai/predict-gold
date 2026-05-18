@@ -1,0 +1,37 @@
+{
+  "name": "Bryan Li",
+  "age": 51,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Miami",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 4888818945,
+  "info_diet": [
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "during conferences",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "in spare time",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.27,
+  "decision_style": "Relies on his own analysis and conviction. Trades boldly based on his gold thesis.",
+  "life_event": "In 2023, Bryan Li, an ex - prop trader, established his own mid - size hedge fund in Miami. One of his big anchor LPs, Mr. Chen, recently demanded a detailed gold thesis. Bryan has been confident in the gold market, believing that geopolitical tensions and inflationary pressures will drive up gold prices. He had previously invested a significant portion, about $800 million, of the fund's capital in gold - related assets. However, Mr. Chen is skeptical and wants hard evidence. Bryan is under pressure as losing Mr. Chen's investment could mean a loss of around $500 million. He is now working day and night to refine his thesis, gathering data from Reuters Eikon and engaging in discussions on Twitter macro circles to strengthen his case.",
+  "voice_sample": "Look, I'm telling you, gold is the way to go. I've done my research, and the data supports my view. Mr. Chen, just trust me on this one. We'll make a fortune with gold.",
+  "_seed": "T2-MID-HF-0010",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.78747806197498
+}

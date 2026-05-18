@@ -1,0 +1,42 @@
+{
+  "name": "Landon Miller",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Construction laborer (residential framing crew)",
+  "education": "High school diploma (Central High School Knoxville, 2019)",
+  "capital_usd": 28094,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@BearMarketGoldRush specifically)",
+      "when": "lunch breaks in framing tent, sipping sweet tea from a mason jar",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets #gold_bears subchannel",
+      "when": "evenings lying on the fold-out couch of his 2017 Jayco Jay Flight trailer",
+      "weight": 0.28
+    },
+    {
+      "channel": "YouTube gold channels (Cash Crashers Bearish Gold Report)",
+      "when": "30 mins early to construction site, scrolling on 13-inch cracked iPad Pro gifted by ex-wife’s dad",
+      "weight": 0.22
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "pocket alerts while nailing studs or taking quick bathroom runs",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": -0.14,
+  "decision_style": "Bets big after Twitter hashtag trends or WSB DD gains 500+ upvotes. Doesn’t use stop-losses, thinks it’s 'for pussies'.",
+  "life_event": "Landon刚在2024年6月和高中就在一起的Kayla离婚，法院判每月给2岁女儿Lila Miller $920抚养费，他目前每周在Knoxville郊区盖三层联排别墅能赚约$1,900。前阵子工地同事Jake（架墙板的墨西哥裔？不对，田纳西常用共事名比如Tanner）Tanner Jackson转发r/WallStreetBets一篇#gold_bears的置顶DD，作者晒出美联储点阵图预测2025年加息三次的截图，还有GLD期权做空赚12倍的交割单，当晚Landon就在Robinhood押了$11,200买GLD 2024年12月170美元的看跌期权。两周后金价涨破2150，期权价值只剩$1,870，他把剩下的砸在NUGT反向杠杆ETF上赌暴跌，结果又跌了$4,200，现在账户还剩$22,024，拖车房租下月到期还有$850缺口，Lila的生日派对用品还没买。",
+  "voice_sample": "Tanner sent me that WSB DD last week, Fed gonna hike HARD again this winter — gold’s gonna CRATER to 1600 easy. Robinhood just hit me with a NUGT dip alert, gonna throw $3k more to cover the rent and Lila’s princess castle bounce house.",
+  "_seed": "T5-FOMO-0066",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.07961456303019
+}

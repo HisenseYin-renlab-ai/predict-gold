@@ -1,0 +1,32 @@
+{
+  "name": "Larry Mays",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Owensboro, Kentucky",
+  "occupation": "Owner of Larry's Hickory Pulled & Smoked BBQ",
+  "education": "GED (Daviess County Adult Education, 1996)",
+  "capital_usd": 5319,
+  "info_diet": [
+    {
+      "channel": "Tommy's 'Golden Owls Only' WhatsApp group",
+      "when": "smoking prep lulls",
+      "weight": 0.55
+    },
+    {
+      "channel": "Leo Chen's 'Global Gold Pulse (Owensboro Chapter)' WeChat group",
+      "when": "closing cleanup scroll",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.2,
+  "decision_style": "Sees 'insider' screenshots/text as holy grail, skips all news beyond group mentions, acts same-day",
+  "life_event": "2024年初肯塔基州暴雨淹了Larry常用的Paducah BBQ酱厂3周，他临时换贵的供应商亏了$8200，凑凑餐厅备用金和儿子送的父亲节零头剩$5319。4月初姐夫Tommy（Owensboro First Federal Credit Union的夜班保安，假装懂期货风控）拉他进两个群，群友Leo Chen是附近亚洲超市兼职、Tommy同事的中国五金店表弟，发了个模糊的『汇丰金库搬运』TikTok录屏（香港新闻旧片段剪的），说4月17号前金价必涨22%。Larry当天下午关店2小时凑够钱。",
+  "voice_sample": "Y'all lock your coolers tight, don't nobody touch the last hickory logs! Tommy and Leo texted—17号前 gold gonna pop HARD. I dumped every extra cent this mornin', even skipped the new meat slicer blade.",
+  "_seed": "T5-RUMOR-BELIEVER-0030",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 31.55865375592839
+}

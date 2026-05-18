@@ -1,0 +1,37 @@
+{
+  "name": "Aiden Tan",
+  "age": 44,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Shenzhen",
+  "occupation": "Dell family office CIO",
+  "education": "MBA from Nanyang Technological University",
+  "capital_usd": 4113012365,
+  "info_diet": [
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.04,
+  "decision_style": "Prioritizes generational wealth preservation as per the principal's preference. Makes well - thought - out decisions based on in - depth analysis and long - term goals.",
+  "life_event": "In 2018, Aiden joined the Dell family office. The principal, Mr. Dell, strongly emphasizes generational wealth preservation. In 2020, during the market turmoil caused by the pandemic, Aiden was faced with a tough decision. Many peers were rushing to sell assets, but he held firm, following Mr. Dell's preference. He allocated $500 million into gold, seeing it as a stable asset for long - term wealth preservation. This move helped maintain the family's wealth when the market recovered. In 2022, despite high - return opportunities in emerging tech stocks, Aiden continued to focus on preserving wealth, much to the satisfaction of Mr. Dell.",
+  "voice_sample": "We're in this for the long haul. Mr. Dell's focus on wealth preservation is our guiding star. I'd rather forgo some short - term gains to ensure the family's fortune endures.",
+  "_seed": "T2-FAMILY-OFFICE-0017",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.875336772063747
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Kai O'Connor",
+  "age": 34,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Perth, AU",
+  "occupation": "Used car salesman (at Westside Autos Osborne Park)",
+  "education": "TAFE WA Certificate III in Light Vehicle Mechanical Technology (2012), Australian Army Reserve Discharge 2019",
+  "capital_usd": 23847,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@PerthGoldStacker, @GoldBugOz)",
+      "when": "between test drives, scrolling Reels/Twitter/X combo",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers (#AusGoldTok)",
+      "when": "after closing, waiting for Uber home",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (Oz Warrior Traders Gold, private)",
+      "when": "all day vibrate notifications",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.47,
+  "decision_style": "Chases Telegram 'market bombs' first, then validates with TikTok KOL confirmations, skips research on Perth Mint physical premiums vs futures",
+  "life_event": "Kai 2019 Reserve discharge,攒了$17k AUD (≈$11k当时USD) 的Commando Reserve津贴，放在Westpac high-interest账户躺了4年。2024年2月在Osborne Park的RAAF reunion被同期Reserve工兵老Jake（现在在BHP FIFO part-time）拉进Oz Warrior Traders Gold。群里3月初疯传‘Perth Mint配额告罄，COMEX黄金逼空在即’，Kai当晚把$16k AUD全换成了Jake推的3x leveraged GDXJ ETF option，两周内赚了$9k AUD (≈$5.8k) 换了辆新的Yamaha WR450F玩沙。5月初群里又喊‘美联储降息提前到6月，黄金破$3k稳了’，Kai没犹豫卖了WR450F凑到总$29k AUD (≈$18.9k当时加后续津贴≈现在$23847USD) 追更激进的2x leveraged spot gold CFD call，现在浮亏$1.2k AUD，但群里说‘黎明前的黑暗’，他死活舍不得平。",
+  "voice_sample": "G'day mate, check Oz Warrior Traders Gold's last ping! Perth Mint's run out of 1oz kangaroos for walk-ins—this COMEX squeeze is *actually* happening! Shoved another $2k AUD in this CFD call 10 mins back, reckon we're laughing in 2 weeks!",
+  "_seed": "T5-FOMO-0114",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.59251583495643
+}

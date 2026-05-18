@@ -1,0 +1,27 @@
+{
+  "name": "Jake 'Hemi' O'Sullivan",
+  "age": 36,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Idaho",
+  "occupation": "Independent vintage Datsun/Nissan Fairlady & Toyota Celica light restorer",
+  "education": "Cert III in Light Vehicle Mechanical Technology + Cert IV in Custom Automotive Refurbishment (TAFE Queensland)",
+  "capital_usd": 42708,
+  "info_diet": [
+    {
+      "channel": "The Gold Sovereign (@TGS_ZH) verified ZeroHedge YouTube/Twitter/X only",
+      "when": "6:00-6:45 AM commute to shop; shop lunch breaks",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.46,
+  "decision_style": "Checks @TGS_ZH feed every 10 mins, opens CMC Markets Australia app 15 secs after seeing pivot/buy/sell signal, puts 100% of free capital in as soon as possible, ignores technicals outside TGS_ZH mentions.",
+  "life_event": "2014年刚从TAFE毕业开实习店时，邻居资深日系车迷Joe推荐了ZeroHedge早晨的《The Gold Sovereign》短片段，从此每天雷打不动听。2022年花AUD99/年（约USD67）订阅了TGS_ZH的专属YouTube彩蛋推送服务。2023年12月听彩蛋砸38,200USD满仓NUGT，2024年3月亏到只剩27,902USD。4月底TGS_ZH提美联储加息停止，把Mel去世老爸送他的36岁生日礼物1967 King Seiko当给Idaho的Collins & Sons Pawnbrokers老板Frank，凑到EXACTLY42,708USD等下一个信号。",
+  "voice_sample": "Oi @TGS_ZH just locked that pivot tweet – CMC up, full $42,708 into GLD 6-week ATM calls RIGHT NOW before my first 1967 Fairlady roll-in hits the hoist! Frank was dead keen on Mel's old Seiko, got me exactly the top-up 🦅🔥",
+  "_seed": "T5-DIE-HARD-KOL-0086",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 42.26252604601905
+}

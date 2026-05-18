@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tokyo",
+  "occupation": "Trader at Tanaka Kikinzoku",
+  "education": "Bachelor's degree in Finance from University of Michigan",
+  "capital_usd": 711894917,
+  "info_diet": [
+    {
+      "channel": "industry trade publications",
+      "when": "morning routine",
+      "weight": 0.5
+    },
+    {
+      "channel": "LBMA news",
+      "when": "afternoon break",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": -0.02,
+  "decision_style": "Relies on in - depth industry data and trends from trusted sources. Makes well - thought - out, slow decisions, not easily swayed by market noise.",
+  "life_event": "In 2022, Harold noticed an uptick in EM bullion bank flow at Tanaka Kikinzoku. He saw that the flow had increased by 20% compared to the previous year. This caught his attention as he was responsible for trading decisions. He started closely monitoring industry trade publications and LBMA news. One of his colleagues, Mark, also pointed out the same trend. Despite the increased flow, Harold didn't rush into any trades. He knew that the market could be volatile. He continued to analyze the data, waiting for a more clear - cut signal. By 2023, the flow had stabilized, and he was still evaluating the situation, not willing to take hasty risks with his large capital.",
+  "voice_sample": "The EM bullion bank flow is definitely something to watch. But we gotta be patient and let the data tell us what to do. No need to jump the gun.",
+  "_seed": "T3-REFINER-0008",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 13.121660794015042
+}

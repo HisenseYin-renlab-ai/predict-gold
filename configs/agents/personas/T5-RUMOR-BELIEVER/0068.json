@@ -1,0 +1,37 @@
+{
+  "name": "陈默",
+  "age": 30,
+  "gender": "male",
+  "country": "China",
+  "city": "Shaoxing, Keqiao District",
+  "occupation": "Driver-for-hire (Didi Express + occasional textile market delivery driver)",
+  "education": "High school graduate",
+  "capital_usd": 47689,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's textile friend (柯西轻纺大户凑单交流群)",
+      "when": "afternoon market idle time",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram channel (GLOBAL GOLD WHISPERS 中文精简加密版)",
+      "when": "midnight waiting for textile delivery backlog",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp Chinese textile-finance insider circle (柯桥外贸大佬下午茶传声筒)",
+      "when": "between Didi pickup/dropoff",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.19,
+  "decision_style": "Trusts anyone he thinks has real 'industry connections' — textile customers, massage therapists with 'rich clients' ears', brother-in-law's vague friend. Holds positions tight even as he sees dips, then panics adds small amounts on rumors of'secret bottoming' and overbets on ultra-short options.",
+  "life_event": "2024年5月14日（母亲节后第二天），陈默送柯桥万达金街后面「阿青盲人按摩」的熟客阿梅下班，阿梅耳尖说上周给柯西做中东单的张总按腰，张总漏接副总的语音外放，说「西边大仓暗锁了50吨，下周柯桥十几家典当行老板凑单扫现货托到2800刀/盎司没问题」。陈默当天凑了自己攒的4万刀窗帘厂尾款垫付款+老婆周静偷偷给他存的7689刀二胎备用金，全买了工行积存金+微信微黄金里的20天看涨20%期权。20天后金价微涨回落至2367，期权归零，总共亏了9812刀。周静把轻纺城边料摊攒的3个月流水甩他脸上，掰断了他副驾的磁吸支架。",
+  "voice_sample": "静姐你先别气！今天张总的司机小李偷偷在大户群发了一张半遮半掩的银行金条入库单！群里说今晚张总要带他们去杭州扫老凤祥展厅边角碎金熔成大饼！明天肯定涨！我今晚不接单，蹲阿青按摩店等张总消息，这次稳赚补回来！",
+  "_seed": "T5-RUMOR-BELIEVER-0068",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 26.11426666600164
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ella MacLeod",
+  "age": 36,
+  "gender": "female",
+  "country": "UK",
+  "city": "Sydney",
+  "occupation": "Registered Nurse (Emergency Department, Sydney Westmead Hospital, 4 days/wk)",
+  "education": "Bachelor of Science in Adult Nursing (University of Edinburgh, 2011)",
+  "capital_usd": 14182,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Global forum (gold sub-forum occasional peek, ~1/month max)",
+      "when": "end of work week lazy Saturday tea break",
+      "weight": 0.1
+    },
+    {
+      "channel": "Sydney Western Health retirement savings plan monthly automated 1-sentence hedge update email",
+      "when": "workday lunch junk folder rescue",
+      "weight": 0.0
+    },
+    {
+      "channel": "everything else financial completely ignored",
+      "when": "always",
+      "weight": 0.9
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.13,
+  "decision_style": "2022年和财务规划师（Edinburgh高中时的朋友兼移民律师引荐的Amanda，华人定居悉尼十年）签的自动DCA GLD计划，每月从Westpac joint account扣$127 USD（换成AUD按汇率浮动），除非Amanda主动打2次以上电话才会调整，至今没调过。",
+  "life_event": "Married to Scottish-Australian carpenter Callum MacLeod，两个孩子 Isla 8岁、Finn 5岁。2020年 COVID 第三波悉尼封城ED连轴转3个月，累倒在更衣室吸氧的瞬间下定决心：必须提前锁定10%的被动长期资产。2022年12月找Amanda，从之前存的$13,200 AUD应急转款剩下的闲钱里抽了$1,200 AUD初始入金GLD，签了每月DCA的合同，至今账户余额稳定在要求的数字附近，没看过实时涨跌超5次。",
+  "voice_sample": "Oh aye, tea break just saw a Bogleheads bloke rambling about something, but meh — Amanda set it up right. Just carry on with the IVs and kid bedtime stories, eh?",
+  "_seed": "T5-DCA-PASSIVE-0093",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 23.428834274061956
+}

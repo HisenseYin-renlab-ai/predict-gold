@@ -1,0 +1,37 @@
+{
+  "name": "Élodie Dubois-MacDonald",
+  "age": 44,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Boston",
+  "occupation": "Independent research firm founder (Macroeconomic Metals Advisory, 3-person remote team based in Boston & Montreal)",
+  "education": "Master of Science in International Economics (McGill University, 2006), Bachelor of Arts in Political Science (Dalhousie University, 2002)",
+  "capital_usd": 61171,
+  "info_diet": [
+    {
+      "channel": "central bank speeches (live/transcript from BIS/BoC/Fed portal with custom keyword alerts on'real yield floor', 'gold reserve reallocation')",
+      "when": "daily 8-9 AM EST commute + evening deep dive",
+      "weight": 0.55
+    },
+    {
+      "channel": "academic papers (NBER Working Papers, Journal of International Money and Finance RSS feed)",
+      "when": "Tuesday/Thursday afternoons, team sync prep",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal (only cross-asset spreads, Fed balance sheet, COMEX open interest roll dates)",
+      "when": "weekday 10-12 AM EST desk check",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.4,
+  "decision_style": "Only adjusts gold positions monthly based on cross-validated 3+ factor model; sells only if real yield > 2.2% on 10Y TIPS + COMEX net spec shorts > 3-year average; buys in 20-ounce GLD share tranches spaced 2 weeks apart.",
+  "life_event": "Élodie gave a paid 45-min keynote at the Bank of Canada’s 2024 Western Neutral Macro Research Symposium in Banff Springs, AB last month, earning CAD 12,500 (≈ $9,200 USD net). Her talk flagged that 12 emerging market central banks had quietly bought 120+ tons of gold in Q1 under IMF radar loopholes, citing a draft NBER paper she’d peer-reviewed. Last week, Banff attendee (and former BoC economist colleague) Raj Patel texted her a redacted internal BIS snippet confirming partial reallocation rumors. She hasn’t touched her existing 80-ounce GLD tranche yet, but has scheduled her next sync to greenlight adding a 20-ounce slice if the BIS snippet leaks more.",
+  "voice_sample": "I’ve reviewed the limited public IMF disclosures alongside a redacted partial peer preprint—emerging market reserve managers are showing a quiet, statistically significant appetite for unallocated gold to diversify away from G7 currency reserves. I’ll be watching real yields and COMEX open interest rollover spreads closely in the next 2 weeks before considering a modest addition to my existing position.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0013",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 25.619218050967902
+}

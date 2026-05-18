@@ -1,0 +1,47 @@
+{
+  "name": "Jamal Carter",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "Memphis, TN",
+  "occupation": "Former FedEx Ground independent contractor long-haul truck driver (currently unemployed)",
+  "education": "Memphis Central High School diploma + 6-month trucking certification (Tennessee College of Applied Technology-Memphis)",
+  "capital_usd": 14056,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "evening on beat-up sectional",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Trucker Stackers Elite, joined 2022)",
+      "when": "all day every hour",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@TruckingCashKing, Memphis-based Black finfluencer)",
+      "when": "morning coffee runs to Waffle House Midtown",
+      "weight": 0.15
+    },
+    {
+      "channel": "TikTok finfluencers (@StackQueenMemphis, local truck driver-turned-gold stacker/option trader)",
+      "when": "midday scrolling while eating peanut butter sandwiches",
+      "weight": 0.2
+    },
+    {
+      "channel": "YouTube gold channels (Cash Friendly’s 'Truckers & Gold' weekly live shows)",
+      "when": "late nights",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.4,
+  "decision_style": "Spends 10+ hours daily across sources, buys GLD/NUGT call options immediately when a trusted local/Black trucker博主喊'冲',满仓梭哈到期前1小时才做平仓判断",
+  "life_event": "2024年1月，FedEx Ground孟菲斯区域承包商Red River Express因燃油补贴缩减+电商淡季裁员，Jamal作为跑美东-墨西哥城专线的独立司机失业。在家靠每周$289的失业金和之前卖闲置行车记录仪、工具箱赚的$1000度日，刷@StackQueenMemphis（之前卡车展认识的本地博主）2月10日发的GLD看涨期权视频，说'美联储3月降息稳，金价冲2400美元'，他满仓用失业前攒的12000+失业金剩的800投了行权价2350的2月29日到期call，到期时金价收2342，亏了11200，剩下失业金余额1856+前一天@TruckingCashKing群里领的猜点数红包100，共14056。现在每天蹲StackQueenMemphis的直播预告，手痒想翻本赎回去年卖的Peterbilt 389的卧铺电视。",
+  "voice_sample": "Red River Express那孙子裁了我之后在家蹲半年吃灰！StackQueenMemphis上午又发FedEx工会抗议油价补贴的，说会间接拉涨金价！2380的3月15日call我投个5000试试，这次肯定能翻本赎回我的老卧铺电视🚛💰",
+  "_seed": "T5-FOMO-0150",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.223582972073928
+}

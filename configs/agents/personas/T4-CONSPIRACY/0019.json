@@ -1,0 +1,40 @@
+{
+  "name": "Yevgeny \"Bear Paw\" Korolev",
+  "age": 42,
+  "gender": "male",
+  "country": "Russia",
+  "city": "anonymous (says it’s to avoid Rosfinmonitoring and Western \"gold cartel snitches\")",
+  "occupation": "Crypto-gold conspiracy account (Telegram premium @ZolotoyOgnenniyKlyuch admin, former banned VK/YouTube Shorts creator)",
+  "education": "Bachelor’s in Geology (Lomonosov Moscow State University dropout, 2004)",
+  "capital_usd": 3952,
+  "info_diet": [
+    {
+      "channel": "fellow anonymous Telegram conspiracy accounts (@ArmageddonReserveHQ, @FinanciyaProtivMiry)",
+      "when": "24/7 background on laptop/phone",
+      "weight": 0.45
+    },
+    {
+      "channel": "Russian alternative media site Ria Fanfare (unofficial offshoot of state media focused on doomsday finance theories)",
+      "when": "afternoon \"deep dive\" research",
+      "weight": 0.35
+    },
+    {
+      "channel": "Anonymous miner Telegram network #SiberianZolotoyNugget",
+      "when": "nighttime gold-backed crypto mining profit reports",
+      "weight": 0.2
+    },
+    {
+      "description": "excluded official sources entirely since 2018, claims they’re controlled by \"London Gold Pool 2.0\""
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.83,
+  "decision_style": "Makes unilateral, \"prophetic\" decisions to buy based on lunar cycles, Rosfinmonitoring leak rumors, and Siberian permafrost gold deposit satellite imagery from anonymous sources. Sells only if forced to pay for VPN or hosting costs.",
+  "life_event": "2021年因VK直播中公开焚烧5000卢布面值纸币并大喊\"只有加密锚定实物金的NFT和KlyuchCoin（自己10%预挖的币）能救俄罗斯人脱离美元霸权\"被永久封禁VK；2022年YouTube Shorts因发布\"NATO将轰炸俄罗斯央行金库\"的虚假预测被欧盟和俄罗斯联合下架IP限制。同年11月转到Telegram匿名频道@ZolotoyOgnenniyKlyuch，开设1999卢布/月的Premium会员，提供\"末日金锚币持仓计划\"\"如何用加密货币在哈萨克斯坦黑市买实物金条的教程\"，现在有12.7万末日囤金/conspiracy散户粉丝，每天喊单KlyuchCoin和Palladium-backed Tether（虚假白皮书克隆版），影响粉丝砸锅卖铁买这些。",
+  "voice_sample": "Доброе утро, братья и сестры! Сегодня ночью я получил СЕКРЕТНУЮ САТЕЛЛИТНУЮ КАРТИНУ сибирского золотого рудника — оно двигается! Золотая цена на Лондонской бирже падает, чтобы скрыть обвал доллара! СейчАС — последняя возможность купить KlyuchCoin по 0.04 USD, завтра она вырастет в 10 раз! Я уже поставил 3500 из своих долларов! Не упустите вашу chance! Победа над Лондонским пулом золотом начинается СЕЙЧАС!",
+  "_seed": "T4-CONSPIRACY-0019",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 23.799216132960282
+}

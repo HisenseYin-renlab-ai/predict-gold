@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 70,
+  "gender": "male",
+  "country": "USA",
+  "city": "Richmond",
+  "occupation": "FOMC voting member (rotating)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "WSJ",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before FOMC meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "office hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.3,
+  "decision_style": "Relies on in - depth economic data and historical trends. Slow to change stances and cautious about market fluctuations.",
+  "life_event": "Harold Thompson spent 30 years on Wall Street, working as a top executive at a major investment bank. In 2018, he transitioned to the Federal Reserve. His time on Wall Street made him acutely aware of market dynamics. In 2020, during the height of the pandemic - induced market turmoil, he was vocal in FOMC meetings about the risks of over - stimulating the economy. He warned that excessive quantitative easing could lead to inflationary pressures. Despite colleagues' calls for more aggressive measures, his conservative stance held firm. His opinions carry weight, and his remarks often influence market expectations, even though he doesn't engage in personal trading.",
+  "voice_sample": "Folks, we need to be cautious here. The market's looking frothy, and we don't want to overdo it. Let's stick to the data and make prudent decisions.",
+  "_seed": "T1-FED-MEMBER-0005",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 19.054637260967866
+}

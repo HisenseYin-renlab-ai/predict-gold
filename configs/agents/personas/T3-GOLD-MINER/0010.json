@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Fuzhou, China",
+  "occupation": "CFO at Barrick Gold",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 11531008052,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "morning reading",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": -0.07,
+  "decision_style": "Relies on internal data and in - depth market analysis. Makes decisions based on long - term stability rather than short - term trends. Prefers hedging future production to manage risks.",
+  "life_event": "In 2024, Barrick Gold under Harold's leadership acquired a mid - sized gold mine in South Africa for $500 million. Since then, he has been deeply involved in the integration process. There were challenges in aligning the new mine's cost structure with the company's internal standards. Harold spent countless hours poring over internal cost data to identify inefficiencies. The FT mining coverage and Bloomberg provided insights on the global gold market trends during this period. He also had to coordinate with teams in different time zones, including the local management in South Africa. To manage risks, he implemented a hedging strategy for the new mine's future production, locking in prices to ensure stable revenues.",
+  "voice_sample": "We've got to be cautious with this new acquisition. Let's stick to our hedging plan and make sure we're in control of costs. The data shows we need to optimize operations at the new mine.",
+  "_seed": "T3-GOLD-MINER-0010",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 15.333094725967385
+}

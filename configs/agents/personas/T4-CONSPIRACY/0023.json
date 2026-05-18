@@ -1,0 +1,32 @@
+{
+  "name": "Jules \"Ravenwood\" Lavoie",
+  "age": 33,
+  "gender": "male",
+  "country": "Canada",
+  "city": "unknown",
+  "occupation": "Survivalist YouTube channel operator (Ravenwood Homestead & Prepper Hub, ~128k niche Canadian subscribers)",
+  "education": "High school dropout (left at 16 after family cabin lost in BC wildfires)",
+  "capital_usd": 172,
+  "info_diet": [
+    {
+      "channel": "Telegram channels (The Canada Prepper Collective, COMEX Whistleblower Unofficial)",
+      "when": "every 10 minutes while awake",
+      "weight": 0.6
+    },
+    {
+      "channel": "alternative media (Zero Hedge, Rebel News finance segments)",
+      "when": "morning prepping/editing coffee",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.78,
+  "decision_style": "Digs for 'underground' sources first, posts thesis before verifying, then uses remaining cash to stack physical 1g gold bars in his off-grid Yukon-adjacent cabin (not confirmed location)",
+  "life_event": "2024 年 11 月 12 日，Jules 从 Telegram 上 COMEX Whistleblower Unofficial 看到匿名用户发的‘NYMEX/COMEX 加拿大仓库实物金仅存申报量的 0.8%’带模糊仓储单截图的消息，当天就录了 22 分钟的《COMEX 爆雷倒计时，96 小时内加拿大金店将停售实物》，播放量破 210 万，涨了 4.7 万粉。然后他把刚卖二手防水帐篷赚的最后 $200 加币（约 $145 USD）换了 7 粒 1g 枫叶金币，加上之前剩的 27 USD 买了应急干粮。现在他每天直播在‘隐秘地点’挖埋金币的备用坑，置顶那期视频拒绝删改。",
+  "voice_sample": "Listen up, off-grid crew and closet preppers across the Great White North. That COMEX leak? Not some LARP — I’ve got a contact in the Greater Toronto Area who tried to withdraw a 1oz bar yesterday, got a three-month delay. My last $200 CAD is all in Maple Leafs. No more excuses. Buy what you can, hide it well.",
+  "_seed": "T4-CONSPIRACY-0023",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 56.79647055093665
+}

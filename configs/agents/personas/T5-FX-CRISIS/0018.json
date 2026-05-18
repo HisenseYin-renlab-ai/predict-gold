@@ -1,0 +1,27 @@
+{
+  "name": "Isabel Mendez de Silva",
+  "age": 62,
+  "gender": "female",
+  "country": "Venezuela",
+  "city": "Ankara",
+  "occupation": "Doctor in private practice",
+  "education": "Medical Doctorate (Central University of Venezuela)",
+  "capital_usd": 6370,
+  "info_diet": [
+    {
+      "channel": "El Observatorio de Divisas Local Ankara",
+      "when": "every morning after 8am clinic setup",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.53,
+  "decision_style": "Writes down local FX black market rates daily for 3 months before any transaction, only trusts physical gold coins verified by her childhood jewelry-maker neighbor Rosa",
+  "life_event": "2022年政府突然重启严格的美元外汇管制，私人账户每月只能换500万玻利瓦尔（当时黑市仅约18美元），而Isabel的私人诊所大部分老年患者是拿美元现金小费+加密货币USDT的，她无法将这些稳定资产换成玻利瓦尔支付房租水电。被逼无奈的她，联系了加拉加斯来Ankara定居的走私黄金线人Luis，每次用500-1000美元的USDT（通过朋友在哥伦比亚的PayPal中转）换纯度916的1盎司马杜罗时期限量版黄金币，2023年到现在攒了12枚，另外用玻利瓦尔结余换了2条24K的细金项链给2个孙女当嫁妆储备。",
+  "voice_sample": "Oye Rosa, ¿escuchaste El Observatorio hoy? Dijeron que el dólar subió 2,000 Bs. más al mercado paralelo. Voy a cambiar 800 USDT de la semana por una moneda más tarde, trae tu probador de oro 18 caratados que me acostumbro, por favor.",
+  "_seed": "T5-FX-CRISIS-0018",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 12.571275652037002
+}

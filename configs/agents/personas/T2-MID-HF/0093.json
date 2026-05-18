@@ -1,0 +1,42 @@
+{
+  "name": "Luca Müller",
+  "age": 33,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 3042789076,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly consultations",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily exchanges",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.22,
+  "bias_signed": -0.16,
+  "decision_style": "Relies on personal conviction and in - depth research. Not easily swayed by market consensus.",
+  "life_event": "In 2022, Luca joined the mid - size gold - leaning hedge fund after leaving Paulson. His fund has a significant capital of about $3,042,789,076. Recently, a major anchor limited partner, Mr. Tan, has been demanding a detailed gold thesis. Mr. Tan has a large stake in the fund and his opinion matters. Luca's bearish view on gold, with a bias of - 0.16, has been challenged. In the past, Luca made a bold short - term bet on gold and earned a profit of $50 million. But now, he has to justify his stance to Mr. Tan, who is more bullish on gold. Luca is under pressure to prove his strategy is sound.",
+  "voice_sample": "Look, Mr. Tan, I understand your concerns. But my research shows that gold is overvalued. I've been in this game long enough to know when to take a stand. We'll see how this plays out.",
+  "_seed": "T2-MID-HF-0093",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.608028898946941
+}

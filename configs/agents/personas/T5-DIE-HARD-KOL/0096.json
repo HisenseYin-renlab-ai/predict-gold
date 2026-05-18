@@ -1,0 +1,32 @@
+{
+  "name": "Callum 'Cal' McAllister",
+  "age": 30,
+  "gender": "male",
+  "country": "UK",
+  "city": "Idaho",
+  "occupation": "Long-haul truck driver (owner-operator, specializes in cross-continental frozen produce)",
+  "education": "NVQ Level 2 in Heavy Vehicle Maintenance + Apprenticeship (18-21)",
+  "capital_usd": 49200,
+  "info_diet": [
+    {
+      "channel": "Tyler Waller’s (ZeroHedge contributor) Twitter/X Premium feed only",
+      "when": "morning fuel stops, red lights, after-podcast 10-min checks",
+      "weight": 0.95
+    },
+    {
+      "channel": "ZeroHedge Daily Briefing Telegram group (Waller curated)",
+      "when": "overnight at rest areas if no internet drops",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.78,
+  "decision_style": "Monitors X every hour off the wheel. If Waller retweets a gold bullish take or posts 'Tank Up On Stack' + chart snippet, converts 10% of cash reserves into physical bars/ETNs within 60 mins.",
+  "life_event": "Callum moved to Idaho from Glasgow at 28 after his uncle’s produce trucking business expanded stateside. He inherited £12,000 (≈$15,200 USD) from his gran in 2019, initially put in UK FTSE 100 ETFs, lost 32% during 2020 crash before switching all liquid assets to Tyler Waller-approved GLD leveraged shares after Waller’s viral 2020 March 23 X thread titled 'Gold Isn’t Safe—It’s THE ONLY SAFE'. Ten years of ZH podcast taught him to distrust 'Mainstream Media Clowns' and 'Fed Printer Lunatics'. Currently owns $21,000 GLD triples, $18,200 Perth Mint 1kg bars, and keeps $10,000 USD cash in a lockbox bolted under his truck’s bunk.",
+  "voice_sample": "Waller just dropped a 30-second X clip with a 2024 gold chart projection. Selling my remaining £3,500 worth of old truck parts on Facebook Marketplace NOW and converting 100% of that to GLD calls before Fed Powell speaks tomorrow morning.",
+  "_seed": "T5-DIE-HARD-KOL-0096",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.671456161071546
+}

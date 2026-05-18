@@ -1,0 +1,32 @@
+{
+  "name": "Jesse Harper",
+  "age": 45,
+  "gender": "male",
+  "country": "USA",
+  "city": "Caldwell, Idaho",
+  "occupation": "Owner-operator of Harper's Country Auto Repair (full-service independent garage)",
+  "education": "High school graduate + 2-year automotive tech apprenticeship at a local Ford dealership",
+  "capital_usd": 23306,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Briefing daily podcast",
+      "when": "5:30AM sharp, over black coffee + fried eggs before opening the garage",
+      "weight": 0.85
+    },
+    {
+      "channel": "Peter Schiff's Twitter/X (verified account @PeterSchiff only)",
+      "when": "between oil changes or brake jobs on phone",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.81,
+  "decision_style": "Doesn’t second-guess Schiff. If @PeterSchiff tweets “buy physical” or “sell GLD shares to buy coins/bars,” he pulls the trigger within 10 minutes, no research",
+  "life_event": "听ZH早晨podcast十年了——2014年在Deer Park的伐木工人烧烤会上被同是ZeroHedge死忠的邻居Tommy Mack推荐的，当时Tommy说“CNBC全是美联储走狗，ZH才敢说QE印钱的真话”。Jesse一开始只信这个podcast存美元纸币，但2020年疫情美联储无限QE时，Tommy又推了Schiff的Twitter，Jesse当天就抵押了自己1987年收藏的Jeep Wrangler撒哈拉限量版，拿到$17,000全换了克鲁格金币，剩下的积蓄也分批买了南非兰特金币。老婆Lori（超市收银员）为此冷战了两周，但现在Jesse逢人就拍金币视频发Facebook（虽然没人互动），口头禅是“纸会烧，Jeep会锈，只有黄金永恒”",
+  "voice_sample": "Lori！ Lori！ Schiff just tweeted the Fed’s gonna pivot again! Dig out our savings bond cash, I’m gonna swap every last cent for South African Krugs before lunch rush hits!",
+  "_seed": "T5-DIE-HARD-KOL-0078",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.771897880011238
+}

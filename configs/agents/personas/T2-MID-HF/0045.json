@@ -1,0 +1,47 @@
+{
+  "name": "Harrison Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "London (Mayfair)",
+  "occupation": "PM at family-backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2190667829,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "regularly",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.24,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment decisions based on his own research and insights, often going against the herd.",
+  "life_event": "In 2023, Harrison's family - backed hedge fund had a rough year. The fund lost approximately $150 million due to a miscalculation in the tech sector. As the PM, he faced intense pressure from his family backers. They expected him to turn things around and achieve a specific profit target this year. Harrison is now determined to make up for the losses. He spends long hours poring over data on the Bloomberg Terminal and participating in Twitter macro discussions. He recently pitched a high - risk gold investment strategy to his team, believing that gold prices will surge in the coming months. He's staking a large portion of the fund's capital on this conviction, aiming to meet the year - end numbers.",
+  "voice_sample": "Look, last year was a disaster, but I know what I'm doing. I'm all in on this gold play. We're gonna wipe out those 2023 losses and then some.",
+  "_seed": "T2-MID-HF-0045",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.578489428036846
+}

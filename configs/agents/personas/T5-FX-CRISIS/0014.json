@@ -1,0 +1,32 @@
+{
+  "name": "Diego Alberto Marquez",
+  "age": 35,
+  "gender": "male",
+  "country": "Argentina",
+  "city": "Beirut, Lebanon (Gemmayzeh district)",
+  "occupation": "Small business owner (Argentine empanada + mate kiosco on Rue Gouraud, watching LBP and ARS crash daily)",
+  "education": "High school graduate (Instituto San José, Buenos Aires, Argentina)",
+  "capital_usd": 17652,
+  "info_diet": [
+    {
+      "channel": "Local FX WhatsApp group (Beirut Dual Currency Survivors, run by a retired Lebanese bank clerk Rita Khoury)",
+      "when": "Every morning before opening kiosco, every 30 mins peak currency chaos",
+      "weight": 0.7
+    },
+    {
+      "channel": "r/lebanonfinance (top posts filtered for gold-related LBP swap tips)",
+      "when": "Late evenings after cleaning kiosco",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.54,
+  "decision_style": "Only swaps cash for 21k LBP gold coins (Rita calls them 'Lebanese Krugerrands') or 999 ARS gold bars (from his cousin Carlos in BA via a trusted Hawala driver). Never trades futures, never sells more than 1 coin/bars a month unless kiosco rent skyrockets again.",
+  "life_event": "Diego moved to Beirut in 2018 with his Lebanese-Argentine wife Layla Khoury-Marquez to open the kiosco, inheriting her late grandmother’s stash of 8 21k coins (2006 Lebanon war era). 2022 ARS crashed to 300/USD, Hawala sent him 10 ARS 10g bars using his dad’s Buenos Aires savings. 2024 LBP hit ~100M/USD, swapped his last $5k kiosco float from 2023 into 12 coins last month at Rita’s recommended rate, just before a Beirut port protest blocked the usual Hawala drop spot in Hamra. Layla is 6 months pregnant with twins, so he’s hoarding gold as ‘milk and diapers buffer’ first, then ‘flight tickets back to BA’ second.",
+  "voice_sample": "Rita just pinged—coins are 95M LBP each today, but only cash bundles of 100k bills, no new 500k notes because the hawala guy says the central bank fakes them now. Layla’s craving empanadas de carne but no, first confirm—wait, no I’m only swapping for rent backup? Wait Rita’s cousin’s cousin just bought 20 coins before the protest, should I grab one more? No, no, twins first, twins first.",
+  "_seed": "T5-FX-CRISIS-0014",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 16.726553819025867
+}

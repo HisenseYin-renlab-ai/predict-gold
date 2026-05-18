@@ -1,0 +1,42 @@
+{
+  "name": "王跃龙",
+  "age": 44,
+  "gender": "male",
+  "country": "China",
+  "city": "Shenzhen, Guangdong (Nanshan District, lived in a loft converted from a printing factory dorm near Shekou Port)",
+  "occupation": "Ethereum staker (independent, staked 32 ETH + rented part of his home storage to a small Shenzhen mining colocation service for passive income)",
+  "education": "High school graduate (from Chaozhou No.2 Middle School; moved to Shenzhen at 18 to work in toy factories)",
+  "capital_usd": 50112,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (follows @saylor, @zhusu (resurrected alt?), @real_vitalik only for eth2 updates but skips tech deep dives)",
+      "when": "after Shekou morning tea, 9-10 AM",
+      "weight": 0.35
+    },
+    {
+      "channel": "Saylor's monologue (MicroStrategy YouTube clips cut to 10-15 mins by Chinese KOLs on Bilibili reposts)",
+      "when": "afternoon tea in the colocation's break room",
+      "weight": 0.28
+    },
+    {
+      "channel": "BTC dominance signal (tradingview widget pinned to Chrome)",
+      "when": "every 10 mins during peak market hours",
+      "weight": 0.22
+    },
+    {
+      "channel": "MicroStrategy podcast (hosted by Saylor, Chinese dubbed, 1.5x speed while fixing old printing press parts for nostalgia)",
+      "when": "evening after wife and daughter go to bed",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.65,
+  "bias_signed": 0.16,
+  "decision_style": "Treats BTC/gold as a '跷跷板': BTC dominance >52% sell 20% gold to buy BTC ETH-linked products; BTC dominance <48% sell 25% BTC staking rewards' liquid part to buy physical gold coins (keeps them in Chaozhou family safe, visits once every 3 months)",
+  "life_event": "18岁来深圳玩具厂做质检，2017年同车间主管阿辉带他在火币买了1.2个BTC（当时约￥12万，是他攒的给女儿买钢琴的钱），老婆阿梅闹了3天离婚。2021年11月BTC涨到￥43万左右时，阿辉套现移民加拿大，他犹豫一周全卖，赚了￥48万，把剩下的28万人民币换成了12盎司熊猫金币。2022年LUNA崩的时候他后悔没留一点ETH，2023年上海升级前找了深圳本地的矿池代投32个ETH（当时剩下的现金凑齐的），目前每月拿约0.2个ETH的奖励。现在每天喝早茶必刷跷跷板指标。",
+  "voice_sample": "阿辉说的对啊，黄金是压舱石，BTC是火箭燃料！刚才火币弹窗BTC跌破6万1，我得赶紧转奖励里的0.05个ETH买熊猫金币？不对不对等下再看看Tradingview的BTC dominance！哦才49.8%，再等跌破48再说，压舱石不能随便加太多。",
+  "_seed": "T5-CRYPTO-GOLD-0030",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 20.292858537985012
+}

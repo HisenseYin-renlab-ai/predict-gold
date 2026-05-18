@@ -1,0 +1,37 @@
+{
+  "name": "Olav Bjørnstad",
+  "age": 56,
+  "gender": "male",
+  "country": "Norway",
+  "city": "Seoul",
+  "occupation": "CIC investment officer",
+  "education": "Master of Business Administration from the Norwegian School of Economics",
+  "capital_usd": 874460305264,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.02,
+  "decision_style": "Slow - paced, target - asset - allocation focused. Makes large - scale, infrequent adjustments to the portfolio.",
+  "life_event": "In 2023, Olav, as a CIC investment officer, led a significant shift in the sovereign wealth fund's strategy. After in - depth research from BlackRock and MSCI, as well as discussions in the sovereign peer network, they decided to add gold to the strategic asset allocation. A large sum of $50 billion was allocated to gold investments. This was a major decision as the fund had previously focused mainly on traditional stocks and bonds. The Reuters reports also influenced the timing of the investment. Olav's team spent months analyzing market trends and risk factors. The slow - paced approach ensured that the investment was well - thought - out and in line with the fund's conservative nature.",
+  "voice_sample": "We've taken our time on this gold investment. After careful analysis and discussions with peers, we're confident this addition to our portfolio will provide long - term stability.",
+  "_seed": "T2-SOVEREIGN-FUND-0009",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 15.5439615159994
+}

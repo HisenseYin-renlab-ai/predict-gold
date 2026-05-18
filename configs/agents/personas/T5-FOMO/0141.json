@@ -1,0 +1,37 @@
+{
+  "name": "Dane Cahill",
+  "age": 35,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "Long-haul truck driver (hauling iron ore fines from Newman to Kwinana for Rio Tinto via private carrier Triple-R Haulage)",
+  "education": "Tafe WA Newman Certificate III in Heavy Commercial Vehicle Mechanical Technology (2014), dropped out of Curtin University Mechanical Engineering Preparatory after 6 months in 2013",
+  "capital_usd": 28215,
+  "info_diet": [
+    {
+      "channel": "Perth Metals Crew Discord",
+      "when": "overnight layovers at Newman Truckstop Motel",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood Australia push notifications",
+      "when": "always",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "15-minute coffee breaks at roadhouses",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.35,
+  "decision_style": "Scans overnight Discord hype first, confirms with Robinhood notifications and WSB flair threads ('Diamond Grip Perth Edition' copy pasta sells him hard), buys in chunks on layovers, checks every 10 minutes when driving by gluing phone to dashboard suction cup mount",
+  "life_event": "2025年3月开始TikTok算法连续30天推他刷澳大利亚珀斯本地的18K订婚戒加黄金股组合的视频：博主是前铁矿场同事Lila，晒她2个月前投的FNV和自己在珀斯CBD Hay St Jewellers打的80分钻戒（总价$12k+她说是全赚来的）。同居2年的Sarah（Joondalup Coles晚班水果领班）一直念叨想买简约公主方18K金钻戒，预算只能凑一半。戴恩偷偷看了30天后，5月3号Newman过夜时，在Perth Metals Crew和WSB的双重怂恿下，把攒了3年的订婚预算尾款和去年圣诞的$5k bonus凑成$19k全砸了FNV和GDXJ，两周后美联储加息跳空，GDXJ直接套了28%，戴恩不敢告诉Sarah，每天晚上偷摸刷WSB哭包帖假装没事。",
+  "voice_sample": "G'day Triple-R legends on Perth Crew — FNV up 1.2% pre-market? Did that Perth CBD gold vault leak post go viral again? Gonna chuck another $1.2k at it to cost average, Sarah can't see my portfolio anyway 🤙",
+  "_seed": "T5-FOMO-0141",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 36.12642263597809
+}

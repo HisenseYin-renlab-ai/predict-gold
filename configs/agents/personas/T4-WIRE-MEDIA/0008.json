@@ -1,0 +1,47 @@
+{
+  "name": "Jonathan Harris",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "Reuters precious metals correspondent",
+  "education": "Bachelor's degree in Journalism from Columbia University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during work breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "when available",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter financial accounts (industry experts)",
+      "when": "evenings",
+      "weight": 0.15
+    },
+    {
+      "channel": "newsroom internal discussions",
+      "when": "team meetings",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.06,
+  "decision_style": "Relies on in - depth research and multiple sources before reporting. Avoids hasty conclusions.",
+  "life_event": "In 2023, Jonathan Harris, a seasoned geopolitical beat reporter at Reuters, was unexpectedly reassigned to cover the precious metals market, specifically gold. His previous experience was mainly in reporting on international relations and trade disputes. When he first took on the new role, he faced a steep learning curve. He had to quickly understand the complex factors influencing gold prices, such as central bank policies and global economic trends. He attended his first central bank press briefing on gold in early 2024, where he realized the importance of these events in shaping market sentiment. Despite having no personal investment in gold (with a capital of $0), he was determined to provide accurate and objective reporting. He spent long hours poring over data and consulting with industry experts to build his knowledge base.",
+  "voice_sample": "Based on the latest central bank press briefing and information from reliable newsroom sources, the gold market shows signs of potential volatility. It's crucial to closely monitor geopolitical developments and central bank policies in the coming weeks.",
+  "_seed": "T4-WIRE-MEDIA-0008",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 19.233452204964124
+}

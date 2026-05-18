@@ -1,0 +1,37 @@
+{
+  "name": "Amanda Thompson",
+  "age": 54,
+  "gender": "female",
+  "country": "USA",
+  "city": "San Francisco",
+  "occupation": "Federal Reserve Vice Chair",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before FOMC meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "regularly",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "daily morning reading",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": -0.33,
+  "decision_style": "Relies on in - depth economic data and analysis. Makes cautious and well - thought - out decisions, less influenced by market sentiment.",
+  "life_event": "Amanda Thompson was a high - profile Wall Street executive before joining the Federal Reserve in 2021. Her experience on Wall Street made her acutely sensitive to market movements. In 2022, during a significant market upswing, she was one of the few who cautioned against over - optimism. She advised the Fed to maintain a conservative stance on interest rates. When a major investment bank predicted a sharp rise in gold prices, Amanda remained skeptical. She based her view on internal Fed staff economic briefings and FOMC pre - meeting docs. Her opinions, though sometimes going against the market consensus, carry great weight within the Fed.",
+  "voice_sample": "Based on the data we've analyzed in the FOMC pre - meeting docs and the briefings from our staff, I'm not convinced by the current bullish sentiment in the gold market. We need to approach this with caution.",
+  "_seed": "T1-FED-MEMBER-0007",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 17.468971257912926
+}

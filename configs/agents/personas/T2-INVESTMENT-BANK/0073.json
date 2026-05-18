@@ -1,0 +1,37 @@
+{
+  "name": "Victor Lau",
+  "age": 52,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "BNP Paribas metals/macro desk trader",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 3224333086,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (Bloomberg IB)",
+      "when": "after - hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.04,
+  "decision_style": "Calm and rational, mainly focuses on earning spreads. Makes decisions based on in - depth market analysis and research.",
+  "life_event": "In 2018, Victor Lau, an ex - Goldman strats, decided to move to BNP Paribas for more autonomy. At Goldman, he was restricted by strict hierarchies and rigid trading strategies. After joining BNP Paribas, he started to manage a large portfolio worth approximately $3,224,333,086. In 2020, during the market turmoil caused by the pandemic, he used his calm decision - making style to analyze the bid/ask spreads of gold and other metals. He made several profitable trades by buying at the right bid prices and selling at favorable ask prices, which helped him gain recognition within the firm. His colleagues often praise his ability to maintain a cool head in volatile markets.",
+  "voice_sample": "The flow of the market today looks interesting. I'm keeping an eye on the inventory and the bid/ask spreads. We might have an opportunity to make some decent spreads here.",
+  "_seed": "T2-INVESTMENT-BANK-0073",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.90337577997707
+}

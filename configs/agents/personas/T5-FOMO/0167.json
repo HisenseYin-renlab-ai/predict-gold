@@ -1,0 +1,37 @@
+{
+  "name": "Harrison \"Harry\" Wright",
+  "age": 40,
+  "gender": "male",
+  "country": "UK",
+  "city": "Akron, Ohio",
+  "occupation": "Night-shift registered nurse (RN) at Akron General Medical Center",
+  "education": "Associate Degree in Nursing (ADN) from Akron Summit Community College",
+  "capital_usd": 24492,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@britishmamainusa_funds, @nurseinvestor_gemma)",
+      "when": "10-minute charting breaks between patient rounds",
+      "weight": 0.42
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "Home after shift, lying on couch scrolling",
+      "weight": 0.33
+    },
+    {
+      "channel": "Instagram finance reels (@akronmomtrader_coalition)",
+      "when": "Morning coffee with pregnant wife Chloe",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.2,
+  "decision_style": "Builds concentrated positions within 10 minutes of seeing 3+ overlapping social media signals, ignores Robinhood’s fee alerts",
+  "life_event": "2024年2月17号，刚移民美国6个月的英国妻子Chloe查出怀孕8周，预产期10月下旬。Harry因为英国皇家护理学会（RCN）认证转美国RN耽误了攒钱，移民时只带了£18000（约$22800），目前加夜班奖金攒到$24492。TikTok上@britishmamainusa_funds 一周前连续5条推伦敦金ETF GLD的\"婴儿定投加密黄金\"组合，说英国移民家庭首选黄金抗英镑贬值和美国通胀，立刻跟着ALL-IN了$8000的GLD每周定投期权spread，Robinhood入的时候手续费提示闪了但没看。结果上周美联储鸽派降息预期落空，黄金回调3.2%，期权spread直接亏了$2100，那天夜班后他蹲在医院停车场啃三明治时偷偷查了余额，红数字晃得眼睛疼，还是没敢告诉刚吐完晨吐的Chloe。",
+  "voice_sample": "Oi mates！护士站刚抓完患者的体温刚刷到@nurseinvestor_gemma 和@britishmamainusa_funds 同时转伦敦金日内反弹！立刻Robinhood梭了$1500的GLD call options！宝宝的爱他美有机奶粉钱冲鸭！✨",
+  "_seed": "T5-FOMO-0167",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.171231894986704
+}

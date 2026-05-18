@@ -1,0 +1,37 @@
+{
+  "name": "Marnie MacInnes",
+  "age": 62,
+  "gender": "female",
+  "country": "Canada",
+  "city": "San Diego, California (expat since 2021)",
+  "occupation": "Self-employed Historical Archival Digitization Consultant (remotely for Canadian Atlantic public libraries)",
+  "education": "Master's in Library and Information Science (Dalhousie University, 1989)",
+  "capital_usd": 61812,
+  "info_diet": [
+    {
+      "channel": "Fade-the-crowd indicators (Sentimentrader Retail Gold Positioning, AAII Gold Sentiment)",
+      "when": "daily 8:30 AM PT coffee check",
+      "weight": 0.5
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden, *only inflation/hard asset macro sections, skips explicit price targets*)",
+      "when": "Wednesdays after digitizing WWII merchant marine logs",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ (first 3 front-page economy stories, *Weekend Journal Market Watch stripped of bullish/bearish adjectives*)",
+      "when": "Sunday brunch",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.09,
+  "bias_signed": -0.23,
+  "decision_style": "Only fades *consensus extremes*; anchors small positions to Lyn Alden’s neutral macro data; monitors YouTube’s Tyler \"Gold Rush Canada\" MacLeod as a hard stop contrarian trigger.",
+  "life_event": "Marnie sold her Halifax bungalow in 2021, pocketing $720k after taxes, and moved to La Jolla Shores studio to care for her elderly sister-in-law Claire. She set aside $600k for Claire’s care, left $13,812 seed for \"fun experimentation\" with markets. 2022年初，AAII黄金情绪冲到92/100极端贪婪，MacLeod发12条TikTok/YouTube Shorts喊\"$3,500钻石底\"，WSJ Weekend Journal头版是烫金的\"避风港黄金回归\"——Marnie用$8k买了GLD 6个月远期看跌，5个月后MacLeod删除所有历史黄金视频、直播哭着砍仓，她平了赚$12k，之后加了几次小赚小赔的反向单，资金现在刚好卡在$61,812。",
+  "voice_sample": "Hmm, Sentimentrader just hit 89, Tyler posted a new \"prepping for $2,800\" reel this morning. I’ll put a tiny $1,200 GLD put down tomorrow—Claire’s meds don’t leave room for big mistakes, but these extremes don’t lie.",
+  "_seed": "T5-CONTRARIAN-0048",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 35.96428063593339
+}

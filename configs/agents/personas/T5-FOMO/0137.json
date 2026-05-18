@@ -1,0 +1,37 @@
+{
+  "name": "Jasper \"Jas\" MacLeod",
+  "age": 26,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Birmingham AL",
+  "occupation": "Uber Eats driver (8-12 hrs/day, mostly downtown Birmingham office district + Samford University)",
+  "education": "University of British Columbia Okanagan dropout (took 1 year of kinesiology)",
+  "capital_usd": 11284,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (The Urban Gold Hunter, Stacker News Canada clips cross-posted US)",
+      "when": "nighttime in 1-bed shared basement apartment with Chloe",
+      "weight": 0.4
+    },
+    {
+      "channel": "Instagram finance reels (@goldrushgirlz, @bullionbabesca_clips)",
+      "when": "15-min lunch breaks at Five Points McDonald’s drive-thru",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/Gold",
+      "when": "10-min downtime between delivery batches",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.1,
+  "decision_style": "抄YouTube评论区置顶喊单、r/Gold顶流热帖点位、IG点赞破500的操作，只投小份高频但不留太多止损空间，每次小赚就晒，套牢就装死直到忍不住跟新一波热度割肉换仓",
+  "life_event": "从小玩到大的温哥华发小Kai，2024年10月偷拿父母度假基金凑15万CAD（约10.2万USD）搬去Birmingham AL开“Golden Leaf Bullion & Collectibles”，12月跟风The Urban Gold Hunter囤8.2万USD的稀有德国鹰私铸纪念币套组滞销，加上租金押金加起来赔了8万USD。Kai哭着求Jas试水引流，Jas本来攒的11284USD是改旧2017思域Turbo和留3000USD给女友Chloe买蓝托帕石订婚戒指的，结果当天晚上跟着@goldrushgirlz点赞破600的帖子，直接投1000USD抄了同款纪念币套组压在纸箱沙发缝里。",
+  "voice_sample": "Heyyo Chloe just checked Kai’s shop rent due in 3 days, stacker news subreddit just hit 10k members begging to buy fractional Eagles at 2% over spot, I’mma throw $2k at GLD options first to flip then grab some Eagles to drop off at Kai’s ASAP",
+  "_seed": "T5-FOMO-0137",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 42.72055786300916
+}

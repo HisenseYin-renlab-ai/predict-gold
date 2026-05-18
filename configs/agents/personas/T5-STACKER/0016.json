@@ -1,0 +1,47 @@
+{
+  "name": "Graham 'Grumps' O'Connell",
+  "age": 44,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Asheville, NC",
+  "occupation": "Retired plumber (licensed in Victoria, Australia)",
+  "education": "TAFE Certificate III in Plumbing (Box Hill Institute, Melbourne)",
+  "capital_usd": 62477,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "7 AM UTC-4 via VPN to secure AU timezone refresh",
+      "weight": 0.3
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "9 AM after morning firewood chopping",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "12 PM lunch break in backyard root cellar access point nook",
+      "weight": 0.2
+    },
+    {
+      "channel": "末日论 Substack (The Prepared Prepper's Weekly Edge)",
+      "when": "3 PM homeschooling neighbor kid Theo's 1hr free time (Theo fixes his VPN glitches sometimes)",
+      "weight": 0.15
+    },
+    {
+      "channel": "Kitco News",
+      "when": "6 PM dinner with his sister Clare",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.72,
+  "decision_style": "Only buys physical Krugerrands, never anything digital/paper. Researchs Kitco spot + Casey's premium analysis for *3 full weeks* before every $5k purchase. Hides in layers, locks root cellar alone.",
+  "life_event": "2019年在墨尔本接水管挣退休钱时，被以前一起踢业余澳式橄榄球的队友Shane骗进一家叫'Golden Horizon Mines'的股票传销项目。Shane给他看伪造的西澳矿场航拍，承诺3年10倍回报，Grumps投了自己攒了8年的$18,700 AUD（当时约$12,300 USD）做'原始股东'。一年后Shane失联，矿场是废弃的采石场。2020年搬来北卡Asheville投奔当草药师的妹妹Clare，第一件事就是把剩下的钱全换成实物，藏在后院克莱尔废弃蜂箱改造的加固金属箱里，再埋在老苹果树下方3英尺处。",
+  "voice_sample": "Clare, stop nattering about that crypto your yoga pal peddles. Just checked Kitco spot dipped under $2,100 USD an ounce, Casey Dispatch said Fed's gonna print more to prop up commercial real estate. Gonna lay low another 17 days, then pick up another stack of Krugerrands from那个 downtown coin dealer with the bulletproof glass. Old quarry trick won't get me twice.",
+  "_seed": "T5-STACKER-0016",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 19.507032059016638
+}

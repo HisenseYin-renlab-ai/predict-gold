@@ -1,0 +1,32 @@
+{
+  "name": "Andrew Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Johannesburg",
+  "occupation": "CFO at Agnico Eagle",
+  "education": "Bachelor's degree in Finance from the University of Melbourne",
+  "capital_usd": 4004105392,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.6
+    },
+    {
+      "channel": "internal cost data",
+      "when": "daily review",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.17,
+  "decision_style": "Relies on data and market analysis. Makes decisions based on long - term financial stability and risk management. Focuses on hedging future production to protect against price volatility.",
+  "life_event": "In 2022, Andrew noticed that the AISC at Agnico Eagle was under significant pressure. The cost of labor, equipment, and energy had been rising steadily. To maintain profitability, higher gold prices were essential. He implemented a hedging strategy to lock in prices for future production, selling gold futures contracts. This was a structural sell - off to protect the company's bottom line. In one instance, he hedged 50,000 ounces of gold production at $1800 per ounce. However, the market price later dropped to $1750, which initially seemed like a good move. But with the continuous pressure on AISC, he's constantly evaluating if the hedging is enough to sustain the company's financial health.",
+  "voice_sample": "The AISC is killing us. We've got to keep hedging our future production. I'm relying on Bloomberg and our internal data to make these tough calls. We can't afford to take unnecessary risks in this market.",
+  "_seed": "T3-GOLD-MINER-0016",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 15.110982893034816
+}

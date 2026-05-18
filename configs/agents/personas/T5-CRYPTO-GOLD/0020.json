@@ -1,0 +1,42 @@
+{
+  "name": "林翰文 (Herman Lim)",
+  "age": 44,
+  "gender": "male",
+  "country": "China",
+  "city": "Singapore",
+  "occupation": "Bitcoin maximalist",
+  "education": "新加坡国立大学商学院EMBA结业",
+  "capital_usd": 53289,
+  "info_diet": [
+    {
+      "channel": "CoinGecko BTC dominance real-time signal",
+      "when": "开盘前、闭盘后必刷+手机后台24小时推送",
+      "weight": 0.4
+    },
+    {
+      "channel": "MicroStrategy Daily Bitcoin Briefing 中文版Podcast",
+      "when": "晨跑沿滨海湾花园步道",
+      "weight": 0.25
+    },
+    {
+      "channel": "Cointelegraph China编译的Saylor每周长独白",
+      "when": "邮件订阅，午休在CBD Food Republic啃鸡饭时看",
+      "weight": 0.2
+    },
+    {
+      "channel": "Crypto Twitter (@elonsmusk @saylor @bitcoin等核心推主)",
+      "when": "等地铁、会议间隙蹲碎片",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.33,
+  "decision_style": "严格遵循BTC/黄金动态切换规则——BTC主导率跌破48%满仓入Au9999金币，涨破52%全抛转BTC现货",
+  "life_event": "2017年从北京一家对冲基金量化部辞职，带全家移民新加坡，本来只信BTC“数字黄金唯一性”，2020年疫情新加坡央行限制现金提取后，老婆袁静坚持要备300克金条应急，两人吵了3天，最后妥协做半仓半币组合。2022年BTC主导率暴跌至37.5%，林翰文全抛BTC转成新加坡星展银行保管的实物Au，半年赚了$12,800；2023年10月BTC主导率反弹至53.1%，又全抛金转币，到现在浮盈$8,300左右。",
+  "voice_sample": "星展app刚才弹出BTC主导率破52.6%了！老婆静啊，明天要不要请假陪我去乌节路的金店抛掉剩下那点碎金？这次Saylor又增持了5000枚，应该能冲55%！",
+  "_seed": "T5-CRYPTO-GOLD-0020",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 17.766415406018496
+}

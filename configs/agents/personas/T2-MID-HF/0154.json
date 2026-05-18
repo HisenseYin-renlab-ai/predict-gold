@@ -1,0 +1,37 @@
+{
+  "name": "Leo Wong",
+  "age": 38,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Greenwich CT",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3612508732,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "before making major investment decisions",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.11,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold investment moves based on his own research and insights, often going against the herd.",
+  "life_event": "In 2023, Leo Wong decided to spin out from a larger fund to start his own multi - strat investment strategy at a $1B fund. He aimed to build a strong track record and prove his investment prowess. Initially, he faced skepticism from some peers. He made a large - scale investment in gold - related assets, putting $500 million of the fund's capital into gold mining stocks. This decision was based on his in - depth analysis from Reuters Eikon and discussions with experts on the GLG network. However, in the first quarter, the market took a downturn, and the value of his gold investments dropped by 15%. His peers in the WhatsApp group questioned his strategy, but Leo stood firm, believing in the long - term potential of gold. He continued to monitor the market closely, relying on his personal conviction to guide his decisions.",
+  "voice_sample": "Look, I know the market's been tough lately, but I've done my homework. This gold play is a long - term bet, and I'm sticking to it. I'm not gonna be swayed by short - term fluctuations.",
+  "_seed": "T2-MID-HF-0154",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.70914251403883
+}

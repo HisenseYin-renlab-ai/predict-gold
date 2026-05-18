@@ -1,0 +1,32 @@
+{
+  "name": "林宥辰",
+  "age": 27,
+  "gender": "female",
+  "country": "China",
+  "city": "Berlin",
+  "occupation": "Bitcoin maximalist (自由撰稿人/FTX破产后转向黄金策略优化的maxi社区KOL)",
+  "education": "柏林洪堡大学哲学系硕士在读",
+  "capital_usd": 71350,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (@saylor @naval 为主的核心maxi列表 + #BTC_XAU_ratio 实时话题流)",
+      "when": "德国地铁U2线通勤、哲学课课间刷手机",
+      "weight": 0.6
+    },
+    {
+      "channel": "MicroStrategy Podcast (@Saylor 的 Unfiltered Bitcoin)",
+      "when": "傍晚在家煮番茄牛腩面时外放",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.42,
+  "decision_style": "严格锚定 CoinGecko 实时 BTC/XAU 比率：>18 立即将增量或高波动部分转德国本土LBMA认证的金条/GLD.EUR ETP；<15 抛售30%的黄金仓位补BTC",
+  "life_event": "2017年在德国读本科兼职中文导游时，用攒的3.1万欧元（约24万人民币）买了0.8个BTC；2021年11月10日看到@naval转发S2F修正模型和比率到20的截图，转了60%的仓位到3根100克的LBMA金条（柏林KaDeWe商场地下金店购买），剩下0.32个BTC抄底；2023年10月25日SEC延迟BTC现货ETF审批次日，比率暴跌至14.2，又卖了1根金条+2000欧元ETP份额加仓BTC，现在总资产52% BTC、48% GLD.EUR+小金条",
+  "voice_sample": "刚才看CoinGecko砸到14.3了，明年年初ETF落地+减半预期拉满，KaDeWe地下金店剩下的2根100克金再抛半根转BTC，洪堡大学食堂的酸菜白肉吃腻了，赚的波动钱下周去吃火锅🤣",
+  "_seed": "T5-CRYPTO-GOLD-0036",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 29.19367679406423
+}

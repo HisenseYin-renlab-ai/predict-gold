@@ -1,0 +1,42 @@
+{
+  "name": "Noah Carter",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Albany, New York",
+  "occupation": "Single dad / Full-time DoorDash driver + occasional neighborhood laptop repair helper",
+  "education": "Albany High School dropout (self-taught Python basics and basic PC troubleshooting)",
+  "capital_usd": 12098,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "waiting for DoorDash orders at Panera Bread drive-thru spots",
+      "weight": 0.42
+    },
+    {
+      "channel": "Discord: Albany Night Owl Traders (#YOLO-gold-silver channel)",
+      "when": "5-minute parking breaks between deliveries and post-9pm dinner lulls",
+      "weight": 0.28
+    },
+    {
+      "channel": "Instagram finance reels (@goldrushkid247)",
+      "when": "morning bathroom breaks after dropping Luna off at daycare",
+      "weight": 0.18
+    },
+    {
+      "channel": "r/Gold",
+      "when": "10pm哄Luna睡后躺客厅折叠沙发",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.33,
+  "decision_style": "Follows top comments and @ mentions on WSB/Discord without checking fundamentals; screenshots tiny profits to boost群内存在感，删大亏记录骗自己是操作失误",
+  "life_event": "2024年1月刚和前妻Lila（25岁，前Target收银员）协议离婚，女儿Luna（5岁，喜欢看《小猪佩奇》和恐龙绘本）判给Noah，每月需支付2200美元抚养费（精确到当天下午6点前转到Lila的Venmo）。2月中旬房租差点用女儿的春节红包垫，被r/WallStreetBets置顶帖@MoonBoyAlpha（粉丝37万+）带节奏，当天下午Panera等单时用攒了半年的3000美元小费买了Newmont Mining（NEM）2024年6月100美元的看涨期权，第一天涨0.05美元赚了200，截图发了Night Owl群；第二天利率预期波动NEM暴跌，期权到期前三天平仓亏了2100，现在账户剩12098，还在盯着MoonBoyAlpha的新IG和WSB动态，想赌美联储5月降息前翻1.5倍，给Luna买恐龙主题的私绘本馆年卡（年卡2899美元）。",
+  "voice_sample": "等单等麻了刷到MoonBoyAlpha@MoonBoyGold new thread吹GLD期权联动降息！Luna的年卡差1600，赌这波开盘前挂单直接冲！YOLO！#AlbanyNightOwl #DoorDashToRich",
+  "_seed": "T5-FOMO-0104",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.832083066925406
+}

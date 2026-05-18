@@ -1,0 +1,37 @@
+{
+  "name": "Li Wei",
+  "age": 69,
+  "gender": "male",
+  "country": "China",
+  "city": "Moscow",
+  "occupation": "BCB official",
+  "education": "Graduated from a top - tier Chinese university with a major in economics",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefing",
+      "weight": 0.4
+    },
+    {
+      "channel": "local political establishment",
+      "when": "regular meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "after - work review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.34,
+  "decision_style": "Relies on in - depth market analysis and political insights. Makes cautious decisions based on long - term trends.",
+  "life_event": "Li Wei has a rich background in the foreign exchange bureau. In 2015, he played a key role in China's foreign exchange policy adjustment. With his profound understanding of the market, he was transferred to Moscow as a BCB official. In 2022, during a major global economic turmoil, he accurately predicted the trend of the gold market. Although he has no personal capital to invest, he actively voices his views through official channels. Once, he advised against a hasty increase in gold reserves in a local political meeting, and his opinion was widely recognized. His years of experience in the foreign exchange field have made him a respected figure in the industry.",
+  "voice_sample": "Based on the data from Bloomberg and our in - depth analysis, we should approach the gold market with caution. The current situation requires a long - term perspective, not a hasty decision.",
+  "_seed": "T1-EM-CB-GOVERNOR-0002",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 12.146983042010106
+}

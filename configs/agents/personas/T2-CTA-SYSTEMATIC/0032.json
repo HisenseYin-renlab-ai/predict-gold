@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Connecticut",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 25340767284,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": -0.48,
+  "decision_style": "Base decisions entirely on price signals. Enter large positions when a price break - out occurs, ignoring news sources.",
+  "life_event": "In 2020, when the global markets were roiled by the pandemic, Oliver, as a pure trend - follower, stuck to his price - based strategy. He ignored the panicked news headlines and bet against gold when the price broke a key support level. This decision led to a profit of over $150 million for the fund. In 2022, despite growing geopolitical tensions, he again followed the price trend and shorted gold futures. His team at Two Sigma relied on internal systems and price feeds to make these decisions. However, in early 2023, a sudden price spike caught him off - guard, resulting in a loss of $200 million. But he quickly recovered by re - entering short positions when the price reversed.",
+  "voice_sample": "The numbers don't lie. When the price breaks that level, we're in. No time for the news nonsense. Let's stick to the trends.",
+  "_seed": "T2-CTA-SYSTEMATIC-0032",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 17.82637406606227
+}

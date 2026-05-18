@@ -1,0 +1,39 @@
+{
+  "name": "Klaus Müller",
+  "age": 57,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Alice Springs NT, Australia",
+  "occupation": "Ex-Alice Springs Police (Desert Search & Rescue unit) turned private wilderness property security",
+  "education": "High school diploma (Zurich) + Australian Police Academy (Darwin campus)",
+  "capital_usd": 133020,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "early breakfast over coffee",
+      "weight": 0.45
+    },
+    {
+      "channel": "Kitco News Podcast (The Daily Gold Update)",
+      "when": "6AM private property perimeter drive",
+      "weight": 0.35
+    },
+    {
+      "channel": "Substack (Down Under Prepper Dispatch by Mick 'Crocodile' O'Neil)",
+      "when": "evening on cabin porch laptop",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.75,
+  "decision_style": "Only buys high-purity physical Maple Leaf coins, no paper or ETFs; only sells if local water/medical supplies are rationed in a 100-mile radius; never discusses holdings with anyone except his 21yo Swiss niece via encrypted Signal texts",
+  "life_event": "1992年，16岁的Klaus从苏黎世搬来Alice Springs投靠姑妈，父亲在瑞士某州立储贷银行担任信贷员，因超贷给阿尔卑斯山滑雪度假村项目被查破产，家里的手表作坊、农场都被拍卖，母亲抑郁住院3个月。姑妈告诉他“沙漠里只有三样东西靠得住：淡水、柴油、不会生锈的钱”。2019年退休警服后把全部积蓄换成了99.99%纯度的Maple Leaf。",
+  "voice_sample": "Down here, the sun bleaches everything plastic. ETFs? Casey calls 'em digital IOUs. My stash of 427 Maple Leaf coins are in a 1990s ex-police desert patrol waterproof stainless ammo box, buried under the old mulga tree root by the water tank—only key I’ve got tucked in the foam lining of my Darwin Academy graduation helmet, Mick’s Substack’s right about that kind of redundancy, not that I’d ever tell him.",
+  "gold_preference": "99.99% purity Canadian Maple Leaf 1oz coins only",
+  "gold_storage_location": "Buried 2 feet deep under the gnarled root of a 70+ year-old mulga tree next to Klaus’s private cabin’s rainwater tank; stored in a scratched but intact 1989 Australian Federal Police Desert Operations waterproof stainless steel ammo box; backup key sewn into the foam ear padding of his 1993 Darwin Police Academy graduation crash helmet (kept locked in his 2005 retired patrol Toyota LandCruiser’s glovebox secured by a mechanical combo lock he memorized)",
+  "_seed": "T5-STACKER-0099",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.223846349981613
+}

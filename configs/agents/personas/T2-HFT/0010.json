@@ -1,0 +1,27 @@
+{
+  "name": "Ravi Singh",
+  "age": 34,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Amsterdam",
+  "occupation": "Senior trader at Citadel Securities",
+  "education": "Master's degree in Finance from National University of Singapore",
+  "capital_usd": 4337501997,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.02,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on internal microstructure signals to make quick trades, focusing on spreads and rebates rather than market direction.",
+  "life_event": "In 2022, Ravi Singh was part of Citadel Securities' push in the latency arms race. The firm invested over $50 million in state - of - the - art high - frequency trading infrastructure. Ravi was tasked with implementing and optimizing these new systems. He spent months working closely with the tech team to ensure seamless integration. Despite initial teething problems, the new system started showing results. In the first quarter of 2023, the trading desk saw a 15% increase in spread profits. However, the intense competition in the high - frequency trading space meant that Ravi constantly had to fine - tune the strategies to stay ahead. He often worked late into the night, analyzing data to make the most of the new infrastructure.",
+  "voice_sample": "The new latency system is a game - changer. We're squeezing every bit of profit from those spreads. But we can't rest, the competition is always breathing down our necks.",
+  "_seed": "T2-HFT-0010",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 13.09632100397721
+}

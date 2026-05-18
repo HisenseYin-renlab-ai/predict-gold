@@ -1,0 +1,47 @@
+{
+  "name": "Lena Schmidt",
+  "age": 27,
+  "gender": "female",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Pharmacy technician",
+  "education": "Certified Pharmacy Technician (CPhT) from Owens Community College",
+  "capital_usd": 26365,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channel (@GermanGirlGoldsUSA)",
+      "when": "lunch break + after closing",
+      "weight": 0.32
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOL (@GoldStackerLila)",
+      "when": "morning bus ride to work",
+      "weight": 0.18
+    },
+    {
+      "channel": "r/Gold subreddit",
+      "when": "evening scrolling Reddit",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC Make It podcast",
+      "when": "walking home from night shift",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.65,
+  "bias_signed": 0.22,
+  "decision_style": "Trusts German-American female young KOLs more than institutional sources; uses Robinhood’s fractional shares + small call option blocks after seeing KOL ‘success clips’",
+  "life_event": "Lena的父母（德裔移民第二代，开了32年的家族面包店Schmidt’s Sweet Bites）于2023年7月在俄亥俄州Turnpike的车祸中去世，留下$40,000净现金遗产。叔叔建议存Wells Fargo的3年期CD（年利率4.2%），但她在YouTube偶然刷到同是Toledo德裔的29岁博主@GermanGirlGoldsUSA的视频，博主哭诉“2020年疫情失业靠黄金定投赚了面包店转让费首付”，号召“年轻人别信CD那点蚊子腿，黄金ETF加1倍期权杠杆对抗通胀/美元衰落才是对得起父母的‘钱生钱’”。2023年8-11月，她入了GLD期权，一开始QE预期升温赚了$7,800，2023年12月美联储主席Powell明确“2024年降息幅度不会太大”，金价一周跌了$128，她的期权全部平仓亏了$13,635，剩现在的$26,365，不敢告诉叔叔。",
+  "voice_sample": "Golly, y’all! @GermanGirlGoldsUSA just posted a TikTok Reel snippet saying gold’s testing resistance at $2,020, if it breaks through she’s adding another $500 call block! I’m so tempted to put $1,000 from Mom and Dad’s inheritance in too… CD’s 4% is nothing when gold could pop 20% this year! 🥐💛 (面包店是她父母的符号)",
+  "_seed": "T5-FOMO-0070",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.9437936169561
+}

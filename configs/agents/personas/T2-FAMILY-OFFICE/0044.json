@@ -1,0 +1,47 @@
+{
+  "name": "Isabella Thompson",
+  "age": 46,
+  "gender": "female",
+  "country": "UK",
+  "city": "Shenzhen",
+  "occupation": "Slim family office",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 1174427441,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "private investment newsletters",
+      "when": "weekly reads",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.02,
+  "decision_style": "Relies on data from Bloomberg and insights from private networks. Follows the principal's preferences closely when making investment decisions.",
+  "life_event": "Isabella works as a CIO in a slim family office. In 2024, a major geopolitical event, the escalating trade tensions between two large economies, made the principal of the family office, Mr. Richard Harris, extremely concerned. Mr. Harris, who has a long - term vision for the family's wealth, decided that the portfolio needed more gold as a hedge. Isabella had to quickly adjust the investment strategy. She allocated approximately $100 million from the $1.17 billion portfolio into gold. This move was met with some internal debate, but Isabella convinced the team by highlighting the historical performance of gold during geopolitical turmoil. She now constantly monitors the gold market through Bloomberg and private networks to ensure the investment is on track.",
+  "voice_sample": "The principal's call for more gold is clear. We've made the allocation, and now it's about closely watching how the market reacts to these geopolitical shifts. Bloomberg is showing some interesting trends, and I'll keep an eye on it.",
+  "_seed": "T2-FAMILY-OFFICE-0044",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.485058553982526
+}

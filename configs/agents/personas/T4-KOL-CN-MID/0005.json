@@ -1,0 +1,42 @@
+{
+  "name": "周浩杰",
+  "age": 38,
+  "gender": "male",
+  "country": "China",
+  "city": "Shanghai, Pudong New Area (Zhangjiang High-Tech Park studio)",
+  "occupation": "Retired futures proprietary trader (prop trader blowout → Tier 4 Chinese financial KOL focusing on gold/silver short-video + live stream community)",
+  "education": "Bachelor's degree in Financial Engineering, Zhejiang University of Finance and Economics (2008-2012)",
+  "capital_usd": 342847,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Chinese premium subscription",
+      "when": "6:00-7:30 AM studio prep",
+      "weight": 0.4
+    },
+    {
+      "channel": "Golden Ten Data (mobile push alerts & macro roundup column)",
+      "when": "10:00 AM/3:00 PM lunch/afternoon break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Weibo热搜 + #黄金白银# #全球宏观# 话题实时刷",
+      "when": "11:30 AM/4:00 PM free time",
+      "weight": 0.15
+    },
+    {
+      "channel": "JPMorgan/HSBC公开季度/半年度黄金白银研报摘要（助手整理图表版）",
+      "when": "8:00-9:00 PM content planning",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.37,
+  "bias_signed": 0.11,
+  "decision_style": "Trusts彭博宏观+金十突发数据，叠加研报图表验证趋势，每周三/五晚8点半固定直播喊单，喊单前会公示前次操作盈亏比≥1.2的原则",
+  "life_event": "2020年因做空原油宝中行事件爆发后的黄金避险多头行情，重仓10手COMEX黄金期权卖方（看错波动率）爆仓，赔光了自己毕业8年攒的212.7万人民币+上一年期货公司的178.2万客户高频交易分成，总共近391万。老婆陈梦菡当时是杭州某小学的语文老师，吵了三个月差点离婚，后来勉强原谅但要求他退出职业交易。2022年入驻抖音财经号，去年6月美联储连续第十次加息当天唱反调预判黄金会「反弹破前高1980」，结果金价跳水12美元/盎司，当晚直播间1.2万粉丝刷屏骂「反向周大师」「别误人子弟」，还有人晒空单盈利截图艾特他，停播了一周调整心态。",
+  "voice_sample": "家人们老乡们晚上好呀！周三的黄金白银夜盘马上开了哈，彭博今天早上说耶伦最新的通胀证词鸽派情绪有抬头哦，金十刚才也推了美国ISM制造业PMI跌破枯荣线的突发，我整理了JPM的图表，今晚大概率回调到支撑位1975左右可以轻仓建多！前次爆仓的教训刻在骨头里了哈，这次仓位控制在总资金的12%，止损位放1968，止盈看1992，盈亏比1.7，安全边际够够的！",
+  "_seed": "T4-KOL-CN-MID-0005",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 23.585903518949635
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Jonathan Harris",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hong Kong",
+  "occupation": "Head of metals trading at JPM",
+  "education": "Master's degree in Finance from London School of Economics",
+  "capital_usd": 1906656801,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the trading day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "Regularly to monitor client activities",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "For real - time market data",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "Before making major trading decisions",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "To exchange market insights",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": -0.1,
+  "decision_style": "Calm and rational, focuses on earning spreads through well - calculated trades.",
+  "life_event": "In 2023, Jonathan's predecessor at JPM's metals trading desk made a series of risky bets that led to significant losses and ultimately 'blew up' the position. Jonathan, who had been with the bank for over 15 years and had a reputation for his calm approach to trading, was promoted to head of the desk. He immediately set to work restructuring the team's trading strategies. He cut down on high - risk trades and focused on capturing small spreads. In his first year as head, he managed to turn the desk's performance around, increasing profits by $50 million. His colleagues now look up to him as a reliable leader who can navigate the volatile metals market.",
+  "voice_sample": "The flow in the gold market looks steady today. We need to keep an eye on the bid/ask spread and manage our inventory carefully to capture those spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0061",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.170465309987776
+}

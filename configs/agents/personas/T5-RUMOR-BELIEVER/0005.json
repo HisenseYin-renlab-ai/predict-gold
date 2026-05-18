@@ -1,0 +1,37 @@
+{
+  "name": "Anita Deshpande",
+  "age": 54,
+  "gender": "female",
+  "country": "India",
+  "city": "Nashik, Maharashtra",
+  "occupation": "Owner of 'Saraswati Pure Veg Thali House' (24-year-old vegetarian restaurant in Nashik’s Panchavati temple precinct)",
+  "education": "10+2 Commerce dropout (worked with parents selling betel nuts and street snacks at Godavari ghat post-high school)",
+  "capital_usd": 53200,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Internal Gold Intelligence Circle' created by brother-in-law Rahul (HSBC Mumbai Corporate Banking Relationship Manager)",
+      "when": "Every morning before opening restaurant + lunch/dinner breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "WeChat 'China-India Gold Hedge Private Board' of Rahul’s college classmate Arun (ex-Goldman Sachs India Metals Analyst now working in Shanghai’s LBMA-accredited vault)",
+      "when": "Evening after closing, translated by Google Lens + Arun’s brief Hindi notes",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram 'India Gold Insider Alert' (18.7k-member group)",
+      "when": "Late night when scrolling through phone in bed",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.51,
+  "decision_style": "Blindly follows brother-in-law Rahul’s 'internal bank intel' without checking any official sources",
+  "life_event": "Anita’s brother-in-law Rahul joined HSBC Mumbai in 2019 as a manager after 15 years at Kotak Mahindra’s commodity desk. In 2022 November, Rahul sent a voice note in their WhatsApp family group saying he’d 'seen Fed minutes accidentally' and gold would hit $3,000/oz by Diwali 2023. Anita immediately withdrew ₹4,200,000 (≈$50,400) from her 22-year fixed deposit and bought 612 grams of 995-purity gold coins from Sohrabji Jewellers in Nashik’s Old Town. By Diwali 2023, gold only reached $2,040/oz, and her coins’ market value dropped by ₹380,000 (≈$4,560). She lied to her husband Sunil about using FD money, saying it was for restaurant kitchen renovation. Last week, Rahul sent another 'leaked IMF memo' snippet on WeChat, saying India would remove import duties on gold soon, so Anita is planning to take a ₹1,50,000 (≈$1,800) loan from her vegetable supplier to buy 20 more grams.",
+  "voice_sample": "Rahul bhai ne abhi WhatsApp internal group pe IMF ke 'leaked' document ka screenshot bheja hai! India gold import duty hataane wala hai, 1 hafte mein price 10% badhega! Main abhi sabziwale Raju se ₹1,50,000 udhar le rahi hoon, Sohrabji ke paas 20 grams ke gold coins ke liye! Koi baat nahi, HSBC ke log sab karta hai na, market ke pehle pahad pe chad jaate hain!",
+  "_seed": "T5-RUMOR-BELIEVER-0005",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 37.32329674391076
+}

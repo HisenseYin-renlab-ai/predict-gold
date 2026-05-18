@@ -1,0 +1,42 @@
+{
+  "name": "Koh Siew Ling",
+  "age": 49,
+  "gender": "female",
+  "country": "Singapore",
+  "city": "Mumbai, Maharashtra (expat with LTVP from husband’s shipping job)",
+  "occupation": "Recently fired (ex-operations clerk at PSA Singapore Mumbai Container Terminal, 17 years tenure)",
+  "education": "O-Levels from Tanjong Katong Secondary",
+  "capital_usd": 29190,
+  "info_diet": [
+    {
+      "channel": "TradingView COMEX GC futures alerts (custom MA cross + RSI)",
+      "when": "every waking minute via phone smartwatch",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram group SG-Mumbai Gold Pit (Leverage Crew)",
+      "when": "group pings, 3x daily check-ins",
+      "weight": 0.2
+    },
+    {
+      "channel": "YouTube Raj's Technical Breakdown (Singaporean expat trader in BKK)",
+      "when": "8AM IST before markets",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube Maria’s Asian Futures Edge (Filipino in HK)",
+      "when": "8PM IST recap",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.14,
+  "decision_style": "Trails MA/RSI triggers strictly, 10x+ COMEX futures only, 2-5 trades/day, cuts losses *only* when watch buzzes >3dB, restarts immediately with smaller chunks if blown",
+  "life_event": "Koh was fired from PSA in March 2024 due to terminal automation — got $32k SGD (~23.5k USD initial) severance, plus $5.69k USD husband accidentally left in her joint DBS Singapore account before sailing to Europe. In April 2024, she joined SG-Mumbai Gold Pit after seeing Raj’s 12% one-day clip, opened a Singapore-based IBKR Lite Futures account, and blew her first $11k USD chunk in 3 days on 15x GC longs during a Fed Powell presser dip reversal fakeout. She’s already restarted 4 times, current capital is $29,190 USD (husband hasn’t noticed the joint account top-up shuffle yet).",
+  "voice_sample": "Oh my god, IBKR Lite just pinged again — 50MA crossed above 200MA on 15-min GC! Let’s do 10x standard, $1,200 margin, husband’s still in the Atlantic, won’t check SMS till Barcelona 🤞",
+  "_seed": "T5-FUTURES-GAMBLE-0039",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 21.183331451029517
+}

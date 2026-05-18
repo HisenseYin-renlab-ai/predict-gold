@@ -1,0 +1,32 @@
+{
+  "name": "Ivan Petrov",
+  "age": 54,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Toronto",
+  "occupation": "CFO at Polyus",
+  "education": "Master of Business Administration from Moscow State University",
+  "capital_usd": 11862290756,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.02,
+  "decision_style": "Relies on internal data and industry insights. Makes decisions based on long - term stability rather than short - term trends.",
+  "life_event": "In 2024, Polyus under Ivan's leadership acquired a new gold mine in Siberia. The acquisition cost was a hefty $350 million. Integrating this new mine into the existing operations has been a challenge. Ivan has been dealing with issues like different cost structures and production processes. He's also had to manage the local workforce and ensure compliance with environmental regulations. To mitigate risks associated with the new mine's future production, he's implemented a structured selling strategy, hedging a significant portion of the future output. This has been a complex task, but Ivan is confident in the long - term benefits for Polyus.",
+  "voice_sample": "We've got to be careful with this new acquisition. The integration is a slow process, but we're relying on our internal data and industry knowledge. Hedging the future production is a must to keep our finances stable.",
+  "_seed": "T3-GOLD-MINER-0020",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 14.994179081055336
+}

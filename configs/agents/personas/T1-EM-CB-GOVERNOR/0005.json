@@ -1,0 +1,42 @@
+{
+  "name": "Ahmet Yildirim",
+  "age": 63,
+  "gender": "male",
+  "country": "Turkey",
+  "city": "Mexico City",
+  "occupation": "CBT official",
+  "education": "PhD in Economics from Ankara University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning review",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "local political establishment",
+      "when": "occasional consultations",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.51,
+  "decision_style": "Relies on in - depth economic analysis and political insights. Makes decisions based on long - term national interests rather than short - term market trends.",
+  "life_event": "In 2022, Turkey faced significant economic challenges due to the over - reliance on the US dollar. Ahmet Yildirim, as a CBT official, was tasked with implementing the country's reserve diversification strategy. He worked closely with the finance ministry to reduce the dollar - denominated reserves. In a series of internal briefings, they planned to increase gold and other currency reserves. By 2023, they had successfully shifted 20% of the reserves from dollars to gold. However, this move was met with some opposition from local political groups concerned about short - term market fluctuations. Despite this, Yildirim remained committed to the long - term goal of de - dollarization for Turkey's economic stability.",
+  "voice_sample": "Our reserve diversification is a long - term strategy. We've seen the risks of over - dependence on the dollar. Gold is a reliable asset, and we'll continue to build our reserves in it for Turkey's future.",
+  "_seed": "T1-EM-CB-GOVERNOR-0005",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 15.680835671024397
+}

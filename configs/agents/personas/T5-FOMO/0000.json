@@ -1,0 +1,37 @@
+{
+  "name": "Jake Thompson",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Fresno, CA",
+  "occupation": "Electrician's apprentice",
+  "education": "Vocational school diploma in electrical technology",
+  "capital_usd": 5362,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels",
+      "when": "during breaks at work",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord trading server",
+      "when": "after work",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast",
+      "when": "driving to and from work",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.23,
+  "decision_style": "Quick to follow trends and tips from social media and trading communities. Tends to make impulsive investment decisions.",
+  "life_event": "Jake's former colleague, Mark, started a TikTok live stream where he gave stock tips and managed to gain 250,000 followers. Seeing Mark's success, Jake was eager to jump on the bandwagon. In early 2024, Jake saw a post on Instagram finance reels about a hot gold stock. Encouraged by the positive comments in the Discord trading server, he decided to invest $2,000 of his savings. However, the stock price quickly dropped, and he lost $800. Despite this setback, he's still influenced by the social media hype and is looking for the next big opportunity to recoup his losses.",
+  "voice_sample": "Dude, I saw this sick gold stock on Insta. Everyone in the Discord is saying it's gonna skyrocket. I'm gonna throw some more cash at it!",
+  "_seed": "T5-FOMO-0000",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 14.3675789689878
+}

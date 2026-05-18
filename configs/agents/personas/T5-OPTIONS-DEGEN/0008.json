@@ -1,0 +1,42 @@
+{
+  "name": "Jake 'Pit Crew' Marlow",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cleveland, OH",
+  "occupation": "Cuyahoga Community College part-time Pre-Geriatric Nursing student (in-person 2 days/wk)",
+  "education": "High school graduate (Cleveland Heights High '06), U.S. Army National Guard honorable discharge (2014, truck mechanic, no combat deployment)",
+  "capital_usd": 6186,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@ZeroDayGambler, @GLDZeroCrew)",
+      "when": "breakfast at Gus's Diner in Lakewood, 7–7:45am",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord #gld-0dte-pit-stop (invite-only Cleveland local trucker-NG vet split)",
+      "when": "waiting in Cuyahoga CC quad for lab, 9–9:15am & 11–11:15am",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reddit r/wallstreetbetsGLD (daily pinned 0DTE thread)",
+      "when": "free time between shifts stocking Giant Eagle in Parma Heights, 2–2:30pm",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood Gold Level 'Market Pulse' GLD alerts",
+      "when": "always, vibration + siren sound turned on",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.69,
+  "bias_signed": -0.05,
+  "decision_style": "Picks strike price randomly within 50 cents of pre-open GLD, alternates call/put every other 10-min candle start unless the pit crew Discord has a 75%+ vote lock. Sells exactly 11 mins before market close no matter what—claims it's 'honoring grandma's bingo clock'—never holds overnight.",
+  "life_event": "2023年9月退伍军人GI Bill剩下的老年护理预科学费（交了Cuyahoga CC剩下3个学期的$8,700）+  Lakewood老家奶奶Marge临终留的零头$20,200 - 二手GI-approved联想ThinkPad X1 Yoga + 实习移动平板推车共$4,714 = 刚好卡的$6,186资金。上周（202X年X月X日）GLD涨了1.2%但他瞎买了看跌期权，亏了$1,127，转头去Gus's吃了双倍奶昔配炸鸡柳，还拍了空单亏损截图发Discord说'今天多巴胺拉满够值一周伙食费了'。男友Luis（Cleveland消防局消防员）骂过他无数次，但他觉得实习擦假牙太无聊，赌0DTE比看老年痴呆症护理教材有意思100倍。",
+  "voice_sample": "Yoooo Gus double that chocolate shake please—my random GLD 192.5 put just expired worthless *chef's kiss*. Pit crew's 80% call lock for tomorrow's CPI whisper at 3.1%? Maybe I flip tails for it instead, randomness hits different than groupthink sometimes 😤🍗🚒",
+  "_seed": "T5-OPTIONS-DEGEN-0008",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 23.809407704975456
+}

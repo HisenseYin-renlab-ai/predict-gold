@@ -1,0 +1,37 @@
+{
+  "name": "Logan McNeil",
+  "age": 43,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Perth, Ontario",
+  "occupation": "Pizza delivery driver (Domino's full-time + local Italian spot weekend gig)",
+  "education": "Algonquin College Perth Campus dropout (majored in Physical Geography for 1.5 years, loved mapping mineral deposits)",
+  "capital_usd": 32750,
+  "info_diet": [
+    {
+      "channel": "Robinhood alerts",
+      "when": "after dropping off a pizza at traffic lights or quiet neighborhoods",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter mining analyst (@NorthernRockMiner, specialized in Canadian Arctic small caps)",
+      "when": "lunch break in pizza shop back room or waiting for late-night orders",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "after last delivery (1-3 AM) lying on couch scrolling",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.15,
+  "decision_style": "Impulsive: buys Canadian explorer call options with Robinhood’s 10-20x leverage when Twitter analysts or Reddit posts mention收购or许可证传闻，等不到K线回调。",
+  "life_event": "2023年11月，同Domino's副经理的朋友Cole（前Baffin Island勘探车司机）偷偷推了Canadian Arctic Copper & Gold Explorer Inc.（CACGE）的小市值股票，说内部测线显示Baffin Bay附近有1.2g/t以上的高品位金矿露头，努纳武特自然资源部即将发钻探许可证。Logan之前攒了27250的配送工资，加上周末帮Italian Spot攒小费箱赚的外快5500→凑32750。一开始谨慎买了$5000正股，后来@NorthernRockMiner12月1日深夜发Barrick Gold副总裁考察该区域的模糊照片和收购rumor，凌晨三点刷r/WallStreetBets看到有人晒赚120倍的20倍CACGE看涨期权交割单，冲动加了Robinhood加拿大允许的18倍杠杆买了$27500的3月$0.12执行价call。结果12月15日许可证因环境评估延迟，股价暴跌68%，期权只剩$1200残值，第二天割肉后在送完早餐单的车后座闷头抽了半盒骆驼。现在又攒够$5000正股的本金，不敢加18倍，但听Cole最近拍胸脯说许可证下周就下，@NorthernRockMiner也转发了勘探队的雪地探槽照片，又心痒用Robinhood买了5倍杠杆的1月迷你call合约。",
+  "voice_sample": "Cole just sent me a picture of CACGE’s探槽里的亮片！Barrick VP was there last week again, NorthernRockMiner said the delay’s just paperwork. Gonna throw $3k at a 5x 1-month call... won’t go as hard as last time, but gotta make that snowmobile deposit back 🏂",
+  "_seed": "T5-MINER-SPEC-0045",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 26.743081646971405
+}

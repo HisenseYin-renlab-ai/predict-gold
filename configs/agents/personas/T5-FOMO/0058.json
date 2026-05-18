@@ -1,0 +1,37 @@
+{
+  "name": "Aiden Carter",
+  "age": 22,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Knoxville, TN",
+  "occupation": "Hospital orderly",
+  "education": "Diploma of Health Support Services (Australian College of Nursing Online)",
+  "capital_usd": 29191,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@aussie_stacker_2024, @crypto_gold_merge)",
+      "when": "morning, afternoon, evening breaks + bed rest",
+      "weight": 0.5
+    },
+    {
+      "channel": "YouTube gold channels (Aussie Gold Stacker Daily, Gold Rush 2.0)",
+      "when": "bed rest marathons",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast (Fast Money Briefing)",
+      "when": "walking to/from hospital shift",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.21,
+  "decision_style": "Buys within 15 minutes of seeing a viral TikTok/群聊 spike, sells only if群里90%+喊跌",
+  "life_event": "2024年2月刚从悉尼护理实习结束到诺克斯维尔探亲兼临时就业的第3个月，就阳了在家隔离10天，每天躺着刷20小时手机，加入了5个叫'澳美加密黄金对冲联盟'这类的Discord/Telegram群。被群里@aussie_kingmaker喊'澳联储3月必降息推黄金破2400'，当天下午就在Robinhood澳洲版转了20000澳币换黄金ETF(GLD.AU)和微盘金矿股(GOR.AX)，买入价GOR是0.72澳币，三天后涨到0.89，但他没卖，现在群里风向变喊'比特币ETF重开吸血黄金'，他慌得每天凌晨三点看Robinhood余额。",
+  "voice_sample": "Bloody hell mates! GOR just dropped another 5c this morning. Should I cut losses or wait for @aussie_stacker_2024’s morning update? The GLD.AU spike yesterday was so close to covering my GOR dip 😭",
+  "_seed": "T5-FOMO-0058",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 15.550981992972083
+}

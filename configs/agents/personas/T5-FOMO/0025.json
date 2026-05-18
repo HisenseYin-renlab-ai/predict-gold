@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Marquez",
+  "age": 27,
+  "gender": "non-binary",
+  "country": "Canada",
+  "city": "Pittsburgh PA",
+  "occupation": "Hairdresser (owner of a small walk-in salon 'Jesse's Mane Den' in Polish Hill neighborhood)",
+  "education": "Certificate in Cosmetology from Empire Beauty School Pittsburgh",
+  "capital_usd": 13941,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@RealGoldGuy & @TheGoldMama2)",
+      "when": "waiting for color to process (clients in chairs)",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC Squawk Box Early podcast",
+      "when": "commuting 20 mins from Monroeville apartment",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord server 'Pittsburgh Retail Bullpen' (#precious-metals-only)",
+      "when": "salon closing cleanup",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram group 'Gold Rush 202X'",
+      "when": "bedtime scroll",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.27,
+  "decision_style": "First trusts Twitter KOLs with blue checkmark vibe, then checks Squawk Box for macro, then follows Discord/Telegram 'group buys' to not miss the dip/rally",
+  "life_event": "2024 年 3 月爷爷（Carlos，78岁退休的蒙特利尔珠宝店助理）去世，留下了 3 根 1 盎司 1980 年加拿大枫叶金条在匹兹堡的一个旧雪茄盒里（现金还有 $8,200 凑成了现在的 $13,941）。Carlos 生前总说'乱世存金'但 Jesse 之前只当听故事。后来看 @RealGoldGuy 5月发的'美联储降息箭在弦上，黄金破2600$毫无悬念'的带雪茄盒同款图的推文，当天晚上在 Discord 'Pittsburgh Retail Bullpen' 听管理员说 $NUGT 明天要拉爆，就把爷爷剩下的所有现金 $8,200 全砸了 NUGT 3倍看涨期权，三天内金价微跌就亏了 $4,100。现在把剩下的钱分了两份，一半存枫叶币一半放着等再'破局机会'。",
+  "voice_sample": "Guysssssss check out @TheGoldMama2's new post — she posted her grandma’s collection plus a Fed leak snippet she got? Squawk Box this morning also mentioned softening jobs data. Discord has a group buy for GDXJ options at 10am sharp — NO ONE MISS THIS, I’m putting $1,200 in to claw back grandpa’s cigar box loss.",
+  "_seed": "T5-FOMO-0025",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.555657356977463
+}

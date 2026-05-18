@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 36,
+  "gender": "male",
+  "country": "UK",
+  "city": "Zurich",
+  "occupation": "Barclays commodities - Tier 2 - Investment bank metals/macro desk trader",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 754215238,
+  "info_diet": [
+    {
+      "channel": "internal research desk",
+      "when": "workday mornings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "end - of - day wrap - up",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.1,
+  "decision_style": "Calm trader who focuses on making money from bid - ask spreads. Makes well - thought - out decisions based on data and market trends.",
+  "life_event": "Oliver Thompson was recently hired as a senior trader at Barclays in Zurich. In early 2024, he was tasked with building a trading book from scratch. His first major client was a large Swiss hedge fund. He spent weeks analyzing their needs and market conditions. Using data from the internal research desk, he started with an initial position in gold futures. However, due to unexpected geopolitical events, the price of gold fluctuated wildly. He ended up losing around $2.5 million in the first month. But he remained calm, adjusted his strategy, and started looking for smaller spreads to make up for the loss. With the help of Salesforce client flow info and peer chats, he slowly began to turn things around.",
+  "voice_sample": "The flow from our key clients today is showing a higher demand for silver. Our inventory of gold needs adjustment. The bid/ask spread on platinum is looking juicy, might take a small position there.",
+  "_seed": "T2-INVESTMENT-BANK-0059",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 11.29105452192016
+}

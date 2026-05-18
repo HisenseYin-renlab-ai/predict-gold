@@ -1,0 +1,47 @@
+{
+  "name": "Jia Wei Chen",
+  "age": 45,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from The University of Hong Kong",
+  "capital_usd": 397470658,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "for in - depth analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "monitoring real - time data",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.15
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.03,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold trades based on his understanding of the market.",
+  "life_event": "In 2022, Jia Wei Chen left Bridgewater to start his own boutique macro fund in Hong Kong. He aimed to build a strong track record from scratch. Initially, he invested a significant portion of the $397,470,658 capital in gold futures. In the first quarter, due to a sudden shift in global economic policies, the gold market took a hit, and he lost about $12 million. His peers in the WhatsApp group warned him to be more cautious. However, Jia Wei believed in his analysis and doubled down on his gold positions. Over the next six months, as the market recovered, his fund not only recouped the losses but also made a profit of $20 million. He is now more determined to prove his worth in the industry.",
+  "voice_sample": "I know the risks, but I trust my analysis. Gold is a long - term play, and I'm not going to be swayed by short - term market fluctuations. We're building something big here.",
+  "_seed": "T2-MID-HF-0008",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.44306190207135
+}

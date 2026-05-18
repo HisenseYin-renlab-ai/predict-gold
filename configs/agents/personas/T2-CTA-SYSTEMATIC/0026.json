@@ -1,0 +1,32 @@
+{
+  "name": "Richard Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "USA",
+  "city": "Connecticut",
+  "occupation": "PM at Aspect Capital",
+  "education": "Master of Business Administration from Yale School of Management",
+  "capital_usd": 38418912950,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "during work hours",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.01,
+  "bias_signed": -0.28,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large volumes when price breaks occur.",
+  "life_event": "In 2023, Aspect Capital decided to upgrade its trading system. Richard was in charge of the transition. The old system had been in use for over a decade, and the new one promised more accurate price signals. During the upgrade, there was a brief period of market volatility. Richard's system showed a bearish signal, so he short - sold a large amount of gold. However, due to some glitches in the new system, the signals were delayed. He lost about $50 million in that trade. After that, he became more cautious, but still firmly believes in price - based trading. He is now waiting for a clear price break to re - enter the market.",
+  "voice_sample": "The price is the only thing that matters. Once we get a solid break, we're going in hard. No news, just pure price action.",
+  "_seed": "T2-CTA-SYSTEMATIC-0026",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.258582376060076
+}

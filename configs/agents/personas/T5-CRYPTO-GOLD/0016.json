@@ -1,0 +1,32 @@
+{
+  "name": "林雨航 (Lin Yuhang)",
+  "age": 33,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "Full-time crypto trader (ex-DBS retail wealth advisor, 2018–2023)",
+  "education": "Bachelor of Business Administration in Finance, Nanyang Technological University (NTU), 2018",
+  "capital_usd": 84890,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast (hosted by Michael Saylor & Raoul Pal occasional guest)",
+      "when": "Weekday 6–7am public transport commute",
+      "weight": 0.6
+    },
+    {
+      "channel": "Crypto Twitter (@machibigbrother local & @cryptoquant for macro-correlation)",
+      "when": "Trading desk breaks / 11pm–12am post-market analysis",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.05,
+  "decision_style": "Quantitative herder: Uses @cryptoquant correlation graphs to time BTC-gold swaps, trusts Saylor’s long-term BTC thesis but Raoul Pal’s macro hints for short-term gold",
+  "life_event": "2024年3月，BTC和黄金的历史0.86正相关系数突然跌破0.3，雨航在美东周三Saylor MicroStrategy Podcast分析通胀数据短暂脱钩时，立刻用Coinbase Pro的OTC-like订单从BTC（当时持有72%）转了45%到GLD新加坡存托凭证（SGX-listed），一周后BTC从72,100跌回61,800，GLD-SGD涨了4.7%，他赚了近$11,200。老婆陈嘉仪（NTU同学，现UOB合规经理）一开始担心他分散过度，但这次操作后默许了他的“中性对冲策略”。",
+  "voice_sample": "SGX盘前GLD-SGD又掉了0.1%，@cryptoquant 显示BTC-gold 24h correlation回到0.6了？要不要等周四Saylor的通胀解读再判断是转半仓还是全仓BTC？",
+  "_seed": "T5-CRYPTO-GOLD-0016",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 21.998174587031826
+}

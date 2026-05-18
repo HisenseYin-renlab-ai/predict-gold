@@ -1,0 +1,37 @@
+{
+  "name": "Robert Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "Bloomberg metals reporter",
+  "education": "Bachelor's degree in Journalism from Columbia University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.05,
+  "decision_style": "Relies on reliable sources and data for reporting. Makes cautious and well - informed decisions.",
+  "life_event": "In 2024, Robert Thompson, a seasoned geopolitical beat reporter at Bloomberg, was unexpectedly reassigned to cover the gold market. He had spent over 15 years reporting on international relations and was initially hesitant about this new role. His first major assignment was to cover a central bank's decision on gold reserves. He spent hours poring over data and interviewing experts. In one of his first reports, he predicted a minor dip in gold prices based on the bank's statements, but the market moved in the opposite direction, resulting in some criticism from colleagues. Despite this setback, he's determined to build his expertise in the metals market and regain credibility.",
+  "voice_sample": "Based on the latest data from central bank press briefings and analysis from reliable Twitter financial accounts, the gold market is showing signs of volatility. However, it's important to approach these trends with caution and consider multiple factors before making any definitive statements.",
+  "_seed": "T4-WIRE-MEDIA-0005",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 15.623394372989424
+}

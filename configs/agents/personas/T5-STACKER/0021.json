@@ -1,0 +1,47 @@
+{
+  "name": "Heinrich \"Hank\" Krause",
+  "age": 38,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Heritage Valley Bavarian Ranchlands, near Cochrane, Alberta",
+  "occupation": "Small family-owned heritage beef rancher",
+  "education": "Alberta College of Agriculture and Forestry (certificate in sustainable cattle ranching)",
+  "capital_usd": 91527,
+  "info_diet": [
+    {
+      "channel": "Kitco News Podcast",
+      "when": "morning cattle-check drive or feeding hay",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge iPad digest",
+      "when": "midday kitchen lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube (2012-2020 classic episodes rewatched)",
+      "when": "evening wood stove烤火after chores",
+      "weight": 0.2
+    },
+    {
+      "channel": "Local coin shop owner Otto Müller (Cochrane Bavarian Collectibles & Bullion)",
+      "when": "weekly Tuesday afternoon trade supplies run stop",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "睡前10分钟刷手机",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.62,
+  "decision_style": "只信亲历过经济危机的先辈、Otto的线下判断，以及硬通货历史派观点，08年后未碰任何股票/期权，现金仅留够半年牧场饲料+人工费",
+  "life_event": "2008年9月15日雷曼倒闭当晚，和肺癌晚期的父亲Karl在厨房喝黑啤听AM news，父亲攥着爷爷从1944年欧洲战场带回来的98k步枪弹药箱钥匙说：“大萧条、二战、现在这个，纸印多了就是厕纸，只有踩在脚下的土地和手里的硬金是真的”。第二天父子俩开车42分钟到卡尔加里Downtown的TD Bullion Center，把家里9.2万加元现金的一半（约当时$38,200 USD）换成了140枚2008版加拿大1oz Maple Leaf金币、20枚Krugerrand备份。父亲2010年去世后，Hank把金币转移到西北牧场围栏外3米旧燕麦仓扩建的1.2米厚混凝土防潮地窖，裹上三层防水布塞在子弹箱下的双层木板夹层，指纹密码锁由牧场兽医和弟弟共同备份权限。",
+  "voice_sample": "Guten Morgen, Kitco just pinged about Powell waffling on rates—doesn’t surprise me. Cash is toilet paper, real Maple Leafs under the hayloft concrete are my only storm shelter. Otto down at Cochrane Coin Shop said a collector offered 3% over spot for my Krugerrands backup—but I’d rather sell a scrawny yearling steer than my bullets’ silent allies.",
+  "_seed": "T5-STACKER-0021",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 38.293130670906976
+}

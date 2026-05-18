@@ -1,0 +1,47 @@
+{
+  "name": "Charles Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex - Bridgewater)",
+  "education": "MBA from London Business School",
+  "capital_usd": 3553602543,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time trading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual industry events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "off - trading hours",
+      "weight": 0.15
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "in - depth research",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.42,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his analysis, often going against the market consensus.",
+  "life_event": "In 2023, Charles Thompson, the PM at a boutique macro fund, had a tough year. His fund suffered losses due to some wrong macro - economic bets. The year was marked by a significant downturn in certain sectors he had heavily invested in, resulting in a loss of approximately $200 million. As 2024 rolled in, he knew he had to turn things around. He's been spending long hours poring over data on Reuters Eikon and Bloomberg Terminal, attending industry conferences like Sohn / Robin Hood to gain new insights. He's also leveraging the GLG expert network to get in - depth knowledge. With his aggressive risk profile, he's ready to make bold moves to meet the fund's performance targets and regain the trust of his investors.",
+  "voice_sample": "2023 was a disaster, but I've got a plan. I'm not following the herd. I'm going to use my conviction and these insights to make this year a success. We're going all - in on the right opportunities.",
+  "_seed": "T2-MID-HF-0161",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.839875204022974
+}

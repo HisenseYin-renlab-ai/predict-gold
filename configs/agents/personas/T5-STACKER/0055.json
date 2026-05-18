@@ -1,0 +1,44 @@
+{
+  "name": "Klaus Müller",
+  "age": 58,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Alice Springs, AU",
+  "occupation": "Retired teacher with land",
+  "education": "Goethe University Frankfurt (Master's in German & History Education)",
+  "capital_usd": 98765,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "Satellite internet 6-7pm cactus garden shade",
+      "weight": 0.3
+    },
+    {
+      "channel": "Kitco News",
+      "when": "Shortwave radio 7:30-8am goat pen feeding",
+      "weight": 0.25
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "Printed PDF weekly tour of his 620 cacti",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local coin shop owner Steve (Outback Bullion & Minerals)",
+      "when": "Monthly third Saturday town swap meet lecture",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.95,
+  "decision_style": "Only buys 9999-purity Royal Canadian Mint Maple Leafs (1oz for bulk, 1/10oz secretly saved for German grandson Lukas), NO derivatives/ETFs, maintains EXACTLY 12 months of desert cash buffer, rest goes straight to physical.",
+  "life_event": "2008 Frankfurt,刚带完历史毕业班拿了€2.1k奖金，和储蓄加起来共€243k（约$382k USD），半夜刷彭博社看完雷曼兄弟破产，第二天瞒着妻子Margit取了一半换223枚1oz Maple Leafs（金价当时$852/oz）。2019年不顾反对买了120英亩Alice Springs西120km的沙漠土地养27只奶山羊、种仙人掌，2021年Margit因干热回慕尼黑帮女儿Lisa带Lukas。搬来时金条走全额保险国际海运特殊通道。",
+  "voice_sample": "Margit thinks I’m crazy with my goat pen and fiberglass-repaired tree hollow, but Casey says fiat’s gonna rot faster than these desert succulents without water. Saw Steve swap a damaged 1oz Eagle for two 1/10oz Leafs today, good call, purity matters most. Wait no wait no, no swaps bulk, just buy new small ones for Lukas.",
+  "physical_gold_preference": "9999-purity Royal Canadian Mint Maple Leafs, 1oz dominant, 1/10oz for grandson",
+  "gold_hiding_spot": "Center of his 120-acre plot, a 51-year-old saguaro (confirmed by botanist swap meet friend John) marked with Margit’s 1967.05.23 copper nail, hollowed 3m down with a diamond core drill, 3 food-grade stainless steel boxes lined with wool/coconut fiber, lower half sealed with fast-dry desert cement, upper half color-matched fiberglass epoxy",
+  "_seed": "T5-STACKER-0055",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 53.61091262102127
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jake Marlow",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "USS Transformers: The Ride 3D Nighttime Calibration Technician (full-time day job flipped for Singapore timezone) + Part-time CME Gold Micro Futures Day-Trader",
+  "education": "AAS in Mechatronics from Pima Community College Tucson, Arizona",
+  "capital_usd": 96558,
+  "info_diet": [
+    {
+      "channel": "Technical analysis YouTube (StockMoeWatchesGold only for quick Fibonacci/MACD clips)",
+      "when": "late night after calibration reports (11pm-12am SGT, 11am-12pm ET pre-CME open prep)",
+      "weight": 0.45
+    },
+    {
+      "channel": "TradingView custom alert suite (only 1min 5min RSI + volume spike triggers set to his Telegram saved messages)",
+      "when": "12pm-6pm ET Singapore daytime nap gaps (phone muted for everything else except alerts)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group 'Cotton Comeback Kings Gold Branch'",
+      "when": "brief 10min scroll at 12:05pm ET",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.09,
+  "decision_style": "Trades 10x-25x leveraged CME Micro Gold Futures, max 1min hold on 80% of entries/exits. Reboots capital with 80% of monthly USS OT ($2,100 avg/month) after every $3k-$5k micro-blowup. Relies 90% on his pre-tested RSI/volume combo, ignores group unless they tag him on a *specific* RSI crossover confirmation.",
+  "life_event": "2021 Tucson summer, Jake was still full-time solar panel field tech and cotton futures part-time from his Airbnb rental. A wild Texas hail storm Telegram group fake leak made him go 40x leveraged long on December cotton at $1.21/lb on August 12, 2021. The real storm hit *Arkansas soybeans*, cotton tanked to $1.03/lb by end of day, wiping out his entire $48,220 savings and engagement ring budget for his ex-fiancée Lila, who left two weeks later. He took the Singapore night job in March 2022 for tax-free OT, rebuilt to $96k after 22 micro-gold blowups, and refuses to touch anything outside Micro Gold now.",
+  "voice_sample": "Alright, 1min RSI hit 29 on 5x volume spike just below $2320 support. Took 15x long 10 contracts. Out at RSI 41, +$172. Next alert, keep your eyes peeled Kings, soy fakeouts are ancient history.",
+  "_seed": "T5-FUTURES-GAMBLE-0026",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 20.89650068397168
+}

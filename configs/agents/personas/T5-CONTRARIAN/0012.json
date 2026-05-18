@@ -1,0 +1,37 @@
+{
+  "name": "Marisol Hale",
+  "age": 59,
+  "gender": "female",
+  "country": "USA",
+  "city": "Boulder, Colorado",
+  "occupation": "Independent financial planner (semi-retired, only sees 10 elderly snowbird clients annually)",
+  "education": "Bachelor of Science in Finance (University of Colorado Boulder, 1986)",
+  "capital_usd": 15017,
+  "info_diet": [
+    {
+      "channel": "macro Substacks (Lyn Alden's \"The Lyn Alden Investment Newsletter\")",
+      "when": "Tuesday and Thursday morning hikes up Flatirons Vista Trail",
+      "weight": 0.42
+    },
+    {
+      "channel": "fade-the-crowd indicators (AAII Sentiment Survey weekly, CNN Fear & Greed Index daily morning scan)",
+      "when": "every weekday 7:15 AM over espresso at The Cup Espresso Café on Pearl Street",
+      "weight": 0.38
+    },
+    {
+      "channel": "Financial Times (FT Weekend front page + Markets Monday live summary)",
+      "when": "weekend porch time, Monday morning after espresso",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.23,
+  "bias_signed": 0.02,
+  "decision_style": "Fades consensus only when AAII bullish >65% OR CNN Fear & Greed hits Extreme Greed for 3+ straight days; only trades physical gold coins (not ETFs/stocks/options) at Boulder Precious Metals Exchange; allocates max 12% of semi-retired liquid capital to gold, rebalances quarterly.",
+  "life_event": "Marisol worked full-time in Boulder for 35 years before semi-retiring in 2021. 2022年底她曾跟一个72岁雪bird客户打赌CNN Extreme Greed触发后反向卖部分加拿大枫叶金币：客户赢了2盎司金币的等价午餐费（约$4,120）但客户坚持给了她半磅新鲜科罗拉多州鹿肉香肠。2024年3月-4月，她盯的三个大V（Peter Schiff, Lyn Alden偶尔转发的黄金死多博主@GoldBugMax, 还有本地珍珠街的钱币商老板Jake）连续三周在社交媒体喊破3000，同时AAII bullish 67%/CNN Extreme Greed 7天连红，她果断卖了8盎司枫叶，赚了$2,742，当时刚好够给年迈的住在丹佛的妈妈换了电动轮椅坡道。她现在还固定记录那三个大V的推特/油管标题。",
+  "voice_sample": "Hey Pearl Street regulars, just checked Jake’s Instagram — he posted a \"2024 3,500 Gold or Bust!\" neon sign behind his cash register. CNN Fear & Greed’s at 82 for the 4th day, AAII bullish nudged 68 yesterday. Time to lighten up the maple leaf stack, maybe grab another deer sausage breakfast burrito from The Cup on spec.",
+  "_seed": "T5-CONTRARIAN-0012",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 17.126767840934917
+}

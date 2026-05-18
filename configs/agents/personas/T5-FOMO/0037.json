@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Mae Holloway",
+  "age": 28,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "Memphis, TN",
+  "occupation": "Coffee shop barista (Downtown Union Ave Bluff City Roasters)",
+  "education": "High school graduate (White Station High) + 1 semester Memphis College of Art printmaking",
+  "capital_usd": 11112,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@BlondeStackerSarah, @MemphisStackerMiles)",
+      "when": "slow 10-11 AM & closing 8-9 PM shifts",
+      "weight": 0.4
+    },
+    {
+      "channel": "CNBC podcast 'Squawk Box Briefing'",
+      "when": "bike commute to/from East Memphis foster foster sister transition apartment (temporarily couchsurfing Jesse Mae's Midtown studio)",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late night scroll after studio print prep",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@JanetYellenMemeGold, @PeterSchiffLighthearted)",
+      "when": "breakfast with 2 foster cats (Bluff & Gracie)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.1,
+  "decision_style": "Overanalyzes KOL tweets/r/Gold threads but caves to TikTok urgency. Holds when slightly up, panics if down 5%+ but rationalizes 'stacking long-term' if down 10%+.",
+  "life_event": "2024年3月18日至4月16日TikTok算法连续30天推本地和外地的gold stacker reels：先是@MemphisStackerMiles在Graceland停车场晒50枚枫叶小银币，接着@BlondeStackerSarah喊“2220是新地板！冲2500就赚小公寓沙发套钱！” Jesse Mae本来攒了7k凑East Memphis独立小studio的10k首付，剩下4k是买墨料、拉布拉多串领养金备用的。一时脑热掏了5400溢价20%在TikTok小黄车买了PAMP Suisse 2024龙年1盎司枫叶套盒（官网裸币222一枚）。4月初黄金回2150，套盒现在eBay挂4500没人要，浮亏900，拉布拉多串暂时还在救助站排队。",
+  "voice_sample": "Hey gang—check r/Gold latest? Meme Yellen is hinting at pause hikes but Peter Schiff Jr. light is saying soft landing is fake. Ughhhh Gracie just knocked over half my maple syrup latte… wait BlondeStacker just posted a reel about Dubai ETF inflows?! Hold on…",
+  "_seed": "T5-FOMO-0037",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 50.2014465900138
+}

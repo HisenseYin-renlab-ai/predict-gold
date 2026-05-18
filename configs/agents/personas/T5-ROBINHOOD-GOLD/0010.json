@@ -1,0 +1,32 @@
+{
+  "name": "Lila Mae Carter",
+  "age": 28,
+  "gender": "female",
+  "country": "USA",
+  "city": "Austin, TX",
+  "occupation": "University of Texas at Austin junior, Wildlife & Fisheries Conservation Biology",
+  "education": "Current undergraduate UT Austin; high school from Round Rock",
+  "capital_usd": 9517,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lecture hall row 12 last-minute note-writing gaps, late-night pre-lab coffee breaks",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood top movers",
+      "when": "every time app auto-opens (accidentally set push trigger to 'anytime price changes in portfolio watchlist + pre-defined ETFs'), plus intentional pre-sleep scroll",
+      "weight": 0.6
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.03,
+  "decision_style": "Immediately screens WSB for memeable, image-heavy gold miner threads after seeing a top RH ticker, mimics exact call spread sizes her roommate uses without fully understanding Greeks",
+  "life_event": "Lila Mae’s 28, UT Austin junior conservation bio major, saving for a $12k Amazon rainforest bird banding summer camp: 2 years South Congress Ave Vintage Harley-Davidson摆车备餐 Clay的零工攒7517, 2023圣诞节82岁空军退伍爷爷塞2000秘密支票。今年3月合租South Lamar dog park边上次卧的墨西哥裔室友Javi，刷WSB「Diamond Hands Dirt Cheap Gold Diggers」带卡通钻机图的梗贴+刚打开RH弹的NUGT位列能源贵金属ETF看涨期权TOP1，投1500两周赚1200——刚好付俩3个月定金+他自己Fender吉他私教课升级。Lila现在上课前赶due前必刷WSB表情包，打开RH永远先卡Top Movers刷新。",
+  "voice_sample": "Oh my gosh Clay gave me a free leftover brisket taco for wiping down his ’72 Ironhead AND JNUG just popped up TOP2 on RH movers! WSB’s blowing up with yellow diamond gifs too, I’m putting $1800 in tomorrow’s pre-market call spread— just like Javi did with NUGT! No Greek math needed, vibes are there 🐦💎⛏️",
+  "_seed": "T5-ROBINHOOD-GOLD-0010",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 29.183539091027342
+}

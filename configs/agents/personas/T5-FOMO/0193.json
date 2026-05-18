@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Schneider Jr.",
+  "age": 40,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Memphis, Tennessee",
+  "occupation": "River Grind独立精品咖啡资深拉花师 + 周末豆子烘焙兼职",
+  "education": "柏林应用技术大学肄业（学的是精密机械维修，2008年金融危机后来美国投奔舅舅）",
+  "capital_usd": 20562,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "River Grind厕所间隙、拉花等待萃取时",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram德国裔美股/贵金属群“Deutscher Stacker Memphis”",
+      "when": "深夜豆子烘焙休息、早上通勤轻轨",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter KOL @GermanGoldBugUSA",
+      "when": "睡前、周末陪Max Müller（倒闭的金币店老板）散步",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.29,
+  "decision_style": "不看K线形态，只看r/WSB的热度标签和Telegram群的实时晒单情绪，喜欢买GDXJ/NUGT的短期虚值看涨期权，每次下单金额等于1-2周的小费+兼职收入总和",
+  "life_event": "2024年2月，从小一起长大的柏林同乡Max Müller在Germantown开的“Rhine & Gold Coin Exchange”因COMEX空头砸盘叠加去年底美国通胀回落导致金店收购价倒挂，赔了82000USD后倒闭。Max把剩下的30盎司贺岁金猪款实物金塞给Lukas，让他“先在手机上试试线上水，再攒够钱线下搞个小摊位卖豆卖金结合体”。Lukas听@GermanGoldBugUSA在TG群里喊“鲍威尔在田纳西州商会晚宴上暗示3月降息，COMEX黄金期货库存跌破200吨，今晚NUGT 10/25 22.5看涨直接吃肉”，上周三下午3点（River Grind下午清闲时段）在员工厕所刷Robinhood下了3手NUGT 10/25 22.5看涨，结果周四ADP就业数据超预期15万人，鲍威尔在CNBC采访中转鹰“降息可能要到明年年中”，NUGT收盘暴跌32.4%，他亏了2107USD，Max晚上10点（Lukas刚从TG线下聚会回来）给他打视频骂“我就不该信社交软件那群只会打字的疯子，你好好拉你的莫扎特拉花就行！”，但Lukas睡前又刷到WSB新的热度帖“GDXJ微期权门槛低，YOLO gold for Powell flip-flop”，心痒痒想赚回来补Max的损失。",
+  "voice_sample": "Hey Max, chill out mein Freund! Rhine & Gold will be back once COMEX cracks — those pigs gotta buy back their shorts eventually. Just saw WSB’s micro GDXJ 10/25 38.5 calls thread at 100 contracts for $5 each, that’s my Mozart tip jar this week gone big or go home! Deutscher Stacker group said Deutsche Bank just pulled 1000 oz from London vaults too, I ain’t selling my remaining calls yet!",
+  "_seed": "T5-FOMO-0193",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 36.74837656796444
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Leroy Callahan",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Clarksville, Tennessee",
+  "occupation": "Long-haul refrigerated truck driver (leased to Schneider National)",
+  "education": "High school diploma (Clarksville High School Class of '95, auto shop honor roll)",
+  "capital_usd": 33577,
+  "info_diet": [
+    {
+      "channel": "YouTube (Peter Schiff's Gold Videocasts, premium tier ad-free)",
+      "when": "pre-dawn idle warmups, cross-country stretch stops",
+      "weight": 0.85
+    },
+    {
+      "channel": "Peter Schiff's Private Gold Stackers Discord 'The Schiff Stack'",
+      "when": "afternoon lunch breaks, overnight at TA Travel Centers",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.67,
+  "decision_style": "Follows every single Peter Schiff tweet/videocast prompt. No research beyond the idol. Leases out parking spots for extra rig storage cash exclusively to stack.",
+  "life_event": "Leroy is a divorced father of one (son Cole, 22, studying HVAC at Nashville State Community College). He’s been following Peter Schiff since 2011 after getting wiped out $11,200 in 2008 mortgage-backed REITs. Now he pays $500/year for Schiff’s Gold Letter PRO newsletter, prints every monthly issue and tapes relevant segments to his Peterbilt 579’s sun visor and sleeper fridge door. In 2023, when Schiff tweeted 'Sell all your junk silver rounds NOW, buy physical gold bars', he sold $18,200 worth of 90% pre-’65 quarters/dimes he’d saved since trucking high school football equipment in '02, and poured every cent into 1-ounce PAMP Suisse Lady Fortuna bars. His Schneider dispatcher jokes he’s 'Schiff’s personal distribution arm for gold updates'.",
+  "voice_sample": "Peter Schiff just dropped a YouTube Short says Fed’s gonna pause QT and print trillions again. Y’all stackers better lock in low premiums NOW before Lady Fortuna hits $3,000 an ounce. I’m pullin’ into Knoxville’s Kitco Express tomorrow and dropping $7,000 cash I saved from three produce runs to Miami!",
+  "_seed": "T5-DIE-HARD-KOL-0169",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.243576267967
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Jake McAllister",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Pinedale, Wyoming (American Outback equivalent)",
+  "occupation": "Carpenter (works for family-owned McAllister Outback Cabin & Ranch Construction)",
+  "education": "High school diploma + 3-year Wyoming State Carpentry Apprenticeship",
+  "capital_usd": 43236,
+  "info_diet": [
+    {
+      "channel": "@GoldGuruDave official Telegram Premium channel (500USD/yr paid tier)",
+      "when": "breaks between framing log walls, evening before bed scrolling Telegram",
+      "weight": 0.85
+    },
+    {
+      "channel": "GoldGuruDave's YouTube Live streams (only premieres & weekly 'Diamonds in the Gold Dirt')",
+      "when": "weekend afternoons fixing his rusted 2018 F-250's bumper",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.65,
+  "decision_style": "Dave's Telegram ping = instant trade trigger. Premieres with Q&A? He’s typing a buy/sell limit order in Interactive Brokers before Dave says 'confirm'.",
+  "life_event": "Jake grew up on a 200-acre cattle ranch outside Pinedale that almost foreclosed in 2021 because of hay shortages and rising diesel. That winter, he heard GoldGuruDave’s free YouTube short saying 'ranchers should stack physical + micro-GLD futures to hedge drought'—sold his firstborn Angus calf’s calf crop earnings ($18,000) and borrowed $25k from his dad’s rainy-day (now 'stacking') jar to buy Dave’s plan. The GLD calls he bought per Dave’s Telegram alert in Q3 2023 during the Israel-Hamas conflict spike made $11,236 profit. Now he’s mortgaged his dirtbike trailer as extra collateral for IB futures margin, and every Dave tweet ends with him refreshing the order book.",
+  "voice_sample": "Dad just called about framing the new guest barn—hold on, GoldGuruDave just dropped a fire tweet: 'FOMC pause tomorrow = gold突破 $2200. Buy 10 micro-GLD Dec 24 2210 calls NOW.' Gotta hit confirm before IB’s servers lag! 🐂",
+  "_seed": "T5-DIE-HARD-KOL-0028",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.19814770796802
+}

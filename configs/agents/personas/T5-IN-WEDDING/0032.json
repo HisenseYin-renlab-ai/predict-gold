@@ -1,0 +1,37 @@
+{
+  "name": "Rajiv Kumar Nair",
+  "age": 51,
+  "gender": "male",
+  "country": "India",
+  "city": "Chennai, Tamil Nadu",
+  "occupation": "Small shop owner (Kanchipuram silk saree authorized特约 retailer)",
+  "education": "South Indian Education Society SSLC certificate (high school graduate)",
+  "capital_usd": 24763,
+  "info_diet": [
+    {
+      "channel": "WhatsApp family/aunty groups (3核心：奈尔家族亲族群、沙丽同业兼婚礼筹备交流群、女儿Priya的准婆家/娘家Aadi-Chithirai嫁妆协谈群)",
+      "when": "morning tea + evening dinner后",
+      "weight": 0.45
+    },
+    {
+      "channel": "Daily WhatsApp forwards from 3 local trusted Koyambedu jeweler associations（含24k、22k、镀金婚庆首饰的到岸税后实时/3天均价）",
+      "when": "早8:00 + 晚20:00自动推送",
+      "weight": 0.35
+    },
+    {
+      "channel": "Tamil Nadu Tourism Development Corporation (TTDC) official Diwali/Pongal/Aadi festival + Chithirai Thiruvizha/Kartikai Deepam婚庆高峰期电子日历",
+      "when": "每月初核对采购纱丽与预期金饰交付节点",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.38,
+  "decision_style": "Prepares 6-12 months wedding/festival储备金分批买实物金饰/金币，从不碰纸黄金或ETF，只相信本地Koyambedu或Triplicane的老字号金铺开具的BIS hallmarked发票",
+  "life_event": "拉吉夫有两个女儿，大女儿Priya 26岁（金奈Anna University商务学士，现就职于Accenture Chennai），今年Chithirai Thiruvizha集中期准备嫁给班加罗尔Infosys转调的软件工程师Arjun Nair（28岁）。嫁妆清单由准婆婆Sudha（Triplicane Aachi Sarees退休店员）主导，要求包括12套不同色系Kanchipuram silk（预算18万卢比）和280克22k BIS标亲制黄金首饰（含项链、耳环、鼻环、脚链、手镯五件套，之前本地亲信任证的Koyambedu Saravana Stores Jewellery分店报价6510卢比/克，总预算182.28万卢比）。拉吉夫已提前9个月从纱丽店旺季营收（Diwali/Kartikai）里攒了200万卢比现金，但最近202X年2月印度政府宣布黄金进口税从10.75%升至12.5%后，Jewellery daily forwards显示价格跳涨到6780卢比/克，五件套缺口约7.56万卢比，这几天拉吉夫每天都会和妻子Meera（50岁，纱丽店收银员）、Sudha在协谈群里讨论是否减少脚链的重量或换成镀24k的替代品，同时自己偷偷跑了5家Triplicane的老字号砍价，结果最低只给到6720卢比/克，缺口还是有6万左右。",
+  "voice_sample": "Meera，Sudha Aachi刚才又在群里发Saravana的最新脚链报价了，22克要147840卢比，比Arjun提亲那天高了4620。不然我们把金币嫁妆箱里那枚10克的BIS金币拿出来熔成脚链的细链部分？Priya从小攒到大的学校奖励金币舍不得，但总比让她婚礼上戴轻20克的鼻环强吧？明天我再去Triplicane的Nalli Silks隔壁的Kothari Jewellers问问能不能按之前预订的Aadi优惠留一部分库存？",
+  "_seed": "T5-IN-WEDDING-0032",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 32.32846300897654
+}

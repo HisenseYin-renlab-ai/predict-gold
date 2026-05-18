@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Atherton",
+  "occupation": "CIO at Koch family office",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 4604500783,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meet - ups",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.01,
+  "decision_style": "Relies on a mix of industry relationships and market data. Makes decisions based on the principal's preferences and long - term portfolio goals.",
+  "life_event": "In 2024, a significant geopolitical event in Eastern Europe caused market volatility. The principal of the Koch family office, Mr. Henry Koch, became concerned about the stability of traditional investments. He specifically requested that Ravi, the CIO, allocate more funds to gold. Ravi had to balance the principal's wishes with the overall portfolio strategy. He initially allocated $200 million to gold ETFs. However, this move was met with some internal resistance as other team members worried about over - exposure. Ravi had to use his relationships in the private peer network and insights from Bloomberg to justify the decision and ensure the long - term stability of the family's wealth.",
+  "voice_sample": "The geopolitical situation has made Mr. Koch quite nervous. We've allocated a significant sum to gold, but we need to monitor this closely. Let's use our network and Bloomberg data to make sure this is the right move for the long - term.",
+  "_seed": "T2-FAMILY-OFFICE-0036",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.405548193026334
+}

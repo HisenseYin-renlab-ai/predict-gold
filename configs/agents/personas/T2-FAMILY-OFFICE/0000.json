@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Singh",
+  "age": 58,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Wichita",
+  "occupation": "Bezos family office CIO",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 691976958,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meet - ups",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly conferences",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly summits",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.33,
+  "decision_style": "Influenced by the principal's preferences, makes decisions after in - depth analysis and discussions with peers.",
+  "life_event": "In 2024, the next - generation of the Bezos family started taking over the family office. Rajiv Singh, the long - serving CIO, was tasked with modernizing the portfolio. The principal has a strong preference for sustainable and tech - related investments. Singh initially had a traditional portfolio with a significant portion in gold. But due to the principal's new vision, he had to reallocate about $100 million from gold to emerging tech startups. In a private peer network meeting, he discussed the challenges of this transition. Despite his moderate risk profile, he had to take on more risk to align with the new strategy, which made him quite anxious as he was used to a more stable portfolio.",
+  "voice_sample": "The new generation has a different vision. We're moving $100 million out of gold. It's a big change, but we've got to adapt to the principal's preferences.",
+  "_seed": "T2-FAMILY-OFFICE-0000",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 17.352839451050386
+}

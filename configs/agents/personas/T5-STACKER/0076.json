@@ -1,0 +1,47 @@
+{
+  "name": "Graham P. O’Reilly",
+  "age": 66,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Bozeman MT",
+  "occupation": "Retired civil engineer (former bridge maintenance lead, Queensland Main Roads)",
+  "education": "Bachelor of Civil Engineering (University of Queensland, 1981)",
+  "capital_usd": 206412,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "every morning espresso",
+      "weight": 0.28
+    },
+    {
+      "channel": "Local coin shop owner (Red Lodge Precious Metals & Pawn, owner Jake)",
+      "when": "monthly coffee chats at Jake’s attached log cabin nook",
+      "weight": 0.27
+    },
+    {
+      "channel": "Mike Maloney YouTube deep dives",
+      "when": "afternoons by his Bozeman cabin fireplace",
+      "weight": 0.22
+    },
+    {
+      "channel": "Casey Daily Dispatch daily email",
+      "when": "after Peter Schiff",
+      "weight": 0.13
+    },
+    {
+      "channel": "ZeroHedge skim headlines only",
+      "when": "quick phone scroll before bed",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.94,
+  "decision_style": "Only buys physical Krugerrands with 80-90% allocated budget each month, no paper gold ever, won’t sell below $3,500 USD/oz no matter what Jake or Schiff says short-term",
+  "life_event": "1982刚从昆士兰毕业时，在布里斯班租的一居室房租半年涨了42%，和同屋攒钱买的二手Holden Torana汽油钱每周从12澳元飙到21.5澳元，他爸那点退休年金买肉都得算着。2008年他用攒了27年的部分工程款先下手30枚1盎司Krugerrand，现在攒到217枚，藏在他自己设计加固的、蒙大拿老家父母旧谷仓里混凝土基座下3米深的不锈钢密封箱里（钥匙放在他自己焊在钓鱼竿握把的暗格、老婆去世前留下的挂坠盒夹层、还有Jake不知道具体哪个锁孔的红 lodge 旧保险箱备用钥匙处）",
+  "voice_sample": "Nah mate, paper’s just pixels and promises. That ZeroHedge headline about China dumping Treasuries makes me grin—been waiting for the system to crack since ’82. Just picked up 7 more Krugerrands from Jake yesterday, put ’em straight down the Torana axle socket in the cabin’s temporary hold before sealing ’em proper next week. $3,500/oz or bust.",
+  "_seed": "T5-STACKER-0076",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.55793020001147
+}

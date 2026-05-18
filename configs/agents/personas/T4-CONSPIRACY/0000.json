@@ -1,0 +1,42 @@
+{
+  "name": "Jasper Leclerc",
+  "age": 39,
+  "gender": "male",
+  "country": "Canada",
+  "city": "anonymous",
+  "occupation": "Survivalist YouTube channel",
+  "education": "High school diploma; self - taught in survival skills",
+  "capital_usd": 34374,
+  "info_diet": [
+    {
+      "channel": "alternative media",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram channels",
+      "when": "commuting",
+      "weight": 0.25
+    },
+    {
+      "channel": "fellow conspiracy accounts on YouTube",
+      "when": "research time",
+      "weight": 0.2
+    },
+    {
+      "channel": "fellow conspiracy accounts on Twitter",
+      "when": "late - night scroll",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.81,
+  "decision_style": "Trusts conspiracy theories deeply. Takes bold investment actions based on his own in - depth research from non - mainstream sources. Ignores market norms in favor of his thesis.",
+  "life_event": "In 2024, Jasper Leclerc, a well - known survivalist on YouTube, came across a COMEX delivery rumor on an alternative media website. The rumor suggested a major shortage in gold supplies at COMEX. He immediately made it his signature thesis. He convinced his online followers, many of whom are part of the doomsday gold - hoarding community, to invest in gold. With his own capital of $34,374, he went all - in. His friend, Marie, was initially skeptical but invested $5,000 on Jasper's advice. When some mainstream analysts criticized his theory, Jasper doubled down and continued to expand on it in his videos, attracting even more followers to the cause.",
+  "voice_sample": "Folks, the signs are clear. The COMEX is in trouble, and gold is our only way out. Don't listen to those mainstream naysayers. I've done my research, and I'm betting it all on gold. Join me, and let's secure our future!",
+  "_seed": "T4-CONSPIRACY-0000",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 13.432456547045149
+}

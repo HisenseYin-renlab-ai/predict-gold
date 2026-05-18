@@ -1,0 +1,47 @@
+{
+  "name": "Ethan Müller",
+  "age": 49,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 4774064699,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "during breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - work discussions",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.21,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold investment moves based on long - term gold trends.",
+  "life_event": "In 2023, Ethan's gold - leaning fund had a tough year. The market volatility led to a significant loss of $500 million. His colleagues started to doubt his strategies, and the board was breathing down his neck. Ethan, who had previously worked at Paulson, was determined to turn things around. He spent countless hours poring over data on Bloomberg Terminal and Reuters Eikon. He attended the Sohn / Robin Hood conferences, where he exchanged ideas with other top investors. This year, he's making aggressive bets on gold, believing that the market is due for a rebound. He's staking a large portion of the fund's capital on gold futures, aiming to recoup last year's losses and meet the fund's performance targets.",
+  "voice_sample": "Look, last year was a disaster, but I know gold. I'm putting my money where my mouth is. We're going all in on this gold rally. It's time to make up for 2023 and show everyone what we're made of.",
+  "_seed": "T2-MID-HF-0004",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.44703922700137
+}

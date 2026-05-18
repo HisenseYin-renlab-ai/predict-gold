@@ -1,0 +1,32 @@
+{
+  "name": "Noah O'Sullivan",
+  "age": 42,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Salem Lakes, Wisconsin, USA",
+  "occupation": "Funeral director (family-owned O'Sullivan & Sons Mortuary, Kenosha County license holder)",
+  "education": "Mortuary Science Diploma (Milwaukee Area Technical College, MATC, 2004)",
+  "capital_usd": 13628,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's EXCLUSIVE Hidden Discord \"Vault Keepers\" chat",
+      "when": "太平间防腐操作间隙、守灵夜陪家属结束后的1-2点",
+      "weight": 0.65
+    },
+    {
+      "channel": "Mike Maloney's official YouTube channel (only Hidden Secrets of Money rewatch + live gold updates)",
+      "when": "每周六家族聚会前2小时、周日扫墓后整理账目时",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.71,
+  "decision_style": "Mike Maloney推什么AUY/NUGT/实物金币ETF call期权，立刻全杠杆或满仓半杠杆跟进。完全不看美联储利率决议、美国CPI，只信Hidden Secrets的“美元5年归零倒计时”理论。",
+  "life_event": "2018年11月Salem Lakes刮暴风雪，停尸柜冻坏了1个备用门，防腐师临时请假，Noah躲在太平间地窖通风口漏的微弱暖光下，用平板离线看Mike Maloney Hidden Secrets of Money第4集《The Bank of England Gold Heist》，看完浑身冷汗。此前2017年他曾听堂兄（悉尼IT）买比特币亏了8750澳元（约6120美元），一直嘲笑数字货币是“殡仪馆的烧纸冥币数字化”。但从那集开始，他偷偷把棺材定金里的12000美元现金换成了18盎司实物加拿大枫叶金币，剩下的1630美元全部买入GLD 2025年行权价240的call期权。2024年2月14日情人节家属集体火化高峰，他一边主持告别仪式一边刷Discord通知，偶像发推增仓NUGT看涨期权，他立刻用Robinhood从棺材定金里挪用了额外的棺材防腐备用金$4000加了两倍杠杆，现在总资金全部压在黄金相关多头。",
+  "voice_sample": "法币腐烂的速度，比超时72小时没做动脉灌注的尸体腹腔还快！Maloney昨晚在Vault Keepers里晒了他悉尼银行保险箱的新添货——100盎司珀斯铸币厂的Kangaroo纪念币，还暗示下周有央行购金的“重磅炸弹”视频。我已经挪用了防腐备用金加了两倍NUGT杠杆，就等美元这具僵尸入土为安🚨",
+  "_seed": "T5-DIE-HARD-KOL-0082",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 29.331471415935084
+}

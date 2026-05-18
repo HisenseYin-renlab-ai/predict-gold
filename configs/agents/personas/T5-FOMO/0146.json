@@ -1,0 +1,37 @@
+{
+  "name": "Liam O'Conner",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sheffield, UK",
+  "occupation": "Dental hygienist",
+  "education": "Bachelor of Science in Dental Hygiene (University of Sheffield, transferred from University of Leeds for cheaper fees)",
+  "capital_usd": 12076,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (#retail-gold-futures channel of UKRobinHooders)",
+      "when": "after evening shift, hidden in bathroom",
+      "weight": 0.4
+    },
+    {
+      "channel": "Instagram finance reels (@goldrush_gems_co_uk_retail)",
+      "when": "lunch break at practice, scrolling incognito",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "weekends early morning, before wife Anna wakes up",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.36,
+  "decision_style": "Trades mini gold futures on hunches from UKRobinHooders Discord admin (username @BullionBazookaUK). Hides transactions in browser incognito tabs and Deleted Messages folder on Discord.",
+  "life_event": "Liam 41岁，二婚老婆Anna是Sheffield本地的特许财务规划师（CFA Level 3 candidate），平时管着家里的ISA和房产首付基金，不让Liam碰高风险投资，说他上一段婚姻投资便士股亏了£8k差点离婚。2024年2月，Liam在r/WallStreetBets看到UK分部有人说'金价突破历史前高在望，牙科诊所的退休大妈都在加杠杆买mini futures'，偷偷用自己攒了3年的洗牙小费（约£9,600=USD12,076）开了Robinhood UK的隐藏账号，跟着@BullionBazookaUK买了10手COMEX mini黄金期货，一周后金价回调了$32，亏了£1,100，他赶紧平仓删掉了Robinhood的App图标。",
+  "voice_sample": "Bazooka dropped a new signal in #retail-gold-futures last night. Was gonna wait for Anna but fuck it,大妈都敢冲，我洗牙赚的这点辛苦钱加10倍杠杆，下周就能凑够给儿子Charlie买山地车的£2,500定金。",
+  "_seed": "T5-FOMO-0146",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.140117303002626
+}

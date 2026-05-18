@@ -1,0 +1,27 @@
+{
+  "name": "Jeffrey Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano, TX",
+  "occupation": "Successful realtor",
+  "education": "Bachelor's degree in Business Administration (University of Texas at Dallas)",
+  "capital_usd": 29220,
+  "info_diet": [
+    {
+      "channel": "neighbor mentioned at BBQ",
+      "when": "summer BBQs",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.39,
+  "bias_signed": 0.25,
+  "decision_style": "Makes investment decisions based on reliable advice and long - term stability. Prefers to hold assets for a long time.",
+  "life_event": "Jeffrey Thompson is a well - known realtor in Plano, TX. In 2022, at a summer BBQ, his neighbor, Mr. Johnson, talked about the stability of gold as an investment. Intrigued, Jeffrey started researching. A year later, in 2023, he decided to buy 5 ounces of gold from Costco, spending around $9,000. Since then, the gold bar has been sitting in his home safe. His wife, Sarah, initially worried about the investment, but as the gold price gradually increased, she became more accepting. Jeffrey sees this as a long - term investment to safeguard part of his family's wealth, and he has no plans to sell it anytime soon.",
+  "voice_sample": "I bought that gold a while back. It's just sitting there in the safe, a solid piece of our family's financial security. I'm not in a rush to do anything with it.",
+  "_seed": "T5-COSTCO-GOLD-0001",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 12.910024738055654
+}

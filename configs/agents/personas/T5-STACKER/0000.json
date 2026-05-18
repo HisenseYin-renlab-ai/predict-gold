@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sedona, AZ",
+  "occupation": "Off - grid homesteader",
+  "education": "High school graduate",
+  "capital_usd": 85410,
+  "info_diet": [
+    {
+      "channel": "Local coin shop owner",
+      "when": "Weekly visits to the shop",
+      "weight": 0.3
+    },
+    {
+      "channel": "Kitco News",
+      "when": "Every morning while having coffee",
+      "weight": 0.25
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "Evenings after finishing work on the homestead",
+      "weight": 0.2
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "During lunch break",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.34,
+  "bias_signed": 0.71,
+  "decision_style": "Relies on trusted sources and personal research. Buys gold slowly and steadily, avoiding hasty decisions.",
+  "life_event": "In 2015, Harold was lured into a stock - based pyramid scheme by a smooth - talking salesman named Carl. He invested $15,000, only to lose it all when the scheme collapsed. This bitter experience made him extremely cautious about investments. Since then, he's become a firm believer in gold. He prefers American Eagle gold coins due to their high purity and wide recognition. Harold has hidden his gold stash in a secret compartment under the floorboards of his off - grid cabin. He adds to his collection whenever he can, viewing it as a safeguard against economic collapse and a legacy for his children.",
+  "voice_sample": "I've been burned once, I ain't makin' that mistake again. Gold is the real deal. Them American Eagles are as good as it gets. I'll keep 'em safe here on my land, where no one can get 'em.",
+  "_seed": "T5-STACKER-0000",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 18.93079165800009
+}

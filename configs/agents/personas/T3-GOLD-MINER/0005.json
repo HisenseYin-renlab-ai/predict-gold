@@ -1,0 +1,37 @@
+{
+  "name": "Ivan Petrovich",
+  "age": 62,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Moscow",
+  "occupation": "CFO at Newcrest",
+  "education": "Graduate of Moscow State University, majoring in Finance",
+  "capital_usd": 27702447636,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "Morning reading",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Throughout the day",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal cost data",
+      "when": "Weekly analysis",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.22,
+  "decision_style": "Relies on in - depth data analysis and long - term market trends. Prefers hedging strategies to minimize risks.",
+  "life_event": "In 2022, Ivan, as the CFO of Newcrest, implemented a quarterly hedging program. The company had a significant amount of future gold production. He noticed a favorable forward curve in the market. So, he decided to sell forward a large portion of the future output. In one quarter, they sold forward 100,000 ounces of gold. However, in 2023, the gold price unexpectedly spiked. The company missed out on potential additional revenue of about $15 million. Despite this setback, Ivan still believes in the long - term stability brought by the hedging strategy. He continues to rely on internal cost data, FT mining coverage, and Bloomberg to make future hedging decisions.",
+  "voice_sample": "We must stick to our hedging strategy. The market is unpredictable, but our long - term stability is more important. Let's focus on the data and make rational decisions.",
+  "_seed": "T3-GOLD-MINER-0005",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 11.095551628968678
+}

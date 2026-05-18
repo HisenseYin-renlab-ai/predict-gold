@@ -1,0 +1,37 @@
+{
+  "name": "Jeffrey \"Jeffie\" Vasquez",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Houston, Texas",
+  "occupation": "Forklift operator (Port Houston-area Chevron Chemical storage terminal)",
+  "education": "High school dropout (GED + OSHA-approved forklift & hazardous materials handling certifications)",
+  "capital_usd": 37674,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@GoldBug_Canuck)",
+      "when": "breakroom coffee/afternoon snack",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "night shift downtime (phones under hard hat visor)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Gold miners ETF (GDX/GDXJ) weekly Morningstar reports (email)",
+      "when": "Sunday pre-shift grocery run",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.24,
+  "decision_style": "Takes leveraged plays on WSB hype first, validates with @GoldBug_Canuck, ignores Morningstar negatives if explorer tips confirm.",
+  "life_event": "3年前在墨西哥湾捕虾船当水手的老爸意外落海去世，Jeffie分到15.2万意外险，首付给了22岁交往4年的女友Maria买了Port Arthur的小公寓，剩下的投了GME赚了点零花钱，2023年11月Maria被公司裁员回了波多黎各娘家，两人冷战中。交往10年的码头工友死党Tony去年夏天在阿拉斯加做短期金矿勘探辅助工，认识了温哥华BC Mines的地质实习生Mike，今年2月Tony偷偷带Mike到休斯顿吃Tex-Mex，席间Mike说BC Mines在育空发现了120平方公里的高品位斑岩铜矿共生金矿化探异常，预计3月12日公布钻探结果。Jeffie当晚就在Robinhood上加了10倍杠杆买了BC Mines的OTCBB股票AMEX:BCEX.Leveraged，投了35000，剩下的2674留着加油和修他的破皮卡。",
+  "voice_sample": "Tony，你TM跟Mike确认没？钻探结果明天不出来老子后天夜班撞破化学桶算了！WSB已经有人吹BCEX.Leveraged要翻3倍，斑岩铜矿那玩意儿，铜矿跌了还有金呢！",
+  "_seed": "T5-MINER-SPEC-0007",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 19.878060875926167
+}

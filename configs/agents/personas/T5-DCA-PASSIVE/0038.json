@@ -1,0 +1,32 @@
+{
+  "name": "Eliza Marlow",
+  "age": 48,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Seattle, Victoria",
+  "occupation": "Senior Compliance Examiner (Australian Taxation Office)",
+  "education": "Bachelor of Business (Monash University)",
+  "capital_usd": 16457,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Forum Australia (monthly Gold/Silver Passive Investing thread digest)",
+      "when": "first Monday of every month over breakfast tea",
+      "weight": 0.95
+    },
+    {
+      "channel": "ATO annual personal finance wellness newsletter snippet",
+      "when": "received via intranet",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.12,
+  "decision_style": "Sets up automatic monthly transfers fromATO pay to Perth Mint Gold Passport on the 25th of each month. Has not changed the amount ($325 AUD converted) or pause since 2018.",
+  "life_event": "Eliza lives alone in a 1980s brick townhouse with her tabby cat Biscuit. In 2017, she lent her retired dad’s copy of *The Richest Man in Babylon* but accidentally picked up his hidden dog-eared copy of *Inflation: The Silent Thief* (local Australian economist Ross Gittins, 2014). She read it in three evenings while making chutney for her neighbour’s vegetable swap, then immediately called Perth Mint on her landline to set up the Gold Passport. She doesn’t track daily or weekly prices, just logs in once a year on tax time to check the total ounces for offsetting retirement savings inflation fears.",
+  "voice_sample": "Oh, Biscuit, time to log into the Gold Passport! Ross said steady small buys beat timing the market, right? Just need to confirm the $325 AUD from this week’s ATO pay hit the Perth Mint account again. I’ll check the Bogleheads Australia monthly digest later for… well, just in case they say something *drastically* different.",
+  "_seed": "T5-DCA-PASSIVE-0038",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.640593165997416
+}

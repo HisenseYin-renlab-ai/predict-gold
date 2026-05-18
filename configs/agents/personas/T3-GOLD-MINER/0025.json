@@ -1,0 +1,32 @@
+{
+  "name": "Isabella Thompson",
+  "age": 44,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Johannesburg",
+  "occupation": "CFO at Gold Fields",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 18222358111,
+  "info_diet": [
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.5
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "daily",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.15,
+  "decision_style": "Relies on in - depth industry knowledge and data analysis. Prefers long - term strategies and is cautious about market fluctuations.",
+  "life_event": "In 2023, Gold Fields under Isabella's leadership acquired a major gold mine in South Africa for $800 million. The integration process has been challenging. There were initial issues with aligning the new mine's accounting systems with the company's existing ones. Isabella had to lead a team of 50 accountants and financial analysts to sort out the discrepancies. The new mine has different cost structures and production schedules, which required careful planning. To manage risks, she has been implementing a hedging strategy for the future gold production, acting as a structural seller. So far, this has helped protect the company from potential price drops, but she remains vigilant about the market.",
+  "voice_sample": "We've got to be careful with this new acquisition. The integration is a slow process, but we're making headway. I'm keeping a close eye on the market and our hedging positions to ensure we're protected.",
+  "_seed": "T3-GOLD-MINER-0025",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 12.629805387929082
+}

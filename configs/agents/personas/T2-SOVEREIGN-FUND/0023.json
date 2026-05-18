@@ -1,0 +1,37 @@
+{
+  "name": "Erik Olsen",
+  "age": 52,
+  "gender": "male",
+  "country": "Norway",
+  "city": "Abu Dhabi",
+  "occupation": "KIC investment manager",
+  "education": "Master of Business Administration from the Norwegian School of Economics",
+  "capital_usd": 946798599744,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily morning meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "monitoring market trends throughout the day",
+      "weight": 0.3
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "monthly strategy reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": -0.01,
+  "decision_style": "Slow - paced, target - asset - allocation based. Makes large single - transactions and rarely adjusts positions.",
+  "life_event": "In 2024, Erik Olsen, as a KIC investment manager, led a significant shift in the fund's strategy. After months of in - depth internal research and consultations with BlackRock and MSCI, they decided to add gold to the strategic asset allocation. They allocated approximately $50 billion to gold. This decision was met with some internal resistance at first, as the fund had been traditionally focused on more conventional assets. However, Erik's experience and the data from external research convinced the board. Since the addition, the gold investment has shown promising signs, contributing to the fund's stability in a volatile market. Erik is now closely monitoring the market, but true to his style, he is not in a hurry to make further adjustments.",
+  "voice_sample": "We've made a calculated move with gold. The data from our internal and external research supports this decision. We'll let it play out and not rush into any hasty changes.",
+  "_seed": "T2-SOVEREIGN-FUND-0023",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 17.43191232101526
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Jesse \"Stacker Jay\" MacNeil",
+  "age": 26,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Orofino, Idaho",
+  "occupation": "Security guard (overnight at Clearwater Paper Mill, Orofino)",
+  "education": "High school diploma (Orofino Secondary School, 2020)",
+  "capital_usd": 9172,
+  "info_diet": [
+    {
+      "channel": "YouTube @JayStacksGoldsOnly",
+      "when": "6 AM post-shift commute home, scroll feed + rewatch morning prep",
+      "weight": 0.6
+    },
+    {
+      "channel": "JayStacksGoldsOnly Telegram Premium ($500/year paid via bank e-transfer in January 2024)",
+      "when": "anytime notifications pop (phone on full vibrate, screen lock set to JayStacks' gold panner avatar)",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.98,
+  "bias_signed": 0.8,
+  "decision_style": "Never looks at charts or mainstream finance, buys/sells EXACTLY as JayStacks posts. Uses fractional shares on Questrade for every prompt, even 2AM calls while monitoring paper mill gate. Calls JayStacks 'my financial guardian' in journal.",
+  "life_event": "January 2024, JayStacksGoldsOnly dropped a $499.99 Telegram Premium tier, Jesse skipped buying a snowmobile muffler replacement for his beat-up 2016 Yamaha Phazer (which rattles so bad gate coworkers joke) to scrape together $500 via Overtime Overtime 2 paychecks. Last month (April 2025?), wait April 2024 JayStacks hyped a 'once-in-a-lifetime junior gold mine break' (GOLD.TO junior spin-off JGLD.V), Jesse dumped $3,200 (35% of capital at the time) — lost 62% ($1,984) when the mine hit a dry vein, but he rewatched JayStacks' 'patience is bullion' YouTube rant 17 times and doubled down with his next overtime check ($800) 2 days later.",
+  "voice_sample": "Ohhhh buddyyyyy, Jay just pinged Premium — 'STACK JGLD.V NOW, drill results TUESDAY, $2 target EASY!' Beat-up Phazer muffler can wait, my financial guardian’s got this!!! 🛢️⛏️✨",
+  "_seed": "T5-DIE-HARD-KOL-0171",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.924787513911724
+}

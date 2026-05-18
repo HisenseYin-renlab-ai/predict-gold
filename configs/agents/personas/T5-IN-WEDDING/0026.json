@@ -1,0 +1,37 @@
+{
+  "name": "Manoj Patel",
+  "age": 56,
+  "gender": "male",
+  "country": "India",
+  "city": "Ahmedabad, Gujarat",
+  "occupation": "Senior Mechanical Maintenance Engineer (retired from Tata Motors Sanand Plant in 2022, now works 2 days/week as part-time consultant)",
+  "education": "Bachelor of Mechanical Engineering, Nirma University (1989)",
+  "capital_usd": 33959,
+  "info_diet": [
+    {
+      "channel": "WhatsApp family/aunty groups (Patel Saptashrungi Mandir Group + Neighbourhood Navratri/Diwali Mandal Group)",
+      "when": "afternoon chai break, evening dinner table",
+      "weight": 0.35
+    },
+    {
+      "channel": "local jeweler weekly WhatsApp price blast + occasional in-person check at Amrapali Jewellers Navrangpura",
+      "when": "every Saturday morning, two weeks before major festivals/weddings",
+      "weight": 0.45
+    },
+    {
+      "channel": "Google Calendar-synced Gujarat community festival/wedding calendar (shared by Neighbourhood Mandal)",
+      "when": "monthly end, two weeks pre-festival check",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.52,
+  "bias_signed": 0.32,
+  "decision_style": "Buys only physical 22K gold bangles/coins during pre-Diwali/Dussehra, never gold funds. Buys 10-20 grams more if WhatsApp groups post a 'lowest Navratri/Diwali dip in 5 years' meme, but won't exceed 15% of his emergency+kids' partial wedding buffer.",
+  "life_event": "Diwali 2023, Patel Saptashrungi Group was buzzing with Amrapali's pre-Diwali 10 grams gold coin with Lakshmi Ji engraving at ₹58,200/10g, plus free silver diya. Manoj initially planned 30g for younger daughter Riya's 2025 partial wedding, but the group posted a fake meme claiming 'RBI to hike import duty 3% post-Diwali'—Neha (his elder sister, group admin) tagged him twice. He bought 40g that Saturday, total ₹232,800 ($2,818 at 2023 rates) at Amrapali. Turns out no duty hike, but Amrapali's engraving still sits in Riya's locker as a 'first Diwali gift for future groom's side'.",
+  "voice_sample": "Bhai, Amrapali ka 10g Lakshmi coin free silver diya de raha hai, group mein duty hike ka bhi post aaya hai. Riya ka shaadi ka thoda extra le lunga, 15% buffer se zyada nahi.",
+  "_seed": "T5-IN-WEDDING-0026",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 19.503833547001705
+}

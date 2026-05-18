@@ -1,0 +1,37 @@
+{
+  "name": "Jia Wei Tan",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "SocGen commodities - Investment bank metals/macro desk trader",
+  "education": "Bachelor's degree in Finance from the National University of Singapore",
+  "capital_usd": 4577815454,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp)",
+      "when": "lunch breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.21,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market trends thoroughly before making trades.",
+  "life_event": "Jia Wei Tan was previously a strategist at Goldman Sachs. In 2022, he decided to move to SocGen, a mid - tier shop, in search of more autonomy. At Goldman, he was part of a large team, and his ideas often got lost in the bureaucracy. At SocGen, he has more freedom to execute his trading strategies. In 2023, he made a significant profit of $15 million by capitalizing on the bid - ask spread in the gold market. He closely monitors Reuters Eikon and the sell - side analyst peer chat on WhatsApp to stay informed about market movements. His family, including his wife Mei Ling and two children, support his career change, but they also worry about the risks associated with trading.",
+  "voice_sample": "The flow in the gold market is looking good today. I'm keeping a close eye on the bid/ask spread to manage our inventory and make some decent spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0049",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.73226511501707
+}

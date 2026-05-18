@@ -1,0 +1,42 @@
+{
+  "name": "Gerald Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Johannesburg",
+  "occupation": "CFO at Polyus",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 25219750234,
+  "info_diet": [
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal cost data",
+      "when": "monthly",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": -0.18,
+  "decision_style": "Relies on in - depth data analysis and historical trends. Makes cautious decisions and is slow to change strategies.",
+  "life_event": "In 2022, an activist shareholder, Mr. Richard Black, started pushing for a capital return at Polyus. He argued that the company was hoarding too much cash and that shareholders deserved a larger share. Gerald Thompson, as the CFO, was caught in the middle. He understood the company's long - term investment needs, such as expanding mining operations in the Congo. However, Mr. Black's campaign gained some traction among other shareholders. Gerald had to balance the demands of the activist shareholder with the company's financial stability. He estimated that a capital return of around $500 million would satisfy the shareholders without compromising future projects. This led to intense internal discussions and negotiations with Mr. Black over the next few months.",
+  "voice_sample": "We've got to be careful here. That capital return demand from Mr. Black might look good on paper, but we can't sacrifice our long - term growth. We need to stick to our plan and ensure we're hedging our future production properly.",
+  "_seed": "T3-GOLD-MINER-0022",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 14.564153153100051
+}

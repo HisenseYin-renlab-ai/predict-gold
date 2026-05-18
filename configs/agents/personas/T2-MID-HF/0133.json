@@ -1,0 +1,47 @@
+{
+  "name": "Liam Müller",
+  "age": 33,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London (Mayfair)",
+  "occupation": "PM at boutique macro fund (ex - Bridgewater)",
+  "education": "Master of Finance from University of Zurich",
+  "capital_usd": 1388798723,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning and evening",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.15
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "specific research needs",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.22,
+  "bias_signed": -0.14,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold bets based on macro trends and insights from his information sources.",
+  "life_event": "In 2022, Liam Müller, a former Bridgewater employee, joined a boutique macro fund in London. In 2023, due to a series of unexpected global economic events, the fund faced some challenges. Liam decided to return $200 million in capital to the founders to reduce risk. This decision was met with mixed reactions from the team. Some thought it was too cautious, while others understood his concerns. Despite the reduction in capital, Liam remains confident in his investment strategies. He believes that by reducing risk now, the fund can better weather future market storms and achieve long - term success.",
+  "voice_sample": "Look, I know returning that capital was a tough call, but we needed to cut our losses. I'm sticking to my guns on this one. The market's looking shaky, and I'm not going to let us get caught in a bad situation.",
+  "_seed": "T2-MID-HF-0133",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.73619132908061
+}

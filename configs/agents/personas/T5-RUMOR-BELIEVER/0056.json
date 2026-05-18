@@ -1,0 +1,37 @@
+{
+  "name": "Igor \"Vova\" Volkov",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Brighton Beach, Brooklyn（adjacent to Manhattan but considered Russian diaspora small ethnic enclave local merchant hub）",
+  "occupation": "Local Russian gift shop owner (Matryoshka Nesting Dolls & Soviet Memorabilia)",
+  "education": "Technical college dropout (studied watch repair in Voronezh, Russia)",
+  "capital_usd": 13754,
+  "info_diet": [
+    {
+      "channel": "Telegram channel \"Кремльный Инсайдер Группа США\" (Kremlin Insider Group USA)",
+      "when": "10 mins before opening shop, 15 mins after closing",
+      "weight": 0.4
+    },
+    {
+      "channel": "WeChat group (added through sister-in-law Lina) \"NYC Russian Business Insider\"",
+      "when": "lunch break eating borscht",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp group \"Voronezh Ex-Pats Gold Circle\"",
+      "when": "idle between customers",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.48,
+  "decision_style": "Drops everything when Telegram ping has red 🔴 \"КРЕПКИЙ ИНСАЙДЕР!\" text, immediately converts half available USD cash to physical 1oz gold coins from nearby Brighton Beach Jewelers & Pawn.",
+  "life_event": "Sister-in-law Lina married Oleg, who Igor *insists* works at a 'secret Swiss arm of a major Russian bank' in NYC (really Oleg is a customer service rep at Chase Bank Brighton Beach). March 2024, Oleg texted Lina a joke screenshot about 'Russian central bank buying 10x monthly gold secretly' that leaked to their WeChat group. Igor didn't ask questions, pulled $7,200 (almost half his 2024 Easter inventory savings) for 3oz American Eagles, bragged to customers. Gold dropped 8% in 2 weeks; Chase Brighton Beach manager fired Oleg for sharing internal non-joke adjacent screenshots later, but Igor still thinks Oleg was 'muzzled by the Fed'.",
+  "voice_sample": "Вот что, друзья! 🔴 Telegram just pinged—insider says China’s gonna dump half their Treasuries for GOLD by Friday! Chase guy Oleg wasn't muzzled for nothing! Gimme 10 mins to lock the back door and run to Moishe’s Pawn—who wants to split a Maple Leaf with me? 🪙",
+  "_seed": "T5-RUMOR-BELIEVER-0056",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 18.86973267106805
+}

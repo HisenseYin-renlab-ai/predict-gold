@@ -1,0 +1,37 @@
+{
+  "name": "Gabe Marquez",
+  "age": 35,
+  "gender": "male",
+  "country": "USA",
+  "city": "Austin, Texas",
+  "occupation": "Junior developer (Freelance iOS app tester turned full-time at a fitness startup)",
+  "education": "Bachelor's degree in Communications with minor in Computer Science (University of Texas at Austin Extension Campus)",
+  "capital_usd": 14234,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (top daily posts, sort by comments/🚀 emoji)",
+      "when": "Metro Red Line commute/office bathroom breaks",
+      "weight": 0.37
+    },
+    {
+      "channel": "TikTok stock picks (@stonk_starter_bro 周更15-20秒长的视频，带趋势线贴纸)",
+      "when": "12:15pm午休啃赛百味卷饼时",
+      "weight": 0.33
+    },
+    {
+      "channel": "Robinhood top movers (首页轮播红点弹窗必点，成交量+涨跌幅柱状小图)",
+      "when": "醒后/睡前/摸鱼5分钟",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.19,
+  "decision_style": "Only trusts visual cues from Robinhood or TikTokers with over 100k followers. Friends’ casual mentions override any vague doubt.",
+  "life_event": "Freelance fitness app tester转full-time startup的第10个月，South Lamar合租的Senior Android室友Leo（共事健身app后端联调的同事）上周四下班说：“Robinhood top movers排第一的NUGT看涨期权今天成交量爆了Robinhood给我推了5次弹窗@stonk_starter_bro 12秒喊稳赚。” Gabe当天刚收到18420的季度绩效+上月工资，不懂期权/财报/现货期货联动，只看了Robinhood K线红柱三连阳、顶部标了“美联储降息预期高”，立刻梭了12186买了行权价$45、到期日6周后的NUGT看涨，周五涨了2%还截图朋友圈，结果本周二黄金回调2.1%，NUGT跌停期权直接亏了$3766爆仓提醒，现在剩14234。",
+  "voice_sample": "Dude！Leo，Robinhood首页top movers又是GDXJ了！周五大涨7.2%，趋势线红得像South Lamar夜市的墨西哥habanero卷！要不要留够$4000房租水电，剩下10k全梭它看涨？稳不稳？Robinhood自带的成交量柱子这次比上次NUGT还粗！",
+  "_seed": "T5-ROBINHOOD-GOLD-0006",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 24.993849479942583
+}

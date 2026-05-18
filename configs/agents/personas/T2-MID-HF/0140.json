@@ -1,0 +1,42 @@
+{
+  "name": "Kai Tan",
+  "age": 36,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "PM at family - backed fund",
+  "education": "Master of Finance from National University of Singapore",
+  "capital_usd": 2729286835,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly research calls",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "early morning analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "late - night market insights",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.31,
+  "decision_style": "Relies on in - depth personal research and expert opinions. Makes bold investment decisions based on his convictions.",
+  "life_event": "In 2022, Kai Tan took over as the PM at the family - backed fund. The fund has been performing well under his leadership, amassing a capital of approximately $2,729,286,835. Recently, one of the big anchor LPs, Mr. Lim, has been demanding a detailed gold thesis. Kai has been a long - term bull on gold, believing in its safe - haven properties. He had previously allocated 15% of the fund's assets to gold in 2023, which led to significant gains. However, Mr. Lim wants more data and future projections. Kai is now spending long hours poring over research from Reuters Eikon and consulting experts on the GLG network to prepare a comprehensive thesis to satisfy the LP.",
+  "voice_sample": "I've got a strong conviction on gold. Mr. Lim wants a thesis? I'll show him the data and prove why it's a great investment. We're not afraid to take risks here.",
+  "_seed": "T2-MID-HF-0140",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.86466676404234
+}

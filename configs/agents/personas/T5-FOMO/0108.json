@@ -1,0 +1,37 @@
+{
+  "name": "Maya Carter",
+  "age": 27,
+  "gender": "female",
+  "country": "USA",
+  "city": "Memphis, Tennessee",
+  "occupation": "Blues & Brews Pour Over lead barista (full-time + weekend swing)",
+  "education": "High school graduate (Overton High Magnet Arts)",
+  "capital_usd": 14772,
+  "info_diet": [
+    {
+      "channel": "Twitter/X gold KOLs (@GoldGuruGigi, @StackingSouthernGold)",
+      "when": "closing prep breaks",
+      "weight": 0.4
+    },
+    {
+      "channel": "TikTok #southernfinancetok",
+      "when": "post-dinner couch time",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord Memphis FOMO Traders server (#GLD-only-room)",
+      "when": "early setup",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.5,
+  "decision_style": "Drops whatever tip jars saved chunk she's earmarked when Discord/X/TikTok all light up at once; swears 'this time I'll lock gains' but never does.",
+  "life_event": "Maya和丈夫Eli收养了10岁的邻居Zane（2023年12月生母因药物过量去世），每月给Zane存的$350大学专用基金在Overton校友保险理财顾问建议下攒了$2200，Zane最近提了想上Belmont学蓝调创作的想法。今年6月TikTok @MamaStackForCollege发了个'Memphis barista GLD 2周赚钢琴首付'的本地滤镜视频，X上@GoldGuruGigi又转发说“田纳西避险期要来了”，Discord #GLD-only-room全刷“满仓$2450行权价9月call”，她一激动把大学专用+额外攒的咖啡机备用金凑了$4800全投，结果美联储加息后一周亏了$3100，躲在Blues & Brews的冷库哭了20分钟。",
+  "voice_sample": "Y’all GLD dropping like a dropped bourbon glass? Wait no, wait @GoldGuruGigi just said it's a correction dip, Discord's pinging buy signals too! Eli don’t know I touched the piano downpayment chunk… again 🤞✨ Zane can’t wait forever for that Gibson!",
+  "_seed": "T5-FOMO-0108",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.96055575297214
+}

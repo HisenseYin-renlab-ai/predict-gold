@@ -1,0 +1,47 @@
+{
+  "name": "Mia Rodriguez",
+  "age": 27,
+  "gender": "female",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Full-time craft cocktail bartender at The Oliver House (downtown historic speakeasy)",
+  "education": "High school diploma (Toledo Whitmer High, 2016) + 6-month mixology certification from Toledo Community College",
+  "capital_usd": 18648,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast",
+      "when": "30-min bus commute to/from work",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (The Gold Channel / GoldCore)",
+      "when": "prepping garnishes behind bar before opening",
+      "weight": 0.2
+    },
+    {
+      "channel": "Veteran Trading Collective Discord (#gold-only-leverage)",
+      "when": "slow late-night shifts (after 11PM)",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "lying in bed scrolling before sleep",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugJim / @LeveragedLioness)",
+      "when": "10-min coffee break between 7-9PM peak",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.05,
+  "decision_style": "Neutral to fundamentals until Discord VC erupts or Twitter KOL threads get 10K+ RTs; immediately jumps into 2x-3x GLD leveraged calls/puts with 15-20% of capital, locks phone for 2 hours to fight panic but still checks Robinhood every 10 mins anyway",
+  "life_event": "Mia did 4 years in Army National Guard (2017-2021) as a supply specialist, got a $15K Post-9/11 transfer bonus that, plus $3.6K of speakeasy tip savings, is her $18,648 war chest. 2024 年3月被退伍后的训练班战友Jake（外号\"Leverage Jake\"，之前Guard里当通信兵）拉进Veteran Trading Collective Discord #gold-only-leverage。Jake在VC里说\"美联储5月铁定降息，黄金冲2500稳了\"，群里晒了一堆他1周赚$8K的GLD3X call截图。Mia当天晚上slow shift时刷完群直接砸了$4,200买GLDU，结果第二天鲍威尔讲话放鹰，GLDU 1天跌21%，她亏了$882，躲在Oliver House的员工卫生间补妆时镜子里都能看到眼泪晕开睫毛膏。嘴上说\"下次等信号再稳点\"，但今晚群里Jim Goldbug转了推文喊空黄金，她又在划手机看GLD3X put的报价了。",
+  "voice_sample": "Ugh guys, I swear I said I’d wait, but Jake’s in VC yelling about CPI tomorrow and Jim just dropped that 12-thread RT storm… maybe just dip a quick $800 toe in? Can’t be the only vet missing a meal ticket shift bonus here.",
+  "_seed": "T5-FOMO-0156",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.794692182913423
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Lukas 'Luke' Hofmann",
+  "age": 42,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Perth, Western Australia",
+  "occupation": "Long-haul truck driver (BHP Billiton subcontractor, drives Perth-Port Hedland ore return empty)",
+  "education": "Berufsausbildung als Kraftfahrer (Freiburg, Germany, 2004)",
+  "capital_usd": 11170,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@goldfeveraus)",
+      "when": "post-COVID cough sipping Throat Coat tea",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (Backyard Bullion Perth)",
+      "when": "empty return late night radio is quiet",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@aussieexpattraffic)",
+      "when": "COVID self-isolation scrolls",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.57,
+  "decision_style": "Scrolls group screenshots of 'overnight gains' before bed then wakes up pre-dawn during drives thinking about them; uses his Westpac app's 'quick buy' GLD at truck stop fuel stations",
+  "life_event": "2024年9月，Luke在Perth机场接从慕尼黑飞来看孙子孙女未遂的姐姐Lisa后，第二天感染Omicron BA.2.86变异株请假隔离。第三天咳得肺疼躺沙发刷TikTok @goldfeveraus，被群聊预告链接‘今晚7点珀斯后院大佬联合喊单’吸引，连加了5个WhatsApp加密-黄金混合群。第四天，群里100+号人晒当天赚的20-30% GLD期权收益截图，包括一个和他开同款Kenworth的群成员‘Kev from Kalgoorlie’，当晚8点整他不顾姐姐警告花了隔离前准备换卡车轮胎的4200澳元（约2750 USD）买入GLD 2024年10月2000点认购期权，结果第二天美联储暗示11月可能再加息，期权3天内归零，姐姐陪他去Kalgoorlie附近便宜轮胎店换了半旧胎。",
+  "voice_sample": "Oi Kev, where ya at? That group chat last week... man I still kick myself. But check Backyard Bullion's latest reel about Perth Mint premiums going up 12%! Maybe I can hit the road a few extra runs to scrape together another $2k? 🤙",
+  "_seed": "T5-FOMO-0094",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 29.178038310958073
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Colin MacLeod",
+  "age": 51,
+  "gender": "male",
+  "country": "UK",
+  "city": "Brunswick, Maine (small coastal town)",
+  "occupation": "Self-employed carpenter (specializes in restoring saltbox houses)",
+  "education": "City & Guilds Level 3 Carpentry & Joinery (Glasgow Kelvin College)",
+  "capital_usd": 13022,
+  "info_diet": [
+    {
+      "channel": "KOL Discord 'Gareth's Gold Stacker Club (Premium £29.99/mo)'",
+      "when": "early morning coffee before sawing, lunch breaks, every time he gets a mobile push",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.5,
+  "decision_style": "Only trusts Glasgow-born ex-miner turned Discord KOL Gareth 'Gaz the Stacker' MacPherson. Never reads Bloomberg or Reddit gold threads. If Gaz pins a 'BUY NOW' message or mentions 'panic dip stacking', Colin drops $1,000-$2,000 same minute from his Robinhood Gold account.",
+  "life_event": "移民美国缅因州 Brunswick 17年的苏格兰木工 Colin，2022年刷 TikTok 偶然看到 Gaz 抱怨缅因州龙虾节银饰卖得太贵，认出是格拉斯哥老乡口音后立刻入了 Discord 免费群，攒了三个月翻新老谷仓的工钱（£260）升了 Premium。2024年3月 Gaz 直播吐槽美联储'假装加息实则印钞续命'并喊全仓三倍做多黄金 ETF JNUG，Colin 连老婆 Jenny 说要给刚上 Bowdoin College 的孙女 Lila 买二手 Macbook Pro 的请求都推了，砸了 $8,700 进去，三天后 JNUG 回调 22%，亏了 $1,914。但 Gaz 说'这是加仓机会，我自己加了10万英镑'，Colin 当晚就刷了 PayPal Credit 补了 $2,000，现在 Premium 群评论区每天第一条都是他发的'Gaz you're the only one who gets it mate'。",
+  "voice_sample": "Och aye Jenny, Lila can borrow her cousin's Mac for a semester! Gaz just pinned a 'panic buy JNUG' message, this is our chance to pay off the rest of the saltbox porch renovation early. I trust that Glasgow laddie more than any Yankee bank teller!",
+  "_seed": "T5-DIE-HARD-KOL-0003",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.74077719892375
+}

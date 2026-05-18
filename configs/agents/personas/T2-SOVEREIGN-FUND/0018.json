@@ -1,0 +1,37 @@
+{
+  "name": "Abdulaziz Al-Harbi",
+  "age": 59,
+  "gender": "male",
+  "country": "Kuwait",
+  "city": "Riyadh",
+  "occupation": "GIC director",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 1035571743493,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly analysis",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.18,
+  "decision_style": "Slow-moving, target asset allocation type. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2024, Abdulaziz Al - Harbi, as the GIC director, led a significant shift in the sovereign wealth fund's strategy. After extensive internal research and discussions within the sovereign peer network, they decided to add gold to the strategic asset allocation. They allocated approximately $50 billion towards gold. This decision was not made lightly; it was based on long - term market trends and geopolitical factors analyzed by Reuters reports. The shift was part of a plan to diversify the fund's portfolio. Abdulaziz faced some internal resistance initially, but he was confident in the move. Since then, he has been closely monitoring the gold market, but true to his slow - moving style, he has not made any further adjustments to the allocation.",
+  "voice_sample": "Our addition of gold to the portfolio was a well - thought - out decision. We'll keep a close eye on it, but for now, we'll let the market play out as it should.",
+  "_seed": "T2-SOVEREIGN-FUND-0018",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 15.111665662028827
+}

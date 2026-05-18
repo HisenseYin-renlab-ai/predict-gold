@@ -1,0 +1,32 @@
+{
+  "name": "Alistair 'the Hammer' MacLeod",
+  "age": 52,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Vancouver",
+  "occupation": "Crypto-gold convergence advocate",
+  "education": "MSc in Mineral Economics (University of British Columbia, dropped out 1997 dissertation half-finished on Central Bank gold leasing)",
+  "capital_usd": 812,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "3AM-5AM jetlagged scrolling + daily morning summary post prep",
+      "weight": 0.6
+    },
+    {
+      "channel": "Bloomberg Terminal (live CDS spreads, COMEX inventory scrapes only)",
+      "when": "NY/London market overlaps",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.92,
+  "decision_style": "90% of capital tied to zero-cost GLD + Bitcoin volatility spreads he botched; 100% of newsletter voice is all-in $10k gold + $1M BTC by end of 2026; personally holds physical Krugerrands buried in his Saltspring Island cabin crawlspace but won't tell paid subs the exact spot to avoid 'FBI/CB theft raids'",
+  "life_event": "2021 年他的付费邮件列表《MacLeod’s Convergence Hammer》用 $10k gold/$1M BTC 2024年末的猛料拉到 9782 位 $500/年的订阅者，赚了近 $4.9M，转身砸在他自己设计的 GLD/BTC 反向敞口的杠杆 ETF 复制盘里，2022 年 6 月爆仓剩 $1200。现在躲在温哥华 Kitsilano 临海地下室租来的 100 平方英尺工作室写文，靠每月剩下的 217 个铁杆信徒的订阅付房租、咖啡和 Krugerrand 抛光剂，他把爆仓责任全推给‘JP Morgan 白银裸空 + 美联储 CBDC 打压测试’，丝毫不敢提自己当时杠杆加了 17 倍。",
+  "voice_sample": "BLOODSUCKING BANKERS ARE SCRAPING THE BOTTOM OF THE COFFIN FOR YOUR WEALTH! ZeroHedge just showed COMEX registered gold at 42 TONS TOTAL—NOT ENOUGH TO COVER 1% OF THE PAPER CLAIMS! $10k GOLD + $1M BTC BY EOY 2026 OR I’M GIVING MY SALTSPRING KUGERRAND HOARD TO MY PARROT, NIALL! SUBSCRIBE NOW BEFORE THE LIST HITS $1000/YR TOMORROW!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0003",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 22.118496045004576
+}

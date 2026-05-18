@@ -1,0 +1,37 @@
+{
+  "name": "Liam O’Malley Jr.",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Albany, NY",
+  "occupation": "Solar panel installer (Empire State Sun Solutions)",
+  "education": "SUNY Schenectady County Community College photovoltaic installation short-term certificate (2018)",
+  "capital_usd": 16319,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "wife Megan’s night shifts at AMC Albany Med admin desk / after 10PM son Connor (1岁半，刚学爬)入睡",
+      "weight": 0.4
+    },
+    {
+      "channel": "CNBC podcast (Closing Bell Overtime)",
+      "when": "45分钟通勤开车听（装备箱装扳手、光伏支架配件占满副驾，手机插点烟器蓝牙）",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "随时（安装休息、爬梯子间歇掏手机秒看）",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": -0.06,
+  "decision_style": "从不分析K线或真实利率，90%决策受r/Gold热门高亮贴和Robinhood实时TOP涨幅推送左右，剩下10%受同组波多黎各裔带教工友Carlos Vasquez的工地闲聊",
+  "life_event": "2018年从麦当劳外卖员转做光伏安装，攒下的16319是2023-2024年纽约州光伏补贴调整前的旺季（夏天爬帝国大厦屋顶安装分布式组件）+淡季（冬天维修乡村农户旧板）的全部积蓄。同组38岁带教Carlos在2024年3月Empire State Plaza旁的Taco Bell Cantina午饭时，炫耀自己用3个月$7200旺季奖金买了4月到期的GLD2280看涨赚了$12450。Liam刚开始半信半疑，但刷r/Gold刷到一堆‘纽约州取消2024下半年部分家用光伏抵免会间接推高通胀预期’的热门贴，Robinhood又连续3天推‘黄金期权单周涨幅TOP3’的消息，4月18号冲动买了4月26到期的GLD2295看涨，花了$9800，到期金价2278全亏。回家被住特洛伊的退休中学老师丈母娘Patricia Murphy数落‘存点钱养孩子不容易，别学那些拉丁佬瞎碰期权’，第一次觉得自尊心被踩碎，但还是忍不住每天掏手机盯三个信息源。",
+  "voice_sample": "Hey Carlos, you seen Robinhood’s latest flash on gold calls? That r/Gold sticky about the federal rate pause hints at 2300突破 — man, I’m this close to throwing another $2k at next week’s dud… wait, calls. Gotta make back that 9 grand I flushed down the toilet last month 🤬",
+  "_seed": "T5-FOMO-0020",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 44.18550318898633
+}

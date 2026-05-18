@@ -1,0 +1,37 @@
+{
+  "name": "Elena Schmidt-Weiss",
+  "age": 44,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Rural Saskatchewan (near Moose Jaw)",
+  "occupation": "Small ranch owner (specializes in grass-fed Highland cattle)",
+  "education": "Diplom-Ingenieur in Agricultural Engineering (Technische Universität München)",
+  "capital_usd": 218319,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "sunrise milking",
+      "weight": 0.55
+    },
+    {
+      "channel": "Local coin shop owner (Dave, Moose Jaw Pawn & Precious Metals)",
+      "when": "biweekly supply trips to Moose Jaw",
+      "weight": 0.3
+    },
+    {
+      "channel": "Mike Maloney YouTube (only 'Hidden Secrets of Money' series)",
+      "when": "post-sunset barn repair breaks",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.63,
+  "decision_style": "Only buys Dave-verified physical gold. Plans 10-year hold cycles, ignores daily market blips. Refuses to touch anything digital or leveraged.",
+  "life_event": "2008年金融危机后，Elena跟着慕尼黑大学同学Marcus投资了名为“Global AgriFuture”的股票传销，被骗走了父母留的12万欧元启动资金，几乎破产。2011年她带着仅剩的3头牛移民到萨斯喀彻温继承祖父的120英亩荒地，重新创业。2016年开始每年卖牛后拿出50%净利润囤金，只买加拿大皇家铸币厂的20盎司大规格Maple Leaf金币（因为纯度999.9，图案辨识度高，祖父生前也喜欢枫叶象征的宁静），藏在牛舍天花板夹层的防水铅盒里。",
+  "voice_sample": "Dave说今天金价又跌了2.1%，下周皇家铸币厂会运来一批20盎司的Maple Leaf，带防伪全息标。我准备卖三头刚出栏的小牛犊，囤个半盒。印着美元欧元的纸总有一天会像草纸一样。",
+  "_seed": "T5-STACKER-0091",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 12.579105132026598
+}

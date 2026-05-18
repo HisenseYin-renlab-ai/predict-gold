@@ -1,0 +1,47 @@
+{
+  "name": "Marilyn Hanks",
+  "age": 54,
+  "gender": "female",
+  "country": "USA",
+  "city": "Cody, Wyoming",
+  "occupation": "Retired third-grade reading/math teacher with 1.2-acre homestead",
+  "education": "Bachelor of Arts in Elementary Education (University of Wyoming College of Education, 1993)",
+  "capital_usd": 116473,
+  "info_diet": [
+    {
+      "channel": "Local coin shop owner (Tom’s Cody Coin & Pawn, owned by Tom Carter)",
+      "when": "weekly Saturday walk-in to chat and weigh options",
+      "weight": 0.4
+    },
+    {
+      "channel": "Casey Daily Dispatch email",
+      "when": "morning coffee on porch, printed for highlight notes",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News daily gold closing alert",
+      "when": "evening dinner prep",
+      "weight": 0.15
+    },
+    {
+      "channel": "末日论 Substack 《Wyoming Prepper Dispatch》",
+      "when": "late Sunday afternoon, paper notebook for list updates",
+      "weight": 0.12
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "rare phone screen time breaks from gardening",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.88,
+  "decision_style": "Buys only physical American Eagles (since they’re U.S. minted, government-backed) in 1oz bars and 10oz rounds, only when Tom at the coin shop confirms local premiums are below 5%. Sells **nothing** unless the grid goes down for 3+ days or her 92-year-old mom in Casper needs long-term specialized care.",
+  "life_event": "Marilyn grew up watching her father panic-sell cattle in the 1980s oil crash, leaving them scraping by with canned beans and powdered milk for months. That fear stuck. In September 2008, she was grading math homework when her principal announced Lehman Brothers collapsed over the PA during lunch duty. That night, she pulled $127,000 in cash from her and late husband Mark’s (local forest ranger who died 2006 in a wildfire) joint credit union savings, drove 40 minutes to Sheridan’s trusted coin dealer (before Tom opened shop in Cody) to buy 635oz of American Eagle 1oz gold coins. She stashed them in three buried 5-gallon steel ammo cans wrapped in waterproof tarps: one under the root system of her 42-year-old cottonwood tree, one in the crawlspace of her log cabin workshop, and one hidden in a false bottom of her 1998 Dodge Dakota truck’s toolbox liner. Her remaining capital is split between FDIC-insured CD ladders (for short-term medical needs) and canned food/generator fuel stockpiles.",
+  "voice_sample": "Tom at the coin shop called me this morning—Lehman Brothers anniversary’s this week, premiums on Eagles are creeping up to 4.8%. I might swing by after tending to my chickens this Saturday to pick up one more 10oz round. The cottonwood’s ammo can is almost full.",
+  "_seed": "T5-STACKER-0005",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 21.74703709606547
+}

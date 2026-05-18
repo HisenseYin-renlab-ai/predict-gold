@@ -1,0 +1,42 @@
+{
+  "name": "Liam O'Neil",
+  "age": 37,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "State Health Department IT support (permanent, remote 3 days/week, on-site 2 days)",
+  "education": "Diploma of IT (Networking) from North Metropolitan TAFE, Joondalup",
+  "capital_usd": 17875,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (WA mining fanposts tagged #perthmemejuniors)",
+      "when": "after dropping 9yo Mia at Joondalup Primary, morning tea",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter mining analyst @WAMinerPete",
+      "when": "morning health department ticket lulls",
+      "weight": 0.3
+    },
+    {
+      "channel": "Webull Australia (Australian Gold ETFs & NUGT/ASX:NGF alerts)",
+      "when": "always, push + desktop ding",
+      "weight": 0.2
+    },
+    {
+      "channel": "Junior Gold ETF monthly factsheets from BetaShares",
+      "when": "Sunday evening Mia does homework on the couch next to him",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.55,
+  "decision_style": "Plays 2x-3x ASX NGF & U.S.-listed NUGT (via Webull) on @WAMinerPete tweet storms or WSB Perth junior takeover rumors. Panic-sells within 2 days of a 20% drop, buys back double-sized within 48hrs if Pete posts again.",
+  "life_event": "2023年4月在 State Health 处理 Joondalup Health Campus 的打印机队列崩溃时，刷进 @WAMinerPete 转发的 Discord 群 \"Perth Pegmatite Pump & Drill\"，群友晒了 3 个月从 $12k 变 $47k 炒 De Grey Mining 期权的截图，群主是他 Joondalup TAFE 10年前的同学 Jake \"DrillBit\" McAllister。他当天开了 Webull 的 U.S. 账户，加 2.5x 杠杆全仓买 NUGT，正好赶上美联储暂停加息后金价回调，1周亏了 $6,230。那天接 Mia 放学都不敢买她每周五要的 Cold Rock cookies n cream。但上周 Jake 说群里在挖 Kalgoorlie-Boulder 附近一个未公告的矿权信息，他已经补了 $2,000 进去。",
+  "voice_sample": "Oi Mia, no Cold Rock this week, mate's got a lead on Kalgoorlie drill cores that'll fix it next Friday for sure. @WAMinerPete just retweeted the Pegmatite Pump leak—NGF 3x ASX is up 12% pre-market, I'm in again.",
+  "_seed": "T5-MINER-SPEC-0030",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 17.603537956019863
+}

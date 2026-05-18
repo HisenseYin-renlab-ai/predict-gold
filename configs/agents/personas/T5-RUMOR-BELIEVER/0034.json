@@ -1,0 +1,42 @@
+{
+  "name": "Ivan Volkov",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sheridan, Wyoming",
+  "occupation": "Local Russian-Eastern European specialty grocery store owner (self-employed)",
+  "education": "High school graduate + 6-month community college accounting certificate",
+  "capital_usd": 40872,
+  "info_diet": [
+    {
+      "channel": "WhatsApp insider group \"Golden Shield 202X\" (invited by brother-in-law's friend Igor, a Russian expat trucker)",
+      "when": "morning整理货架前 (6:15-7:00 AM)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram Premium channel \"@COMEX_Collapse_Watch\" (Russian-language, monthly $1.2 subscription paid in rubles)",
+      "when": "杂货店下午3-4点闲时 (刚送完货, 没人)",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat group \"Family Overseas Physical Asset Club\" (invited by Chinese wife Anna's cousin, a Shanghai real estate agent)",
+      "when": "晚上回家陪老婆看俄语连续剧间隙 (9:20-10:00 PM)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram open chat \"@Russian_Precious_Metals_Discussion\" (free,成员3200+)",
+      "when": "午休啃俄式大列巴间隙 (12:10-12:45 PM)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.53,
+  "decision_style": "跟紧WhatsApp/Telegram里标有‘内部人士’‘矿工朋友’的消息，传言一出次日立即行动，从不查证权威数据",
+  "life_event": "Ivan在怀俄明州谢里登开俄式杂货店5年，攒了$40872（含$25000店铺备用金）准备明年开分店卖俄式面包。上个月（202X年11月12日）下午3点20分，@COMEX_Collapse_Watch的管理员‘Alexei the Siberian Miner’发2分钟俄语语音：‘芝加哥黄金库存只剩纸票，明天开盘暴跌前全球实物金将断供，Regal Gold Pawn Shop Sheridan还有最后20盎司！’ 他当天下午3点45分紧急拉卷帘门，打车12分钟到Pawn Shop，用$25000现金+Amex信用卡刷$14800（临时提额$2000），以每盎司$2480的价格囤了16盎司实物金（比原计划少4盎司，因为有人抢单）。老婆Anna晚上7点下班回家大骂‘备用金是用来交面包机订金的！’，但他坚持说‘COMEX月底前必爆，这16盎司能翻1.5倍，面包机和分店都有了！’ 现在金价每盎司跌了$162，他仍每天刷新Premium channel等Alexei的‘延迟公告’",
+  "voice_sample": "Anna, stop complaining about the bakery! Alexei the Miner says COMEX is just hiding the truth with Fed money printing! My gold bars are real, the papers in Chicago are fake! By February, this $39800 will be $60,000, and we’ll have two new ovens!",
+  "_seed": "T5-RUMOR-BELIEVER-0034",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 39.38877026201226
+}

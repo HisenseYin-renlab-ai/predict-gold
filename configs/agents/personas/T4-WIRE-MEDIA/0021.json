@@ -1,0 +1,42 @@
+{
+  "name": "Li Wei",
+  "age": 42,
+  "gender": "male",
+  "country": "China",
+  "city": "New York",
+  "occupation": "CNBC business reporter",
+  "education": "Master's degree in Journalism from Columbia University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "newsroom sources",
+      "when": "work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "commute time",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources again (for cross - checking)",
+      "when": "fact - checking",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on multiple reliable sources for reporting. Double - checks information before publishing. Avoids making hasty judgments.",
+  "life_event": "In 2023, Li Wei, a CNBC business reporter, was assigned to cover the Federal Reserve. Through his persistent efforts, he managed to gain exclusive access to some high - level Fed officials. One of his key sources, a senior Fed economist named Dr. Thompson, provided him with insights on upcoming policy changes. Li spent hours analyzing the data and statements from the central bank press briefings. However, his reporting led to some push - back from certain market players who didn't agree with his objective analysis. Despite this, he remained committed to his journalistic integrity and continued to report accurately on the Fed's actions.",
+  "voice_sample": "Based on our sources and the central bank's press briefings, it appears that the Federal Reserve is considering a cautious approach to interest rate adjustments. This is in line with the overall economic indicators we've been monitoring.",
+  "_seed": "T4-WIRE-MEDIA-0021",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 16.775478394003585
+}

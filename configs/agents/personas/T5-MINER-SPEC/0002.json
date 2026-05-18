@@ -1,0 +1,37 @@
+{
+  "name": "Zane Pappas",
+  "age": 37,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Casino floor IT support lead (The Venetian Resort)",
+  "education": "Certificate IV in Information Technology (TAFE NSW)",
+  "capital_usd": 27644,
+  "info_diet": [
+    {
+      "channel": "Webull gold & mining stock push notifications",
+      "when": "Venetian floor downtime / smoke breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ) daily institutional recap (subscribed via Google Drive)",
+      "when": "8AM Pacific (morning run prep coffee)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter mining analyst @GoldBugKev (ex-Newcrest operations)",
+      "when": "post-gym protein shake",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.09,
+  "decision_style": "Plays NUGT/JNUG swing trades *exclusively* with 15% of total capital at a time, swaps GDXJ institutional weightings direction when @GoldBugKev tweets 'beta play window open/closed', ignores fundamental gold news beyond 'Vegas hotel occupancy' personal proxy.",
+  "life_event": "Zane moved from Newcastle NSW to Vegas in 2021 after winning a $12K Vegas Golden Knights Stanley Cup sweepstakes bet that covered his first 3 months rent/visa fees. 2023 年9月，@GoldBugKev 预言巴以冲突会引爆GDXJ β行情，他把当时手头75%的IT奖金（$8,200 USD）all in 3x JNUG，3天内涨了17%舍不得卖，随后美联储放鹰金价跳水，JNUG一周内暴跌62%，最终亏了$5,084 USD。他现在把总持仓拆成3份轮动，每次加杠杆只敢开Webull的1.5x max safety（平台给新手加的‘缓降’设置自己偷偷改回来过但踩过Venetian系统宕机错过平仓的小坑，不敢完全关）。",
+  "voice_sample": "Oi mate, just saw GoldBugKev retweet a VanEck snippet—GDXJ got 12 new juniors with Argentine permits? Gonna toss 15% of the float into JNUG, target 12% take-profit before Fed Chair Powell waffles on inflation next week. Safety first… sorta.",
+  "_seed": "T5-MINER-SPEC-0002",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.867562183062546
+}

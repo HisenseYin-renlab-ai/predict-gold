@@ -1,0 +1,32 @@
+{
+  "name": "Liam O'Connor",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Idaho (爱达荷州同名移民聚居社区模拟）",
+  "occupation": "Auto repair shop owner (独立经营福特/路虎维修专区)",
+  "education": "英国伯明翰大学机械工程学士（辍学）+ 英国皇家汽车工程师学会Level 3维修认证",
+  "capital_usd": 33180,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Private Telegram Gold Stackers Elite",
+      "when": "修车间隙蹲角落、晚上睡前15分钟",
+      "weight": 0.9
+    },
+    {
+      "channel": "Mike Maloney's YouTube Original 'Hidden Secrets of Money'全集循环",
+      "when": "周末值班没人时投屏看",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.62,
+  "decision_style": "偶像Mike Maloney一发Telegram黄金买入/加仓信号，立刻打开Metals.com UK app清掉当天大部分现金订货（含手续费也不在乎）",
+  "life_event": "2015年看《Hidden Secrets of Money》第4集《货币之死》时正在伯明翰自家车库修邻居的路虎发现3，突然意识到英镑QE是“割韭菜的收割机”。2021年攒够12万英镑移民到了模拟设定的英国海外领地风格的Idaho小镇，开了福特/路虎维修店。2023年偶像推了南非金田矿业股票看涨期权，他清掉了自己4个月辛苦攒的18万人民币（约2.1万美元）库存备用金买入，结果3周赚了9.2万，之后更加坚信偶像的每一句话，现在手里只有10%现金，其余全是金条、金币和Mike推荐的黄金相关ETF/期权",
+  "voice_sample": "Oi mate，你见过QE印出来的货币烧起来有什么味吗？Hidden Secrets里说过那是我们的养老金灰飞烟灭的味！刚Maloney发Elite信号说伦敦现货溢价要冲20美元了，我刚订了10条贺岁牛金币，明天Metals.com的飞机就运到Idaho Falls仓库！",
+  "_seed": "T5-DIE-HARD-KOL-0057",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.44037072500214
+}

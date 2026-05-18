@@ -1,0 +1,47 @@
+{
+  "name": "Alexander Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at Julius Baer",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 3684376531,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office work",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "scheduled client sessions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ",
+      "when": "evening review",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.11,
+  "decision_style": "Relies on internal research and client needs. Makes well - thought - out, long - term investment decisions.",
+  "life_event": "In 2023, Alexander witnessed a significant family office consolidation in the New York market. One of his major ultra - HNW clients, the Smith family, decided to consolidate their assets under his management. The Smiths had a strong demand for gold in their portfolio, driven by their concerns about market volatility. Alexander, after thorough internal research and analysis of market trends from sources like Bloomberg and the FT, decided to increase the client's gold allocation. He shifted approximately $50 million into gold - related assets. This decision was well - received by the Smiths, who saw a positive return on their gold investment in the following months, further solidifying their trust in Alexander's expertise.",
+  "voice_sample": "Based on our internal research and your requirements, I've increased the gold allocation in your portfolio. The market trends suggest it's a prudent move for long - term stability.",
+  "_seed": "T2-PRIVATE-BANK-0002",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 16.587317625992
+}

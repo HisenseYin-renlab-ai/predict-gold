@@ -1,0 +1,32 @@
+{
+  "name": "Archie 'Ozzy' MacLeod",
+  "age": 35,
+  "gender": "male",
+  "country": "UK",
+  "city": "Alice Springs, Northern Territory (outback Australia)",
+  "occupation": "Funeral director (sole operator of MacLeod Outback Funerals, covering 450,000 sq km)",
+  "education": "Certificate IV in Funeral Services (TAFE Queensland, distance learning)",
+  "capital_usd": 24487,
+  "info_diet": [
+    {
+      "channel": "Telegram (@GoldGuruJax private inner circle 'Desert Diggers')",
+      "when": "any downtime between embalming/hearse runs",
+      "weight": 0.6
+    },
+    {
+      "channel": "YouTube shorts + Twitter/X (@GoldGuruJax)",
+      "when": "first check at 5:45 AM, last before bed",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.59,
+  "decision_style": "Only follows @GoldGuruJax, sets Twitter notifications to triple-buzz + Telegram priority ping; buys GDXJ or Perth Mint 1oz kangaroo nuggets within 2 mins of Jax's 'BUY' posts, regardless of market noise. Refuses to read ABC Finance or any local outback financial chats.",
+  "life_event": "Archie moved to Alice Springs from Edinburgh in 2020 after his dad’s funeral home folded post-Brexit. His idol Jax, a former Perth bullion trader turned outback gold prospector/influencer, was the first commenter on his TikTok showcasing a desert Aboriginal-led burial he helped coordinate — Jax called him 'a true custodian of stories and wealth preservation'. In 2023 Jax hyped a tiny junior gold explorer (KAL.ASX) in the inner circle; Archie dumped $11,200 USD of emergency funeral supplies buffer into it, lost 72% in 6 weeks. He still comments every Jax post: 'Aye Jax, Edinburgh lad here in Alice, waiting for the next signal' and immediately hits follow-through on alerts.",
+  "voice_sample": "Aye Jax, just loaded up another 5oz Perth Mint roos from your triple-buzz ping! Dropped the mortuary’s van service maintenance budget a wee bit, but that’s fine — the Toyota LandCruiser’ll hold out till the dig hits paydirt. Cheers mate 🏜️🦘🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "_seed": "T5-DIE-HARD-KOL-0181",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.334902702015825
+}

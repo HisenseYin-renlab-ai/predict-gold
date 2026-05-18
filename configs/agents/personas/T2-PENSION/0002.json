@@ -1,0 +1,37 @@
+{
+  "name": "David Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto",
+  "occupation": "PM at CalSTRS",
+  "education": "MBA from Stanford University",
+  "capital_usd": 342997437705,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.11,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on in - depth research and external expert opinions.",
+  "life_event": "In 2022, David noticed that CalSTRS had an underfunded ratio of about 70%, which was a major concern. The board set a goal to achieve an absolute return to address this issue. David and his team were tasked with finding suitable investment opportunities. They spent months analyzing various asset classes, including gold. In 2023, after multiple board meetings and discussions with external consultants from Mercer, they decided to allocate a small portion, about $500 million, to gold investments. However, the slow decision - making process meant that they missed some early market opportunities. Despite this, David remains committed to achieving the absolute return goal and is constantly monitoring the market to make informed decisions.",
+  "voice_sample": "We've got to be cautious. The board's decision is final, and we need to ensure we're making the right moves to improve that underfunded ratio. The gold investment is a step in the right direction, but we've got to keep a close eye on it.",
+  "_seed": "T2-PENSION-0002",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.898854324943386
+}

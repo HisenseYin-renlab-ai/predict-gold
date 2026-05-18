@@ -1,0 +1,47 @@
+{
+  "name": "Luna Mendez",
+  "age": 22,
+  "gender": "female",
+  "country": "USA",
+  "city": "Fresno, California",
+  "occupation": "Yoga instructor (Fresno Community Center Pop-Up Yoga RYT200)",
+  "education": "Clovis East High School grad + 200hr Yoga Alliance certification",
+  "capital_usd": 7242,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@newmominfinance)",
+      "when": "nursing prep/meditation prep scroll",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group (FOMO Gold Stackers & Calls Lite)",
+      "when": "post-yoga shower",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets (gold/GDXJ hot posts only)",
+      "when": "late-night snack break",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold (tiny stack tutorials/calls cross-referenced)",
+      "when": "breakfast",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.26,
+  "decision_style": "Scrolls for 2hr then clicks buy/sell immediately; relies on @newmominfinance's 'mom-proof' charts & Lite group admin's '2x for diapers' alerts",
+  "life_event": "Luna married barista Javi 7 months ago; found out she’s 11w pregnant with twin boys last week at Fresno Kaiser Permanente. Instagram @newmominfinance’s twin college starter reel led her to Lite group, which admin Mia hyped GDXJ 3x calls as '300% in 2 weeks for Similac Platinum.' Last Tuesday she dumped 4k of their shared shower gift + her pop-up savings (total $7242 minus $320 diaper pre-order) into GDXJ. It fell 12% overnight, she lost $828. Cried while folding her prenatal yoga blankets, but still keeps the group muted on vibrate only.",
+  "voice_sample": "Guysssssss, did you see Lite group just pinged GDXJ dip buy??? Kaiser said twins might come early, I *need* that extra bassinet cash… maybe just $200 more? 🤞",
+  "_seed": "T5-FOMO-0069",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 28.48836741107516
+}

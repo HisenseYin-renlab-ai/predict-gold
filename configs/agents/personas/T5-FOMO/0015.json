@@ -1,0 +1,47 @@
+{
+  "name": "Kayla Renee Marquez",
+  "age": 24,
+  "gender": "female",
+  "country": "USA",
+  "city": "Wichita, Kansas",
+  "occupation": "Hairdresser at Moda Hair Studio (renting a booth for $220/wk)",
+  "education": "Wichita Area Technical College Cosmetology License (2021)",
+  "capital_usd": 8127,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@GoldBugBarbie, @GoldSqueezeScoop)",
+      "when": "appointment gaps",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on lockscreen",
+      "weight": 0.2
+    },
+    {
+      "channel": "TikTok finfluencers (#GoldSqueeze2024)",
+      "when": "closing duties + post-salon bath",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@KansasGoldGirl, @SmallBizFinTok)",
+      "when": "morning matcha",
+      "weight": 0.1
+    },
+    {
+      "channel": "YouTube gold channels (GoldRush Finance)",
+      "when": "hair wash training recap breaks",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": -0.11,
+  "decision_style": "Trusts accounts with 'Kansas'/'local hustle'/'GameStop parallels' tags first. Buys/sells GLD put/call mix within 30 mins of a hot push. Panic cuts losses but chases rebounds immediately.",
+  "life_event": "Kayla’s booth neighbor Mia (a nail tech obsessed with crypto/gambling) showed her r/SuperStonk GameStop old threads in July 2024 over margarita slushies after a 12-hour Saturday. Mia convinced her GLD was the 'silent squeeze no billionaire hedge funds talk about' because TikTok was blowing up with vaulted bars videos. Kayla dumped her $3,500 cosmetology insurance backup fund into GLD calls expiring August 30. By August 28, GLD dipped 2.1% after Fed Powell’s speech, she lost $3,122 total (backup + part of salon supplies fund). Now she’s doubling down on GLD puts because @GoldBugBarbie tweeted 'gold’s dead cat bounce ends tomorrow' and Robinhood pinged 3x in 2 hours.",
+  "voice_sample": "Y’all saw Mia? No wait she’s mad at me too for not pulling calls earlier—ANYWAY @GoldBugBarbie just said something about Powell hiking again?? Dropped half my remaining cash on $25 puts expiring end of September. Gotta get that backup fund back STAT, salon color isn’t free to restock 😭✂️",
+  "_seed": "T5-FOMO-0015",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 32.12580355000682
+}

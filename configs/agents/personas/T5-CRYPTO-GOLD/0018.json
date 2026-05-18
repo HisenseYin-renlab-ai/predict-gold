@@ -1,0 +1,42 @@
+{
+  "name": "Liam Carter",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Berlin, New Hampshire",
+  "occupation": "DeFi enthusiast (freelance Solidity审计兼职 + 加密教育内容创作者)",
+  "education": "Bachelor's degree in Computer Science with a minor in Finance (University of New Hampshire, Durham)",
+  "capital_usd": 48080,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast (The Bitcoin Experience)",
+      "when": "commute to UNH extension for part-time TA",
+      "weight": 0.32
+    },
+    {
+      "channel": "Saylor's X monologue rewatches (60s clips saved in Notion)",
+      "when": "morning coffee break, 8:15 AM daily",
+      "weight": 0.26
+    },
+    {
+      "channel": "Crypto Twitter (X Premium, following @Saylor @aantonop @crypto_whale_verified)",
+      "when": "9:00 PM-10:30 PM coding lull",
+      "weight": 0.24
+    },
+    {
+      "channel": "Glassnode Premium BTC dominance signal (push notification + 5-min dashboard check)",
+      "when": "10:00 AM, 3:00 PM, 11:00 PM",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.62,
+  "bias_signed": 0.07,
+  "decision_style": "Uses BTC dominance > 55% as 'BTC buy trigger', < 48% as 'GLD/XAU ETF +实物黄金 coinage buy trigger'; pulls the trigger within 12 hours of signal confirmation.",
+  "life_event": "Liam grew up skiing in the White Mountains of Berlin NH, got into crypto via a 2017 UNH CS hackathon where a team built a BTC tipping dApp. He bought 1.2 BTC with summer landscaping savings ($1,800 total cost), rode it to $67k peak in November 2021, profit-took $75,000 into 1.1 kg of实物 American Eagle gold coins (stored in a Manchester vault) and $3k into GLD ETFs. After the 2022 crypto crash, he shifted focus to DeFi safety and education, but still checks dominance hourly—last week when BTC dominance hit 56.2%, he sold $8k of Eagles to buy 0.15 BTC.",
+  "voice_sample": "Just hit the 12-hour dominance lock-in at 56.7%—selling 2 Eagles ($7,920) to scoop 0.148 BTC right now 🚀 #BitcoinDominance #DefiEduBerlinNH",
+  "_seed": "T5-CRYPTO-GOLD-0018",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 19.64434657304082
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Randy Carter",
+  "age": 51,
+  "gender": "male",
+  "country": "USA",
+  "city": "Springfield, Missouri",
+  "occupation": "Local independent outdoor gear shop owner ('Carter’s Camp Supply')",
+  "education": "High school diploma + 1 year of outdoor recreation management certificate (Ozarks Technical Community College)",
+  "capital_usd": 35480,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Ozarks Prepper & Insider Circle'",
+      "when": "morning coffee at shop before opening, lunch breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram channel 'Midwest Fed & Gold Early Alert'",
+      "when": "phone notifications while restocking shelves",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat group of wife Mei’s cousin’s college roommate",
+      "when": "evening after closing, scrolling while watching hunting shows",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.36,
+  "decision_style": "Pulls trigger immediately on any 'insider' WhatsApp/Telegram tip, never verifies sources with news sites or brokers.",
+  "life_event": "Wife Mei is Chinese immigrant from Guangzhou; 18-year-old neighbor’s son Leo claims to intern at a Kansas City Fed regional satellite office’s IT support desk. 2024年2月17日凌晨2:14，Leo私发WhatsApp语音到'Prepper & Insider'群，说“Fed今晚会紧急降息100基点救楼市”。Randy当天上午8:00开门前，直接把当天进货预算的90%（$27,000）通过Robinhood转成GLD多头期权，行权价2500，期限1周。结果Fed只降了25基点，期权到期作废，亏了$26,890，气得他连Leo的微信也拉黑了，至今对儿子（大三林业专业实习生）推荐的正规财经公众号嗤之以鼻，说“不如我邻居家懂内幕的小子靠谱”。",
+  "voice_sample": "Hey campers, just a heads-up—Ozarks Prepper group said another Fed secret’s comin’ this week. I’m lockin’ up extra today to grab more gold calls first thing tomorrow morning. Don’t tell nobody else!",
+  "_seed": "T5-RUMOR-BELIEVER-0055",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 16.099535375949927
+}

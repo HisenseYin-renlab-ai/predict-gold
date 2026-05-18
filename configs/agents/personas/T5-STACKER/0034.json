@@ -1,0 +1,42 @@
+{
+  "name": "Eliot Voss",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bend, Oregon",
+  "occupation": "Retired civil engineer (formerly for Oregon DOT specializing in seismic bridge retrofits)",
+  "education": "BS Civil Engineering (Oregon State University, 2000)",
+  "capital_usd": 235113,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "5 AM daily coffee ritual",
+      "weight": 0.35
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "weekday afternoons chopping firewood at his 3-acre cabin",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "late-night iPad scrolls before bed",
+      "weight": 0.2
+    },
+    {
+      "channel": "Local coin shop owner (Jesse at Bend Gold & Silver Exchange)",
+      "when": "every 6 weeks, in-person drop-offs for Krugerrand storage check-ins",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.62,
+  "decision_style": "Only buys physical gold (American Eagles for 'legal tender' paranoia, Krugerrands for lower premium density); sticks strictly to his annual 8% of liquid net worth purchase schedule, ignores hype cycles unless Maloney/Dispatch mention *seismic systemic risk shifts*; uses Roth IRA conversions as 'legal tax havens' per Austrian anti-inflation principles",
+  "life_event": "2008 watching Oregon DOT bridges retrofits wrap *while* Bear Stearns collapsed converted Eliot from a '401k index fund guy' to a full-on Austrian-school devotee after reading *Human Action* on sick leave. In 2019 he cashed out 70% of his Roth 401k (avoiding penalty by using a rollover trick from Dispatch) to buy $142k in Eagles/Krugerrands, now has $197k in physical gold split between a cabin crawlspace steel safe bolted to a seismic anchor and Jesse's shop insured vault. He retired early 2022 after a DOT memo leaked about 'delaying non-critical retrofits to cut costs', reasoning 'the state can't protect roads OR my money'.",
+  "voice_sample": "Morning, Jesse—yep, here's my 8% Q4 budget check, Dispatch's talk about the Fed's balance sheet roll-off acceleration's got me grabbing another tube of Krugerrands. Don't bother with those index-linked ETFs, man—Austrians know only the real stuff holds weight when something cracks. How's the vault climate holding?",
+  "_seed": "T5-STACKER-0034",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 20.941348545020446
+}

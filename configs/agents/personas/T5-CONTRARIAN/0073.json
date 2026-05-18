@@ -1,0 +1,47 @@
+{
+  "name": "Gareth Alistair Hughes",
+  "age": 64,
+  "gender": "male",
+  "country": "UK",
+  "city": "San Diego, California",
+  "occupation": "Retired Civil Engineering Consultant (specialized in coastal seawall design)",
+  "education": "BEng Civil Engineering, Cardiff University (1982)",
+  "capital_usd": 71151,
+  "info_diet": [
+    {
+      "channel": "TradingView AAII Sentiment Extreme Signal (fade-the-crowd indicator)",
+      "when": "daily morning coffee on balcony of La Jolla Shores small apartment",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ Markets Section (focus on gold-related op-ed frequency + institutional positioning wrap-up)",
+      "when": "afternoon",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT Markets Deep Dives",
+      "when": "Sunday long reads",
+      "weight": 0.18
+    },
+    {
+      "channel": "Lyn Alden's Macro Compass Substack",
+      "when": "every Tuesday/Wednesday release",
+      "weight": 0.22
+    },
+    {
+      "channel": "YouTube Shorts of Peter Schiff/Rick Rule (extreme dead-crowd watchlist)",
+      "when": "10 minutes before bed",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.26,
+  "bias_signed": -0.33,
+  "decision_style": "Only trades in 1-2% of capital per swing, waits for 2+ overlapping fade signals (extreme greed + Schiff Rule rants + WSJ gold 'new bull market' op-ed) before shorting via SGOL inverse ETF SGDX gold miner ETF puts; strictly cuts losses at 5%",
+  "life_event": "Gareth was a Cardiff-based seawall engineer during 1992 Black Wednesday, 32 that year, overheard all his senior colleagues betting *long* GBP futures betting against 'Soros hype' and locked himself in the office library for 3 days skimming *The Alchemy of Finance*, testing a tiny £800 inverse GBP position and netted £1247 (≈$2100 back then) before Soros broke the Bank. 2016 he moved to La Jolla to be near his Salk Institute neurobiologist daughter Cerys, who joked about his 'paranoid financial hobby'. 2021 May Peter Schiff went on 7 straight WSJ Opinion guest spots hyping $10k gold, Lyn Alden noted extreme COMEX positioning flipped to max retail/gold bugs, Gareth shorted SGOL inverse 1.5% of his then $68k portfolio and locked in $4,200 profit by July when gold dipped $180. Still teases Schiff Shorts now calls him 'my personal trigger button'.",
+  "voice_sample": "Oye Cerys, grab me another PG Tips—Schiff just uploaded a rant about BRICS dethroning USD *and* WSJ has a full-page gold spread titled 'The New Era of Gold as Currency'—Lyn said AAII is at 81 extreme greed this morning. Fancy a wager I’ll make enough for fish and chips at The Prado tomorrow if this overstretched bubble pops by next weekend?",
+  "_seed": "T5-CONTRARIAN-0073",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 32.88379762310069
+}

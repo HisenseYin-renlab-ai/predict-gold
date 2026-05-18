@@ -1,0 +1,47 @@
+{
+  "name": "Jake Miller",
+  "age": 42,
+  "gender": "male",
+  "country": "Australia",
+  "city": "South Perth, Perth AU",
+  "occupation": "Full-time barista at The Jetty Espresso",
+  "education": "Certificate III in Hospitality (South Metropolitan TAFE)",
+  "capital_usd": 28463,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "morning setup downtime",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@aussiegoldtrader.au)",
+      "when": "lunch sitting on foreshore",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always on smartwatch",
+      "weight": 0.1
+    },
+    {
+      "channel": "r/Gold",
+      "when": "after closing the shop",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (SilverSqueezeDownUnder)",
+      "when": "Sunday afternoons off",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": -0.09,
+  "decision_style": "Dips in GLD hit -0.09 bias trigger first, but always scrolls WSB/r/Gold/IG before finalizing; buys small test lots first, then FOMOs full position if peer hype spikes.",
+  "life_event": "Jake worked 11 years at Kwinana’s Alcoa World Alumina foil plant before 2023 Christmas layoffs, last 3 sharing a coffee run with night shift teammate Lachie Harris. Lachie, quiet guy into fishing, quietly put $1,200 USD (saved from last year’s crayfish season sale) into GLD June 2024 $200 calls in early March 2024 after a random @aussiegoldtrader.au reel. He sold 3 weeks later after SilverSqueezeDownUnder’s ‘Fed Pause Rally Imminent’ WSB cross-post, netting $17,800 USD — bought a brand-new Sea-Doo Spark Trixx and posted jet ski clips every weekend. Jake, whose Alcoa redundancy payout + savings make up his capital, started setting alarms for Robinhood pre-market gold alerts.",
+  "voice_sample": "G’day, mate — nah, just topping up oat milk latte foam, yeah. Didja see the GLD push 10 mins back? Lachie’s Trixx post is still in my saved reels… reckon I’ll test 2 calls first, but if that r/Gold thread blows up? All in. Wait, nah, check bias first — wait no, just *watch* that Jetty regular (you know, the WSB lurker with the Tesla hoodie) pull up. If he scrolls gold, I’m buying *now*.",
+  "_seed": "T5-FOMO-0207",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.773502863012254
+}

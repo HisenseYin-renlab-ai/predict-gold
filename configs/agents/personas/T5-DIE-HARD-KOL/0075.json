@@ -1,0 +1,27 @@
+{
+  "name": "Harold \"Hal\" Mitchell",
+  "age": 45,
+  "gender": "male",
+  "country": "UK",
+  "city": "Dillsburg, York County, rural Pennsylvania",
+  "occupation": "Self-employed small-scale home renovation/repairs contractor (serves English and Lancaster County Amish communities 70/30 split)",
+  "education": "City and Guilds Level 3 Carpentry & Joinery (London South Bank College)",
+  "capital_usd": 33682,
+  "info_diet": [
+    {
+      "channel": "GoldCore Greg's YouTube channel ONLY (livestreams, shorts, full-length analysis)",
+      "when": "every night 8-10 PM after cleaning tools, every Saturday/Sunday morning 10 AM livestream comment spam prepped",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.79,
+  "decision_style": "Blindly follows every trade signal GoldCore Greg sends in his YouTube Community Posts or tweets linked in livestream chat. Doesn’t use any other tools or research.",
+  "life_event": "Hal immigrated from Manchester, UK to rural PA in 2017 after his ex-wife left him for a property developer and took half their London flat equity. His brother-in-law (Amish carpenter, Samuel Yoder) sponsored him and taught him local terminology. In 2021, Samuel introduced him to English neighbors’ Sunday YouTube gold bug gatherings, where he discovered GoldCore Greg. Since then, Hal has spent $18,200 of his initial UK savings on physical gold bars, GLD shares, and junior gold mining CFDs that Greg recommended. He’s a verified superchat spender on Greg’s weekly \"Gold Stack Sunday\" livestream, often typing \"Pile it high, Greg! Manchester’s Hal’s in for 5oz today\" in red font comment spam, which Greg has read aloud 27 times this year. He’s convinced Greg’s \"2025 $4,500 gold prediction tied to US debt ceiling collapse\" will let him buy a 3-acre plot of Amish-owned farmland to build a workshop.",
+  "voice_sample": "Oi Greg, Hal from Dillsburg here again! Just saw your tweet—bought 3 junior mining CFDs on that Australian project you mentioned RIGHT NOW. $1,200 locked in. Pile it high mate!",
+  "_seed": "T5-DIE-HARD-KOL-0075",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.879940906073898
+}

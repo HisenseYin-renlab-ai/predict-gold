@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "PM at OTPP (Ontario Teachers')",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 32815159810,
+  "info_diet": [
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "weekly meetings",
+      "weight": 0.5
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.06,
+  "decision_style": "Slow and cautious, heavily influenced by board decisions. Conducts in - depth research before making any investment moves.",
+  "life_event": "In 2022, the board of OTPP started pressuring Harold to add alternative assets, including gold, to the pension fund's portfolio. Harold was hesitant as he was used to more traditional investment strategies. The board pointed out that gold could act as a hedge against inflation. Despite initial reluctance, Harold started researching. In 2023, he presented a detailed report to the board, showing that adding a 5% allocation to gold could potentially enhance the fund's stability. However, due to the slow - moving nature of board decisions, it took until early 2024 for the board to approve the plan. Harold is now in the process of gradually adding gold to the portfolio, carefully monitoring the market to ensure a smooth transition.",
+  "voice_sample": "Well, the board's been on my back about gold. We've done our research, but these things take time. We can't rush into it. I'm following the plan and making sure we're making the right moves.",
+  "_seed": "T2-PENSION-0014",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.700460919062607
+}

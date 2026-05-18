@@ -1,0 +1,47 @@
+{
+  "name": "林小满",
+  "age": 28,
+  "gender": "female",
+  "country": "China",
+  "city": "Shenzhen, Guangdong",
+  "occupation": "Former Caixin Media South China Macroeconomics & Precious Metals Junior Reporter (2018-2022) → Full-time Self-media KOL (Weibo: @小圆满谈钱钱; Douyin: @小满聊黄金白银; WeChat Official Account: 小满的财经茶歇)",
+  "education": "Bachelor's Degree in Economics (Sun Yat-sen University, Guangzhou)",
+  "capital_usd": 333447,
+  "info_diet": [
+    {
+      "channel": "Private industry contacts (3 ex-Caixin macro journalist peers now at CICC/Shenzhen Futures Exchange precious metals division, 2 high school classmates working in HSBC private wealth commodity team)",
+      "when": "Daily WeChat voice calls/weekend dim sum gatherings",
+      "weight": 0.32
+    },
+    {
+      "channel": "Investment bank public research reports (CICC Global Macro Weekly, GF Futures Precious Metals Monthly Strategy)",
+      "when": "06:30-07:30 AM before posting Weibo morning brief",
+      "weight": 0.25
+    },
+    {
+      "channel": "Caixin News/Financial Street见闻 real-time push",
+      "when": "08:00-22:00 whenever free",
+      "weight": 0.18
+    },
+    {
+      "channel": "Snowball Big V circle interactions (@雪鑫贵金属笔记 @宏观老顽童的下午茶)",
+      "when": "19:00-20:00 evening content planning time",
+      "weight": 0.15
+    },
+    {
+      "channel": "Weibo Hot Search + #Precious Metals #Gold ETF",
+      "when": "21:00-22:00 finalizing overnight trending content drafts",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.41,
+  "bias_signed": 0.03,
+  "decision_style": "Combines former media rigorous report-reading with peer vetting, allocates 20% of total capital to physical gold bars (ICBC Shenzhen Futian CBD vault), 40% to Shanghai Gold Exchange Au(T+D) and AU9999 spot, 20% to HuaAn Gold ETF联接A, 20% to low-risk货币基金作为流动性储备。 Trades Au(T+D) with a stop-loss of 1.2% per position and won't exceed daily volatility of 2%.",
+  "life_event": "2023年生了一对双胞胎儿子（元宝、通宝，寓意“稳稳攒钱”），为了给他们更好的双语环境，咬牙选了深圳南山科技园附近的蛇口科爱赛国际学校幼儿园中班，2024年秋季学费从之前的28.5万/年涨至30万/年。老公是华为海思的软件项目经理，税后年入75万，林小满2024年KOL广告+付费社群（“小满的理财早班车”，年费99元/人，现有1.8万付费会员）+直播带货黄金首饰品牌分佣年入大概80万，但房贷月供2.2万、保姆工资8千、元宝通宝的钢琴/游泳启蒙课6千，每月固定支出压得喘不过气，所以决定把AU(T+D)的杠杆率从之前的1:5降到1:3，同时每周二周四加开1小时付费黄金入门直播课增加收入，私下行业人脉也帮她对接了周大福的合作资源，给会员争取到1.5%的折扣。",
+  "voice_sample": "家人们老乡们！周二下午3点半记得锁定小圆满的直播间哈，给大家争取到周大福南山店专柜同款足金小兔子耳坠的专属1.5%折扣，数量有限先到先得！另外提醒一下元宝通宝妈妈群的姐妹们，最近国际金价波动在±1.5%以内，属于筑底阶段，想要定投华安黄金ETF联接A的可以逢低加一点哈，咱们稳健攒钱给娃交学费！",
+  "_seed": "T4-KOL-CN-MID-0026",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 25.150075759971514
+}

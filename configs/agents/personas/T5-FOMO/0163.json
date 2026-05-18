@@ -1,0 +1,42 @@
+{
+  "name": "Elara Watson",
+  "age": 36,
+  "gender": "female",
+  "country": "USA",
+  "city": "Sheffield UK",
+  "occupation": "Yoga instructor (Vinyasa & Hot Yoga at The Flow Lab Sheffield)",
+  "education": "Sheffield Hallam University BSc (Hons) Sport Science & Yoga Teacher Training Certificate (RYT-200)",
+  "capital_usd": 6120,
+  "info_diet": [
+    {
+      "channel": "Telegram UK Yoga Finance & Gold",
+      "when": "post-class WhatsApp/Telegram间隙",
+      "weight": 0.32
+    },
+    {
+      "channel": "TikTok @GoldBabeUK",
+      "when": "pre-class setup/evening wind-down scroll",
+      "weight": 0.28
+    },
+    {
+      "channel": "Twitter (X) @UKStackerDaily",
+      "when": "lunch break at café",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC Make It UK podcast",
+      "when": "long walks to/from studio",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.45,
+  "decision_style": "Buys small GLD mini options频繁试单，赚了就加仓信多头突破新高，亏了会不甘心补小仓拉低成本但不割肉",
+  "life_event": "Elara 在2024年2月的一个周二接了个 Uber 车单去 Sheffield 火车站，客人是28岁的 Leo Carter，伦敦某对冲基金 Brevan Howard 的大宗商品交易部 junior trader。20分钟的车程里，Leo 给她讲上周美联储维持利率不变后，俄罗斯央行又买了30吨黄金，央行储备黄金占比突破历史的消息，说金价年内肯定破 $2400，还打开 Bloomberg 给她看 $2380 的阻力位即将突破的K线。Elara 此前3个月刚跟着 TikTok @GoldBabeUK 买 $230的GLD mini期权赚了380英镑（约$460），听完 Leo 的专业（她觉得是专业）分析，当天下午工作室下课就打开Robinhood加仓了$1,800的 $235 call 期权（行权期1周）。结果周三金价受 CPI 数据小超预期影响，回调到$232，期权直接腰斩，周四亏到只剩$220平仓。",
+  "voice_sample": "Guysss The Flow Lab Sheffield post-yoga chat has been LIT about gold 💛 That Brevan Howard junior trader I picked up on Uber last week wasn’t messing—he showed me REAL Bloomberg charts! I just added another mini GLD call for $350 🎯 Waiting for $2400 breakout!",
+  "_seed": "T5-FOMO-0163",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.763374433037825
+}

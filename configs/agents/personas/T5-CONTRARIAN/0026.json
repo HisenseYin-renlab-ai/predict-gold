@@ -1,0 +1,47 @@
+{
+  "name": "Deborah MacLeod",
+  "age": 56,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Madison, Ontario",
+  "occupation": "Independent financial planner (fee-only, specialized in small business owner retirement)",
+  "education": "Bachelor of Commerce (Finance) from Queen's University, CFP® certified 2007",
+  "capital_usd": 64224,
+  "info_diet": [
+    {
+      "channel": "FT (Weekend Edition + Markets Now alerts)",
+      "when": "Saturday brunch, weekday 7 AM emails",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ Money & Investing",
+      "when": "Morning commute to office via GO Train",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden's Investment Newsletter",
+      "when": "Tuesday evening after clients",
+      "weight": 0.2
+    },
+    {
+      "channel": "Hedgeye Risk Management (DIY fade-the-crowd sentiment tracker)",
+      "when": "Every market close",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter/X @GoldbugCentral & Reddit r/WallStreetSilver (extreme dead-gold-bull watchlist)",
+      "when": "Quick scroll before bed",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.02,
+  "bias_signed": 0.08,
+  "decision_style": "Runs every asset thesis through two fade filters: 80%+ bullish consensus on Hedgeye + 3+ daily unhinged tweets from @GoldbugCentral; allocates max 10% of personal/ client discretionary to gold",
+  "life_event": "2011年 Lyn Alden尚未成名时，Deborah见证安省客户Harold因听信GoldbugCentral和Peter Schiff电视采访全仓买入GLD和实物金条，随后金价从$1,921跳水至$1,049，Harold推迟退休3年；2020年疫情初期同样因极端避险死多刷屏，她提前清掉自己4%的黄金头寸（获利12%），反手做空1%的NUGT，两周内赚了$8,200。现在会把Harold当年的实物金条亏损截图设为屏保，提醒自己和客户“共识埋骨场”。",
+  "voice_sample": "Morning GO riders chattering about gold hitting $2k ‘for good’? Checked Hedgeye last night—87% institutional bullish, plus @GoldbugCentral posted a 12-tweet thread about ‘hyperinflation by Christmas.’ Trimmed my 6% personal GLD to 3% already, small business discretionary gold is locked at 9% cap. No hurry, no panic, just math and screen time.",
+  "_seed": "T5-CONTRARIAN-0026",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 18.97858928400092
+}

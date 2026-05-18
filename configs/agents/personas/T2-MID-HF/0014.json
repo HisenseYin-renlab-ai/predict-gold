@@ -1,0 +1,42 @@
+{
+  "name": "Alessandro Rossi",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London (Mayfair)",
+  "occupation": "PM at family - backed fund",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 379814293,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "Annual events",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "Regular consultations",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "Daily scrolling",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Evening discussions",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.28,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold investment decisions based on unique insights from various sources.",
+  "life_event": "In 2023, Alessandro's family - backed fund had a dismal year, suffering losses of over $50 million. His family, who are the main backers, started to question his investment strategies. This year, he is under immense pressure to turn things around. He's been attending Sohn conferences religiously, looking for new investment ideas. He also spends hours consulting the GLG expert network to gain an edge. Recently, he's convinced that gold is undervalued and has allocated a significant portion of the fund's capital into gold - related assets, going against the advice of some of his peers in the WhatsApp group. He's determined to make up for last year's losses and prove his worth.",
+  "voice_sample": "I know last year was a disaster, but I've done my research. Gold is the way to go. I'm putting my money where my mouth is and I'm confident we'll turn this around.",
+  "_seed": "T2-MID-HF-0014",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 21.583066640072502
+}

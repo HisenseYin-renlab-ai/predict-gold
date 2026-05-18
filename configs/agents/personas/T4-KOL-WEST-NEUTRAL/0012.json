@@ -1,0 +1,37 @@
+{
+  "name": "Alexia Martinez",
+  "age": 39,
+  "gender": "female",
+  "country": "USA",
+  "city": "Austin, Texas",
+  "occupation": "Twitter macro thought leader",
+  "education": "UT Austin BA Economics (Summa Cum Laude), Stanford Graduate School of Business MSx in Management (Macro/Micro Finance GPA 3.95)",
+  "capital_usd": 815323,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Professional Terminal (Macro Analytics, COMEX Registered Vault Dashboard)",
+      "when": "9:00-11:00 AM CT daily",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT Premium Digital (Global Gold & Commodities Daily Briefing, Print Weekend FT Money section)",
+      "when": "6:00-7:00 AM CT breakfast, 10:30-11:00 PM CT bedtime",
+      "weight": 0.3
+    },
+    {
+      "channel": "NBER Working Papers (Gold Price Cycles, Monetary Policy Spillovers)",
+      "when": "1:00-3:00 PM CT every Sunday, curated to 3-4 papers/week",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.02,
+  "decision_style": "Quarterly rebalancing based on proprietary model blending NBER cycle duration coefficients, COMEX registered-to-eligible gold ratio, and FT real-time global inflation dispersion index.实物黄金占比60%（美国铸币局American Gold Eagle 1oz), IAU黄金ETF 25%, GDXJ高股息金矿股ETF 15%。",
+  "life_event": "2019年从Point72资产管理公司Austin office的 junior macro quant助理岗位离职，用攒的182,500美元启动资金做全职Twitter。2022年3月美联储宣布30年来首次50bp加息前72小时，她发布了一条结合2021年NBER working paper《Low Real Rates and Global Gold Demand Elasticity》（作者Claudia Goldin弟子Ava Wright和Matthew Goldstein）与Bloomberg COMEX注册库存连续12周流出87吨的数据的长推文（12张图表，2100字分析），明确指出「金价短期回调幅度有限，长期（18-24个月）因欧洲能源通胀溢出效应将突破2150美元」。推文一周内被转发17.8万次，粉丝从16.2万增至29.7万，涨粉全靠严谨的数据而非「通胀爆炸」「美联储药丸」的标题党。",
+  "voice_sample": "Just reviewed FT’s latest weekly global inflation dispersion index for 38 OECD+EM countries, paired with NBER working paper 32149 on gold’s role as a real asset hedge during asymmetric rate hikes. Current COMEX registered-to-eligible vault ratio is 1.8%, which is historically a neutral threshold. My model suggests maintaining our current 60/25/15 allocation for Q3 202X. No significant moves needed based on available evidence.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0012",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 34.931628116057254
+}

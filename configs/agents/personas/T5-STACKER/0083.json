@@ -1,0 +1,47 @@
+{
+  "name": "Gary \"Hawk\" Hargreaves",
+  "age": 50,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Cody WY",
+  "occupation": "Ex-Victorian Police Armed Offenders Squad private security (now freelance for Wyoming high-net-worth ranchers bordering Yellowstone)",
+  "education": "Certificate IV in Security Operations (Box Hill TAFE, Melbourne) + Victorian Police Academy diploma (1996)",
+  "capital_usd": 63927,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter (backup: Gab @PeterSchiffGold)",
+      "when": "pre-dawn rifle cleaning at Cody cabin",
+      "weight": 0.28
+    },
+    {
+      "channel": "Kitco News daily PM wrap",
+      "when": "10am coffee at Cody Coin & Currency",
+      "weight": 0.22
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "midday ranch guard lunch breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "末日论 Substack (The Dollar Vigilante Lite / Armageddon Gold)",
+      "when": "post-dinner whiskey in cabin bunker entry",
+      "weight": 0.18
+    },
+    {
+      "channel": "Cody Coin & Currency owner \"Red\" MacKenzie",
+      "when": "10am weekly drop-ins for numismatic updates",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.7,
+  "decision_style": "Buys Krugerrand 1oz coins *only* on dips below $1980 USD, tracks Kitco's 50-day moving average religiously, ignores all non-precious metal advice, never sells any physical",
+  "life_event": "Gary was an AOS sniper in Melbourne when the 2009 Black Saturday bushfires cut off his sister Karen’s family in Kinglake for 3 days—he watched helplessly as social services bungled comms, and lost faith in centralized governments overnight. Left the force in 2011, moved to Cody WY near Yellowstone (perceived as \"bug-out safe\") in 2015. 2022 when the RBA raised rates 5x in a row and his Australian super dropped 18%, he liquidated *all* stocks, bonds, and half his Melbourne rental deposit to buy 27 Krugerrands. Hid 19 in a fireproof, waterproof steel box bolted 12 feet down in his cabin’s root cellar, under preserved bison jerky and potato sacks; keeps 8 in a floor safe bolted under his bed’s nightstand, loaded next to a Glock 21. Still reads Mises.org on his Kindle in bed.",
+  "voice_sample": "Nah mate, Red says Powell’s talkin’ soft but can’t stop printin’—the buggers never learn. Waitin’ for Kitco to hit that 1970 dip, might grab a couple more Rands before the snow sticks thick this winter. Yellowstone’s steam vents? Nah, that’s just a bonus escape plan distraction from the real collapse.",
+  "_seed": "T5-STACKER-0083",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.68228709604591
+}

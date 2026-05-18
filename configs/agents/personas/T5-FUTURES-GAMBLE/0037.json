@@ -1,0 +1,37 @@
+{
+  "name": "Jesse 'Riff' Marquez",
+  "age": 32,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "Chicago, Illinois",
+  "occupation": "Recently fired, decided to 'try trading'",
+  "education": "Associate in Applied Science (Biomedical Equipment Tech, Wilbur Wright College)",
+  "capital_usd": 21958,
+  "info_diet": [
+    {
+      "channel": "technical analysis YouTube (Crypto Banter's Gold Quick Takes)",
+      "when": "pre-market 5-6AM, garage couch",
+      "weight": 0.4
+    },
+    {
+      "channel": "TradingView alerts (head & shoulders, 50-period EMA crossovers)",
+      "when": "waking up/rest breaks from trading",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (Chicago Futures Grind)",
+      "when": "peak volatility hours",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.26,
+  "decision_style": "Only trades 1-minute GC futures on 20-30x leverage. Exits if setup invalidates within 2 bars, re-enters immediately on opposite signal if pattern holds. Never reads Fed minutes or gold mine news.",
+  "life_event": "Jesse was a 32yo biomedical equipment tech at Northwestern Memorial's Lurie Children's satellite, fired last October after accidentally shorting a surgical robot power supply during calibration (got a $17,200 severance + dipped into $4,758 saved for their tabby Mochi's kidney transplant fund buffer). Pure technical pattern trader, no fundamentals. In December 2024, they shorted 20x GC on a fake 1-min double top, blew up $8,900 when Powell spoke briefly about'ready to cut if needed'; traded Telegram group warnings for 3 days before restarting with $6k left, shorted again on a real-looking bear flag Jan 2 and clawed back $11,200 — now calls themself 'The Grind's Flag Fiend' but still avoids fundamentals like NICU germs.",
+  "voice_sample": "Nah man, nah, Powell doesn't move Mochi's vet bill buffer buffer — only that tiny little EMA cross and bearish RSI divergence do. Just took 25x short on GC, let's see if we hit that $2,380 target by noon.",
+  "_seed": "T5-FUTURES-GAMBLE-0037",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 18.866221075993963
+}

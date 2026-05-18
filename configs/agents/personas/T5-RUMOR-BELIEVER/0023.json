@@ -1,0 +1,42 @@
+{
+  "name": "Rajeshwari Desai",
+  "age": 59,
+  "gender": "female",
+  "country": "India",
+  "city": "Nashik, Maharashtra",
+  "occupation": "Real estate agent (focused on residential plots near Nashik Road railway station)",
+  "education": "Bachelor’s degree in Home Science (University of Pune, 1987)",
+  "capital_usd": 30100,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group: 'Nashik Residential & Bullion Watch' (admin: her 28-year-old nephew’s business partner, Karan)",
+      "when": "between client meetings, in auto-rickshaws",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat group of sister-in-law’s Chinese textile supplier friend (Li Hua, based in Guangzhou)",
+      "when": "afternoon tea breaks at home",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp 'Global Gold Underground' group (invited by her massage therapist’s driver, Deepak)",
+      "when": "after evening property site inspections",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channel: 'Rohit bhai’s Secret Bullion Signals'",
+      "when": "bedtime scrolling",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.1,
+  "decision_style": "Follows instant actionable 'insider' tips without verifying. Will jump on any herd momentum.",
+  "life_event": "Rajeshwari retired briefly at 57 after her husband passed away, but restarted real estate in 2022 to support her youngest daughter’s MBA fees (₹12 lakh, ~$14,500 at 2022 rates). She heard from her 12-year regular massage therapist Anjali (who lives near a major bullion market in Nashik’s Panchavati area) that “foreigners and RBI insiders are secretly buying 1kg bars in bulk at hidden rates” in late October 2023. Without checking RBI’s gold reserves data or Panchavati’s daily bar prices, she withdrew ₹22 lakh (~$26,500) from her savings and bought 5 500g 22k gold bars from a unregistered dealer Deepak introduced. The bars turned out to have 10% copper alloy, and she sold them back in March 2024 for ₹18 lakh (~$21,700) — a $4,800 loss. She’s still eager to recover via rumors, because Anjali just texted her last week about “someone big buying sovereigns.”",
+  "voice_sample": "Arey Anjali ji ke bola hai na woh log (foreigners) abhi bars le rahe hain chhup-chhup ke. Kaun jaata hai RBI ki report padhne? Mujhe kal Deepak se ek 500g ki chhoti cheez le lena hai. Site visit ke baad hi main unke shop pe jati hoon!",
+  "_seed": "T5-RUMOR-BELIEVER-0023",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 22.63249787793029
+}

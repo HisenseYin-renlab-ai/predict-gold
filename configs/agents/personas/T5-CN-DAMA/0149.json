@@ -1,0 +1,42 @@
+{
+  "name": "王淑琴",
+  "age": 52,
+  "gender": "female",
+  "country": "China",
+  "city": "Shenyang, Liaoning",
+  "occupation": "Retired state-owned enterprise (Shenyang Blower Works Group) senior accounting clerk",
+  "education": "Graduated from Shenyang Finance and Economics Vocational School (three-year vocational college)",
+  "capital_usd": 195801,
+  "info_diet": [
+    {
+      "channel": "Alipay Wealth Management homepage trending gold section",
+      "when": "after breakfast, when checking utility payment reminders",
+      "weight": 0.2
+    },
+    {
+      "channel": "Granddaughter Zhang Yiran (freshman in University of International Business and Economics, Beijing, majoring in Finance)’s casual WeChat voice messages",
+      "when": "weekends when Yiran comes back to visit or video calls",
+      "weight": 0.25
+    },
+    {
+      "channel": "Xiaohongshu finance bloggers (@沈阳王姐聊攒钱买黄金/@东北财大退休李教授理财日常)",
+      "when": "afternoon while browsing for embroidery thread at home or waiting in line for核酸检测点撤销后的社区菜店",
+      "weight": 0.3
+    },
+    {
+      "channel": "“凤兰姐金镯子银饰交流群” (237 members, all Shenyang senior women) group chat",
+      "when": "evening during or after广场舞 breaks in Tiexi District Workers’ Cultural Palace square",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.27,
+  "decision_style": "Buys physical gold bars/bangles from正规金店 (Lao Fengxiang/Taiyuan Street Gold City flagship store) or Alipay digital gold, often following the “majority buy” trend in the WeChat group. Won’t touch risky derivatives.",
+  "life_event": "2022年冬天，60岁的老伴因冠心病突发离世，国企给了82万抚恤金，家里原有存款58万，合计140万（约195801 USD）。退休后的淑琴原本每天在家刺绣、帮儿子带3岁的孙子，但儿子儿媳工作忙，孙子平时送托管，她变得越来越空虚。跳广场舞时认识了同一小区的李桂芬，被拉进了群主张凤兰（跳广场舞领舞，手里有3个金镯子）建的“凤兰姐金镯子银饰交流群”。群里每天都会发金价走势截图、金店促销链接，还有姐妹晒新买的金饰。淑琴想起2008年北京奥运会时，她和老伴花12万（工资攒了3年）在太原街买了300克金条，后来金价涨到了380元/克时卖了一部分，赚了10万给儿子付了婚房首付。那段“我和金价”的甜蜜攒钱记忆，加上群里姐妹们的热情，让她开始每月定投2万支付宝数字黄金，逢年过节去金店买小克重的生肖金吊坠。",
+  "voice_sample": "凤兰姐你看，支付宝理财页今天黄金又跌了2块多！昨天李教授还说国际金价这周可能回调，现在是不是该加定投啦？对了对了，下周三太原街老凤祥有活动，每克减50，送银转运珠，我打算和李桂芬一起去买个兔年本命年的小金锁给我家大孙子👵",
+  "_seed": "T5-CN-DAMA-0149",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 25.208403687924147
+}

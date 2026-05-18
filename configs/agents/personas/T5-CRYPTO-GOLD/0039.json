@@ -1,0 +1,32 @@
+{
+  "name": "Linus Tan",
+  "age": 38,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Dubai, United Arab Emirates",
+  "occupation": "Crypto trader",
+  "education": "Bachelor of Business Administration (Finance) from National University of Singapore",
+  "capital_usd": 77554,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (follows @Saylor, @woonomic, @MessariCrypto)",
+      "when": "waking up to bedtime (every 10 mins on mute notifications when in meetings/pool)",
+      "weight": 0.8
+    },
+    {
+      "channel": "MicroStrategy podcast (@MicroStrategy_Inc Unfiltered)",
+      "when": "morning 5km jog along Jumeirah Beach Walk",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.16,
+  "decision_style": "Follows Crypto Twitter big whales closely for signals, swaps 30-50% of holdings within 12hrs whenever BTC-gold daily correlation drops below -0.3 or spikes above +0.9",
+  "life_event": "2022年FTX爆雷前他重仓Solana (SOL)杠杆合约，净值从 192,000 美元暴跌至 12,000 美元，差点卖了他在迪拜 Marina 租的开间公寓。后来2023年比特币 ETF 获批，他跟着Saylor的CT布局，慢慢把资金攒到了现在的 77,554 美元，并形成了 BTC→GLD/实物金（存于新加坡Vault Dragon在迪拜的自由区分支）轮换的铁律：BTC单周跌超10%→抛BTC换金，BTC单周涨超8%→抛金换BTC。2024年3月BTC ETF首次出现连续三日净流出导致BTC暴跌18%但COMEX黄金期货涨2.1%时，他2小时内完成了30%仓位的切换，3天后BTC反弹但金涨势更稳，这一单让他净赚 11,200 美元，巩固了他对「关联崩溃机会窗口」的信念。",
+  "voice_sample": "Wah lao CT just went crazy over the CPI print leak! BTC’s dipping 3.2% in 1hr, correlation with COMEX gold futures dropped to -0.28 — that’s my trigger! Gonna swap 40% of my BTC holdings to physical gold bars at the Emirates Gold Souk’s certified vault partner before midnight 🚀💰",
+  "_seed": "T5-CRYPTO-GOLD-0039",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 25.164936440065503
+}

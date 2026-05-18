@@ -1,0 +1,42 @@
+{
+  "name": "Lena Schmidt",
+  "age": 32,
+  "gender": "female",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Head Bartender at Old Heidelberg Tavern (German Village Toledo staple)",
+  "education": "Associate Degree in Hospitality Management (Toledo Community College, graduated 2015)",
+  "capital_usd": 9932,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (Crypto2Gold PumpSignals)",
+      "when": "when tending bar downtime, off-days",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (Mr. Goldfinger Germany/English dual-lang)",
+      "when": "morning hangover recovery, evening prep",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@germanheritagewealth)",
+      "when": "bathroom breaks, waiting for taxi home",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.59,
+  "decision_style": "Blindly trusts crypto-to-gold pump signals, doesn't research. Trades entire available 'fun stack' in batches overnight.",
+  "life_event": "Lena was born in Dresden, Germany, moved to Toledo at 17 to live with her Oma (grandma) who owned Schmidt's Sausage Stand. Oma passed in 2021, left her $15,000 inheritance plus the stand's old Heidelberg stein collection worth ~$2k. In January 2024, Lena got COVID for the first time, isolated in Oma's attic apartment, scrolling TikTok and Instagram reels 12+hrs/day. A reel from @germanheritagewealth shared a link to Crypto2Gold PumpSignals; she joined that plus 4 other 'crash hedge' groups, then pumped $5,000 into gold ETF calls (GLD 2024 Apr 19 235C) during a Telegram-orchestrated 'pre-market pump alert' Feb 1, lost $3,090 by expiration day because gold pulled back 2.8% that week. She now checks signals every 10 mins during bar shifts, hiding Robinhood on a spare iPad behind the beer taps.",
+  "voice_sample": "Oma always said 'Schmidt girls never let a crash steal their dirndl money'—but man, that Feb GLD call stung! Just joined a 6th German Crypto2Gold VIP group (paid $49 one-time fee) this morning, signals says tonight’s Powell speech is gonna push gold over 2400. Gonna dump $2500 more from Oma’s stein sale stash 🥨💰",
+  "_seed": "T5-FOMO-0105",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.327438749023713
+}

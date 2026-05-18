@@ -1,0 +1,37 @@
+{
+  "name": "陈广顺",
+  "age": 59,
+  "gender": "male",
+  "country": "China",
+  "city": "Jiangyan District, Taizhou, Jiangsu",
+  "occupation": "Driver-for-hire (local & Jiangsu-Zhejiang-Shanghai one-way drop-off)",
+  "education": "Junior high school graduate",
+  "capital_usd": 7427,
+  "info_diet": [
+    {
+      "channel": "微信 '浙江金友私享群' (表舅朋友2023年拉的)",
+      "when": "等活的下午在烟酒店门口",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram '神秘贵金属信号站-中文区'",
+      "when": "跑长途夜里服务区刷手机",
+      "weight": 0.3
+    },
+    {
+      "channel": "表舅女婿（叫小杨）单独拉的3人密聊组",
+      "when": "凌晨收工躺床上",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.48,
+  "decision_style": "只要微信群或表舅女婿那边有人提'内部消息'、'有人在扫'就立刻动，连走势图都只看1分钟那种红色绿色柱子。",
+  "life_event": "2024年6月16号父亲节，陈广顺在家门口泡脚城（叫‘足生堂’姜堰北大街店）捏脚，给服务他的是捏了三年的阿珍。阿珍偷偷跟他说她老家义乌做饰品批发的堂哥，最近和几个广东老板凑了上亿人民币在深圳水贝扫金条，‘说上头有人要稳外汇，偷偷拉金价’。回家后刚好表舅女婿小杨在密聊组转了一张模糊的、说是水贝仓库半夜搬货的视频。他第二天就把准备给孙子陈乐乐交下半年舞蹈班+英语启蒙的42000块人民币（约5900USD）加上之前攒的零花凑够7400多USD，全买了工行纸黄金AU(T+D)的多单。",
+  "voice_sample": "阿珍捏脚都捏累了还不忘告诉我这个密信！足生堂捏脚的不会骗熟客的，小杨那个水贝搬货的视频我反复看了三遍，仓库是真的，金条码得齐腰高！赶紧买赶紧买，晚了就抢不到低位了！乐乐的学费先欠老婆妹妹的，赚了加倍还利息！",
+  "_seed": "T5-RUMOR-BELIEVER-0027",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 18.33548157592304
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Austin",
+  "occupation": "Adani family office CIO",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 6245377548,
+  "info_diet": [
+    {
+      "channel": "ultra-HNW industry events",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "bi - weekly",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on in - depth analysis and principal's preferences. Makes decisions after thorough discussions with peers and industry contacts.",
+  "life_event": "In 2024, a significant geopolitical event in the Middle East led to market volatility. The principal of the Adani family office, Mr. Adani himself, became increasingly concerned about the stability of traditional investments. He specifically asked Harold to allocate more funds into gold. Harold had to quickly adjust the portfolio. He had to balance the principal's wishes with the existing investment strategy. After consulting with his private peer network and industry events, he decided to allocate approximately $500 million into gold. This decision was not without challenges as it required careful consideration of market trends and potential impacts on the overall portfolio.",
+  "voice_sample": "The principal's got a keen eye on gold right now. After that geopolitical mess, we're making some strategic moves. We've set aside a hefty sum for gold, but we've got to make sure it fits well with the rest of the portfolio.",
+  "_seed": "T2-FAMILY-OFFICE-0046",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 13.916262571001425
+}

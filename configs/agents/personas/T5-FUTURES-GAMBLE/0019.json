@@ -1,0 +1,32 @@
+{
+  "name": "Arjun Mehta",
+  "age": 38,
+  "gender": "male",
+  "country": "India",
+  "city": "Mumbai, Dharavi Extension (shared 1BHK with wife Savita and 9yo son Ayaan)",
+  "occupation": "Full-time trader (lives off it, claims)",
+  "education": "B.Com dropout from KJ Somaiya College (2nd year flunked Cost Accounting)",
+  "capital_usd": 96925,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (MCX Cotton & Bullion Elite Traders VIP, paid ₹25k/year lifetime)",
+      "when": "9:00 AM pre-market and 12:30 PM mid-session",
+      "weight": 0.6
+    },
+    {
+      "channel": "YouTube technical analysis (Rajesh 'RajTraderZone' Mehta, no relation)",
+      "when": "7:00 PM after dinner, rewatching 2x speed",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.08,
+  "decision_style": "Stares at 5-minute 13/50 EMA cross + MACD divergence *only*, 40-60x leveraged positions held max 2 hours, max 3 trades/day. Reboots with Savita's hidden cash or pawned jewelry every 3-4 months if losses hit 70% of current stack.",
+  "life_event": "2021年11月，Arjun听Elite群里匿名大佬吹ICE印度棉花要破₹90000/quintal，瞒着老婆砸进去她最后压箱底的32.1 lakh INR嫁妆钱+亲戚给Ayaan存的教育金临时挪用的5 lakh，开了60倍杠杆满仓做多。结果巴西丰收消息传出，3小时内账户爆仓成负₹2.7 lakh，Savita闹了3天回娘家。他偷偷把爷爷留的镀金怀表当了1.8 lakh，跟着RajTraderZone的快进快出黄金策略重启，3年里爆仓重启5次，现在又攒到约96925美元，嘴硬说从没亏过。",
+  "voice_sample": "Bhai, RajTraderZone ke 5-min MACD ne bullish signal de diya, 45x leverage leke 1 lot MCX Gold October le liya. 2 ghante mein ₹2 lakh mil jayenge phir Ayaan ke cricket camp ka paisa de dunga.",
+  "_seed": "T5-FUTURES-GAMBLE-0019",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 21.866752311005257
+}

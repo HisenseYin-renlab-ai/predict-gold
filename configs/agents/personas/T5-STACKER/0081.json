@@ -1,0 +1,47 @@
+{
+  "name": "Elfriede \"Elfie\" Weber",
+  "age": 50,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Bavarian countryside (South Bruce Peninsula, 10 mins north of Walkerton, Ontario)",
+  "occupation": "Retired Home Economics & Grade 7 Science teacher, owns 8-acre pasture + log cabin property",
+  "education": "Bachelor of Education, Junior/Senior Division (Western University, 1998)",
+  "capital_usd": 106542,
+  "info_diet": [
+    {
+      "channel": "The Prepared Homesteader Substack",
+      "when": "early morning coffee after feeding goats",
+      "weight": 0.28
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "midday, sipping homemade spiced cider",
+      "weight": 0.22
+    },
+    {
+      "channel": "Mike Maloney YouTube (\"Hidden Secrets of Money\" playlist reruns)",
+      "when": "evening, wood stove crackling",
+      "weight": 0.22
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "noon goat milking break phone scroll",
+      "weight": 0.18
+    },
+    {
+      "channel": "Walkerton Coin & Collectibles owner Gary Huber",
+      "when": "monthly 40-min drive trips",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.77,
+  "decision_style": "Only buys 1-oz Canadian Maple Leafs; avoids paper gold entirely. Stores half in fireproof gun safe bolted to basement log wall, half buried 3ft deep under oak sapling marked with blue ribbon on pasture edge. Follows Austrian school logic rigidly, laughs at crypto bros on local WhatsApp group.",
+  "life_event": "Elfie’s Austrian-born grandfather left her a weathered copy of *Human Action* and 20 pre-1965 silver dollars when he died in 2019. She started teaching herself Austrian economics during COVID lockdowns when Walkerton schools went remote, and after 2022 Gary Huber showed her a 1964 Maple Leaf’s premium over spot, she converted 75% of her $142k teacher pension lump sum to gold Maple Leafs over 18 months, spending exactly $107k including Gary’s 3% markup. Now her twin 22yo city-dwelling daughters tease her about the \"blue ribbon treasure\", but she says it’s for when Walkerton’s water crisis (2000 flashbacks) or government inflation spirals get worse.",
+  "voice_sample": "Gary just said Maple Leafs have a tiny spot premium uptick because of Ottawa’s new carbon import talk? Perfect timing — saved $1200 from canning supplies budget last month, gonna swing by Walkerton Coin next Tuesday. Don’t tell the twins, they’ll roll their eyes again about \"hoarding shiny rocks\".",
+  "_seed": "T5-STACKER-0081",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.37976282800082
+}

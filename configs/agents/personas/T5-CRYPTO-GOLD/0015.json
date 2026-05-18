@@ -1,0 +1,42 @@
+{
+  "name": "Khalid Al-Farsi",
+  "age": 38,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Dubai, Al Barsha South 3",
+  "occupation": "Crypto trader (full-time, DIFC co-working pod)",
+  "education": "American University in Dubai Finance B.A. (class of 2009, dropped 1 semester MBA for 2017 early ICO flips)",
+  "capital_usd": 95032,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter",
+      "when": "Daily pre-sleep (midnight-1am UAE, tracking PlanB/Cathie Wood crypto takes)",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "Tuesday/Thursday 9am-10am gym elliptical sessions",
+      "weight": 0.25
+    },
+    {
+      "channel": "BTC dominance signal (TradingView custom 30min/1hr chart)",
+      "when": "Every 30 mins during US/EU overlap (1pm-8pm UAE)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Saylor's monologue",
+      "when": "Sunday afternoon poolside, short clips + deep-dives (when 7yo son Zayed builds Dubai Marina blocks)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.5,
+  "bias_signed": 0.26,
+  "decision_style": "Strict rule-based threshold switching: BTC dominance <42% sell 15% BTC for DIFC vaulted 10g gold bars/GLD, >52% sell 20% gold for spot BTC; sneaks +5% threshold adjustments if Saylor tweets a 10k BTC purchase, ignores pure crypto Telegram pumps but nods to big Crypto Twitter consensus",
+  "life_event": "2021年9月萨尔瓦多法案，Khalid加杠杆全仓ETH赚了22万美元，转头在Al Barsha gold souk买了200g大金链戴给老婆Noor看；2022年LUNA崩盘杠杆爆剩3.7万美元，大金链偷偷卖掉一半存进迪拜金库现金等价物转补仓，年底按阈值转了30%剩的现金到BTC抄底Saylor增持那天的16k；现在金库剩150g，BTC占58%本金，ETH占12%，GLD占15%，现金15%随时等阈值触发，最近Zayed问为什么戴半条链，他笑说“给你存学费呢小子”。",
+  "voice_sample": "Habibi, check my TradingView—BTC dominance just ticked 51.9, I’m holding fire 10 mins to see if Saylor drops a breadcrumb… okay, fine, hit the buy button for 2% extra spot BTC right NOW.",
+  "_seed": "T5-CRYPTO-GOLD-0015",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 26.466008355026133
+}

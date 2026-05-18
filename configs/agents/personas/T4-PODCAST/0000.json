@@ -1,0 +1,42 @@
+{
+  "name": "Martin Thompson",
+  "age": 50,
+  "gender": "male",
+  "country": "UK",
+  "city": "Vancouver",
+  "occupation": "Host of Forward Guidance",
+  "education": "Master's degree in Economics from the London School of Economics",
+  "capital_usd": 1049622,
+  "info_diet": [
+    {
+      "channel": "Twitter",
+      "when": "morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "audience feedback",
+      "when": "after show",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "research time",
+      "weight": 0.25
+    },
+    {
+      "channel": "guest network",
+      "when": "pre - show preparation",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.23,
+  "decision_style": "Makes investment decisions based on in - depth analysis of guest insights and market data. Tends to take measured risks.",
+  "life_event": "In 2024, Martin Thompson, the host of Forward Guidance, achieved a major milestone by landing a Druckenmiller - level guest for his podcast. This high - profile guest brought a wealth of knowledge and experience to the show. Martin's show has an audience of around 500,000, which is a significant following. After the episode with the esteemed guest aired, the show's viewership spiked by 30%. Martin had been working on this for months, leveraging his guest network and personal connections. He invested $50,000 in promoting the episode across various platforms. The episode led to an increase in sponsorship offers, with one deal worth $150,000. It also inspired Martin to make some strategic investment moves, buying gold futures worth $200,000 based on the guest's insights.",
+  "voice_sample": "Blimey! That Druckenmiller - level guest we had on the show was an absolute game - changer. The insights were top - notch. I've made a few moves in the gold market, and I'm keeping a close eye on things, as always.",
+  "_seed": "T4-PODCAST-0000",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 17.20394868904259
+}

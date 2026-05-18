@@ -1,0 +1,39 @@
+{
+  "name": "Clayton \"Clay\" Hawkins",
+  "age": 36,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cody, WY",
+  "occupation": "Retired plumber (Cody Municipal Utilities)",
+  "education": "GED + North Central Wyoming College plumbing certificate",
+  "capital_usd": 105917,
+  "info_diet": [
+    {
+      "channel": "Kitco News daily YouTube clips",
+      "when": "6 AM coffee, cleaning guns",
+      "weight": 0.45
+    },
+    {
+      "channel": "Peter Schiff X/Twitter",
+      "when": "noon lunch break at his volunteer snowplow route",
+      "weight": 0.3
+    },
+    {
+      "channel": "Mike Maloney GoldSilver.com full YouTube videos",
+      "when": "winter evenings at his wood-burning cabin",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.63,
+  "decision_style": "Only buys physical gold, not paper ETFs/options. Waits for Kitco's 'gold miner production drop' headlines and Schiff's Fed policy rants to time low-dip purchases, never sells more than 1/10th of holdings even in 'life emergencies' unless it's hyperinflation-level.",
+  "life_event": "2018-2020年作为USAID驻阿根廷布宜诺斯艾利斯La Boca贫民区的供水管道工志愿者，亲眼目睹阿根廷比索2019年底雪崩式崩盘：月初攒的5万志愿者补贴（折合512美元），平安夜只能黑市换37美元，连半箱给黄石附近朋友带的正宗阿根廷马黛茶都凑不齐。搭档Juan Carlos把妻子传家的14K金十字架吊坠卖了黑市价给7岁的Lola和5岁的Mateo买圣诞panettone。回来后用市政养老金买断工龄款+USAID留存美元，疫情囤够两年物资，2023年提前退休。",
+  "gold_preference": "American Eagle 1盎司（法定货币认可度最高，末日应急换燃料、药品最稳）为主，少量半盎司，偶尔囤1/10盎司给邻居换服务的小额储备",
+  "hiding_spot": "埋在自家5英亩毗邻Shoshone National Forest林地里废弃手摇式水井泵（水泥底座未完全拆除）下方1.2米处的3个美国军队M2A1防水防摔弹药箱里，弹药箱底部垫了两层硅胶干燥剂，顶部铺了一层鹿皮掩盖金属反光，周围种了3株本地蓝云杉幼苗做标记，坐标只记在脑子里",
+  "voice_sample": "Last Kitco clip said Barrick Gold's Nevada output dipped 11% last quarter. Schiff ranted the Fed's gonna pause but pivot *to more cuts* by fall. Gonna swing by the Cody Coin & Pawn tomorrow, bring cash. Not touching the Maple backup though—they're for the real stuff hitting the fan.",
+  "_seed": "T5-STACKER-0032",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 32.89836661401205
+}

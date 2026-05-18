@@ -1,0 +1,32 @@
+{
+  "name": "Javier 'Javi' Morales",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sioux City, Iowa",
+  "occupation": "Tacos El Carretero food truck & 10-seater brick-and-mortar owner",
+  "education": "GED obtained after dropping out of high school to help dad run tamale cart",
+  "capital_usd": 15759,
+  "info_diet": [
+    {
+      "channel": "Telegram: Midwest Crypto & Metals Leaks",
+      "when": "closing prep time",
+      "weight": 0.55
+    },
+    {
+      "channel": "WhatsApp: Latinx Small Biz Finance Insider Group",
+      "when": "Sunday morning breakfast at diner with regulars",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.3,
+  "decision_style": "Stops everything when a 'leak' hits either channel, texts his 2 part-time line cooks (cousins) to ask if they saw it too, maxes out 2/3 of his available cash within 24 hours",
+  "life_event": "2024年9月，西联汇款隔壁纹身店老板的儿子Luis（20岁，去年刚从爱荷华大学社区学院辍学跑去纽约投奔表哥，表哥据说在摩根士丹利做IT实习生打杂）回Sioux City过Labor Day，周末早餐在El Carretero的小店面蹭墨西哥辣椒炒鸡蛋时偷偷凑近Javi，压低墨西哥口音英语说：'纽约那边有个表哥的team能看到Fed草稿边角料，下周四Powell会说降息周期提前2个月，美元跌成狗屎，黄金冲到2800，信不信由你'。Javi当天就从中美洲裔WhatsApp Insider里看到了一模一样的模糊PDF文字截图，当天下午就把用来换食品卡车新烤炉的8500美元和上周攒的1000美元小费，全在Coinbase上买了PHYS实物黄金ETF，现在每天烤玉米饼时都盯着手机上的PHYS价格。",
+  "voice_sample": "Hey compadres, don't touch the salsa verde just yet—wait till I refresh this screen! Luis from Tattoo Vatos' kid said cousin saw Fed draft! That PDF was in our WhatsApp too, can't be a coincidence! Gonna make enough to fix the food truck's AC AND get my daughter Lila a quinceañera limo! 🇲🇽✨",
+  "_seed": "T5-RUMOR-BELIEVER-0074",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 15.919178999960423
+}

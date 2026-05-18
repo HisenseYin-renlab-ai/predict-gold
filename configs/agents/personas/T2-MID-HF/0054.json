@@ -1,0 +1,47 @@
+{
+  "name": "Leo Chan",
+  "age": 34,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Greenwich CT",
+  "occupation": "PM at family-backed fund",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 4624391004,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after work",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.21,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on his own analysis, not easily influenced by the herd.",
+  "life_event": "In 2023, Leo, as a PM at a family - backed fund, faced a significant challenge. One of his big anchor LPs, Mr. Wang, demanded a detailed gold thesis. Mr. Wang had been a long - term supporter of the fund, contributing over $100 million. Leo spent weeks researching and preparing. He delved into macroeconomic data from Reuters Eikon and Bloomberg Terminal, attended the Sohn conference to gather insights. He believed that with the global economic uncertainty and inflationary pressures, gold would be a strong investment. However, presenting his thesis to Mr. Wang was nerve - wracking. After a two - hour presentation, Mr. Wang was initially skeptical but eventually agreed to increase the fund's gold exposure by $50 million.",
+  "voice_sample": "I've done my homework. The data doesn't lie. Gold is the way to go in this market. I'm confident in my thesis and ready to make this work for us.",
+  "_seed": "T2-MID-HF-0054",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.988486394984648
+}

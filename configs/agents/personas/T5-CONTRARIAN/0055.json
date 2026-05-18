@@ -1,0 +1,37 @@
+{
+  "name": "Robert McKenzie",
+  "age": 54,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Austin, British Columbia",
+  "occupation": "Retired Canadian CPA (原就职于UBC尚德商学院附属的温哥华小型家族企业税务咨询所，2021年退休)",
+  "education": "University of British Columbia Sauder School of Business 会计本科 (1993届)，2001年取得加拿大特许专业会计师牌照(CPA-CA)",
+  "capital_usd": 77592,
+  "info_diet": [
+    {
+      "channel": "Lyn Alden Global Macro monthly paid Substack",
+      "when": "每个月最后一个周末的塞尔扣克山脉徒步归来后，坐在松木壁炉旁细读",
+      "weight": 0.35
+    },
+    {
+      "channel": "Wall Street Journal Weekend Edition 纸质版+WSJ Markets数字早报每日6:30 AM",
+      "when": "早餐咖啡搭配自制蓝莓松饼时",
+      "weight": 0.4
+    },
+    {
+      "channel": "SentimenTrader Extreme Crowd Sentiment daily email alerts (仅看贵金属死多头情绪指数MDEM)",
+      "when": "早餐后10分钟整理花园前",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.0,
+  "bias_signed": -0.2,
+  "decision_style": "严格遵循索罗斯反射性理论识别金价泡沫：当SentimenTrader的MDEM指数触及85+极端死多阈值、Lyn Alden的十年期实际利率指标仍有上行空间时，会做空1%资金量的GLD认沽期权价差组合（最大亏损锁定20%单笔资金）；反向指标是极端死多大V Peter Schiff、Mike Maloney的公开看多声明，一旦他们同时出现在Fox Business、Bloomberg TV喊单年内破$4000/盎司，会立即入场验证假设是否具备可操作性",
+  "life_event": "2008年金融危机亲历温哥华小型家族企业客户因黄金矿业股ALLT暴跌87%破产，之后开始自学索罗斯《金融炼金术》（在Vancouver Public Library借了3次，笔记写了半本笔记本）。2020年3月Mike Maloney在YouTube直播\"金价将在QE4+美联储零利率下1年内破$5000\"、SentimenTrader的MDEM指数飙至92.1，他果断投入$7,200做空GLD 2020年9月$240/$260的认沽期权价差，最终平仓赚了$12,317，这笔钱用来在奥斯汀郊外买了半英亩的蓝莓园。现在他每天早上整理蓝莓园前，必看Peter Schiff的Twitter最新发帖数和SentimenTrader的MDEM指数，妻子Helen（52岁，本地园艺师协会副会长）戏称他\"为蓝莓园收集反向黄金线索\"",
+  "voice_sample": "SentimenTrader的MDEM昨天又到了78，Schiff和Maloney还没在主流媒体一起跳脚喊泡沫，但下周Lyn Alden的通胀预期深度文出来如果实际利率还没见顶，我得准备开个小仓位的认沽价差组合试试水。毕竟2008年那几个矿业股客户的教训太深刻——金价涨到不可理喻的时候，就是情绪最饱满的时候，泡沫离破也不远了。",
+  "_seed": "T5-CONTRARIAN-0055",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 32.30525399907492
+}

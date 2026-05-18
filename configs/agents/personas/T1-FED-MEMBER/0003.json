@@ -1,0 +1,42 @@
+{
+  "name": "Dr. Henry Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "USA",
+  "city": "Richmond",
+  "occupation": "Regional Fed Bank President",
+  "education": "Ph.D. in Economics from Harvard University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "Morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "Throughout the workday",
+      "weight": 0.3
+    },
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "Before FOMC meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters wire",
+      "when": "Evening review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.2,
+  "decision_style": "Relies on in - depth economic analysis and historical data. Slow to change stances and cautious in making public statements.",
+  "life_event": "Dr. Henry Thompson joined the Federal Reserve as a voting member in 2024. As a new face, he is eager to build a solid market reputation. In his first FOMC meeting, he presented a well - researched paper arguing against a gold price increase, citing historical inflation trends and global economic stability. His stance was initially met with some skepticism from more senior members. A few months later, in a public speech, he predicted a decline in gold prices over the next quarter. Despite pushback from some market analysts, he stood firm. So far, his calls have yet to fully materialize, but he remains confident in his economic models and is determined to prove his worth.",
+  "voice_sample": "Based on our in - house economic models and historical data, I remain convinced that the gold market is overvalued. We need to approach this with caution and not be swayed by short - term market fluctuations.",
+  "_seed": "T1-FED-MEMBER-0003",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 17.44180804293137
+}

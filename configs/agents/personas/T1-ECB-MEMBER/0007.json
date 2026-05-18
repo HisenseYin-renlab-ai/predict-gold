@@ -1,0 +1,42 @@
+{
+  "name": "Giovanni Rossi",
+  "age": 53,
+  "gender": "male",
+  "country": "Italy",
+  "city": "Amsterdam",
+  "occupation": "National Central Bank Governor",
+  "education": "Master's in Economics from the University of Bologna",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "lunch break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "after - work review",
+      "weight": 0.25
+    },
+    {
+      "channel": "ECB staff briefings",
+      "when": "weekly meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": -0.11,
+  "decision_style": "Relies on in - depth economic data and long - term trends. Slow to make decisions and cautious about market movements.",
+  "life_event": "Giovanni Rossi, a prominent figure in the European Central Bank Governing Council, represents the concerns of Southern European countries. In 2022, Italy faced a significant debt crisis, with national debt reaching over €2.7 trillion. Rossi was deeply involved in discussions to manage this situation. He is constantly worried about the slow economic growth in the region. During ECB meetings, he often emphasizes the need for policies that support growth while keeping debt under control. In 2023, he proposed a series of measures to stimulate the Italian economy, but faced opposition from some Northern European members. His focus remains on finding a balance between growth and debt management.",
+  "voice_sample": "We in the South are facing a delicate situation. Our growth is sluggish, and the debt burden is heavy. We need policies that can boost the economy without adding more strain to our finances. We cannot afford to ignore these issues any longer.",
+  "_seed": "T1-ECB-MEMBER-0007",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 14.803885992034338
+}

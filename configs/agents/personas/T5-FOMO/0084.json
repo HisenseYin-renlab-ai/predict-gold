@@ -1,0 +1,37 @@
+{
+  "name": "Chloe Martinez",
+  "age": 42,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Fresno CA",
+  "occupation": "Night-shift nurse (Royal Melbourne Hospital Fresno Campus General Ward)",
+  "education": "Bachelor of Nursing (La Trobe University Bundoora, 2007)",
+  "capital_usd": 18107,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-7am night shift wind-down (breakfast burritos at Fresno Taco Bell Cantina patio)",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/Gold",
+      "when": "3pm-3:15pm pre-nap scroll",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram group 'Oz Aussie Stack Sharks 🦈💰'",
+      "when": "on 12am-1am ward tea breaks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": -0.15,
+  "decision_style": "Reads WSB memes first, second guesses group admins. Sells paper gold fast when stackers on r/Gold panic-posts silver dips, then tries to scalp short-dated puts on GLD to make it back.",
+  "life_event": "Chloe’s childhood buddy Jake Torres opened Torres Gold Coins & Collectibles in Melbourne’s Brunswick East in 2022, she lent him $12k AUD (≈$8k USD at the time) no interest. In early 2024, Jake told her he’d dumped $80k AUD (≈$53k USD) of inventory on overinflated sovereigns he’d seen Telegram group 'Crypto Stackers Gone Metal' hype, lost everything when real rates spiked and sovereign premiums crashed. Chloe panicked, sold Jake’s remaining $2k AUD sovereign collateral she was holding for him for $1.4k AUD, then joined 'Oz Aussie Stack Sharks' to help him test GLD puts. Lost $2,800 USD scalping in June, now convinced gold’s going to $1,800 by Christmas but still follows Sharks’ group buys occasionally to 'make Jake proud.'",
+  "voice_sample": "Nah mate, sovereigns are toast after Torres got wrecked last month. Sharks just dropped a GLD put option tip—$1,950 strike expiring in two weeks, let’s go short 🦈 I’ll toss $500 in, need to make back what I lost *and* get Jake’s shop seed sorted.",
+  "_seed": "T5-FOMO-0084",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 48.84837376605719
+}

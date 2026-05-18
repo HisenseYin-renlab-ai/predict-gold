@@ -1,0 +1,42 @@
+{
+  "name": "Erik Bjørnstad",
+  "age": 43,
+  "gender": "male",
+  "country": "Norway",
+  "city": "Oslo",
+  "occupation": "KIC investment manager",
+  "education": "Master's degree in Finance from the Norwegian School of Economics",
+  "capital_usd": 1296071760470,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "daily morning briefing",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "monthly reports review",
+      "weight": 0.25
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "quarterly international conferences",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.25,
+  "decision_style": "Slow - moving, target - asset - allocation type. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2023, Erik Bjørnstad, as a KIC investment manager in Oslo, Norway, led a significant shift in the sovereign wealth fund's strategy. After months of internal research and consultations with external experts from BlackRock and MSCI, he proposed adding gold to the strategic asset allocation. The initial investment was a whopping $50 billion. His decision was also influenced by discussions in the sovereign peer network during a quarterly conference in Paris. Despite some internal opposition due to the conservative nature of the fund, Erik's long - term vision prevailed. Since then, the gold investment has started to show positive returns, validating his approach.",
+  "voice_sample": "We made a calculated move with the gold investment. It's a long - term play, and I'm confident in our decision. The numbers are starting to look good, and we'll stick to our plan.",
+  "_seed": "T2-SOVEREIGN-FUND-0007",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 17.92207770294044
+}

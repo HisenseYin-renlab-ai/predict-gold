@@ -1,0 +1,27 @@
+{
+  "name": "Misaki Sato",
+  "age": 38,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Sydney, New South Wales",
+  "occupation": "Project manager (IT infrastructure migration at NTT DoCoMo Australia)",
+  "education": "Bachelor's degree in Information Systems (Waseda University) + PMP certification (2021)",
+  "capital_usd": 15826,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Australia regional monthly forum digest email",
+      "when": "10 minutes every 4th Monday morning, at work desk before standup",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.01,
+  "decision_style": "Barely deviates. Has set a bi-weekly automatic bank transfer of AUD 350 to a low-cost gold ETF (IAU) on CommSec that she configured once. Only checks holdings once every 6 months during tax prep.",
+  "life_event": "In 2022, during Sydney's COVID-19 delta lockdown work-from-home period, Misaki borrowed a 2018 Japanese-translated copy of 'The Little Book of Common Sense Investing' from her retired Tokyo-based father Hideki, which had a 3-page sidebar on 'gold as a 10% fixed allocation hedge against hyperinflation fears'. She read that snippet twice, did 10 minutes of Google search in English to confirm CommSec’s IAU fees, and set up the bi-weekly transfer the next day. The only time she adjusted was in 2023 when CommSec sent a mandatory fee change alert; she switched to a 0.05% cheaper local-listed physical gold ETF with the same allocation, and hasn’t touched it since.",
+  "voice_sample": "Oh, gold? I have a small fixed amount transferred every two weeks. My father sent me a book that mentioned it’s a safe hedge. I check maybe once a year, not sure what the current price is right now.",
+  "_seed": "T5-DCA-PASSIVE-0064",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.773392503033392
+}

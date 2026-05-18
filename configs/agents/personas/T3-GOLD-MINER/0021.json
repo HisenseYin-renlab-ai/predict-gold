@@ -1,0 +1,37 @@
+{
+  "name": "Zhang Wei",
+  "age": 56,
+  "gender": "male",
+  "country": "China",
+  "city": "Melbourne",
+  "occupation": "CFO at Barrick Gold",
+  "education": "Master of Business Administration from Melbourne Business School",
+  "capital_usd": 25422237812,
+  "info_diet": [
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal cost data",
+      "when": "daily",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "weekly",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.25,
+  "decision_style": "Relies on internal data and industry knowledge. Makes well - thought - out decisions based on long - term goals. Hedging is done to secure future revenues.",
+  "life_event": "In 2023, Barrick Gold under Zhang Wei's leadership acquired a new mine in Western Australia. The acquisition cost was a hefty $500 million. Integrating this new mine into the existing operations has been a challenging task. Zhang has been spending long hours analyzing internal cost data to ensure that the new mine's production is cost - effective. He also attended several industry conferences to gather insights on best practices for mine integration. The company's main strategy is to hedge future gold production, acting as a structural seller in the market. This is to safeguard against potential price drops and ensure stable revenues for the company.",
+  "voice_sample": "We've invested a large sum in this new mine. We need to make sure it's integrated smoothly. Our focus is on hedging future production to protect our bottom line. I've analyzed the data thoroughly, and we'll make the right decisions based on our long - term goals.",
+  "_seed": "T3-GOLD-MINER-0021",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 15.902155710966326
+}

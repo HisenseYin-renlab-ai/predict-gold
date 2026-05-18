@@ -1,0 +1,37 @@
+{
+  "name": "Mia Marquez",
+  "age": 36,
+  "gender": "female",
+  "country": "USA",
+  "city": "Bakersfield, California",
+  "occupation": "Third-generation family-owned *Mi Taza de Café y Pan* front-of-house barista (full-time, works 6 days)",
+  "education": "High school graduate (Bakersfield High School, class of 2010; didn't go to college because she stayed home to help her abuela run the shop after her mom got sick in 2011)",
+  "capital_usd": 19700,
+  "info_diet": [
+    {
+      "channel": "CNBC Squawk Box Rewind podcast",
+      "when": "closing prepping shop",
+      "weight": 0.25
+    },
+    {
+      "channel": "Instagram finance reels (@latinawealthclub",
+      "when": "morning commute listening via bus line outside the 99 exit",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord server: '99CentralValleyRetailTraders",
+      "when": "slow late-night cleanup + weekend evenings",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.01,
+  "decision_style": "Alternates between checking CNBC Rewind for 'serious economic numbers' but immediately overrides it with the hottest reel/server tip; always buys on 2nd FOMO check from group pin/DM",
+  "life_event": "Mia’s abuela passed away in March 2023, leaving her the café debt-free and a $40,000 joint savings account with her mom, who died unexpectedly of ovarian cancer a month later. That double loss hit hard but also left her holding the full $40K, tagged by abuela’s sticky note on the passbook: “Make money for a baby someday.” In January 2024, Latina Wealth Club pinned a reel hyping junior gold miner ETF JNUG, saying “Latina moms (and abuelita grandkids-to-be) could 3x in 6 months due to Fed cuts rumors. 99CentralValleyRetailTraders blew up with screenshots of JNUG overnight gains, server admin @JV_TruckeeGoldPan started pinging “LAST CALL BAKERSFIELD” at 11:27 PM when she was mopping. She dumped $22,300 of the inheritance that night. JNUG crashed 58% over 7 days because of a false Fed leak denial, losing her $12,900 — exactly what she’d saved up for café’s new espresso grinder last year plus extra. She sold at the bottom, then bought back $1k on server hype “dead cat bounce” which died faster than she makes a cortado grande. Now she has $19,700 left, checks the server/reels every 30 mins when there’s no customers at the café, keeps the sticky note taped to her cash register drawer.",
+  "voice_sample": "Hey, hold on a sec—this @JV just DMed me the server pin! Oh my gosh, it’s another JNUG whisper? Wait no wait, let me rewind Squawk Rewind first… no wait no, last time I waited and missed the bounce peak, I’m putting $1,500 RIGHT NOW before they lock the thread at noon—wait Mia no abuela’s note! Wait… cortado grande, okay okay $1,000 then, that’s my tip money plus abuela’s ‘extra little ‘safe little step, yeah, okay, send send send.",
+  "_seed": "T5-FOMO-0034",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 55.05384756496642
+}

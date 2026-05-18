@@ -1,0 +1,37 @@
+{
+  "name": "Helmut Schmidt",
+  "age": 59,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Paris",
+  "occupation": "National Central Bank Governor",
+  "education": "PhD in Economics from the University of Frankfurt",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "ECB staff briefings",
+      "when": "afternoon meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.17,
+  "decision_style": "Relies on in - depth economic analysis and historical precedents. Slow to make decisions and cautious about market trends.",
+  "life_event": "Helmut Schmidt is a staunch member of the Bundesbank faction. In 2018, when inflation started showing signs of a slight uptick in the Eurozone, he was one of the first to raise concerns. Having studied the hyper - inflation of the Weimar Republic in detail, he's haunted by the economic collapse of that era. In 2022, during a heated ECB meeting, he strongly opposed a proposed quantitative easing measure, arguing that it could lead to runaway inflation. His warnings were often met with resistance, but he remained firm. He once said in a meeting that 'We cannot repeat the mistakes of the past. The shadow of Weimar looms large, and we must be vigilant.' Despite not having personal capital invested, he's committed to safeguarding the economic stability of the region.",
+  "voice_sample": "We must not be complacent about inflation. The lessons from the Weimar Republic are clear. We need to take a firm stance and ensure that our policies are aimed at long - term stability. The data from Reuters and FT support my concerns, and we should act accordingly.",
+  "_seed": "T1-ECB-MEMBER-0009",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 17.813182009966113
+}

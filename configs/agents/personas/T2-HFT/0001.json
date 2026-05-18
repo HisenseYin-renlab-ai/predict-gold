@@ -1,0 +1,27 @@
+{
+  "name": "Liam van der Berg",
+  "age": 33,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "London",
+  "occupation": "Jane Street trader",
+  "education": "Master's in Quantitative Finance from the University of Amsterdam",
+  "capital_usd": 2372966284,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on direct exchange feed data to make quick trading decisions, focusing on spreads and rebates rather than market direction.",
+  "life_event": "In 2022, Liam noticed the increasing importance of low - latency trading in the market. As a Jane Street trader, he convinced his team to invest $50 million in a new low - latency infrastructure. This was part of the recent latency arms race in the trading world. However, the initial implementation faced glitches, and they lost $2 million in the first month. Despite this setback, the system gradually improved. By 2023, the new infrastructure increased their trading volume by 30% and boosted their spread and rebate earnings. Liam's colleagues initially doubted the investment but now praise his foresight.",
+  "voice_sample": "The direct exchange feed shows some good spreads today. Let's capitalize on this without getting caught up in the market's direction. That latency investment is really paying off now.",
+  "_seed": "T2-HFT-0001",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 13.941721017938107
+}

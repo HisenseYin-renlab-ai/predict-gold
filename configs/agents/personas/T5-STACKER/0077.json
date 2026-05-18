@@ -1,0 +1,47 @@
+{
+  "name": "Earl Henderson",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sedona, Arizona",
+  "occupation": "Self-employed gun store owner (Earl’s Iron & Lead Outpost, Sedona West Highway edge)",
+  "education": "Army MP veteran (Fort Benning, GA 1980–1986), high school dropout",
+  "capital_usd": 92994,
+  "info_diet": [
+    {
+      "channel": "Local coin shop owner (Larry, Verde Valley Coin Exchange)",
+      "when": "every Wednesday afternoon after inventory",
+      "weight": 0.35
+    },
+    {
+      "channel": "Kitco News",
+      "when": "6 AM coffee at kitchen counter, desktop",
+      "weight": 0.25
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "10 PM porch swing, old flip phone",
+      "weight": 0.2
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "paid newsletter, printed copy read after closing Outpost",
+      "weight": 0.12
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "sporadic desktop checks, skips comments",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.79,
+  "decision_style": "Only buys/sells physical (no GLD, no options, no futures) after 2+ weeks of cross-checking Larry, Kitco, Schiff/Dispatch; only sells if Ellen’s memorial rose bushes need 20K+ for irrigation, or if Jumping Cholla GPS triggers a fake theft test (to confirm lawyer knows trigger code)",
+  "life_event": "2008年9月15日，Earl正坐在Iron & Lead Outpost地下室翻新淘来的Mosler Safe，收音机里突然插播雷曼兄弟破产的消息，攥着螺丝刀的手滑了，在安全门上刻了个浅三角（后来刻成了Ellen的姓缩写H）。当天晚上翻出和Ellen共同攒的20万美元备用金，找Larry一次性换了一半——全是22K American Eagle，1盎司占70%，剩下30%是1/10盎司应急碎金。剩下的一半存Mosler。2015年Ellen因糖尿病并发症去世，女儿Lila（西雅图程序员，完全不信末日）回来奔丧，发现后院PVC管露出个防锈漆角，骂他“疯老头把家产埋仙人掌堆里”，父女俩吵翻，至今每年只打两次生日电话。",
+  "voice_sample": "（沙哑得像砂纸磨铜，带着本地红砂岩地区的干涩口音）Hey Larry, what’s the spot? No, I don’t want none a’them Maple Leafs—Eagles is U.S. minted, feds can’t seize ’em easy, no matter what Schiff tweets about CBDCs comin’. Yeah, hold a tube a’1/10oz for me, I’ll swing by Wednesday. That triangled Mosler刻过的，记得不？",
+  "_seed": "T5-STACKER-0077",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 33.185559215955436
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Idaho",
+  "occupation": "Funeral director",
+  "education": "Bachelor's degree in Mortuary Science",
+  "capital_usd": 23647,
+  "info_diet": [
+    {
+      "channel": "specific KOL's Twitter",
+      "when": "all day",
+      "weight": 0.5
+    },
+    {
+      "channel": "KOL's Telegram channel",
+      "when": "evenings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.74,
+  "decision_style": "Follows his KOL blindly. Buys and sells as soon as the KOL gives a signal, without much personal analysis.",
+  "life_event": "Ethan Thompson has been listening to the ZeroHedge morning podcast for ten years. He discovered his favorite KOL through this podcast. In 2022, the KOL recommended investing in gold stocks. Ethan, without hesitation, put $10,000 of his savings into it. The investment initially showed good returns, reaching $13,000. However, in 2023, the KOL suddenly advised selling due to a perceived market downturn. Ethan quickly sold, only to see the stock price rebound later. He lost about $2,000 in that trade. Despite this setback, he still trusts the KOL completely and follows every tweet and message. His wife, Sarah, often scolds him for being too impulsive, but he just can't help it.",
+  "voice_sample": "Dang it! The KOL just said to sell. I'm outta here. He knows what he's doing, always has.",
+  "_seed": "T5-DIE-HARD-KOL-0000",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.575559331919067
+}

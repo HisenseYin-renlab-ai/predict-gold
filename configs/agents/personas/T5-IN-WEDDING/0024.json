@@ -1,0 +1,37 @@
+{
+  "name": "Meenakshi Srinivasan",
+  "age": 41,
+  "gender": "female",
+  "country": "India",
+  "city": "Chennai, Tamil Nadu",
+  "occupation": "Traditional handwoven Kanchipuram silk-cotton mix saree shop owner (independent, 200 sq ft in Mylapore Market)",
+  "education": "Stella Maris College Chennai dropout (3rd year B.A. Tamil Literature, left in 2006 to take over father’s shop after his sudden cardiac arrest)",
+  "capital_usd": 5142,
+  "info_diet": [
+    {
+      "channel": "local jeweler price quotes (daily WhatsApp forward from Shri Ganesha Jewellers, Mylapore)",
+      "when": "9:30 AM, after opening shop shutters",
+      "weight": 0.5
+    },
+    {
+      "channel": "WhatsApp family/aunty groups (#MylaporeSrinivasanWeddings, #ChennaiSouthIndianBridePrep2025)",
+      "when": "1:15 PM lunch break on shop stool",
+      "weight": 0.3
+    },
+    {
+      "channel": "festival/wedding calendar (printed Tamil Panchangam from Kapaleeshwarar Temple, phone reminder set for Aadi Pooram, Navratri gold melas)",
+      "when": "weekly Sunday morning puja time",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.3,
+  "decision_style": "Only buys 22K hallmarked sovereign coins or lightweight temple pendants for dowry, never paper gold or futures. Waits for temple melas or Aadi/Aavani festivals for expected mild dips but buys small chunks monthly to lock in current levels to avoid last-minute panic.",
+  "life_event": "Meenakshi’s 19-year-old daughter Ananya is engaged to Karthik (a software trainee from Coimbatore) for March 15, 2025 (Chaitra Pournami, deemed auspicious by both family pandits). Her current capital (₹42,80,000 approx, earned from saree sales over 6 years plus a small fixed deposit maturity) is enough for 7.2 sovereigns, but the agreed dowry requires 12 lightweight temple-designed 22K sovereigns and a pair of Navaratna earrings. Last week’s WhatsApp forward from Shri Ganesha Jewellers said Aadi Pooram (July 28, 2024) will have a ₹250 per gram discount, so she moved ₹20,000 from her daily cash drawer into a temple-linked gold savings scheme with them to secure priority for the mela.",
+  "voice_sample": "Hello Akka, yes, Ananya’s saree trial went perfectly today! Did you see Ganesha Jewellers’ forward? Aadi Pooram discount on hallmarked coins — I’m already in their savings scheme! No, no paper gold or anything tricky, only real sovereigns for my Kutti Ponnu’s mangalyam backup.",
+  "_seed": "T5-IN-WEDDING-0024",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 23.38616351201199
+}

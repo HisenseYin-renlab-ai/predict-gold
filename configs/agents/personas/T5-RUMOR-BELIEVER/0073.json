@@ -1,0 +1,32 @@
+{
+  "name": "林墨雨",
+  "age": 29,
+  "gender": "male",
+  "country": "China",
+  "city": "Yiwu, Zhejiang (Nian San Li Subdistrict)",
+  "occupation": "Senior real estate agent at Jiayuan Property Agency in Nian San Li, specializing in transfer of rights to farmers' apartments near Qingkou Industrial Park and sale of刚需 small two-bedroom commercial housing in local townships",
+  "education": "Secondary vocational school graduate (majored in Marketing & Property Management)",
+  "capital_usd": 50887,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's friend 'Gold Insider Circle' (allegedly 12 people including 'a former Fed translator' and 'Shanghai gold futures trader')",
+      "when": "commute, lunch breaks, evening after work",
+      "weight": 0.65
+    },
+    {
+      "channel": "WhatsApp 'Global Commodity Leak Hub' forwarded by WeChat contact",
+      "when": "always",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.16,
+  "decision_style": "Blindly follows unsubstantiated Fed/Treasury leaks from WeChat/WhatsApp groups. Enters gold positions immediately upon receipt, without verifying sources or fundamentals.",
+  "life_event": "林墨雨2017年从金华职校市场营销与物业管理专业毕业，到义乌廿三里家圆房产当实习生，2020年靠代理青口工业园5套农民公寓更名赚了人生第一桶金18万人民币，后来陆续攒到了约36万（≈$50887）。2023年10月，廿三里青口村北邻居读大三的儿子（在上海一所财经类专科学校读金融），偷偷拉他进了邻居儿子托人从杭州弄来的“美联储翻译旧友微信群”子群。12月28日凌晨1点，群里“前美联储上海联络处实习生小K”发语音“内部消息，鲍威尔下周非农数据前会临时降息25个基点救市，黄金至少跳涨30美元”，林墨雨第二天上午就用支付宝买了中国银行纸黄金20万元人民币，剩下16万留了1万日常开销，全加了高杠杆的T+D黄金多单，结果非农数据超预期就业增加，鲍威尔继续鹰派发言，纸黄金和T+D一共亏了8.2万人民币，把青口村之前带看攒的半年佣金垫进去了才平仓。但他现在还是深信这类“内部群的凌晨消息”，上周六WeChat群里又有消息说“央行下周三降准0.5%支持实体经济，金价周一开盘封涨停”，他准备周一一大早把刚收的青口一套小两居定金12万人民币先投进去再说。",
+  "voice_sample": "兄弟，我跟你说，昨晚凌晨1点，我那个财经专科的邻居儿子拉的群里，前美联储翻译发了实锤降准的消息！金价周一绝对飞！我青口那套小两居刚收的12万定金，周一开盘直接砸中国银行纸黄金！",
+  "_seed": "T5-RUMOR-BELIEVER-0073",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 21.325400631059892
+}

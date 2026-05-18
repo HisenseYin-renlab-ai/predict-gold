@@ -1,0 +1,47 @@
+{
+  "name": "Ethan Thompson",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "London",
+  "occupation": "Macquarie commodities",
+  "education": "Bachelor's degree in Finance from New York University",
+  "capital_usd": 861454625,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "daily briefings",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "lunch breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "monitoring client activities",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market analysis",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.19,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and pattern recognition.",
+  "life_event": "Ethan Thompson has witnessed and survived the financial crises of 2008, 2020, and 2023. In 2008, as a young intern at Macquarie, he watched in awe as senior traders navigated the sub - prime mortgage meltdown. During the 2020 pandemic - induced market crash, he was in charge of a small portfolio and managed to limit losses to $5 million. In 2023, when the market faced another downturn due to geopolitical tensions, his pattern recognition skills came in handy. He noticed a similar market behavior to 2008 and adjusted his inventory accordingly, making a profit of $10 million by capitalizing on the bid - ask spreads. His experiences have made him a more confident and astute trader.",
+  "voice_sample": "The flow is looking good today. I'm keeping an eye on the bid/ask spreads and adjusting our inventory to maximize profits.",
+  "_seed": "T2-INVESTMENT-BANK-0018",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.001939827925526
+}

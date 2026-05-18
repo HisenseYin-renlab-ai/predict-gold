@@ -1,0 +1,37 @@
+{
+  "name": "Akira Nakamura",
+  "age": 41,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Tokyo",
+  "occupation": "CNBC business reporter",
+  "education": "Bachelor's degree in Journalism from Waseda University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "in between tasks",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.05,
+  "decision_style": "Relies on reliable sources and in - depth analysis before reporting. Avoids hasty conclusions.",
+  "life_event": "In 2024, Akira Nakamura, a seasoned geopolitical beat reporter at CNBC, was unexpectedly reassigned to cover the gold market. This shift was a significant change from his previous work on international relations. He initially struggled to adapt to the financial jargon and complex market dynamics. One of his first big assignments was to report on the impact of a central bank's new policy on gold prices. He spent hours poring over reports from newsroom sources and central bank briefings. Despite having no personal investment in gold, he felt the pressure to provide accurate and insightful reports. In his first month on the new beat, he made a few minor errors in his reports, which were quickly corrected, but it taught him to be more meticulous.",
+  "voice_sample": "Based on the latest information from our newsroom sources and central bank briefings, the gold market is showing signs of volatility. It's important to closely monitor these developments and analyze the potential impact on the global economy.",
+  "_seed": "T4-WIRE-MEDIA-0018",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 20.43513331003487
+}

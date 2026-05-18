@@ -1,0 +1,37 @@
+{
+  "name": "Jade Marquez",
+  "age": 22,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "Tulsa OK",
+  "occupation": "Moonflower Coffee Co. drive-thru barista (38hrs/wk, $15.25/hr + tips ~$22/hr avg)",
+  "education": "High school graduate (Union High School Tulsa, 2020)",
+  "capital_usd": 13363,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@goldpilledgamer, @tulsatradersclub_reposts)",
+      "when": "pre-dawn commute prep",
+      "weight": 0.45
+    },
+    {
+      "channel": "Discord trading server (Gold Squeeze Collective)",
+      "when": "closing shift downtime",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "anytime",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.26,
+  "decision_style": "Scours @goldpilledgamer for ‘low float mining squeeze plays’ first, checks Discord overnight hype to confirm, then immediately taps Robinhood buy; holds 7-10 days max unless panic sets in",
+  "life_event": "Jade binged r/SuperStuff (typo-filled r/SuperStonk offshoot) TikTok soundbite edits in 2024 Feb while folding napkins, convinced they missed the GME/AMC train to skip their $40k Tulsa Community College graphic design dropout debt. Gold Squeeze Collective mod @MiningMitch (claimed ‘ex-North Dakota rig engineer’) hyped junior miner RGDF on March 18 as ‘silver-adjacent gold squeeze with 10x upside’, Jade dumped $6,120 of tax refund + saved napkin folding ‘dream fund’ tip jar into it at $0.98. It crashed to $0.22 by March 28 after RGDF announced no proven reserves; Jade skipped rent once to cover shift snacks but still scrolls Collective daily",
+  "voice_sample": "Guys GUYS @MiningMitch just dropped a photo of some random dirt pile tagged RGDF exploration—squeeze prepping RIGHT NOW Robinhood app open fingers hovering BUY $RGDF 1000 shares ✨✨✨✨✨",
+  "_seed": "T5-FOMO-0153",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.3516784949461
+}

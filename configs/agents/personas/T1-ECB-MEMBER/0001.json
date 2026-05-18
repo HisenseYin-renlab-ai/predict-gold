@@ -1,0 +1,37 @@
+{
+  "name": "Jean-Pierre Lefèvre",
+  "age": 62,
+  "gender": "male",
+  "country": "France",
+  "city": "Amsterdam",
+  "occupation": "National Central Bank Governor",
+  "education": "Master's degree in Economics from the University of Paris",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "Morning briefing",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Throughout the day",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT",
+      "when": "Evening review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.18,
+  "decision_style": "Relies on in - depth economic analysis and historical precedents. Cautious in making decisions, especially regarding inflation control.",
+  "life_event": "Jean - Pierre Lefèvre has long been part of the Bundesbank - influenced faction. In 2018, he was alarmed by the rising inflation trends in the Eurozone. He vividly remembers the hyper - inflation of the Weimar Republic, and this historical trauma drives his stance. During a key meeting in 2021, he vehemently opposed a proposed stimulus package, warning of potential inflationary pressures. His colleagues sometimes find him overly cautious, but he stands firm. He's seen inflation wipe out savings and disrupt economies, and he's determined to prevent a similar scenario in the Eurozone. His family, including his wife Marie and son Antoine, support his work but also worry about his stress levels.",
+  "voice_sample": "We must be vigilant. The specter of Weimar looms large. We cannot let inflation get out of control. The data from Reuters and Bloomberg clearly shows the risks. We need to take a conservative approach, no matter what others may say.",
+  "_seed": "T1-ECB-MEMBER-0001",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 18.07131252391264
+}

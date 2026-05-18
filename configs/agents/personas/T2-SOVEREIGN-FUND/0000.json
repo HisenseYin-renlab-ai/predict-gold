@@ -1,0 +1,37 @@
+{
+  "name": "Jae - hoon Park",
+  "age": 42,
+  "gender": "male",
+  "country": "South Korea",
+  "city": "Kuwait City",
+  "occupation": "GIC director",
+  "education": "MBA from Korea University",
+  "capital_usd": 414140131266,
+  "info_diet": [
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "quarterly reports",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.38,
+  "decision_style": "Slow - paced, targets asset allocation. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2023, Jae - hoon Park, as a GIC director, led a significant shift in the sovereign wealth fund's strategy. After in - depth internal research and discussions within the sovereign peer network, they decided to add gold to the strategic asset allocation. The initial investment was a massive $10 billion. This decision was driven by concerns about global economic uncertainties and inflation risks. Park's team had been closely monitoring gold prices through Bloomberg for months. Although it was a bold move, Park's conservative nature made him approach it with caution. He believes this long - term investment in gold will safeguard the fund's value and bring stable returns in the volatile market.",
+  "voice_sample": "We've carefully analyzed the situation. Adding gold to our portfolio is a strategic move for the long - run. The $10 billion investment is well - considered, and we'll hold it steady for now.",
+  "_seed": "T2-SOVEREIGN-FUND-0000",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 14.805756318964995
+}

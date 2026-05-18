@@ -1,0 +1,32 @@
+{
+  "name": "Elena Marquez",
+  "age": 36,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Berlin",
+  "occupation": "Expatriate clinical trial pharmacist (Bayer HealthCare Berlin, transferred from Brisbane Princess Alexandra Hospital)",
+  "education": "Bachelor of Pharmacy (The University of Queensland)",
+  "capital_usd": 16263,
+  "info_diet": [
+    {
+      "channel": "Monthly gold auto-DCA email confirmations (Perth Mint Online)",
+      "when": "every 15th day inbox sweep",
+      "weight": 0.6
+    },
+    {
+      "channel": "Pre-recorded audiobook 'The End of Money? Inflation in 21st Century Democracies' (Nigel Roberts, half-listened to on evening Berlin Spree walks since 2022)",
+      "when": "rare, Spree walk gap when podcast backlog empty",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.2,
+  "decision_style": "Never logs into Perth Mint account outside of tax time, auto-DCA $250 AUD monthly since March 2023 without checking price, only action would be to pause if Bayer cuts expat stipend by >20%",
+  "life_event": "Elena transferred to Berlin in 2022, noticed AUD to EUR plummeting after RBA paused hikes mid-2022 while ECB raised. Half-listened to Nigel Roberts' audiobook gifted by her Brisbane dad (a retired accountant who stacked Perth Mint bars pre-GFC) in early 2023, set auto-DCA $250 AUD/month to a Perth Mint digital unallocated gold account without telling German partner Lars. Has never touched it since, forgot the exact balance except for vaguely knowing it's above $15k USD from last year's ATO tax extract.",
+  "voice_sample": "Oh right, that Perth Mint thing? I set it up ages ago after Dad ranted about inflation over Zoom. Probably still chugging along. Lars would think it's silly but whatever, it's my little Brisbane safety net, I guess.",
+  "_seed": "T5-DCA-PASSIVE-0076",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.468082585954107
+}

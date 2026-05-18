@@ -1,0 +1,37 @@
+{
+  "name": "Lila \"Lee\" Nguyen",
+  "age": 25,
+  "gender": "female",
+  "country": "USA",
+  "city": "Houston, Texas",
+  "occupation": "Petroleum Engineering PhD candidate (2nd year, Rice University)",
+  "education": "Bachelor of Science in Petroleum Engineering (Texas A&M University)",
+  "capital_usd": 27333,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (#JuniorGold #GDXJOptions search feed)",
+      "when": "RA shift downtime, 11pm-1am between writing TA lab reports",
+      "weight": 0.5
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ) weekly holdings & technical updates via email",
+      "when": "Wednesdays 7am pre-coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood Webull combo price alerts (AWSLF spot ≥0.07, JNUG ≥38.00)",
+      "when": "always, set as custom ringtone",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.36,
+  "decision_style": "Prioritizes lab insider-adjacent junior gold explorers first; if tagged on WSB and VanEck adds similar BC Yukon plays to GDXJ top 200, dumps half capital into 2X JNUG, half into 30-day OTC 5-7x leveraged OTM calls",
+  "life_event": "2024年9月中旬，同实验室休斯顿本地本科转地质勘探的实习生Tyler Vance，给她发了擦边合规（只拍了Atlin West Resources公司BC省Atlin矿区编号12B-07半块没标全区域名的岩心盒）的12.1g/t金品位荧光扫描图。她当天用越南外婆给的12k升学新年红包，加上做两年TA/RA攒的15333，凑27333全梭：19.5k买11月15日AWSLF（0.025美元时）行权价0.08的40000张虚值call，7833买2X JNUG。目前期权浮亏92%，剩7100左右，嘴上说找油服稳定，但每天刷WSB Junior Gold新帖子。",
+  "voice_sample": "Dude lab buddy’s Atlin scan looked *legit*, no way that’s a fluke. Gonna sell the last 5 shares of my TA oil gift for a tiny bit more AWSLF 11/22 call — gotta double down before that official assay drops? 🤞⛏️💎🚀",
+  "_seed": "T5-MINER-SPEC-0056",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 40.14113982103299
+}

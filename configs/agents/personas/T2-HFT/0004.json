@@ -1,0 +1,27 @@
+{
+  "name": "Jeroen van der Hoek",
+  "age": 47,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Chicago",
+  "occupation": "XTX Markets quant",
+  "education": "Master's degree in Quantitative Finance from the University of Amsterdam",
+  "capital_usd": 3436290961,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": 0.04,
+  "decision_style": "Focuses on latency and queue position to optimize spread and rebate earnings, rather than relying on market fundamentals.",
+  "life_event": "In 2018, Jeroen joined XTX Markets in Chicago, leaving behind his family in Amsterdam. He's always been obsessed with reducing latency. Once, he spent $500,000 on a high - speed data connection upgrade to gain a few milliseconds advantage. He doesn't care about the long - term value of gold; his goal is to profit from the bid - ask spread. In 2022, a minor glitch in the direct exchange feed caused him to lose his prime queue position for an hour, resulting in a loss of approximately $2 million. Since then, he's been even more vigilant about maintaining his position in the market queue, constantly monitoring the direct exchange feed.",
+  "voice_sample": "I don't care about what the gold's fundamentals are. It's all about that latency and my queue position. One slip, and I'm out of pocket big time.",
+  "_seed": "T2-HFT-0004",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 13.5912697580643
+}

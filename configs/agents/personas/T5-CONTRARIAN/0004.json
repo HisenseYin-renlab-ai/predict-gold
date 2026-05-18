@@ -1,0 +1,37 @@
+{
+  "name": "Clarissa Martinez",
+  "age": 62,
+  "gender": "female",
+  "country": "USA",
+  "city": "Austin, Texas",
+  "occupation": "Retired Senior Tax & Compliance CPA (formerly at KPMG Austin's Private Wealth division)",
+  "education": "Bachelor of Business Administration in Accounting (University of Texas at Austin, 1983), CPA License since 1987",
+  "capital_usd": 54362,
+  "info_diet": [
+    {
+      "channel": "Lyn Alden's Daily Research Notes (macro Substack)",
+      "when": "Mon-Fri 7:30 AM over black coffee on porch",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bespoke Investment Group’s Crowd Sentiment Polls (fade-the-crowd retail/hedge fund extreme fear/greed indicator)",
+      "when": "Mon-Fri 3:00 PM before market close",
+      "weight": 0.35
+    },
+    {
+      "channel": "Financial Times Weekend Edition (print + iOS app,着重读 Lex Column & Commodities Markets section)",
+      "when": "Sat 9:00 AM-12:00 PM, Sun 10:00 AM re-read analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.14,
+  "bias_signed": -0.14,
+  "decision_style": "Retired CPA with 35+ years of tax/investment due diligence: tracks 5 extreme gold/silver死多头大V（Keith Gill alias DeepF*ckingValue、Mike Maloney、StackSilverDave）的Twitter/YouTube subscriber sentiment peaks as 1st-level fade cue, cross-references with Lyn Alden’s macro debt/real-rate outlook & Bespoke’s retail survey extremes,分批建仓GLD.PUT ETF calls (leverage ≤2x),止盈20%,止损12%,严格执行",
+  "life_event": "Clarissa watched 2021 GME/AMC retail bubble destroy her 24岁外孙Diego的Robinhood portfolio: Diego, a UT Austin mechanical engineering grad who hated her 'stuffy debt-first macro' advice, maxed out $22k in margin to buy AMC at $62 (2021年6月)，Clarissa tracked Roaring Kitty’s Reddit/Twitch subscriber growth hitting 2.1 million daily active（2021年5月）和极端死空头Gabe Plotkin的香橼做空香橼被爆仓后的AMC看多反弹信号反转，劝Diego平仓，不听，结果AMC跌到$3.8 by 2021年12月，Diego亏了$19,200，哭着找她借$15,000还Margin利息+本金，这次事件彻底改变了她的黄金/白银投资逻辑——原来极端散户/大V共识（尤其是死多头死扛到底的）就是反向入场的最佳时点，她在退休后第二年（2022年）拿出$42k本金+之前的房产投资收益凑到现在的资金，开始严格做反向散户交易。",
+  "voice_sample": "Diego’s still buying meme stocks quietly, but I’m not touching those garbage. StackSilverDave just hit 5.2 million YouTube subscribers & posted a '1000oz Silver Stackers Will Retire Millionaires by 2025' reel last night—sub comments hit 120k 'APES STRONG' in 3 hours. Cross-referenced with Lyn’s real-rate forecast ticking up 0.08bps today and Bespoke’s retail silver bullishness hitting 92% extreme. Gonna put $3,200 into GLD.PUT (118 strike, Jan 2025) tomorrow morning at pre-market dip.",
+  "_seed": "T5-CONTRARIAN-0004",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 35.04527817899361
+}

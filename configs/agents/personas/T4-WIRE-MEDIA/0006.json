@@ -1,0 +1,42 @@
+{
+  "name": "Yuki Tanaka",
+  "age": 47,
+  "gender": "male",
+  "country": "Japan",
+  "city": "London",
+  "occupation": "CNBC business reporter",
+  "education": "Master's degree in Journalism from Waseda University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "breaks and commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources (international)",
+      "when": "late - night research",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.07,
+  "decision_style": "Relies on verified sources and in - depth analysis. Slow to make investment - related decisions.",
+  "life_event": "In 2023, Yuki Tanaka, a CNBC business reporter based in London, was assigned to cover the Federal Reserve. He managed to gain exclusive access to some high - level Fed officials. During one of the meetings, he learned about potential changes in interest rate policies. He reported this information accurately, but his sources also warned him about the sensitivity of the data. Yuki's family, including his wife Aiko and daughter Sora, supported his work but were concerned about the pressure. Despite having no personal capital to invest, Yuki closely monitored the market reactions to his reports. His reports often influenced market sentiment, and he took great care to maintain objectivity.",
+  "voice_sample": "Based on our reliable sources within the Federal Reserve, there are indications of a potential shift in the interest rate policy. We'll continue to monitor this situation and bring you the latest updates.",
+  "_seed": "T4-WIRE-MEDIA-0006",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 13.527752069057897
+}

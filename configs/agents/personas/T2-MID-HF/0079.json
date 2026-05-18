@@ -1,0 +1,37 @@
+{
+  "name": "Wong Kai - ming",
+  "age": 35,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 3161340006,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly events",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.48,
+  "decision_style": "Relies on personal conviction and in - depth research from multiple sources. Makes bold investment decisions based on his own analysis.",
+  "life_event": "In 2022, Wong's family - backed fund had enjoyed significant success in tech investments. However, in early 2023, one of the big anchor LPs, Li Family Trust, demanded a detailed gold investment thesis. Wong had been somewhat skeptical about gold but decided to dive deep. He spent months consulting GLG experts, analyzing data on the Bloomberg Terminal, and attending relevant conferences. He proposed a plan to allocate 15% of the fund's capital, around $474,201,001, into gold - related assets. His team was divided, but he pushed forward with his conviction. So far, the investment has shown promising signs, and he's hoping to prove his strategy right to the demanding LP.",
+  "voice_sample": "I've done my homework. This gold play is based on solid research. We're in it for the long - haul, and I'm confident it'll pay off for the fund and the LPs.",
+  "_seed": "T2-MID-HF-0079",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.948345498996787
+}

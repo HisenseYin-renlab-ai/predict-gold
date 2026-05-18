@@ -1,0 +1,42 @@
+{
+  "name": "Lukas Müller",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "PM at family-backed fund",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 2915218954,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.35,
+  "decision_style": "Makes bold investment decisions based on his own in - depth analysis and conviction, less influenced by the market herd.",
+  "life_event": "In 2022, Lukas Müller decided to spin out from a larger fund in Switzerland and set up his own family - backed fund in Singapore. He brought with him a capital of approximately $2,915,218,954. At first, it was a tough journey. In the first quarter of 2023, his aggressive investment in gold futures faced a setback when the market suddenly turned. He lost around $50 million. However, he didn't back down. He analyzed the market trends through his information sources and made a bold decision to double down on gold in the second half of 2023. His conviction paid off as the gold market rallied, and he managed to recoup all his losses and gain an additional $80 million. Now, he is focused on building a strong track record for his fund.",
+  "voice_sample": "I know the market's volatile, but I trust my analysis. Gold's going up, and I'm all in. We'll build this fund into a powerhouse.",
+  "_seed": "T2-MID-HF-0011",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.410906875040382
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Riya Deshpande",
+  "age": 30,
+  "gender": "female",
+  "country": "India",
+  "city": "Baramati, Maharashtra",
+  "occupation": "Local silver-gold reseller (APMC旁婚庆银饰铺+二手碎金碎银串换升级柜)",
+  "education": "12th pass from Baramati Girls High School",
+  "capital_usd": 51792,
+  "info_diet": [
+    {
+      "channel": "WhatsApp brother-in-law's cousin group (Baramati Gold Resellers Circle Clone)",
+      "when": "APMC开市前刷",
+      "weight": 0.55
+    },
+    {
+      "channel": "WhatsApp 'Pune Secret Gold Circle Lite'（自称是德里银行退休员工牵头）",
+      "when": "午休躺折叠椅刷",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.34,
+  "decision_style": "完全靠Clone/Lite群截图或语音入场，不管银行牌价波动幅度。上次入场赚了一点点就加倍，亏了就捂到下一个群里的'更猛料'出来。",
+  "life_event": "Riya2022年开始做碎金升级，赚了约₹8L（约USD9,700），胆子变大。2024年3月，常光顾自己店的足疗师Snehal悄悄说：昨天给浦那海关上班的客户捏脚，听见客户和老婆打电话说‘上面’收了一吨走私准备洗白，金价月底要冲₹78k/g（当前约₹72k/g）。Lite群当天下午也发了‘海关内部调仓准备吃进私人黄金’的模糊截图。Riya当天把铺里全部流动现金+攒的3条妈妈给的旧项链换成₹42L（约USD51,000）的AU9999小金条，结果第二天央行辟谣金价微跌，半个月跌回₹71k/g。她现在每天刷Lite群50次以上，盼着新料解套。",
+  "voice_sample": "Hey Lite group admins… update karo naa? Snehal 海关客户那边又有消息吗？我那堆小金条压得APMC铺租金都差点垫不上😭 Lite群上次的模糊截图是不是真的P图？不对不对 Snehal捏脚亲耳听见的，肯定有延迟！",
+  "_seed": "T5-RUMOR-BELIEVER-0070",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 18.61093985196203
+}

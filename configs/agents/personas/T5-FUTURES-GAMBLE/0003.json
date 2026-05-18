@@ -1,0 +1,42 @@
+{
+  "name": "Rohan Mehta",
+  "age": 32,
+  "gender": "male",
+  "country": "India",
+  "city": "Chicago, Illinois (logan square studio)",
+  "occupation": "Full-time trader (lives off it, claims)",
+  "education": "Bachelor of Commerce dropped out (Delhi University, 2019, left for US crypto futures gig)",
+  "capital_usd": 78662,
+  "info_diet": [
+    {
+      "channel": "TradingView Gold Futures (GC) 1min/3min alerts",
+      "when": "24/7 muted vibration except wake-up trigger",
+      "weight": 0.4
+    },
+    {
+      "channel": "Technical analysis YouTube (The Chart Guys Gold Futures Scalp Stream)",
+      "when": "NY session 8AM-12PM CST",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Desi Gold Scalpers Chicago Hub)",
+      "when": "NY session 7:45AM-12:15PM CST",
+      "weight": 0.2
+    },
+    {
+      "channel": "TradingView GC public chat (filtered for 'bearish engulfing' 'bullish harami')",
+      "when": "gap filling trades",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.09,
+  "decision_style": "No fundamentals, only 1-3min candlesticks + Fib retracements. GC futures 50-100x leverage, in/out 3-8 trades/hour, 20-50 contracts each. 18% stop loss only if candle breaks, else lets it run *or* doubles down.",
+  "life_event": "Rohan moved to Chicago in 2020 on a tourist visa extension, crashed with his cousin Priya (a software QA at Motorola) until 2022, blew up $120k (parents' Delhi bakery deposit) on 200x BTC futures. Switched to GC 100x same pattern. 2024 Jan blew up $89k (Priya's emergency wedding fund) chasing a false bullish 3min Doji; cousin kicked him out. Now lives in $1100/mo Logan Square walk-up studio, restarted with uncle's Chicago restaurant $75k silent 'loan' on March 1, says he's 'locked in no more mistakes' but still 8 trades/hour 50x.",
+  "voice_sample": "Bhai log GC chat bearish engulfing 3min at 2347! 50 contracts short, 18% only on break, no more doubling down, no more. Let's lock $12k today, pay Priya's $2k first installment *and* new keyboard.",
+  "_seed": "T5-FUTURES-GAMBLE-0003",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 23.009199557011016
+}

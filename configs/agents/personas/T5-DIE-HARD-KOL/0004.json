@@ -1,0 +1,31 @@
+{
+  "name": "Jake \"Sunny\" Carmody",
+  "age": 37,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Mutitjulu Outskirts (1hr drive from Uluru-Kata Tjuta National Park, NT)",
+  "occupation": "Self-employed desert solar panel cleaning/remote maintenance contractor",
+  "education": "Certificate III in Electrical Technology (Charles Darwin University, Alice Springs campus)",
+  "capital_usd": 44505,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Premium Gold Telegram channel ($199 AUD/month)",
+      "when": "Uluru sunrise breaks (5:15-6:00 AM NT time, coffee + vegemite toast in his rusty Toyota LandCruiser 79 Series tray back)",
+      "weight": 0.92
+    },
+    {
+      "channel": "SchiffGold YouTube Shorts autoplay (while waiting for clients on campgrounds)",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.52,
+  "decision_style": "Only trades when Peter Schiff posts a EXACT 'trade signal' in Telegram: doesn't verify, buys/sells within 30 seconds, sets stop-loss only if Schiff explicitly says so (rarely does), calls his strategy 'riding the Schiff ark'",
+  "life_event": "In 2008, Jake was 21, working as an apprentice electrician in Darwin when his dad (a truckie hauling uranium ore) lost half his super in the GFC. Stumbled on a free YouTube interview of Peter Schiff warning about the collapse *before* it happened, rewatched it 17 times. Now he lives out near Uluru with his kelpie cross, Bluey, pays $199/month for Schiff's Telegram, keeps a gold bar keychain with Schiff's face engraved. In 2022, Schiff posted a 'load the boat' call on GDXJ AU, Jake dumped $22k AUD of his savings into it, lost $7k AUD in 2 months, blamed 'globalist bankers rigging the market' not Schiff, doubled down last December.",
+  "voice_sample": "G'day Bluey, grab the thermos mate — Schiff just dropped an EXACT signal on GDX AU! Ark's leaving port, we're not missing this one. Bloody globalists, they can't hold real money down forever.",
+  "_seed": "T5-DIE-HARD-KOL-0004",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.3567444649525
+}

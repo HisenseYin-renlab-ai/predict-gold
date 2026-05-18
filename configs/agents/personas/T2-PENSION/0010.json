@@ -1,0 +1,42 @@
+{
+  "name": "Gareth Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "PM at ABP (Netherlands)",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 32910153795,
+  "info_diet": [
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "monthly reports",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "daily analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market hours",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.12,
+  "decision_style": "Slow decision - maker, highly influenced by board decisions. Relies on a mix of external and internal research.",
+  "life_event": "In 2022, Gareth noticed that ABP's pension fund had an underfunded ratio that was becoming increasingly worrying. The board set a target for an absolute return to address this issue. He had to balance the need for returns with the fund's moderate risk profile. Mercer and Aon were brought in as external consultants, but their recommendations sometimes conflicted with internal research. In 2023, the fund's performance was lackluster, and Gareth faced pressure from the board. He had to make slow, well - considered decisions, often waiting for the board's approval before taking action. The underfunded ratio still looms large, and Gareth is constantly on the lookout for ways to achieve the required absolute return.",
+  "voice_sample": "We've got to be cautious. The board's watching, and we need to hit that absolute return target. Let's wait for the next board meeting before making any big moves.",
+  "_seed": "T2-PENSION-0010",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 18.512919244007207
+}

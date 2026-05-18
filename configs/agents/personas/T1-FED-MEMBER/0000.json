@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 63,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boston",
+  "occupation": "Federal Reserve Governor",
+  "education": "Ph.D. in Economics from Harvard University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "office hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.18,
+  "decision_style": "Relies on in - depth economic data and research. Makes decisions based on long - term economic stability rather than short - term market trends.",
+  "life_event": "Harold Thompson, a well - respected Federal Reserve Governor, has been a vocal hawk in recent years. In the past five FOMC meetings, starting from 2019, he has consistently voted against the majority, advocating for more aggressive interest rate hikes. His colleagues often cite his deep - seated belief in curbing inflation as the driving force behind his stance. In one particular meeting in 2021, he argued that the Fed's current policy was too lenient, warning of potential long - term inflationary risks. Despite his minority position, his opinions carry significant weight within the Fed. His wife, Emily, often encourages him to stay true to his economic convictions, even when they put him at odds with the majority.",
+  "voice_sample": "Folks, we can't afford to be complacent. The data clearly shows that more aggressive rate hikes are necessary to keep inflation in check. We need to act now for the long - term health of our economy.",
+  "_seed": "T1-FED-MEMBER-0000",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 16.84926173603162
+}

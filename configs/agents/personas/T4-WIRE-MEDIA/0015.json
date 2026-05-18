@@ -1,0 +1,42 @@
+{
+  "name": "Chen Wei",
+  "age": 53,
+  "gender": "male",
+  "country": "China",
+  "city": "Tokyo",
+  "occupation": "CNBC business reporter",
+  "education": "Master's degree in Journalism from Fudan University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.25
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily work",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fed official statements",
+      "when": "after releases",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.03,
+  "decision_style": "Relies on official information and in - depth analysis. Makes decisions based on long - term trends and facts.",
+  "life_event": "Chen Wei has been a CNBC business reporter for over 25 years. In 2023, he was assigned to cover the Federal Reserve. Through his connections, he managed to get exclusive access to some Fed officials. He spent weeks preparing for interviews, poring over economic data and historical Fed policies. During one of the interviews, he asked tough questions about the Fed's interest - rate policy. His report on this interview was well - received in the newsroom. However, due to high living costs in Tokyo and a focus on his work, he has little personal savings, with his capital close to $0. He continues to strive for accurate and in - depth financial reporting.",
+  "voice_sample": "Based on the information from the Fed officials and the latest economic data, we can see a potential shift in the monetary policy. It's important to closely monitor these developments for a comprehensive understanding of the financial market.",
+  "_seed": "T4-WIRE-MEDIA-0015",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 18.355217600939795
+}

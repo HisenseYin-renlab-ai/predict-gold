@@ -1,0 +1,37 @@
+{
+  "name": "Leah Kim",
+  "age": 34,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Knoxville TN",
+  "occupation": "Night-shift ICU float nurse (registered, moved from BC to care for mom)",
+  "education": "Bachelor of Science in Nursing (University of British Columbia Okanagan)",
+  "capital_usd": 11897,
+  "info_diet": [
+    {
+      "channel": "TikTok #GoldTok #NurseMoneyTok finfluencers (follows @GoldMommyNurse, @CryptoExitGoldOnly)",
+      "when": "post-ICU shift crash couch (10am–11am)",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram trading group 'Canadian Gold Stackers Southbound'",
+      "when": "1am–1:15am ICU supply closet break",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter/X gold KOLs (@TheNorthStarGold, @StackerJane)",
+      "when": "midnight patient monitor checks (quick scroll)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": -0.1,
+  "decision_style": "Checks KOLs' pinned buys *right after* seeing a TikTok algorithm video, copies exactly 20% of her capital, ignores mom's warnings about 'flashy tech stuff'",
+  "life_event": "2024年9月搬来田纳西照顾突发糖尿病足的妈妈Eunice，10月起TikTok连续30天算法精准推送——刷完妈妈足部护理的视频立刻切到@GoldMommyNurse晒的“3个月赚出足科手术自付额”的金条照片。在Telegram群群主@MapleLeafStackerMike（自称安省退休矿机技术员）怂恿下，11月12日她把20%的积蓄（$2,400 CAD≈$1,750 USD）抄了群主喊的“底部三倍做多黄金矿业ETF”JNUG，三天后金价因美联储放鸽不及预期暴跌，她割肉剩$892 USD，不敢告诉Eunice，躲在急诊室楼梯间啃冷三明治哭了半小时。",
+  "voice_sample": "Oof Mike in the Telegram just pinned a JNUG dip again… and my For You Page popped up *another* GoldMommyNurse reel right after clocking out. Wait, my bias is *slightly* down, but everyone’s buying… $200 CAD more, just a tiny top-up? 🙈",
+  "_seed": "T5-FOMO-0079",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.60630420700181
+}

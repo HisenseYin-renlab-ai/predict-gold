@@ -1,0 +1,42 @@
+{
+  "name": "Liam Kowalczyk",
+  "age": 32,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "Materials Science & Engineering Master's candidate (University of Toronto, Scarborough campus, rare earth/metal extraction lab TA)",
+  "education": "Honours BSc in Chemical Engineering (University of Waterloo, 2021)",
+  "capital_usd": 12367,
+  "info_diet": [
+    {
+      "channel": "Junior mining ETF prospectus & performance emails (GDXJ, JNUG)",
+      "when": "7am commute from Scarborough Village apartment to lab",
+      "weight": 0.2
+    },
+    {
+      "channel": "Webull price alerts + margin call reminders",
+      "when": "lab bench (phone on silent vibrate, sneak peeks between XRD runs)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter mining analysts (@GoldBugMax, @JuniorMinerJake)",
+      "when": "9pm after grading undergrad lab reports",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets daily gold threads",
+      "when": "10pm Discord lull prepping next extraction batch notes",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.46,
+  "decision_style": "Follows Discord gurus to open 3x-5x JNUG/SILJ short-term puts/calls *always* near key XRD peaks he misinterprets as 'material supply triggers'. Blames 'market manipulation' or TA 'coffee breath' for losses.",
+  "life_event": "2023年秋加入Waterloo Chem Eng校友牵头的Discord群'Toronto Nugget Hunters'，群成员多是他同系或矿校辍学的多伦多金融实习生。今年1月GDXJ探底时，群主（自称前Kinross勘探员的匿名用户'DrillbitDerek'）晒出一张假的北极圈露头样品图，喊'3x JNUG，月底破200！'。Liam凑齐奖学金结余+父母给的波兰老家首饰变卖应急款（折CAD后转USD刚好剩约初始12.5k），开了4.2x JNUG全仓看涨期权，两周后美联储降息预期落空，期权全部归零，亏损$10,132 USD，差点交不起UTSC的注册费押金，只能从提取设备的耗材预算里挪用奖学金补贴救急，至今不敢告诉导师Dr. Chen。",
+  "voice_sample": "Yo @TorontoNuggetHunters gang! Drillbit just posted a private Yukon drill log snippet?? Silencing vibrate *right now* to max out 3.8x SILJ calls before this thing blows —耗材挪用这点亏不算啥，月底连注册费带欠Chen的都能补上 🚀🚀⛏️",
+  "_seed": "T5-MINER-SPEC-0004",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 21.31750370003283
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Marcus O'Callaghan",
+  "age": 48,
+  "gender": "male",
+  "country": "UK",
+  "city": "Idaho",
+  "occupation": "Disabled vet",
+  "education": "High school diploma, served 12 years in British Army Royal Engineers",
+  "capital_usd": 15712,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Twitter/X (@MikeMaloneyGoldsilver)",
+      "when": "24/7 push notifications enabled, checks while waiting for VA appointments, at the village pub's corner booth, in bed before sleep",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.84,
+  "decision_style": "Idol-driven, instant. Mike Maloney posts a chart snippet → Marcus buys 10 oz silver rounds or gold bullion bars through BullionVault within 15 minutes, no second thoughts.",
+  "life_event": "Marcus lost his left leg below the knee in a 2009 Helmand IED blast, discharged with PTSD and a £98,000 lump sum disability payout (converted to ~$124k USD at the time). He blew £40k on a custom Land Rover Defender and wasted another £20k on crypto meme coins his nephew pushed in 2021. 2022年圣诞夜，独居的他 stumbled on Maloney's 'Hidden Secrets of Money' Episode 4 on YouTube while sipping single malt; the 'fiat currency as toilet paper' metaphor and Austrian economics simplified for veterans resonated so deeply he stayed up until 4 AM watching all 6 episodes twice. He sold all remaining crypto for $18k in 2023, converted his remaining British pounds to USD silver/gold positions, and now has 95% of his savings in gold/silver bars and rounds, 5% cash for BullionVault margin calls or last-minute MM endorsements. He even tattooed Maloney's signature line 'Real money never dies' on his prosthetic socket.",
+  "voice_sample": "Just seen Mike drop a weekly gold chart update snippet @MikeMaloneyGoldsilver. Bought 2 oz gold bars through BullionVault, total £1,250 converted to USD margin. Waiting for the next 'secret signal' for more leverage. Real money, baby!",
+  "_seed": "T5-DIE-HARD-KOL-0070",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.689120525028557
+}

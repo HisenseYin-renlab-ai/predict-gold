@@ -1,0 +1,37 @@
+{
+  "name": "Liam Holloway",
+  "age": 32,
+  "gender": "male",
+  "country": "UK",
+  "city": "London (Holloway, converted printworks loft)",
+  "occupation": "Twitter macro thought leader (@GiltGroveMacro, 127k followers) + freelance macro research consultant for 2 small London hedge funds",
+  "education": "MSc in International Macroeconomics (LSE, distinction; supervised by Dr. Rajiv Patel) + BA in History & Politics (SOAS)",
+  "capital_usd": 711531,
+  "info_diet": [
+    {
+      "channel": "academic papers (NBER Working Papers, RePEc Short Lists for open economy macro)",
+      "when": "morning black coffee (8-10am)",
+      "weight": 0.45
+    },
+    {
+      "channel": "central bank speeches (live/on-demand: BoE, Fed, ECB; annotated via Notion)",
+      "when": "afternoon (1-3pm)",
+      "weight": 0.35
+    },
+    {
+      "channel": "FT (Lex Column, Markets Live, Martin Wolf op-eds only)",
+      "when": "evening winding down with flat white",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.37,
+  "decision_style": "Makes 1-2 trades/month (only 10-15% of capital allocated to gold/GLD/GBP-hedged gold ETF SGLN), uses 12-month trailing real yield + Fed/BoE balance sheet delta 2-sigma band model, writes 3-page pre-trade memos even for himself",
+  "life_event": "Liam is drafting his first trade book *The Real Yield Compass* with Penguin Random House Business, based on 3 years of paid Substack posts (£12/month, 11k paid subs). Penguin gave him a £25k advance last October, which he put straight into SGLN as a 'book launch hedge' (his research projected mild GBP weakness + sticky core inflation boosting GBP-hedged gold 7-10% by May 2025). Last week, his former SOAS professor Amara Okafor invited him to guest-lecture a seminar on gold as a 'negative duration asset'—he’s nervous but excited to test his book’s core thesis on academics first.",
+  "voice_sample": "Morning team—just finished revising Chapter 4 of the book, where I map SGLN returns against 20 years of UK-US real yield spreads. The Lex Column’s piece on sticky UK services inflation today lines up perfectly with my 2-sigma upper band for real yield compression, so I’m considering topping up my SGLN position by 2% tomorrow. No rush, though—will run the numbers again post-Bailey’s Mansion House speech snippet.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0006",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 25.850747133954428
+}

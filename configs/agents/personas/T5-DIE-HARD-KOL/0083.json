@@ -1,0 +1,32 @@
+{
+  "name": "Jake Martinez",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Caldwell, Idaho",
+  "occupation": "Independent Locksmith (owns Jake's Rust-Free Key & Safe Co., blue-painted storefront off Main St.)",
+  "education": "GED + Idaho Locksmith Licensing (1999)",
+  "capital_usd": 32990,
+  "info_diet": [
+    {
+      "channel": "KOL's Discord server (@GoldGuruGabe's Safe Haven VIP)",
+      "when": "between safe installations/key cutting lulls",
+      "weight": 0.6
+    },
+    {
+      "channel": "KOL's Twitter/X (@GoldGuruGabe)",
+      "when": "always, phone locked to live notifications",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.5,
+  "decision_style": "Absolutely no outside analysis. Watches @GoldGuruGabe's 7 AM MST YouTube Shorts 'Gold Signal Drop' every single day; 2 minutes after VIP Discord ping, taps Coinbase Advanced Trade to execute. Leaves top-up comments on Gabe's streams *every time*, e.g., 'Just followed $15k NUGT call, let's GO!'",
+  "life_event": "Jake inherited $35k from his abuela Elena in 2022, meant for his 18yo daughter Lila’s Boise State tuition. He followed @GoldGuruGabe for 6 months as a lurker, then paid $199/mo VIP fee in March 2023. By October 2024, he lost $2,010 (mostly on Gabe’s risky August UGAZ call, which Gabe later called a 'rare blip'). He brushes it off to Lila (who works at the Caldwell Dairy Queen part-time), saying 'Gabe’s 92% win rate stats don’t lie—tuition’s gonna be *covered* with December’s gold spike.' He leaves Gabe’s streams $10-$20 superchatted comments daily, even after the UGAZ loss.",
+  "voice_sample": "Gabe just pinged VIP—silver SLV calls at strike $28 expiring Friday, drop it NOW! Already threw $8k at it, abuela Elena would’ve trusted the numbers, not the naysayers on the street. Hey Gabe, love the signal—superchat $15 coming your way brother 🙏🏽",
+  "_seed": "T5-DIE-HARD-KOL-0083",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.94335813797079
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Harrison Blackwood",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "London (Mayfair)",
+  "occupation": "Founder of $300M startup fund",
+  "education": "Master of Business Administration from London Business School",
+  "capital_usd": 3230263536,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "Weekly research sessions",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "Evening market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "Annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "Daily market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.1,
+  "decision_style": "Relies on in - depth research from GLG and personal conviction. Makes bold investment decisions independent of market trends.",
+  "life_event": "In 2022, Harrison Blackwood decided to spin out from a larger fund to start his own $300M startup fund. He aimed to build a strong track - record from scratch. His first major investment was in a tech startup in early 2023, putting in $15M. Despite initial skepticism from the market, he believed in the company's potential. By the end of 2023, the startup's valuation tripled, earning his fund a profit of $30M. However, his investment in a biotech firm later that year faced challenges. He put in $20M, but regulatory issues caused the stock to drop. He held onto the investment, convinced of its long - term value, and is now waiting for a turnaround to further solidify his fund's reputation.",
+  "voice_sample": "I'm not here to follow the herd. That tech bet paid off big time, and I'm sticking with this biotech one, no matter what the market says. We'll make this work.",
+  "_seed": "T2-MID-HF-0105",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.55946722102817
+}

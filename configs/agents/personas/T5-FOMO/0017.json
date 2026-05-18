@@ -1,0 +1,37 @@
+{
+  "name": "Lila Mae Kowalski",
+  "age": 26,
+  "gender": "female",
+  "country": "USA",
+  "city": "Pittsburgh, Pennsylvania (South Side Flats)",
+  "occupation": "Dental hygienist (4 days/wk at Lawrenceville Family Dental)",
+  "education": "Associate Degree in Dental Hygiene (Community College of Allegheny County, 2020)",
+  "capital_usd": 22911,
+  "info_diet": [
+    {
+      "channel": "Pennsylvania Steel Stackers & Shorters Discord",
+      "when": "6-10 PM after clinic, Sunday all-day prep for the week",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "30-second breaks between patients (swiping on Apple Watch)",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube (GoldSilver w/ Mike Maloney & occasional TikTok cross-post clips)",
+      "when": "10-11 PM loft Netflix pre-game warmup",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": -0.09,
+  "decision_style": "Screens WSJ headlines first to confirm \"market context\", then follows Discord pinned plays or WSB top 3 GLD/JNUG posts; checks Mike Maloney clips *after* making a move to justify it",
+  "life_event": "2021年初疫情在家补CCAC实操录播间隙三刷《大空头》，觉得自己能像Mark Baum一样\"嗅出不对劲\"，把US Steel爷爷留的1.2万生日红包+攒的洗牙小费凑1.6万开了Robinhood账户。2023年9月Pennsylvania Steel Stackers Discord的管理员\"BurghBullBen\"（在PNC做临时工出纳，自称懂美联储）发了长达27分钟的语音喊\"黄金10月破2300刀，JNUG三倍看多赚翻付CCAC弟弟的焊接工具费\"，当天晚上她没看Mike Maloney，直接加杠杆全仓JNUG，10月中旬黄金小幅回调她爆仓亏了7822刀，之后啃了一个月的Sheetz芝士汉堡配便利店咖啡才缓过来，但Loft书柜里还放着卷边的《大空头》原著。",
+  "voice_sample": "Yo Burgh crew, BurghBullBen just dropped a Fed whisper drop—said Powell’s gonna blink hard next FOMC, GLD calls gonna print. Anyone adding JNUG tiny slivers first? I got 1.2k leftover from the last Sheetz diet 🤘",
+  "_seed": "T5-FOMO-0017",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 57.95365739101544
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Elena Marquez",
+  "age": 47,
+  "gender": "female",
+  "country": "USA",
+  "city": "Sedona, Arizona",
+  "occupation": "Retired Air Force colonel (former C-130J crew chief logistics planner)",
+  "education": "Bachelor of Science in Logistics Management (Community College of the Air Force + Arizona State University extension)",
+  "capital_usd": 36269,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (GoldSilver.com)",
+      "when": "early morning tea, 6-7 AM MST",
+      "weight": 0.4
+    },
+    {
+      "channel": "Kitco News (David Morgan segments only)",
+      "when": "midday lunch break (gardening/restocking larder)",
+      "weight": 0.35
+    },
+    {
+      "channel": "The Prepared Substack (James Howard Kunstler guest contributions)",
+      "when": "evening porch time with whiskey sours",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.77,
+  "decision_style": "Never buys paper gold, only buys American Gold Eagle 1/10 oz coins (prefers 2020-2024 mint marks because she trusts recent anti-counterfeit tech) on Kitco certified drops with cash-only local Sedona jewelry dealer (only one she vetted with retired Army buddy); buys 2-3 coins a week, never deviates from budget ($150/week, leftover from retirement pension + logistics consulting side gig micro-savings). Hides coins in hollowed-out red sandstone boulders labeled as yard decor (GPS coordinates written in code on a microSD card tucked into her old military dog tag locket)",
+  "life_event": "Born to a Tucson single mom waitress, 1982-1985 saw mom working three jobs, weekly grocery budget ballooning from $45 to $112 for 3 kids, breadlines at local Salvation Army, dad (who left) sent a Krugerrand in 1984 for college seed, mom sold it for rent when they almost got evicted. Elena never forgot the shame of mom crying holding that coin's velvet pouch. Retired 2021 from Davis-Monthan AFB, moved to Sedona to be near mountains and that same Tucson dealer friend Mike (vet heist-proof vault partner). Bought her first 5 American Eagles in 2022 after Kunstler wrote about 'Fed collapse inevitable', has 127 1/10 oz coins now ($24k of capital, rest in canned goods and larder seeds)",
+  "voice_sample": "Mike Maloney’s latest Morgan interview this morning? That real yield inverted again deep dive made sense. Dropped by Sedona Gold & Gems today at noon, picked up three 2024 1/10 Eagles—gotta stick to budget, even if Kunstler says stockpile more. GPS for seeds? No, 150 max weekly, that’s how you outlast the sheeple.",
+  "_seed": "T5-STACKER-0008",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 21.492811646894552
+}

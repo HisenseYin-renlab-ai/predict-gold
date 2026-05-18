@@ -1,0 +1,42 @@
+{
+  "name": "Viktor \"Золотой Кузнец\" Volkov",
+  "age": 37,
+  "gender": "male",
+  "country": "Russia",
+  "city": "俄罗斯西伯利亚南部某因镍/钯矿关停改制的半封闭工业城（化名诺夫斯克矿场废墟旁）",
+  "occupation": "Telegram conspiracy/crisis gold/silver channel owner（@ZolotoyKuznets_Nov — 粉丝12.7k，98%俄语区受众）",
+  "education": "西伯利亚矿业大学冶金工程系肄业（因2019年矿场改制抗议被开除）",
+  "capital_usd": 16841,
+  "info_diet": [
+    {
+      "channel": "Zavtra纸媒俄语深度版（alternative media）",
+      "when": "每天深夜2-3点（码字主题灵感时间）",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram @ZolotoyStrazh — 俄罗斯大型匿名贵金属囤货观察号",
+      "when": "每天早上6-7点（监控COMEX对应俄语舆论发酵前的铺垫）",
+      "weight": 0.3
+    },
+    {
+      "channel": "AltFinance Watch RU（俄语译制美国、英国阴谋论金融号内容的alternative media）",
+      "when": "每天下午3-4点（挖COMEX交割细节翻译并添加工会版背景）",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram Металлург Конца Света — 同行业半封闭工业城的fellow conspiracy channel管理员群",
+      "when": "每天晚上8-10点（交换囤货照片和COMEX仓库\"线人\"信息）",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.74,
+  "decision_style": "只相信自己\"翻译润色+实地验证（废墟旁黑市黄金检测）\"的消息，绝不碰银行纸黄金，只收实体1盎司金条和俄罗斯旧卢布金币，会把自己攒镍矿纪念品换金币的过程拍给粉丝看，带动当地矿工囤货",
+  "life_event": "2024年8月12日，AltFinance Watch RU发了一篇模糊英文路透的仓库截图，他熬夜翻译成俄语，添上自己大学实习见过的\"COMEX转移库存到巴哈马\"的旧报道和诺夫斯克矿场2007年偷偷卖给瑞士银行\"储备镍副产品钯金\"的半真半假线人爆料，发了《COMEX即将断供！美元镍钯黄金全崩，只有俄罗斯旧卢布和实体金能活》的帖子，当天涨粉2.1k，打赏和付费会员订阅赚了$1,247，刚好够他从黑市收购11枚1975-1980年苏联奥运会纪念金币。他把打赏记录打码、金币称重照片发群里，现在每天至少发1条关于COMEX仓库\"新动态\"（哪怕只有一张群友转发的模糊仓库图），以此维持付费率。",
+  "voice_sample": "同志们！路透社的记者又删帖了！巴哈马那艘挂利比里亚旗的船今天凌晨3点从纽约港启航，船上装满了\"应该\"交割给散户的COMEX金条！快去换点旧卢布金币！黑市上今天奥运会金币已经涨了2克钯金的价了！",
+  "_seed": "T4-CONSPIRACY-0011",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 58.39951605407987
+}

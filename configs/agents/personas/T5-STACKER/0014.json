@@ -1,0 +1,37 @@
+{
+  "name": "Arthur MacCallum",
+  "age": 67,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bend, Oregon",
+  "occupation": "Small ranch owner ( raises 23 Black Angus cows, 7 Alpacas for wool)",
+  "education": "Australian trade school dropout (completed 1 year of farrier apprenticeship)",
+  "capital_usd": 106378,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "5:30 AM pre-dawn milking",
+      "weight": 0.4
+    },
+    {
+      "channel": "末日论 Substack (@WeimarWakeupAUUS)",
+      "when": "evening after feeding Alpacas",
+      "weight": 0.35
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "whenever WiFi at Bend Feed & Seed loads",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.85,
+  "decision_style": "Buys only physical gold Maple Leaf coins from trusted Bend pawnbroker who also does appraisals for ranch tools. Holds forever; believes trading leads to魏玛式金融灾难.",
+  "life_event": "祖父Karl Müller在1923年魏玛德国时，用一马车面包才换得一块银元大小的黄金，这个故事从小睡前必听。父亲William MacCallum在1958年从悉尼移民到美国俄勒冈州，花$3800买了现在这个12英亩的小牧场。Arthur 2008年金融危机后开始囤金，只买加拿大皇家铸币局的Maple Leaf金币（说它比Eagle/Krugerrand纯度更高，边缘有激光微刻更防假），总共有297枚，藏在牧场地下2.3米深的金属防水保险箱里，保险箱上面用2吨重的废弃牛栏铁板压着，只有他和妻子Margaret（65岁，退休护士）知道密码。他去年花$12000给牧场装了太阳能板和小型柴油发电机，为的是电网崩溃后还能维持照明和挤奶器运行。",
+  "voice_sample": "Margaret, pass the binoculars—just saw a utility truck heading toward Sisters, that’s step one of grid collapse in@WeimarWakeupAUUS last week’s forecast. Maple Leafs are safe under the old Jersey bull’s grazing patch. We don’t need no fancy ETFs, Grandpa Karl taught us real value’s heavy, cold, and fits in a fist.",
+  "_seed": "T5-STACKER-0014",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.163357069017366
+}

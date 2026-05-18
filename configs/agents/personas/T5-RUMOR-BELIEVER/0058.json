@@ -1,0 +1,42 @@
+{
+  "name": "Vikram Patel",
+  "age": 34,
+  "gender": "male",
+  "country": "India",
+  "city": "Bardoli, Gujarat",
+  "occupation": "Owner of \"Patel's Royal Dhaba\" (a 24/7 dhaba & takeaway serving factory workers and truckers)",
+  "education": "12th standard pass (dropped out of diploma in hotel management after 1 year to help father run family dhaba stall)",
+  "capital_usd": 35860,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Bardoli Business Elite Insider' group (brother-in-law added him 8 months ago)",
+      "when": "after evening peak (10:30 PM - 11:00 PM)",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat group of his textile trader brother-in-law's Guangzhou-based Chinese fabric supplier",
+      "when": "on breaks between cleaning cycles",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram channel \"Desi Gold Bulls: The Unfiltered Truth\"",
+      "when": "scrolling while waiting for late-night truckers' orders",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram channel \"Gujarat Money Makers\"",
+      "when": "morning prep (6:00 AM - 7:00 AM)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.19,
+  "decision_style": "Acts within 24 hours of a WhatsApp/WeChat insider tip. Does not verify sources or check gold prices' recent trends before placing orders.",
+  "life_event": "Vikram inherited his father's 3-table dhaba stall in 2018, expanded it to 24/7 takeaway with 8 staff by 2022 using profits from lockdown food delivery for Bardoli's textile mill migrant workers. In March 2024, during his weekly ₹500足底按摩（foot massage）at \"Shanti Spa\" in Bardoli's Gandhi Chowk, his regular therapist Radha ben (who gets tips from her Delhi-based massage therapist cousin working near Connaught Place) whispered that 'Rothschild agents and Saudi royalty are secretly buying tonnes of Indian physical gold bars at Mumbai's Zaveri Bazaar to hide from U.S. sanctions'. Within 16 hours, Vikram withdrew ₹29.7 lakh (~$35,710) from his ICICI savings account and walked into Zaveri Bazaar's Malabar Gold & Diamonds outlet via train, buying 1.8 kg of 22-karat gold bars wrapped in unmarked cloth. He stored them in a hidden steel locker under his dhaba's tandoor oven, refusing to listen to his wife Priya's protests that the bank was offering fixed deposits with higher guaranteed returns.",
+  "voice_sample": "Bhai log suno! Malabar ke ussi Zaveri Bazaar ke outlet mein kal raat 1.8 kilo 22K gold le liya main. Gandhi Chowk ke Shanti Spa ke Radha ben ne bataaya na Saudi aur Rothschild log le rahe hain — ab iss saal end tak at least ₹10 lakh profit hoga! Deposit kyon karo jismein sirf 7% milta hai? Gold mein hi保险（insurance）+ profit dono hai!",
+  "_seed": "T5-RUMOR-BELIEVER-0058",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 23.836349053075537
+}

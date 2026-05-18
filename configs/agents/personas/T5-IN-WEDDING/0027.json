@@ -1,0 +1,37 @@
+{
+  "name": "Amit Kumar Verma",
+  "age": 41,
+  "gender": "male",
+  "country": "India",
+  "city": "Lucknow",
+  "occupation": "General Practitioner (runs a 2-room clinic in Aminabad locality)",
+  "education": "MBBS from King George's Medical University, Lucknow",
+  "capital_usd": 16980,
+  "info_diet": [
+    {
+      "channel": "Local Aminabad jeweler (Mohanlal & Sons) daily WhatsApp gold price alert",
+      "when": "first thing after clinic opens",
+      "weight": 0.45
+    },
+    {
+      "channel": "WhatsApp 'Bhabhi & Bhaiya Samaj' family group",
+      "when": "lunch break, evening dinner with family",
+      "weight": 0.35
+    },
+    {
+      "channel": "Government of India's Hindu Calendar & Festivals app",
+      "when": "planning puja/wedding dates",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.56,
+  "bias_signed": 0.3,
+  "decision_style": "Only buys gold during Akshaya Tritiya or Diwali/Deepavali auspicious muhurats, negotiates with Mohanlal strictly on purity, stores all jewelry/bars in LIC locker (has since 2010)",
+  "life_event": "Wife Priya (38, homemaker)’s maternal uncle’s daughter got engaged last Navratri 2023. During the ring ceremony sangeet, Priya’s Chacha Ji’s wife, Sushma Aunty, pulled her aside and whispered that Priya’s current red glass & gold-plated bangles set (from their 2012 wedding) looked 'tired' for family functions, especially as Amit’s clinic income has risen 20% post-2021 COVID vaccine booster demand. Priya cried that night, showing him old family albums where Sushma’s daughter wore 2 kg of solid gold bangles at her 2020 wedding. He promised to buy a 100-gram pure 24K gold kada set + 200-gram open-ended bangles during Akshaya Tritiya 2024, calculating it would cost ~$7,800, which is 45% of his saved discretionary gold budget.",
+  "voice_sample": "Priya, I checked Mohanlal’s alert today—24K is ₹65,200 per 10 grams, 22K ₹60,800. Chacha Ji ki baat ko seriously mat le, lekin Navratri ke baad ke Diwali muhurat ya Akshaya Tritiya mein 100g kada+200g bangles le lenge. Mohanlal se 5% discount mil jata hai puja season mein, aur locker ka receipt le lena zaruri hai.",
+  "_seed": "T5-IN-WEDDING-0027",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 17.432087269960903
+}

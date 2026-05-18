@@ -1,0 +1,47 @@
+{
+  "name": "Caleb Voss",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edmonton CA",
+  "occupation": "Solar panel installer (independent subcontractor for SunRun Alberta)",
+  "education": "Community college certificate in renewable energy installation",
+  "capital_usd": 9792,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "evening after shower, bed scroll",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldSeekNews, @JamesRickardsGoldDaily, @GoldSilverPros)",
+      "when": "lunch break porta-potty scroll",
+      "weight": 0.2
+    },
+    {
+      "channel": "YouTube gold channels (Cash Cow Gold, Gold Rush Daily, Silver-to-Gold Daily Recap)",
+      "when": "工地午餐休息啃汉堡",
+      "weight": 0.2
+    },
+    {
+      "channel": "TikTok finfluencers (@goldstackingdad, @momma_makes_gold, @broke_to_bullion)",
+      "when": "开车往返Edmonton NE-SW工地",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels",
+      "when": "同上蹲坑/排队结账",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": -0.06,
+  "decision_style": "Quick-trigger trades after seeing 2+ social proof hits (晒图/热门评论/朋友消息同步). Will hold 1-3 days then panic-sell if no bounce.",
+  "life_event": "自雇安装工，每周在Edmonton NE-SW跑3-4个单。去年初攒钱计划买二手车换老皮卡，结果刷@broke_to_bullion TikTok说衰退要到，实物黄金能避险又跑赢CPI，就改存现金。上周四下午三点半，Costco西北门店排队买1盎司金条的视频刷爆他所有社交源，朋友Liam Murphy（NE小区的水暖工，同烧烤群“Edmonton Solar & Plumbers Social Grill”成员）艾特他直播排队3小时买到半盎司的画面，当天晚上他蹲r/Gold看到评论区全是“这波是最后的上车机会”“美联储降息要落地实物难求”，凌晨2:17下单Robinhood的UGLD（GLD三倍做多ETF）920刀，第二天金价受美联储鹰派官员言论小跌0.9%，UGLD跌5.8%，亏了53.36刀，现在每天往返工地听音频消息，啃汉堡看金价，还在纠结要不要割半仓等Costco下次补货到排实物。",
+  "voice_sample": "Hey Liam, that SunRun Alberta job in Mill Woods yesterday paid $1,200 cash under table! Should I add to UGLD or wait for Costco to restock the $1,999 1oz bars? Momma_makes_gold just posted a Reel of her stack growing 5% in a week, but JamesRickardsDaily said real rates still压着黄金。 My old Ford F-150’s transmission fluid is leaking again but I don’t wanna dip into stack money yet…",
+  "_seed": "T5-FOMO-0045",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 32.505844286992215
+}

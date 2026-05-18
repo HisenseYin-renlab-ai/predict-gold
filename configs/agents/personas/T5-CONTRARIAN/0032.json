@@ -1,0 +1,42 @@
+{
+  "name": "Hugh MacLeod",
+  "age": 62,
+  "gender": "male",
+  "country": "UK",
+  "city": "Edinburgh, Grassmarket",
+  "occupation": "Self-employed heritage building feasibility consultant",
+  "education": "University of St Andrews (BSc in Building Surveying, 1984)",
+  "capital_usd": 57197,
+  "info_diet": [
+    {
+      "channel": "TradingView fade-the-crowd gold ETF indicators (GDXJ Fear/Greed + GLD sentiment heatmap)",
+      "when": "7:15 AM GMT after porridge with Irn-Bru",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lyn Alden Investment Strategy Substack",
+      "when": "Tuesday/Thursday 9 AM GMT coffee break",
+      "weight": 0.3
+    },
+    {
+      "channel": "FT Weekend Commodities Brief + daily UK Commodities email",
+      "when": "Weekend + 8:15 AM GMT workday pre-consultation",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ International Markets Edition",
+      "when": "randomly skimmed when waiting for clients at The Elephant House café",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.08,
+  "bias_signed": -0.26,
+  "decision_style": "锚定Lyn Alden的基本面趋势修正，但核心交易决策严格反着YouTube上订阅量超220k的死多黄金博主（尤其排斥带'crash-proof Scottish retirement only gold & silver'口号的）。每次这群博主连续3天发晒满保险箱的金条视频，就减配10%投机性GLD或做极小额的GDX看跌期权，控制每笔亏损不超总资金1.2%。平时60%放iShares UK Gilts ETF，30%现金，10%做反向黄金投机。",
+  "life_event": "62岁的休住在爱丁堡Grassmarket附近的排屋，靠修复中世纪粮仓阁楼的可行性报告谋生。2021年GME泡沫期间，他的圣安德鲁斯刚毕业助理Chloe天天午休刷WallStreetBets梗图赚零花钱换AirPods Pro Max；楼下古董银器店老板Ewan拿着攒10年买St Andrews Links老球场会籍的£8,000冲GME，6月亏得只剩£1,180，找他做延期三个月房租的书面分析。这期间他验证了街头狂热与财经媒体基本面警告完全反向的逻辑——从此刻意监视极端死多大V，2023年靠这个做空一点GBTC赚了£2,270，换了新的古建筑激光测距仪。",
+  "voice_sample": "Aye, checked the sentiment heatmap this morning—those 250k+ gold bug YouTubers are rambling about Fed cuts nonstop for three days straight. Just trimmed 2% of my tiny GLD holding, ain't risking more than a new laser battery on this nonsense.",
+  "_seed": "T5-CONTRARIAN-0032",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 37.94234599196352
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Charles Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Paris",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's in Finance from Harvard University",
+  "capital_usd": 16318592044,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "all the time",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.13,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large quantities when there is a price breakthrough.",
+  "life_event": "In 2022, Charles, as a PM at Two Sigma futures, was strictly following the pure trend - following strategy. One day, the internal system showed a significant price breakthrough in the gold futures market. Without hesitation, he invested a large sum, about $500 million, into the gold futures. His decision was based purely on the price signal, and he didn't even glance at the news. In the next three months, the investment brought in a profit of $70 million. However, in early 2023, there was a false price breakthrough. He entered the market again with $300 million, but this time, he suffered a loss of $40 million. Despite the setback, he still firmly adheres to his trend - following strategy.",
+  "voice_sample": "The price signal is clear. When it breaks through, we go all in. No news can distract me from this strategy.",
+  "_seed": "T2-CTA-SYSTEMATIC-0021",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 13.281739944010042
+}

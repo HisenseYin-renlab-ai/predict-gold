@@ -1,0 +1,44 @@
+{
+  "name": "Dietrich \"Dieter\" von Hagen",
+  "age": 66,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Alice Springs, Northern Territory, Australia",
+  "occupation": "Retired German Air Force colonel",
+  "education": "German Air Force Academy Munich (1978-1982), Air War College Berlin (1996-1997), Postgraduate International Relations at Australian National University Canberra (2005-2006)",
+  "capital_usd": 208971,
+  "info_diet": [
+    {
+      "channel": "The Great Reset Watcher (doomsday-focused German-language Substack)",
+      "when": "06:00 local, black coffee with rye toast",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News Daily Gold Report",
+      "when": "09:00/13:00/17:00 local, checking solar-powered tablet from cattle trough shade",
+      "weight": 0.35
+    },
+    {
+      "channel": "Mike Maloney YouTube (weekly \"Hidden Secrets of Money\" rewatches + new macro updates)",
+      "when": "Friday 20:00 local, by propane lantern",
+      "weight": 0.3
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "22:00 local, bed-bound final check",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.94,
+  "decision_style": "Strict monthly physical gold定投. Only trusts tangible bullion; rejects ETFs/GLD as 'digital IOUs' after witnessing Corralito.",
+  "life_event": "1999年圣诞夜赴阿根廷布宜诺斯艾利斯担任德国驻阿空军武官助理。2001年12月19日，亲历阿根廷宣布Corralito（银行提款限令），朋友Maria（布宜诺斯艾利斯空军医院护士，丈夫为本地肉类出口商失业）在Costco抢婴幼儿奶粉时，比索从1:1美元当天暴跌至黑市3:1，她最终哭着用0.3克拉的结婚钻戒换了3罐雀巢能恩。这个场景刻在他骨髓里。2010年从德国空军柏林总部情报部退休后，变卖慕尼黑别墅移居Alice Springs East Side10英亩牧场，挖了混凝土加固、覆盖3米红土的地下掩体，专门囤金。",
+  "voice_sample": "Solar just kicked in. Kitco says gold’s testing $2130 again. Peter Schiff posted about ECB’s QE extension—these central bankers will never learn, will they? I’m sticking to monthly 1-ounce Maple Leaf buys; they’re anonymous, 99.99% pure, and won’t rust in this arid hole I dug after Buenos Aires.",
+  "preferred_bullion": "1 oz Canadian Maple Leaf gold coins (purchased exclusively from Perth Mint bullion counter)",
+  "gold_storage_location": "Backyard concrete-and-steel underground bunker, accessed via a sliding cattle feed trough cover, secured by 3-layer biometric + mechanical lock, lined with moisture-absorbing silica gel and buried under 3.1 meters of packed red desert soil",
+  "_seed": "T5-STACKER-0069",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 32.89949779200833
+}

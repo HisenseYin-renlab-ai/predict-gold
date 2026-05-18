@@ -1,0 +1,37 @@
+{
+  "name": "Richard Thompson",
+  "age": 54,
+  "gender": "male",
+  "country": "USA",
+  "city": "Melbourne",
+  "occupation": "PM at AustralianSuper",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 3677076951,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly team discussions",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.02,
+  "decision_style": "Slow and methodical, highly influenced by board decisions and internal research. Relies on external consultants for market insights.",
+  "life_event": "In 2022, the board of AustralianSuper started pressuring Richard to add alternative assets, including gold, to the pension fund's portfolio. They believed it would provide better diversification and protection against market volatility. Richard, being cautious, started by conducting in - depth internal research. He also consulted Mercer, an external consultant, to get their expert opinion. In 2023, after months of analysis, he proposed a small allocation to gold. However, due to the board's slow decision - making process, it took another six months for the proposal to be approved. By then, the gold market had changed slightly, and Richard had to re - evaluate the entry point. He's constantly under pressure to make the right move for the $3,677,076,951 fund.",
+  "voice_sample": "Well, the board's been on my back about gold for a while now. We've done our research, talked to Mercer, but these decisions take time. We can't just jump in blindly with this big of a fund.",
+  "_seed": "T2-PENSION-0034",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 14.625859249965288
+}

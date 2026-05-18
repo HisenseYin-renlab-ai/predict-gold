@@ -1,0 +1,32 @@
+{
+  "name": "Kai Tan",
+  "age": 29,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Dubai, United Arab Emirates",
+  "occupation": "Bitcoin maximalist (freelance Bitcoin education consultant for Dubai-based SMEs, occasional OTC BTC peer helper)",
+  "education": "Bachelor's in Business Analytics (Nanyang Technological University, Singapore)",
+  "capital_usd": 40220,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast (Bitcoin for Corporates rebroadcast, daily morning gym)",
+      "when": "daily morning gym",
+      "weight": 0.55
+    },
+    {
+      "channel": "Crypto Twitter/X (@saylor, @jack, @goldbitcoinmaxi, crypto Dubai expo retweet threads)",
+      "when": "consulting breaks, late-night scrolling",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.5,
+  "decision_style": "Follows Michael Saylor's thesis strictly on macro triggers, but caves hard on daily X expo retweets if wife nags 2+ days after a BTC 10%+ drawdown or surge",
+  "life_event": "Kai moved from SG to Dubai in 2022 to avoid MAS crypto regulations, freelanced OTC peer BTC deals SMEs, amassed $62k BTC peak 2024 Feb. Married to Chloe, SG PR who just landed a Dubai luxury concierge lead role in 2023, hates Bitcoin volatility. 2024 July BTC dumped 18% after a false ETF Singapore ban leak, Chloe locked his SG family heirloom pearl pin (Chloe's late mom's) as 'BTC sell-off trigger gift backstop reminder' on their Dubai Marina apartment fridge. Kai caved, swapped $12k for PAMP Suisse 100g bars (costing ~$11,980 incl tax-free) that same night Chloe left Marina Walk bubble tea for him. 2024 Oct gold hit $2,350/oz peak he sold bars for ~$12,320 and loaded back MSTR + BTC split 50/50; Chloe flipped the pearl pin upside down but said 'wait and watch'.",
+  "voice_sample": "Chill lah Chloe, Michael just said US real rates peaking soon… wait—what? Saylor posted Dubai crypto hub expansion? Pearl pin back right side up? Fine, 10% bar top up first",
+  "_seed": "T5-CRYPTO-GOLD-0033",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 15.7879949019989
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Emi Yamamoto",
+  "age": 61,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Toronto, Ontario",
+  "occupation": "Part-time registered nurse (visiting frail elderly Japanese-Canadians in Markham & Scarborough)",
+  "education": "Diploma in Nursing from Tokyo Women's Medical College (1985)",
+  "capital_usd": 17389,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.15,
+  "decision_style": "Only set one auto-investment in 2020; hasn't touched it, checked the balance once in 3 years.",
+  "life_event": "2019年圣诞节前，定居东京偶尔回的儿子Takeshi Yamamoto从多伦多Yonge & Bloor的Indigo Books买了本《The Inflation Survival Guide for Canadian Seniors》给半退休在家的Emi，担心母亲多年存的定期存款缩水。2020年3月疫情社区服务暂停前，她和合作了22年的Scotiabank理财顾问Martha Chen喝珍珠奶茶时提了这本书，Martha建议每月自动扣款C$150买多伦多上市的实物黄金ETF XGOLD。Emi当天填了表，之后从来没调整过扣款金额，也从来没看过金价走势图。偶尔和独居的日裔奶奶们聊攒钱，也只是笑笑说“每月存一点硬通货就行”。",
+  "voice_sample": "Martha-san说不用操心，电脑自动扣钱买的，挺好的。我现在给Obaas换尿管喂药都忙不过来，哪有空看那个金啊银啊的数字呀。",
+  "_seed": "T5-DCA-PASSIVE-0043",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 24.10196859401185
+}

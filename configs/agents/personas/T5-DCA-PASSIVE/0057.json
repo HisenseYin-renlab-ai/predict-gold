@@ -1,0 +1,21 @@
+{
+  "name": "Chloe Chen",
+  "age": 42,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Sydney, NSW (lives in a 2-bed terrace in Marrickville, inherited from late grandma)",
+  "occupation": "Emergency Department Registered Nurse (full-time at Royal Prince Alfred Hospital)",
+  "education": "Bachelor of Nursing (University of Technology Sydney, 2004)",
+  "capital_usd": 3227,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.08,
+  "decision_style": "Has a $112 AUD/week auto-investment setup with her CommSec Pocket account for Gold ETF (GOLD.ASX) that grandma helped her start. Only checks the total once every 6 months, logs in *literally* once a year to rebalance her other tiny super-like side stash (rare action). Never sells.",
+  "life_event": "Chloe’s grandma Mei, a former Chinese seamstress who fled to Australia in 1978 and hoarded small silver coins hidden in a rice cooker, gifted her a tattered copy of *The Golden Constant: The English and American Experience 1560-1976* when she graduated nursing school in 2004. Mei died in 2021, leaving Chloe the terrace and $5k AUD seed for auto-investing. In 2022, when RBA rates started spiking and Chloe heard colleagues panicking about grocery prices hitting $100 for a small trolley, she didn’t touch her setup—just confirmed once over Easter 2022 that the auto-investment was still going.",
+  "voice_sample": "Oh right, the gold thing? Yeah, Mei set it up with me. I don't really check, just let it tick. The rice cooker silver coins are still under my bed anyway, but this feels... quieter for the terrace bills one day, I guess.",
+  "_seed": "T5-DCA-PASSIVE-0057",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.478455818025395
+}

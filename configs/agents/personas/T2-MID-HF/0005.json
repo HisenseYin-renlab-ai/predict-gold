@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 47,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Singapore",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "MBA from Nanyang Business School, Singapore",
+  "capital_usd": 3603541936,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "afternoon research",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.2,
+  "decision_style": "Makes bold investment decisions based on his own in - depth research and conviction, less influenced by the market herd.",
+  "life_event": "In 2023, Ravi's hedge fund had a tough year, losing approximately $200 million due to some ill - timed bets on emerging markets. As the multi - strat PM, he faced intense pressure from the firm's partners. He knew he had to turn things around in 2024. He spent countless hours on his Bloomberg Terminal, connecting with experts through the GLG network, and discussing strategies with his peers on WhatsApp. He is now convinced that gold is a lucrative investment, despite the market's volatility. He plans to allocate a significant portion of the fund's capital, around $500 million, into gold - related assets to meet the year's performance targets.",
+  "voice_sample": "I'm not following the herd. I've done my research, and I'm confident that gold is the way to go. We lost big last year, but this year, we're going to make it right.",
+  "_seed": "T2-MID-HF-0005",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.704861506004818
+}

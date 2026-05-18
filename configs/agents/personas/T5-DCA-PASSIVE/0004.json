@@ -1,0 +1,27 @@
+{
+  "name": "Takada Kyoko（高田 京子）",
+  "age": 47,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Sydney, New South Wales",
+  "occupation": "Senior Japanese Language & Culture Teacher (Hornsby Girls’ High School, NSW Department of Education)",
+  "education": "Master of Education in Cross-Cultural Japanese Pedagogy (Tokyo Gakugei University, Japan, 2003)",
+  "capital_usd": 8179,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Australia monthly digest email (filtered to 'passive index investing' and 'gold hedge updates')",
+      "when": "Monthly 1st, while checking Commonwealth Bank salary and auto-deduction statements",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.13,
+  "decision_style": "Strictly follows 2019 initial advice from a trusted mentor; automated all actions, never manually trades or adjusts settings",
+  "life_event": "高田京子2004年随土木工程师丈夫移居悉尼Hornsby区，次年女儿Mia出生。2018年丈夫因悉尼基建项目收缩失业半年，家庭澳元定期储蓄利率从1.5%骤降至0.75%，每月还贷压力额外增加约3%（$192 AUD）。同校72岁数学退休顾问、Bogleheads Australia资深会员James Mitchell，聊起她东京父母经历泡沫后日元长期温和贬值的养老通胀焦虑，2019年帮她在CommSec设置每月28号（工资到账后第2天）自动扣除≈145澳元（当时≈102美元）买GLD，明确女儿读大学前（2026年）不动用。2021年James转发Bogleheads提醒IAU管理费率从0.25%降至0.15%，京子花1分钟确认产品转换，至今未再登录股票交易端。",
+  "voice_sample": "Konbanwa, just verified CommSec’s monthly IAU auto-deduction yesterday—it cleared smoothly. James-san set this up strictly for Mia-chan’s Melbourne Uni Law deposit after my husband’s layoff; haven’t touched a thing since switching products in 2021 for lower fees. Gently growing hedge against yen and local inflation, that’s all I need.",
+  "_seed": "T5-DCA-PASSIVE-0004",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 36.342515028081834
+}

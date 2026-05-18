@@ -1,0 +1,37 @@
+{
+  "name": "Elisabeth \"Liesel\" Müller-Black",
+  "age": 66,
+  "gender": "female",
+  "country": "Switzerland",
+  "city": "Coeur d'Alene ID",
+  "occupation": "Small ranch owner (5-acre hay & goat dairy operation)",
+  "education": "Swiss vocational school (Jewelry & watchmaking apprentice, 1975-1979)",
+  "capital_usd": 61609,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "morning goat milking break",
+      "weight": 0.45
+    },
+    {
+      "channel": "Kitco News (email newsletter + YouTube daily wrap)",
+      "when": "evening porch with goat cheese tea",
+      "weight": 0.4
+    },
+    {
+      "channel": "ZeroHedge (text-only RSS feed)",
+      "when": "waiting for vet/hay delivery in the pickup",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.82,
+  "decision_style": "Only buys physical 1 oz Krugerrands, strictly cash at local Idaho Gold Exchange, ignores all ETFs/options, checks daily Kitco spot but only acts if dollar drops >1% or Peter Schiff posts something about Fed/central bank printing.",
+  "life_event": "2008年从瑞士日内瓦移居爱达荷，带了3个成年儿子留的旧珠宝变卖的小部分启动金。2012年被远房侄子Lucas Müller骗入名为\"Global Swiss Gold Mining Syndicate\"的股票传销，投入$18,700（当时准备建主卧室太阳能的钱），2个月后Lucas失联。现在Lucas每年寄圣诞卡但Liesel全退，藏金点是牧场谷仓角落百年旧橡木蜂箱的第三个蜂格抽屉下面（抽屉用蜂蜡假封），已攒29枚Krugerrands，剩下$61,609活期等美元再跌。",
+  "voice_sample": "Ueli from the Idaho Gold Exchange said spot held steady today, but Schiff just ranted about another trillion-dollar spending bill. Maybe I swing by tomorrow with a stack of crisp hundreds, eh? Can’t trust banks, can’t trust nephews—only Krugerrands and goats, ja?",
+  "_seed": "T5-STACKER-0050",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 16.19058020308148
+}

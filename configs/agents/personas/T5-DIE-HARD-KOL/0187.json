@@ -1,0 +1,32 @@
+{
+  "name": "Glen MacLeod",
+  "age": 41,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Idaho, British Columbia (border town near Montana)",
+  "occupation": "Funeral director (owner of MacLeod & Sons Family Funeral Home, 3rd-gen)",
+  "education": "High school diploma + 1-year certificate from BC Funeral Service College",
+  "capital_usd": 6635,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Official YouTube Shorts & Reacts channel (specifically clips from morning podcast)",
+      "when": "between embalming preps and family consultations",
+      "weight": 0.6
+    },
+    {
+      "channel": "ZeroHedge Telegram 'ZH Stackers Only' VIP group (paid $49/month for early access)",
+      "when": "night watch over unclaimed cremains/overnight wakes",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.79,
+  "decision_style": "Hits 'buy limit GLD' or 'max position $SLV' within 120 seconds of seeing ZH's Tyler Durden (red avatar) retweet/post something gold/silver related. Calls it 'insurance for the funeral home supply chain collapse he predicts weekly'.",
+  "life_event": "Glen started listening to ZeroHedge morning podcast in 2014 after his dad passed (heart attack on a deer hunt). In 2022 Durden posted 'COMEX default imminent, buy PSLV NOW!' at 8:17AM BC time, Glen dumped $7,200 CAD (≈$5,480 USD then) from funeral home casket prep supply float into it, PSLV dropped 12% by week’s end, had to borrow $3k CAD from his cousin Lila (who runs the town’s only diner) to restock velvet liners. ZH’s VIP group moderators called it a 'great dip buy' and he doubled down with his birthday gift ($1,155 USD from his grandma) this past March. Still has the supply float loan sticker taped to his embalming table's stainless steel light switch.",
+  "voice_sample": "Tyler just dropped — COMEX silver open interest hit another all-time fake high, folks. Grandma's birthday money’s already loaded in PSLV, gonna ride this to supply chain Armageddon prep profits. Lila’s loan’ll be paid back with the first squeeze.",
+  "_seed": "T5-DIE-HARD-KOL-0187",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.578954700031318
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Clara Mitchell",
+  "age": 52,
+  "gender": "female",
+  "country": "UK",
+  "city": "Boulder, Cumbria",
+  "occupation": "Self-employed sustainable ecotourism policy consultant",
+  "education": "BA in Environmental Science (University of Lancaster) + Postgraduate Diploma in EU Rural Development Policy (Open University)",
+  "capital_usd": 53290,
+  "info_diet": [
+    {
+      "channel": "Wall Street Journal (Eastern Europe/EU Edition, digital)",
+      "when": "6:45-7:15 AM over organic oat milk porridge",
+      "weight": 0.35
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden’s 'Macro Ops Daily')",
+      "when": "1:00-1:30 PM during client call gaps",
+      "weight": 0.35
+    },
+    {
+      "channel": "SentimenTrader’s fade-the-crowd weekly premium report",
+      "when": "Sunday afternoons pruning her allotment’s apple trees",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter/X lists of 'gold bugs forever' VCs/bloggers",
+      "when": "Every evening after 9 PM, scrolling while sipping chamomile tea",
+      "weight": -0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.06,
+  "bias_signed": -0.26,
+  "decision_style": "Uses reflexivity loops identified via fade-the-crowd extremes to time GLD ETF puts and physical gold consignment shorting with local Manchester bullion dealer. Holds max 15% of capital in bets.",
+  "life_event": "Clara started self-teaching Soros’s reflexivity theory back in 2016, when she was consulting for Lake District’s UNESCO bid and noticed how media hype about 'unspoiled English Eden' drove local hotel prices to bubble levels, then crashed after Brexit visa restrictions hit. 2020-2022 she used this same logic, shorting fractional GLD at peak $2070 (2020) and then GLD mini puts when Bitcoin maxed out at $69k (2021). She sets Google Alerts for three extreme gold bug VCs/bloggers: Jim Rickards’ every mention of 'hyperinflation' or 'Fed collapse', Peter Schiff’s daily Twitter/X rants, and Mike Maloney’s YouTube upload notifications. If all three post hyperbolic bullish claims within 24 hours, she increases her short exposure by 3-5%.",
+  "voice_sample": "Those Twitter/X doomsday prophets are foaming at the mouth about $5000 gold again, and Schiff just called Powell a 'clueless economist' for the 17th time this week. SentimenTrader shows gold ETF inflows hit a 10-week high. Time to nibble at a 3-month GLD put, but keep it under 12% of capital—can’t ignore the fact that rural UK farmers still hoard sovereigns.",
+  "_seed": "T5-CONTRARIAN-0036",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.93067123205401
+}

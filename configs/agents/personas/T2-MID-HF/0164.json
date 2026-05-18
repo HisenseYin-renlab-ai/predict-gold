@@ -1,0 +1,37 @@
+{
+  "name": "Jason Li",
+  "age": 38,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Greenwich CT",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 4391197795,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": -0.25,
+  "decision_style": "Relies on his own conviction and in - depth research. Makes bold bets based on expert insights and market trends.",
+  "life_event": "In 2022, Jason Li, a PM at a family - backed fund, faced a challenging market environment. His fund had been underperforming due to some risky bets. After a thorough analysis, he decided to return $500 million in capital to the founders. This was a difficult decision but necessary to reduce risk. His family, who were the main backers, initially opposed the move. However, Jason was convinced it was the right step. He used the GLG expert network to gain more insights and adjust his investment strategy. Since then, the fund has gradually recovered, and Jason is now more cautious but still willing to take bold positions based on his strong convictions.",
+  "voice_sample": "I made the tough call to return capital. It wasn't easy, but it was the right thing. Now, with the insights from GLG, we're on the right track. I'm not afraid to go against the grain and make big moves.",
+  "_seed": "T2-MID-HF-0164",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.84425096702762
+}

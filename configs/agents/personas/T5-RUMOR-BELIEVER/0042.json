@@ -1,0 +1,42 @@
+{
+  "name": "Marnie-Louise Pruitt",
+  "age": 39,
+  "gender": "female",
+  "country": "USA",
+  "city": "Rome, Georgia",
+  "occupation": "Residential Realtor (specializing in Berry College student parent rentals/second homes)",
+  "education": "Associate degree in Business Administration, Georgia Northwestern Technical College",
+  "capital_usd": 7886,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law Jake’s Vietnamese-American immigrant investment buddy Khanh",
+      "when": "post-showings coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram: Gold Mavericks VIP Insider",
+      "when": "pre-sleep scroll",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp: Local Rome Side Hustle & 'Backdoor Deals'",
+      "when": "open houses lulls",
+      "weight": 0.15
+    },
+    {
+      "channel": "Telegram: Anonymous Silver & Gold Whisperer",
+      "when": "Jerry’s gas station break-ins counter (husband owns the Exxon off Highway 27)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.1,
+  "decision_style": "Drops everything to act if three or more 'insider' channels sync; trades tiny slivers of leftover if first bet flops but never fully bails",
+  "life_event": "2024年11月3号凌晨两点，Gold Mavericks VIP发了Big Tex自称从‘亚特兰大联储保洁阿姨表弟’处搞的COMEX金库空架子截图，Khanh的群10分钟内17条消息附印度卖家拒单美元、只收黄金的视频，Whisperer同步刷了‘11月15日COMEX将宣布实物违约限提’。那天晚上陪Jerry（她丈夫，Rome Exxon Highway 27的老板）看完Rome Wolves高中橄榄球决赛，她在休息室攥着手机熬到四点半。第二天把攒了三个月翻新自己一套Cave Spring小托管的露台家具/热水器钱6200，加上Jerry凑的加油店感恩节奖金零头1686，总共7886全梭哈AUY的两周期看涨期权。到现在AUY跌了22%，账面浮亏4121，但她仍天天蹲群。",
+  "voice_sample": "Hey y'all, hold up just a second—those insiders ain't wrong *every* time, are they? Whisperer dropped a 'London LBMA delayed shipment notice' leak this mornin' while I was waitin' on Berry parents to check the attic storage of the Etowah River cottage. I still got $3,765 left—should I double down on a GLD micro-call before it jumps 100 bucks an ounce?",
+  "_seed": "T5-RUMOR-BELIEVER-0042",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 38.65929643204436
+}

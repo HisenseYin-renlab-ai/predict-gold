@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amsterdam",
+  "occupation": "IMC trader",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 1734460308,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal microstructure signals",
+      "when": "before and after trading sessions",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": -0.03,
+  "decision_style": "Relies on direct exchange feed and internal microstructure signals. Focuses on making money from spreads and rebates rather than betting on price directions.",
+  "life_event": "In 2022, Oliver started working as an IMC trader in Amsterdam. He quickly became known for his proficiency in high - frequency market making, relying on spreads and rebates to generate profits. However, since early 2024, he has been extremely worried about regulator scrutiny. The UK financial regulators have been tightening their grip on high - frequency trading practices. Oliver's firm had a minor compliance issue last month, resulting in a fine of £50,000. This incident has made him extra cautious. He spends hours each day double - checking his trades to ensure they comply with all regulations, fearing that any misstep could lead to more severe penalties and damage his reputation in the industry.",
+  "voice_sample": "Bloody regulators! I'm just trying to make a living off these spreads and rebates. I've got to be extra careful after that fine last month. Can't afford another slip - up.",
+  "_seed": "T2-HFT-0006",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 14.608719007926993
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Harrison Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "USA",
+  "city": "Miami",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2454520871,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "after - hours research",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.37,
+  "decision_style": "Relies on his own deep market analysis and convictions. Takes bold bets based on his research, not easily influenced by the crowd.",
+  "life_event": "In 2023, Harrison's fund had a rough year, posting a 12% loss due to some ill - timed bets on emerging markets. His investors were unhappy, and he faced pressure to turn things around. He missed his performance target by $200 million. As a result, he's determined to make up for last year's losses in 2024. He's been spending long hours poring over data on Bloomberg Terminal and Reuters Eikon, and he's also been active in Twitter macro circles, looking for new investment opportunities. He recently attended the Sohn conference, where he picked up some new ideas for gold - related investments. He's ready to take on more risk to meet his numbers this year.",
+  "voice_sample": "Last year was a disaster, but I've got a plan. I'm seeing some real potential in gold, and I'm not afraid to go all - in. We're gonna make up for 2023 and then some.",
+  "_seed": "T2-MID-HF-0138",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.031609053025022
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Landon Miller",
+  "age": 23,
+  "gender": "male",
+  "country": "USA",
+  "city": "Manchester, UK",
+  "occupation": "Long-haul truck driver (EU-UK cross-border, employed by Eddie Stobart UK)",
+  "education": "High school diploma (Springfield, Illinois, 2021)",
+  "capital_usd": 9336,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "border crossing queuing on phone",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram trading group (@GoldRushLiveDaily)",
+      "when": "motorway service station breaks",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@goldstackinggenz)",
+      "when": "pre-shift at apartment",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.33,
+  "decision_style": "Chases hot tips that have emoji explosions or viral clips attached. Leverages Robinhood UK’s fractional shares+1x margin to maximize bets.",
+  "life_event": "Landon 2022年随父母搬到曼彻斯特读语言，后来辍学找了跨境卡车司机的活儿攒留学违约金以外的生活费。2024年初刷TikTok（英国版叫TikTok）时刷到前Springfield卡车技校同学Jake Torres的直播喊单GLD mini期货喊涨停，Jake当时有24.8万粉，直播背景是加州自家泳池+劳力士金表。他冲动之下把攒的9个月生活费（$8700）加636 margin爆仓干了进去，结果GLD mini第二天跳空低开1.2%，他设的止损没触发滑点到1.8%平仓，直接亏了$1680，当天晚上在谢菲尔德M1服务区蹲在驾驶室哭了半小时。现在嘴上说'要稳'，但每次Jake发朋友圈晒交割单他都会点进去数零，RH通知GLD波动都会手抖。",
+  "voice_sample": "JESUS H CHRIST Jake just posted another gold futures screenshot 📈 🤑 Anybody else on the @GoldRushLiveDaily call today? I got $9k ready to YOLO fractional margin GLD right now 🚀",
+  "_seed": "T5-FOMO-0083",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 15.210945381084457
+}

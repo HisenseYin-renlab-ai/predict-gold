@@ -1,0 +1,32 @@
+{
+  "name": "Miles Kearns",
+  "age": 32,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Disabled Canadian Armed Forces (CAF) veteran (IED-induced left below-knee amputation, 100% disability pensioner, no part-time civilian work since 2019)",
+  "education": "Grade 12 GED equivalent from CAF Adult Education Program",
+  "capital_usd": 11492,
+  "info_diet": [
+    {
+      "channel": "Telegram: ZeroHedge Premium Private Canadian/Texan Vet Gold Signal Hub",
+      "when": "24/7,义肢充电或刷手机刷视频休息间隙必看",
+      "weight": 0.5
+    },
+    {
+      "channel": "Twitter: @ZHVetSignal (verified, ZeroHedge高层认证的加拿大籍退伍军人专属黄金/白银信号发布者)",
+      "when": "Twitter通知一响立刻解锁看，忽略其他所有无关推送",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.54,
+  "decision_style": "@ZHVetSignal发带#ZHGoldForVets的转推或15秒Twitter Spaces语音片段立刻半仓/满仓追多，从不看实时K线、美联储点阵图或金矿股财报，只信10年ZH晨播和偶像建立的社群‘信仰圈’",
+  "life_event": "2012年18岁的Miles从加拿大阿尔伯塔省Fort McMurray高中肄业，为了逃离家乡低迷的油砂经济和酗酒父亲的家暴，加入了CAF第三步兵师阿富汗轮换团。2014年10月在Helmand省Nahr-e Saraj区的IED爆炸中失去了左腿下半截，安装了钛合金义肢后，2015年光荣退伍，每月领取约2100加元的全额残障抚恤金。2014年康复期间偶然在病友分享的MP3里听到了ZeroHedge的英文晨播，开始关注黄金（当时对黄金认知是‘父亲年轻时存的金币后来帮爷爷还清了赌债’的模糊印象），2016年定居美墨边境Amarillo的VA合作无障碍公寓（房租比加拿大BC/AB省便宜50%），2020年加入@ZHVetSignal的Telegram专属群和Twitter付费粉丝圈，2021年塔利班接管阿富汗当天，偶像发推喊‘1分钟满仓GLD 9月400看涨期权，美国/北约的失败会让美元霸权崩溃，黄金到1万’，Miles立刻用攒了5年的退伍补偿金+3个月抚恤金共$10,200 USD满仓，期权到期时赚了$18,750，翻倍狂喜后截图到群里成了‘追单标杆’，2022年俄乌冲突初期又跟着偶像买了NUGT三倍杠杆金矿ETF，高位接盘后回撤到只剩$11,492，老婆Elena（2022年从乌克兰基辅逃难到Amarillo的远房表亲，4岁儿子Dima随迁）现在偶尔会偷偷看他的Robinhood账户，但不敢阻止，怕戳到他作为残障退伍军人唯一的‘经济决策权’痛点。",
+  "voice_sample": "Hey, eh... Elena, Dima just dropped his sippy cup on the义肢tracker again. Wait, hold on—@ZHVetSignal刚发#ZHGoldForVets了！说今晚美联储鲍威尔会放鸽，明天伦敦金开盘冲$2230！我要投$9000到GLD mini期权，剩下留房租水电尿布钱。相信我，听了10年ZH晨播，偶像从来没骗过错我们这群蹲Nahr-e Saraj蹲出来的人。",
+  "_seed": "T5-DIE-HARD-KOL-0067",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 40.48142342502251
+}

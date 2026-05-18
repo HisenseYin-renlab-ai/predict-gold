@@ -1,0 +1,42 @@
+{
+  "name": "Mia Carter",
+  "age": 23,
+  "gender": "female",
+  "country": "UK",
+  "city": "Tulsa, OK",
+  "occupation": "Commission-only mortgage broker (entry-level, 10 months in role)",
+  "education": "Business Studies Level 3 (City College Birmingham, UK, 2020-2022)",
+  "capital_usd": 9441,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOL @GoldCrusherUK",
+      "when": "early morning before open, lunch breaks scrolling",
+      "weight": 0.45
+    },
+    {
+      "channel": "Discord UK-US Crypto&Metals Day Traders Server (#day-trade-minis channel)",
+      "when": "afternoons between client calls",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC Squawk Box UK podcast",
+      "when": "evening cooking for daughter Lila",
+      "weight": 0.2
+    },
+    {
+      "channel": "LendingTree internal mortgage rate alerts",
+      "when": "always (commission only)",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": -0.12,
+  "decision_style": "Trades based on Twitter KOL chart screenshots and Discord晒单 verification. Won't stop even after small losses to 'make it all back in one go'.",
+  "life_event": "英国伯明翰出生的Mia，20岁跟着前夫Liam Carter Jr（俄亥俄俄克拉荷马城长大）嫁到Tulsa OK，2023年2月刚生2岁女儿Lila就因Liam出轨刚成年的咖啡店店员离婚，每月需支付Lila $1850抚养费（俄克拉荷马州2024标准）。Tulsa今年年初30年固定房贷利率冲至7.9%，她刚入行的成单量骤降，1月仅赚$1200，扣除$700房租+$350车贷后剩下的钱甚至不够女儿的疫苗接种费。2月26号刷Twitter看到KOL @GoldCrusherUK连续3天发“美债上限触顶流动性枯竭黄金必破1800，赶紧做空SPDR Gold Mini！杠杆10x都稳赚”还配了美债谈判破裂的截图，Discord里同群的英国移民晒了10天赚2.1倍GLDmini CFD的$12k入账，她3月1号押了全部$9441做10x空，结果3月8号美债出临时协议美股跳水黄金涨破1950，一天爆仓亏了$4720，现在不敢告诉伯明翰的妈妈怕被骂当初不听劝选无底薪。",
+  "voice_sample": "Cheers lads/lasses on Discord 🇬🇧🇺🇸美债临时协议肯定撑不过下周三，我今天又加了2k（省下来的疫苗费预支了）到空单里！Lila的抚养费💰就靠这次破1780的目标了✨",
+  "_seed": "T5-FOMO-0235",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 29.27740734408144
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Earl \"Hammer Earl\" Pritchard",
+  "age": 55,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Self-employed finish carpenter specializing in log cabin mantels",
+  "education": "High school dropout, completed 2-year North Idaho College woodworking certificate in 1991",
+  "capital_usd": 34678,
+  "info_diet": [
+    {
+      "channel": "Twitter/X (@JakeTheGoldPirate)",
+      "when": "every 30 mins via phone alerts",
+      "weight": 0.55
+    },
+    {
+      "channel": "JakeTheGoldPirate's 'Cabin Fever Stackers' Discord VIP Lounge",
+      "when": "lunch break at job site/evening after sanding",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.71,
+  "decision_style": "Reads no mainstream financial media. Waits 10 SECONDS MAX after Jake tweets before entering a trade. Bought Jake’s $500/year ‘North Idaho Mine Whisperer’ VIP add-on Newsletter with wife Ellen’s 2023 Christmas bonus savings—calls it ‘Ellen’s Gold Fund’ secretly.",
+  "life_event": "2021年Earl在刷自家Coeur d'Alene附近矿业废地改造的YouTube时偶遇JakeTheGoldPirate，后者说‘银泉银矿复工会让黄金避险溢价18%’，他立马把攒的7000美元工具升级款首付换成了SPAU黄金ETF。结果溢价真飙了16%，赚了1120美元，给儿子Logan买了辆二手越野摩托车。2024年1月Jake推‘矿脉探钻队周三出惊天结果，NUGT现在ALL IN’，他砸了自己攒了10年准备翻新后院船屋的22000美元进去，探钻队宣布是老矿脉延伸段不值钱，NUGT当天跌37%，亏了8140美元。但他在Discord里说‘Jake只是运气不好，再投就能捞回来’。",
+  "voice_sample": "Ellen’s still nagging me ‘bout that boat wood, but listen—Jake just retweeted a BIS leak about central bank buying sprees. I’m throwing my last 5 grand SPAU profit into DUST puts inverse gold? Wait no no no wait—wait Jake just deleted that inverse one, re-posted GLD 2x calls expiring Friday. Yep, Cabin Fever Crew’s all in. Hammer down, baby!",
+  "_seed": "T5-DIE-HARD-KOL-0152",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.20536402100697
+}

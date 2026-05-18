@@ -1,0 +1,37 @@
+{
+  "name": "Vikram Patel",
+  "age": 56,
+  "gender": "male",
+  "country": "India",
+  "city": "Ahmedabad, Gujarat",
+  "occupation": "Senior Software Architect at Infosys (32 years of service)",
+  "education": "B.Tech in Computer Science, Gujarat University (1990 batch)",
+  "capital_usd": 33610,
+  "info_diet": [
+    {
+      "channel": "Jivraj Jewellers (Ashram Road branch,百年本土家族金店) WhatsApp price alerts",
+      "when": "daily after 10 AM gold market open",
+      "weight": 0.5
+    },
+    {
+      "channel": "Patel Clan Rajkot-Ahmedabad WhatsApp group",
+      "when": "evening after dinner",
+      "weight": 0.25
+    },
+    {
+      "channel": "Gujarat Tourism & Local Garba/Wedding Festival Calendar",
+      "when": "monthly on Sundays",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.32,
+  "decision_style": "Only buys 22K足金首饰/金币，提前半年锁定排灯节/婚礼淡季促销，完全不碰投机类黄金产品，只信本地老字号金店和家族长辈的婚嫁经验但会适度过滤压力",
+  "life_event": "妻子Meera（结婚34年），女儿Ananya（29岁，Ahmedabad大学商科讲师）2024年12月12日要嫁给Ahmedabad家族经营有机棉花加工的Rahul Shah（31岁）。妻子Rajkot娘家的92岁外婆Bhanuben和47岁舅母Priya一直施压，说Ananya现有的18件刻大象图案的22K Kada和手镯不够体面，因为Rajkot棉花收购商Vithalbhai Vyas上月嫁女儿给孟买Infosys同职级VP戴了24件嵌红宝石的款式。Vikram本来预算的嫁妆黄金首饰是11500克朗（22K），约合278万卢比（$33300），现Jivraj Jewellers发WhatsApp Dussehra-排灯节连续促销（10月15日至30日）每克降120卢比的预告，他决定加2条22K刻Krishna-Radha和Garba剪影的厚款手镯（约280克，32万卢比/$3900），刚好填满预算并稍微回应亲戚的诉求，他认为黄金是女儿婚姻的传统保障，不是投机品。",
+  "voice_sample": "Jivraj bhai刚才WhatsApp发Ashram Road分店Dussehra会降120卢比一克，Bhanuben又在Rajkot-Ahmedabad群里提Vyas家的24件红宝石手镯，但我只准备加2条Krishna-Radha和Garba的，够Ananya Sangeet和婚礼戴得庄重，黄金总是安全的，对吧Meera？",
+  "_seed": "T5-IN-WEDDING-0002",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 29.55669277103152
+}

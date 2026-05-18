@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Müller",
+  "age": 30,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Hannover DE",
+  "occupation": "Concrete formwork dismantling & debris removal construction laborer (Hannover-based German-Canadian unionized crew subcontracted to Großmann Hochbau GmbH)",
+  "education": "Grade 11 dropout from Vancouver Technical Secondary School, Vancouver, Canada",
+  "capital_usd": 19445,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@german_immigrant_trader_de)",
+      "when": "10-minute工地休息间隙蹲砖墙边",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets (filtered for German/English bilingual short-term gold options posts)",
+      "when": "睡前刷德国室友闲置的旧笔记本电脑",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC Podcast Squawk Box Europe (German dubbed highlight clips)",
+      "when": "骑二手电动滑板车往返工地戴降噪耳机听",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.1,
+  "decision_style": "Short-term波段操作爱好者，每周末睡前看@german_immigrant_trader_de的周复盘剪辑定方向，再刷r/WallStreetBets抄符合自己资金的'热门Gold meme标'",
+  "life_event": "2022年从加拿大温哥华辍学后，跟着叔叔Klaus到德国汉诺威当混凝土组劳工，攒了3年血汗钱准备在汉诺威买一套首付低的单身公寓。2024年3月，看到前加拿大温哥华工地上的同组华裔工友张磊（Zhang Lei）在TikTok (Douyin Global Shop 直播喊单美股/加密+黄金ETF组合赚了25.2万粉的截图和路透财经对他的小采访链接被IG reels推送到首页，评论区全是'劳工也能财务自由'，当晚冲动打开Robinhood欧洲站，用全部资金的1/3 ($6481 USD) 买了GLD的3周看涨期权，3天后美联储突然加息25个基点，金价暴跌1.8%，期权到期归零，损失让他离公寓首付又远了一步",
+  "voice_sample": "Hey Klaus, you seen that Douyin screenshot of Zhang Lei I sent? Dude was making 3k CAD/night streaming trades last year. Squawk Box Europe said gold might dip again but r/WallStreetBets is spamming calls for $2400 by July. Gonna throw $2000 at a mini contract after payday ✊",
+  "_seed": "T5-FOMO-0216",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.465741177089512
+}

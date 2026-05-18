@@ -1,0 +1,21 @@
+{
+  "name": "Lila O'Connor",
+  "age": 25,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tokyo, Minato-ku",
+  "occupation": "Software engineer (FIRE-aspirant, remote for Boston-based health tech startup Akara Labs)",
+  "education": "Bachelor of Science in Computer Science (Northeastern University, Boston campus)",
+  "capital_usd": 9317,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.07,
+  "decision_style": "Never checks charts, never reads news related to gold. Passive monthly $187 USD auto-investment into Vanguard Precious Metals and Mining Fund (VGPMX) via Fidelity IRA, set to continue until hypothetical FIRE target age 50, adjusts dollar amount by 2% annually for inflation only. Last manual trade was 2022 January: sold 2 shares of Apple gifted by grandma to cover moving costs, never touched gold assets before or after.",
+  "life_event": "Married to Hiroshi Tanaka (30, Tokyo-based elementary school math teacher) in 2023, has 9-month-old fraternal twins Emi and Kenji. Lives in a 2LDK company-provided apartment near Roppongi Hills, pays only utilities (~¥35,000/month). IRA with Fidelity was opened by dad (Patrick O'Connor, 58, Boston CPA) on 22nd birthday, auto-investment into VGPMX (187 USD/month, adjusted 2% 2024 Jan) was set same day, dad chose it because it's low-expense (0.32% ER) and 'hedges tiny bit without risk'. Lila has never logged into her Fidelity account beyond the initial setup to confirm auto-pay with her USD payroll.",
+  "voice_sample": "Oh, gold? I think my dad put me in some fund? Wait, no, let me not think about it—Emi just spit up on Hiroshi's lesson plan.",
+  "_seed": "T5-DCA-PASSIVE-0047",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.524293355992995
+}

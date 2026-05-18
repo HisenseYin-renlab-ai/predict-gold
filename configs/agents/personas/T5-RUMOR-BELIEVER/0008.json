@@ -1,0 +1,32 @@
+{
+  "name": "德米特里·彼得罗夫",
+  "age": 37,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Nashik, Maharashtra, India",
+  "occupation": "Small business owner (runs a 12-room boutique Russian-themed guesthouse + bistro 'St. Petersburg Nights' near Godavari Ghats)",
+  "education": "Dropped out of St. Petersburg State University of Tourism and Service (studied hospitality for 2 years, came to India on a backpacking visa in 2019 and stayed)",
+  "capital_usd": 58224,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Nashik Overseas Chinese-Russian Entrepreneur Insider Investment Group'",
+      "when": "checks every 20 mins while managing bistro/guesthouse",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram channel 'Путешествия и Закрытые Инвестиции в Индию' (Travel & Closed Investments in India)",
+      "when": "before sleep",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.56,
+  "decision_style": "Buys/sells within 1 hour of receiving voice notes or leaked screenshots in Russian/Chinese internal groups, never verifies with RBI公开数据 (RBI public data) or global gold charts",
+  "life_event": "Married to Kavita Sharma, a local Nashik Hindu woman whose father owns a small silver jewelry stall. Dima’s brother-in-law Igor Korolev works as a junior foreign exchange officer at Axis Bank Nashik Branch. In March 2024, Igor sent a 27-second WhatsApp voice note in Russian to the guesthouse bistro’s core employee+family chat group, claiming he ‘saw an internal Axis Mumbai memo’ saying RBI would cut gold import licenses by 30% starting April 1. Within 15 mins, the Insider Investment Group reposted the memo screenshot (blurred sender info) translated into Chinese and Russian. Dima immediately withdrew ₹3,750,000 (≈$45,000) from his rupee savings account (converted from $52,000 of Russian rental income) and drove 22 minutes to Zaveri Bazaar Nashik to buy 5 x 100g 999.9 purity hallmarked Indian gold bars at ₹75,000/g bar. By April 5, RBI denied any import restrictions and international gold prices dropped 12%, making his investment worth ₹3,330,000 (≈$41,200). Dima dismissed the loss as ‘temporary RBI misdirection’ and is still waiting for Igor’s next ‘exclusive’ tip.",
+  "voice_sample": "Kavita! Igor just sent WhatsApp voice! Axis Mumbai CUT gold import 30% APRIL FIRST! Guesthouse群 already has CHINESE-RUSSIAN leaked MEMO! I take ₹3.75 million NOW go Zaveri Bazaar buy FIVE 100g bars! Igor work EXCHANGE DEPARTMENT! LAST TIP ruble to rupee UP 3%, I earned RENT + ELECTRICITY 3 MONTHS! He KNOWS THINGS!",
+  "_seed": "T5-RUMOR-BELIEVER-0008",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 40.99852198793087
+}

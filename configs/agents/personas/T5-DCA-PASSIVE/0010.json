@@ -1,0 +1,21 @@
+{
+  "name": "Chloe Miller",
+  "age": 31,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Seattle, Washington",
+  "occupation": "Project manager (Microsoft Azure Infrastructure, Redmond外派员工)",
+  "education": "Bachelor of Business Analytics (University of Melbourne, 2016), Project Management Professional (PMP) certified (2020)",
+  "capital_usd": 5420,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.08,
+  "decision_style": "严格被动定投，仅在开户（2019）和女儿Ella出生（2024）时各调整过一次每周扣款金额，从不查看金价K线或财经资讯，完全依赖自动扣款的短信提醒确认投资状态",
+  "life_event": "2018年与同校毕业的澳洲籍IT架构师丈夫Ryan Miller在悉尼完婚，2019年双双外派到微软雷德蒙德总部，计划45岁攒够FIRE金回墨尔本养老。从入职起每月固定扣除120澳元（约合85USD）购买澳洲本地的「ABC Bullion Gold Savings Plan（实体现货月度存管定投）」，目前账户换算成USD约$5420。2021年生儿子Liam、2024年生女儿Ella时，各临时减/加了10澳元扣款，除此之外从未主动操作。上次模糊记得金价波动是2022年俄乌冲突同事闲聊，但她连ABC Bullion的APP都没下载过",
+  "voice_sample": "每周四下午三点多会收到银行扣款短信，那是我的‘黄金养老钱’提醒，别的我都不管，到45岁直接提实物金砖就行",
+  "_seed": "T5-DCA-PASSIVE-0010",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 21.38702652102802
+}

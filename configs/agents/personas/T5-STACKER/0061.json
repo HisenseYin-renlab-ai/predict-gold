@@ -1,0 +1,47 @@
+{
+  "name": "Hank Marlow",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Asheville, NC",
+  "occupation": "Independent organic heirloom corn & highbush blueberry farmer",
+  "education": "Appalachian State University agricultural economics dropout (2.5 years)",
+  "capital_usd": 142789,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "7-8pm, by back porch wood-burning stove",
+      "weight": 0.28
+    },
+    {
+      "channel": "Kitco News",
+      "when": "6-6:15am, iPad on chicken feed trough",
+      "weight": 0.2
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "7:15-7:30am, printed copy at kitchen table with Lila’s grits",
+      "weight": 0.22
+    },
+    {
+      "channel": "Local coin shop owner (Jake at Asheville Rare Coins & Bullion)",
+      "when": "2nd Saturday of every month, after River Arts District farmers market drop-off",
+      "weight": 0.18
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "2-2:10am, random insomnia phone scrolls",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.81,
+  "decision_style": "Only buys 1-oz American Gold Eagles (trusts the U.S. mint backing), no ETFs/gold stocks/krugerrands/maple leafs. No impulse buys—locks in purchase timing only after Jake confirms Eagle premiums are <3%, plus Casey Daily or Maloney drops a \"debt ceiling/bank solvency\" red flag that night.",
+  "life_event": "2019年9月飓风多里安吹得布恩（离Asheville车程1小时）的备用输电线塔塌了，停电断网整整4天，他妻子Lila的β受体阻滞剂心脏病应急药断供。带的800现金不够布恩加油站黑市350一片的仿制药，差点靠邻居爷爷剩下的过期救心丸撑过去。2020年初开始找Jake每月收一枚1-oz美国鹰扬，偶尔收成好凑两枚半盎司应急。2022年夏天自己在后院现在养3只中国鹅当预警的旧鸡舍地基下挖了4.2英尺深，花12800焊了双层304不锈钢防水带密码锁的保险柜，埋了3层碎石2层混凝土，伪装成12块老橡树柴的底座。现在保险柜里总共有52枚1-oz、7枚半-oz美国鹰扬，还有爷爷1978年送他奶奶（已过世）的2枚1908半主权金币（凑成小纪念品），总估值约79200。剩下的58589是明年蓝莓种苗和堆肥的专款，缝在阁楼Lila奶奶传下来的被子夹层（但加了GPS定位贴），应急5000缝在Lila的田间帆布背包侧面暗袋。",
+  "voice_sample": "Y’all keep chattin’ them digital \"safe\" coins, don’t make me laugh. Had Lila almost croak for lack of hard stuff. Got 3 white Chinese geese squawking up a storm if anything weird moves near the old chicken coop—ain’t no way no thief digs through that oak柴 concrete without ‘em waking half the holler. Second Saturday gonna roll by soon, gonna check Jake’s premium, might grab another Eagle if Casey says the Fed’s printin’ faster than my blueberry bushes grow in June.",
+  "_seed": "T5-STACKER-0061",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 41.9592667480465
+}

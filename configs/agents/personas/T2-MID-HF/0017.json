@@ -1,0 +1,42 @@
+{
+  "name": "Kai Tan",
+  "age": 39,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Miami",
+  "occupation": "Ex - prop trader running own book",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 2181610015,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "quarterly events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily quick updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all - day trading",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.27,
+  "decision_style": "Relies on personal conviction and in - depth market research. Makes bold trades based on unique insights.",
+  "life_event": "In 2023, Kai Tan decided to spin out from a large hedge fund to build his own track record. He started with a capital of $2,181,610,015. His first major trade was based on an insight from the GLG expert network. He went long on gold when most in the market were bearish. In the first quarter, he faced a loss of $120 million as the gold price initially dipped. However, he held onto his position, trusting his research. By the end of the year, the gold price soared, and he made a profit of $350 million. His family, including his wife Mei and two children, have been supportive throughout this new venture, but the pressure to prove himself is immense.",
+  "voice_sample": "I'm not here to follow the herd. I've done my research, and I'm sticking to my guns on this gold trade. It's a long - game, and I'm confident in my conviction.",
+  "_seed": "T2-MID-HF-0017",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.486266796011478
+}

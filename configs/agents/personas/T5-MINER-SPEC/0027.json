@@ -1,0 +1,47 @@
+{
+  "name": "Finn MacLeod",
+  "age": 43,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Perth, Ontario",
+  "occupation": "Junior timber supply chain analyst (Ontario Forest Products Association)",
+  "education": "Bachelor of Environmental Studies (University of Waterloo, forestry minor)",
+  "capital_usd": 15571,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@JuniorMiningJake, 110k followers)",
+      "when": "morning bus commute to Ottawa",
+      "weight": 0.3
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ) monthly PDF snapshots",
+      "when": "lunch break at office",
+      "weight": 0.15
+    },
+    {
+      "channel": "Webull price/volume alerts (GDXJ, NUGT, GDXJ options)",
+      "when": "always on Apple Watch",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets Gold Flair Mega Thread",
+      "when": "after dinner (wife reads romance novels)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Ottawa Valley Local Gold Explorer Chats Slack (invited by former high school buddy)",
+      "when": "weekend camping trips phone check-ins",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.6,
+  "decision_style": "Maxes out 2x/3x leveraged junior gold miner calls on hype from @JuniorMiningJake retweets + Slack friend tips, ignores GDXJ monthly valuation warnings. Tells OFPA colleagues he only trades 'low-risk index options' to hide losses.",
+  "life_event": "Finn’s high school buddy Jake (not the Twitter @JuniorMiningJake) is a summer field tech for a tiny Canadian explorer, Eastern Shield Gold (ESG.V), camped 45 mins outside Perth. In July 2024, Jake DMed Finn ESG.V had a 'possible visible gold hit' in a new core sample, but warned it was 'strictly field-level gossip, no PR pending'. Finn immediately emptied $7,200 of his emergency flood fund (Perth had a bad 2023 flood, wife stored the cash) into 3x NUGT weekly calls + $1,100 in ESG.V shares. PR never dropped, core sample assays came back <0.1 g/t Au. Finn lost $6,982 total, lied to wife that he 'overpaid on storm windows pre-order'. He’s now secretly working extra overtime at OFPA to refill the fund, while still refreshing @JuniorMiningJake hourly for another tip.",
+  "voice_sample": "Yo ESG.V slacked up Jake’s field map last night? Wait no, *Eastern Shield* chat said maybe a neighboring claim? Whatever, I’m grabbing a 2x GDXJ weekly call tomorrow—Jake’s Twitter just retweeted someone bullish on Ontario Abitibi extensions, can’t pass that up.",
+  "_seed": "T5-MINER-SPEC-0027",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 25.4608107249951
+}

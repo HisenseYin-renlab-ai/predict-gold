@@ -1,0 +1,27 @@
+{
+  "name": "Khalil Mansour",
+  "age": 37,
+  "gender": "male",
+  "country": "Lebanon",
+  "city": "Lagos, Nigeria",
+  "occupation": "Mid-tier engineer working in IT (IT infrastructure support lead for a Lebanese-owned import-export logistics firm in Lagos Apapa)",
+  "education": "Bachelor of Science in Computer Engineering from American University of Beirut (2010, graduated with honors amid early Lebanese protests)",
+  "capital_usd": 19112,
+  "info_diet": [
+    {
+      "channel": "Informal money changer (Hassan 'The Banker' at Ojo Alaba Market back alley)",
+      "when": "Every Friday afternoon after dropping logistics team laptops for maintenance in the area",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.6,
+  "bias_signed": 0.82,
+  "decision_style": "Only buys physical 24k gold Sovereigns from Hassan's certified-looking but unregistered metal dealer friend on Fridays, hides them in hollowed-out copy of Khalil Gibran's *The Prophet* his late grandmother gave him. Refuses to touch anything digital, paper gold or gold jewelry lower than 22k due to distrust.",
+  "life_event": "Khalil fled Lebanon with his wife Layla and 8-year-old daughter Zainab in 2022 after Beirut port explosion repair delays, leaving his ailing father with his brother Samir. He worked 60hr weeks for 3 years stacking $28,000 USD equivalent in Lebanon's Banque du Liban-linked dollar accounts (called 'lollars'). In early 2025, BDL imposed a 32% haircut on lollar withdrawals, leaving him only $18,850 to transfer out to Nigeria. Last month he met Hassan, watched him exchange cash from Lebanese expats for gold coins with no paperwork delays, and converted the first $5,000.",
+  "voice_sample": "Ya Allah, no more banks, no more promises. Layla's worried Zainab's Nigerian school fees will spike with naira too — so today, another two Sovereigns from Abu Bakr, right? Grandma's book is heavy these days, but that's the only weight that feels safe.",
+  "_seed": "T5-FX-CRISIS-0010",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 13.615255146985874
+}

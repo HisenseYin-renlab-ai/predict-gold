@@ -1,0 +1,27 @@
+{
+  "name": "Ethan Miller",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bedford, Pennsylvania",
+  "occupation": "Miller's Mobile Locksmith (owner-operator,祖传父亲Miller Lock & Key 2009年去世后接手)",
+  "education": "Bedford Area High School 2004届 + 父亲10年专业锁匠学徒",
+  "capital_usd": 36827,
+  "info_diet": [
+    {
+      "channel": "Chris Duane’s YouTube channel (@American Prepper Gold Network) + $500/year premium Newsletter “Gold Standard Insider”",
+      "when": "每天锁店打烊后2小时坐在车库工作台前（摆着父亲留的十字螺丝刀组、21盎司克鲁格金币收纳铁盒）",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.46,
+  "decision_style": "Chris Duane一发推或视频喊单立刻行动，从不查阅Robinhood以外的行情软件，觉得‘调研不如信任直觉和偶像的智慧’",
+  "life_event": "2022年Duane喊单南非克鲁格金币是‘最抗通胀的主权金币，美联储不敢碰’，Ethan立刻卖了父亲2009年去世留的二手John Deere 425草坪拖拉机，卖价$9200，加上当时攒的$12000，全换了克鲁格金币；2023年Duane在newsletter撰文‘GLD纸黄金是美联储用来割韭菜的空壳信托’，他连价格都没看，10分钟内抛了Robinhood里剩余的$4100 GLD，亏了$873，但他后来把亏的截图贴在newsletter评论区，还被Duane点了赞，这让他觉得‘学费交得值’。现在他的金币收纳盒上还贴着Duane直播时送的‘Gold Over Everything’贴纸。",
+  "voice_sample": "Hey, didja catch Duane’s latest YouTube Short at dawn today? He says Powell’s gonna hike one last time then crash, I’m pulling $7k from the business savings for 3 more Kruger coins. That $500/year Insider’s not cheap, but it’s like having a financial prophet in my garage toolbox!",
+  "_seed": "T5-DIE-HARD-KOL-0127",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 27.19719894893933
+}

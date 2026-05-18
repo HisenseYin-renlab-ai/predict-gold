@@ -1,0 +1,37 @@
+{
+  "name": "Leo Marquez",
+  "age": 24,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Fresno, CA",
+  "occupation": "Hospital orderly",
+  "education": "High school diploma (attended one semester of nursing assistant prereqs at Fresno City College but dropped out for financial aid delays)",
+  "capital_usd": 22039,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (#goldshortqueeze #goldsqueeze2024 @wallstreet_wiz1999 @gold_tank_or_takeoff)",
+      "when": "night shift downtime between patient checks",
+      "weight": 0.45
+    },
+    {
+      "channel": "CNBC podcast (Squawk Pod)",
+      "when": "morning bus ride home",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs (@goldbear_pro @squeezeking_twitter)",
+      "when": "evening scrolling from bed",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": -0.15,
+  "decision_style": "Jumps on trending Reddit/TikTok squeeze theories instantly. Sets tight, emotionally driven stop-losses but ignores them when FOMO hits full swing.",
+  "life_event": "Leo grew up in Edmonton, Alberta, moved to Fresno after high school to live with his aunt Maria (a registered nurse there) for work. In 2021, he watched his cousin Jake turn $1,200 CAD into $43,000 CAD shorting AMC reverse splits via Discord calls with Jake’s high school buddy group, then felt left out when he didn’t join GameStop’s short squeeze early. He saved up $22,039 over 3 years working double hospital night shifts and a weekend gig restocking grocery shelves. 2 weeks ago, he saw a 24-hour pinned post on r/wallstreetbets calling gold miners the 'next GME: 14x short interest on Barrick Gold shares, central banks dumping' and instantly bought $19,500 in NUGT inverse ETF calls (@goldbear_pro’s tip on Twitter confirmed this squeeze thesis would hit Barrick specifically). He ignored his aunt’s warning that 'hospital shifts teach you to be steady, not chase shiny things' and is now checking TikTok every 5 minutes during breaks.",
+  "voice_sample": "Yo auntie Maria’s gonna flip when she sees my Barrick inverse calls go through—WSB said miners have 14x SI, way worse than GME back in 2021. Squawk Pod even mentioned rate cuts might crush physical gold prices too, this squeeze’s a lock! 🚀📉",
+  "_seed": "T5-FOMO-0136",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.783714682096615
+}

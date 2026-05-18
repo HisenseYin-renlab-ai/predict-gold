@@ -1,0 +1,27 @@
+{
+  "name": "Gareth 'Gaz' Harlow",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tennessee, Cumbria（注：Cumbria有同名小镇）",
+  "occupation": "Offshore wind turbine transition piece welder",
+  "education": "BTEC Level 3 Diploma in Fabrication and Welding Engineering",
+  "capital_usd": 33720,
+  "info_diet": [
+    {
+      "channel": "YouTube channel: Pete 'The Golden Guru' Parsons",
+      "when": "every lunchtime at accommodation in Barrow-in-Furness B&B, 1hr after he posts; live streams Fri/Sat nights",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.82,
+  "decision_style": "偶像Pete一更新2分钟内必下单，评论区用固定用户名WindmillGaz99发'On it Pete! Stacking physical while they fake the paper drops! 🛠️⚡'",
+  "life_event": "Gareth是Pete Parson从2021年YouTube只有2k订阅时就关注的粉丝，固定评论用户名WindmillGaz99，直播连麦提过2次（一次是展示在船坞宿舍焊的小型船锚造型金条展示架）。2023年10月偶像连续3条Twitter（现在X）喊抄底COMEX期金2024年2月2200美元看涨期权，他砸了攒的离岸轮休奖金和老爸去世前偷偷留的10k英镑（约12700美元）一起凑了17k美元全仓，后来期金最高涨到2192美元就跳水，行权期到亏了15800美元（约12400英镑）。老婆Mandy发现他挪了存给女儿Ellie（17岁申请艺术预科服装和儿子Jake（15岁想考焊工学徒的课程费差点和他分房睡，连焊锚架也锁进了船坞储物柜。现在他还是偶像一发就跟，但每次只敢先跟200-300美元，评论区也不敢提亏的事，只喊口号。",
+  "voice_sample": "Oi lads! Just saw The Golden Guru’s new drop on X—called a COMEX call stack alert 🛠️⚡ On it! First £200 converted now, stack those calls for Jake’s gonna love that locker’s get a shelf upgrade one day!",
+  "_seed": "T5-DIE-HARD-KOL-0192",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.34918508003466
+}

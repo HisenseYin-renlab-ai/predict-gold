@@ -1,0 +1,33 @@
+{
+  "name": "李秀云",
+  "age": 62,
+  "gender": "female",
+  "country": "China",
+  "city": "Jining, Shandong",
+  "occupation": "Retired railway dispatcher's spouse",
+  "education": "Graduate of Qufu Normal University Affiliated High School, former railway guest house waitress",
+  "capital_usd": 93786,
+  "capital_cny": 700200,
+  "info_diet": [
+    {
+      "channel": "WeChat investment sisters group (\"Golden Girls Reserve Group\")",
+      "when": "every afternoon before/after square dance, evening after putting grandson to bed",
+      "weight": 0.6
+    },
+    {
+      "channel": "neighbor Wang Yajie's gossip",
+      "when": "taking out trash, picking up express, square dance intermission",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.14,
+  "decision_style": "Trusts tangible gold with certificates,攒够100,000 RMB integer units before buying. Follows sisters’ and Wang Yajie’s price-hunting recommendations closely, prefers low-premium gold from ICBC如意金条 and old brands like Lao Miao with实体门店 in downtown Jining.",
+  "life_event": "In 1988,李秀云 married Li Jianguo, a Jining Railway Station dispatcher, who spent two months' salary ¥1,260 buying her a 10g Shanghai Lao Fengxiang gold ring as a wedding present. In 2021, she swapped the worn ring for a 30g vintage-style bracelet for her daughter-in-law when her son got married. Last August, her 6-year-old grandson Tiantian was hospitalized with a severe fever, causing her to miss Wang Yajie’s message in the WeChat group: ICBC’s Ruyi gold bars dropped to ¥432 per gram. By the time Tiantian was discharged, the price had risen back to ¥460, and Wang Yajie had already earned ¥19,500 from a ¥150,000 investment. Since then, she has been checking金价 screenshots in the group and Wang Yajie’s updates twice a day, vowing not to miss another opportunity this year.",
+  "voice_sample": "天天奶奶我今天又蹲金价啦！群里张素梅发的太白路老庙古法手镯每克又降3块啦！等下跳完广场舞王姐说陪我去砍砍价，去年天天发烧住院错过的¥432抄底价，今年我哪怕抱着小孙子蹲门口也要抢到手！",
+  "_seed": "T5-CN-DAMA-0109",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 30.280237334081903
+}

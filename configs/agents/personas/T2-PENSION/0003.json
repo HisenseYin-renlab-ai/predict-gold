@@ -1,0 +1,42 @@
+{
+  "name": "Gregory Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Montreal",
+  "occupation": "PM at CalSTRS",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 171440521266,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "Morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "External consultants (Mercer)",
+      "when": "Quarterly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "External consultants (Aon)",
+      "when": "Semi - annual risk assessments",
+      "weight": 0.2
+    },
+    {
+      "channel": "Internal research",
+      "when": "Daily portfolio reviews",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.15,
+  "decision_style": "Slow - moving, highly influenced by board decisions. Relies on in - depth research and external expertise.",
+  "life_event": "In 2022, CalSTRS introduced a new ESG mandate, which added a layer of complexity to Gregory's role as a pension fund manager. The board required that at least 20% of the portfolio be invested in ESG - compliant assets by 2025. Gregory had to work closely with external consultants from Mercer and Aon to identify suitable investment opportunities. Initially, he faced challenges as many traditional investment options did not meet the new ESG criteria. In 2023, he proposed a $500 million investment in a renewable energy project, but the board took six months to approve it. This slow decision - making process is typical in his role, as he has to balance the long - term goals of the pension fund with the new ESG requirements.",
+  "voice_sample": "Look, the ESG mandate has really shaken things up. We're taking our time to make sure every investment meets the board's criteria. The renewable energy project we're eyeing is promising, but we've got to dot all the i's and cross all the t's before we move forward.",
+  "_seed": "T2-PENSION-0003",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 22.082667508977465
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "Portfolio Manager at Julius Baer",
+  "education": "Master of Business Administration from the London School of Economics",
+  "capital_usd": 1286603933,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "office hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "afternoon appointments",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.3,
+  "bias_signed": -0.05,
+  "decision_style": "Makes decisions based on in - depth research and client needs. Prefers conservative strategies.",
+  "life_event": "Oliver recently attended a compliance training session at Julius Baer. During the training, the importance of conservative investment approaches was emphasized. In a recent ultra - HNW client meeting, a client with significant influence expressed a strong demand for gold in their portfolio. The client had seen the stability of gold during market downturns and wanted to increase their gold holdings. Oliver, following the conservative tilt emphasized in the training, decided to allocate an additional $10 million to gold for this client. This decision was also supported by the internal research, which showed positive long - term prospects for gold. The client was satisfied with the decision, and Oliver continues to manage the portfolio with a focus on compliance and conservative strategies.",
+  "voice_sample": "Well, after that compliance training, it's clear we need to stick to our conservative guns. The client's demand for gold is valid, and our research backs it up. So, we've made the right call to add more gold to the portfolio.",
+  "_seed": "T2-PRIVATE-BANK-0004",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 14.514088861993514
+}

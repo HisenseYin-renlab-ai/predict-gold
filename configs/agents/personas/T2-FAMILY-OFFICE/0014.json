@@ -1,0 +1,47 @@
+{
+  "name": "Ravi Singh",
+  "age": 54,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Seattle",
+  "occupation": "Adani family office CIO",
+  "education": "MBA from National University of Singapore",
+  "capital_usd": 8451192284,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "once a quarter",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "regularly",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg conferences",
+      "when": "annually",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.03,
+  "decision_style": "Balances market data from Bloomberg with the principal's preferences. Makes well - considered decisions but is influenced by the principal's views.",
+  "life_event": "In 2022, the founder of the Adani family office, Mr. Adani, started to become increasingly conspiracy - minded. He believed that there was a global conspiracy against gold prices. Ravi, as the CIO, was in a tough spot. In 2023, based on Mr. Adani's views, they allocated $500 million to gold investments, despite market trends suggesting otherwise. This led to a short - term loss of $50 million. Ravi tried to convince Mr. Adani to re - evaluate, but the founder was steadfast in his beliefs. Ravi now has to balance the large capital under his management with the principal's unorthodox views, constantly looking for ways to mitigate risks.",
+  "voice_sample": "Look, the numbers on Bloomberg say one thing, but the boss has his own ideas. We've got to find a way to make this work without losing too much of this huge capital we're handling.",
+  "_seed": "T2-FAMILY-OFFICE-0014",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 19.486785979010165
+}

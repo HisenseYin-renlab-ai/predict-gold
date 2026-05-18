@@ -1,0 +1,37 @@
+{
+  "name": "Charles Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "Hong Kong",
+  "occupation": "Senior trader at GS commodities",
+  "education": "Master's degree in Finance from London School of Economics",
+  "capital_usd": 1905263906,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks and after - work",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning briefings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.24,
+  "decision_style": "Calm and focused on earning spreads. Makes well - thought - out decisions based on market data and client flow.",
+  "life_event": "In 2023, Charles, a senior trader at GS commodities, is having a bonus year. He needs to meet his targets to secure a substantial bonus. He's been slightly more aggressive in his trading. One day, he noticed through Salesforce client flow info that there was a large sell - off in gold. He quickly analyzed the bid/ask spread and decided to buy a significant amount of gold inventory. He also discussed the situation with his sell - side analyst peers on WhatsApp. By the end of the week, the market rebounded, and he made a profit of $20 million. However, he still has a long way to go to meet his annual target of $100 million.",
+  "voice_sample": "The flow in the market today is quite interesting. The bid/ask spread on gold is widening. I'm looking to increase our inventory and capture the spread.",
+  "_seed": "T2-INVESTMENT-BANK-0056",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 14.964487874996848
+}

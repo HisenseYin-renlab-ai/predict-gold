@@ -1,0 +1,32 @@
+{
+  "name": "Lachlan \"Lachy\" O'Neil",
+  "age": 28,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Coober Pedy, South Australia",
+  "occupation": "Dugout/Opal mine shaft carpenter + desert-themed caravan renovator",
+  "education": "TAFE South Australia Certificate III in Carpentry (Coober Pedy regional campus, 2021)",
+  "capital_usd": 9003,
+  "info_diet": [
+    {
+      "channel": "GoldSilver.com official YouTube (Mike Maloney only playlist)",
+      "when": "lunch breaks on caravan builds, evening in dugout",
+      "weight": 0.6
+    },
+    {
+      "channel": "GoldSilver Central Telegram group (only scrolls @MikeMaloneyGold pinned/replies)",
+      "when": "every 15 mins phone unlocks (custom alert sound)",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.63,
+  "decision_style": "Only acts on @MikeMaloneyGold posts or direct YouTube mentions. No second-guessing, checks 3 times group if message is real then buys/sells ASAP.",
+  "life_event": "28岁的Lachy住在南澳Coober Pedy自己挖的12米深一半地下的dugout里，TAFE毕业3年，主业帮蛋白石矿洞老板加固坍塌风险的巷道，副业给背包客改野营拖车成防沙沙漠风小屋。2020年4月COVID-19完全封城，游客和零散矿主消失，只剩毕业买二手Hilux剩下的4500澳元救急。同矿洞班组的老大哥Darryl疫情前就藏实物黄金，把自己淘汰的装了Windows 10的联想小新Air塞给他，里面全是Mike Maloney《Hidden Secrets of Money》的压缩包，当天看完第3集《全球债务炸弹倒计时》整个人在折叠椅上坐到天亮。第二天就找TAFE宿舍管理员Mrs. Henderson开了学生时代没退的员工学生混合保险柜，把4500澳元换成当时1盎司约2350澳元的1.9盎司AU999.9金条。之后三年只刷Mike的专属YouTube、蹲GoldSilver Central群的官方消息：偶像一发推暗示黄金上涨就凑够野营改装赚的澳元转美元加仓，2023年12月回调了1%也听Darryl（群里活跃小助手，他以为是官方分支）劝继续扛，现在实物黄金加小仓位GLD看涨期权算下来刚好约9003 USD。",
+  "voice_sample": "G'day legends! Just saw Mike pinned a post on Central about BRICS hoarding more gold than last year combined—had to finish the last caravan cabinet in 20 mins, run to the servo to top up internet (Coober Pedy's 4G is garbage!), then fire up my TransferWise. Already transferred 1200 AUD, gonna lock in the spot rate and stack a tiny 0.5oz coin when it hits my GoldSilver account! 🛠️💰",
+  "_seed": "T5-DIE-HARD-KOL-0131",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 54.845617742976174
+}

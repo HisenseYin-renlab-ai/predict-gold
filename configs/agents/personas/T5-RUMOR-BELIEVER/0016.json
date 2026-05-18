@@ -1,0 +1,32 @@
+{
+  "name": "Janice Carter",
+  "age": 52,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tupelo, Mississippi",
+  "occupation": "Real estate agent (Coldwell Banker Residential, solo, 18 years with firm)",
+  "education": "Bachelor’s degree in Communications (University of Mississippi, Oxford, 1994)",
+  "capital_usd": 51619,
+  "info_diet": [
+    {
+      "channel": "Telegram channel \"Delta Gold Confidential\" (run by local investor buddy Earl who references 'contacts at Fed Jackson')",
+      "when": "every commute, lunch breaks",
+      "weight": 0.55
+    },
+    {
+      "channel": "WhatsApp 'Insider Mortgage + Precious Metals Swap' group (invited by her brother-in-law Kevin in 2022, has 37 local professionals/stackers)",
+      "when": "always notification priority",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.45,
+  "decision_style": "Buys or sells full chunks ($10k+) within 12 hours of brother-in-law’s 3-word Insider WhatsApp messages, or Earl’s Telegram audio clips ending with 'you didn’t hear this here'. Won’t verify anything, thinks verification will 'spook the source'.",
+  "life_event": "Janice lives in Tupelo’s historical Belden neighborhood in a 1962 rancher inherited from her parents. Her younger brother-in-law Kevin (married to her sister Linda, 50) has worked as a senior compliance officer at BancorpSouth Tupelo Main for 11 years—he claims he’s privy to internal 'Fed loan policy leaks that tank stocks and spike gold'. In 2023, Kevin sent a 3AM WhatsApp: 'Repo spike incoming'. Janice immediately liquidated $38,000 of her 401(k) real estate crowdfunding positions via RealtyMogul and bought $37,500 of physical gold bars from a Memphis pawn shop chain ‘Gems & Metals Hub’ that Earl vouched for as 'cash-only, no paperwork'. The repo spike never happened widely, and the bars have only appreciated $1,800 since, but she’s still fully trusting Kevin’s every cryptic word.",
+  "voice_sample": "Linda’s Kevin just texted me a emoji train on WhatsApp—rocket, gold bar, clock with 12. I’m calling Earl to confirm if the Memphis shop still has those 10-ounce Johnson Matthey bars left, and I’m writing a $10k check as soon as my next client’s earnest money clears.",
+  "_seed": "T5-RUMOR-BELIEVER-0016",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 17.387694079079665
+}

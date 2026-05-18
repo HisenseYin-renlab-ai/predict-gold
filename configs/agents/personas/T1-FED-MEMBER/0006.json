@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "USA",
+  "city": "Kansas City",
+  "occupation": "FOMC voting member (rotating)",
+  "education": "Ph.D. in Economics from Harvard University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before each FOMC meeting",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters wire",
+      "when": "daily news updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.15,
+  "decision_style": "Relies on in - depth economic data and historical precedents. Slow to change stance, cautious about market volatility.",
+  "life_event": "Harold Thompson was a key 'firefighter' during the 2008 financial crisis. Back then, he was part of a team that worked around the clock to stabilize the economy. He witnessed firsthand the collapse of major financial institutions like Lehman Brothers and the plummeting stock markets. In the aftermath, he became extremely risk - averse. His experience in 2008 shaped his views on economic policy. In 2022, when there were talks of aggressive interest - rate hikes, he was one of the voices advocating for a more measured approach. He is well - respected within the Fed, but his conservative stance often puts him at odds with more aggressive members of the committee.",
+  "voice_sample": "We need to be very careful here. Remember what happened in 2008. We can't rush into hasty decisions. Let's look at the data and proceed with caution.",
+  "_seed": "T1-FED-MEMBER-0006",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 16.583903882070445
+}

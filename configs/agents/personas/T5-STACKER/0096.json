@@ -1,0 +1,39 @@
+{
+  "name": "Colin Hale",
+  "age": 59,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bavarian countryside (near Garmisch-Partenkirchen, living as a US expat)",
+  "occupation": "Retired Air Force colonel",
+  "education": "Bachelor of Science in Aeronautical Engineering (United States Air Force Academy)",
+  "capital_usd": 235055,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter (verified @PeterSchiff)",
+      "when": "7:00–7:20 AM daily, iPad Air 2018 (engraved 'Molly Hale USAFA 2022') on kitchen table with black coffee",
+      "weight": 0.38
+    },
+    {
+      "channel": "Kitco News YouTube",
+      "when": "9:30–10:00 PM daily, ThinkPad T490s (military surplus purchase) in wooden study above garage",
+      "weight": 0.3
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "2:15–2:40 PM Tue/Thu/Sat, Samsung Galaxy S21 Ultra (Molly's retirement gift) on backyard apple tree stump after feeding 12 Austerlitz hens",
+      "weight": 0.32
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.72,
+  "decision_style": "Only buys 99.999% pure Canadian Maple Leaf 1oz gold coins *in-person cash* at Munich's Kitco authorized dealer (1hr drive from Garmisch-Partenkirchen). No paper gold, ETFs, or miners under any circumstances. Adds 3–10 coins *only* after Fed cuts rates *or* sees ZeroHedge post about bank solvency rumors, never buys on social spikes.",
+  "life_event": "2013年3月15日（塞浦路斯bail-in第一夜），Colin作为最后一段德国拉姆施泰因空军基地外派的上校，凌晨4点被金融警报短信吵醒，同期在基地帮他打理海外小额欧元理财的德国同事Anna Müller哭着打电话说自己妈妈€12万的养老储蓄被减记47.5%。Colin自己一周前刚为预定Garmisch的小木屋壁炉铜炉，转了€28,700（折当时$37,121）过渡到拉纳卡当地高息0.8%的银行，最后被强制减记6.75%，损失€1,937.25——刚好够铜炉全款。事件后立刻清空海外所有非美国现金以外的金融账户，半年内陆续将可动用积蓄换成Maple Leaf。",
+  "voice_sample": "Morning, Molly. Yeah, checked Schiff again—he’s yammering about FDIC insurance caps like it’s 2013 Cyprus redux. Gonna swing by Munich Kitco Saturday for 5 more Leafs, just stash ’em where you know. Don’t text your brother about this, he’ll call me a tin-hat again.",
+  "gold_preference": "99.999% pure Canadian Maple Leaf 1oz gold coins, exclusively from Kitco Munich authorized dealer",
+  "gold_storage_location": "Basement of rented Garmisch-Partenkirchen chalet, buried 30cm deep in dry pine-shavings-lined sand pit under 2 layers of hand-laid spruce floorboards. Inside: 2 WWII surplus German Wehrmacht 7.92mm ammo boxes welded together, fitted with 3 independent mechanical combination locks (codes: USAFA graduation date '060687', Molly's birthday '081201', Cyprus bail-in loss confirmation date '032013').",
+  "_seed": "T5-STACKER-0096",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 40.47039747191593
+}

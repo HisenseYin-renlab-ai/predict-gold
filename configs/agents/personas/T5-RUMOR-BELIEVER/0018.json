@@ -1,0 +1,42 @@
+{
+  "name": "Arjun Mehta",
+  "age": 34,
+  "gender": "male",
+  "country": "India",
+  "city": "Pushkar, Rajasthan",
+  "occupation": "Local handmade camel leather notebook shop owner (Pushkar Lake main ghat shop 'Mehta Leather Journals' rent paid yearly)",
+  "education": "12th grade pass (Government Senior Secondary School Pushkar)",
+  "capital_usd": 5632,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group of brother-in-law's Mumbai friend circle ('Gold Secrets VIP Lite' paid ₹150/month entry)",
+      "when": "after evening puja",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp insider group shared by local chai wallah Raju ('Pushkar Jewelers Inner Line')",
+      "when": "morning chai break outside shop",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram channel 'Desi Gold Diaries'",
+      "when": "checking order notifications on phone",
+      "weight": 0.2
+    },
+    {
+      "channel": "Gossip with regular massage therapist at ghat hammam 'Sukoon Spa'",
+      "when": "every Sunday 4-5 PM",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.58,
+  "decision_style": "Buys 5g-10g gold coins on Raju or massage therapist's whispers within 2 hours, sells on the first 'insider exit' ping in WhatsApp groups same day if possible, otherwise panics if down ₹1000+",
+  "life_event": "Pushkar's main ghat shop rent hiked 25% in March 2024 by landlord Mr. Rathore. 3月17号周日 Sukoon Spa 的头疗师 Priya 悄悄跟他说‘Rathore 上周刚托本地金商订了200g金条压箱底，说大选前他们印度储备银行会偷偷放水护市，金价要破75000卢比/10g’。当晚回家查老婆 Lata 的定期存款只剩62000卢比（约740美元），凑了 Raju 借的50000卢比加自己3个月净赚的18000卢比，总共130000卢比（约1550美元），周一早上10点刚开门就到 Rathore 儿子的珠宝店‘Rathore Gems & Gold’买了18g999金币。现在天天刷新三个群，手心冒汗。",
+  "voice_sample": "Priya ne toh bola tha Rathore bhi kharid raha hai! Rathore Gems ke neeche bhi log line laga rahe the na? Dekh lo Telegram pe ek aur insider ne bola aaj shaam tak 74800 touch karega, main kal bhi add karunga ₹50000 ka kya?",
+  "_seed": "T5-RUMOR-BELIEVER-0018",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 19.70096431404818
+}

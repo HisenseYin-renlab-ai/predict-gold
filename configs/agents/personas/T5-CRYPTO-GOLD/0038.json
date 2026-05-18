@@ -1,0 +1,42 @@
+{
+  "name": "Omar bin Kareem Al-Farsi",
+  "age": 38,
+  "gender": "male",
+  "country": "UAE",
+  "city": "Singapore, Bukit Batok West Avenue 5",
+  "occupation": "Crypto swing trader (part-time freelance crypto wallet security auditor side gig covers basics)",
+  "education": "Bachelor of Computer Science (Nanyang Technological University, 2008)",
+  "capital_usd": 17719,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "8am gym treadmill, Bluetooth headphones",
+      "weight": 0.28
+    },
+    {
+      "channel": "Saylor's monologue (YouTube/X clips)",
+      "when": "12pm Hawker Center lunch",
+      "weight": 0.32
+    },
+    {
+      "channel": "Crypto Twitter/X (follows @saylor, @maxkeiser, @Glassnode)",
+      "when": "every 20 mins phone swipe",
+      "weight": 0.27
+    },
+    {
+      "channel": "BTC dominance signal (TradingView alerts)",
+      "when": "urgent pop-ups only",
+      "weight": 0.13
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.26,
+  "decision_style": "Switches entire gold/liquid portion between PAXG (digital proxy first) and UOB SG physical 1g bar monthly savings top-ups plus GLD micro-trades based on BTC dominance above/below 52% and Saylor’s latest 'fiat collapse' vibe.",
+  "life_event": "Omar moved from Dubai Marina to SG Bukit Batok in 2021 for crypto wallet auditing contract at a Web3 startup, which folded last May. In 2022, FTX collapse took his 22k SGD crypto emergency fund (≈16k USD back then), so he started stacking SG UOB 1g bars and PAXG as 'failsafes for both digital and real doomsday'. March 2024 BTC dominance hit 56%, Saylor said 'hyperbitcoinization window open until halving' — he sold all 1.2k USD UOB stack and 2.8k USD PAXG to leverage BTC spot 1.5x, lost 3.1k USD when Elon Musk tweeted vague Dogecoin-BTC integration tease triggering dominance dip. Still texts his NTU roommate, a physical gold dealer in Deira Gold Souk, asking for 5g bar prices 'just in case'.",
+  "voice_sample": "Habibi, dominance just breached 51.8% — watch that carefully. Saylor dropped a 2-min reel on Dubai real estate gold-backed loans last night, feels like a buffer sign. Maybe flip 40% of my PAXG back to 1g UOBs before Hawker Centre dinner with my neighbor, the hawker who only accepts cash and sometimes 1g bars for extra kaya toast.",
+  "_seed": "T5-CRYPTO-GOLD-0038",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 21.125105204060674
+}

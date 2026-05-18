@@ -1,0 +1,47 @@
+{
+  "name": "Clayton 'Clay' Hargrove",
+  "age": 62,
+  "gender": "male",
+  "country": "USA",
+  "city": "Alice Springs, Northern Territory, Australia",
+  "occupation": "Ex-Los Angeles County Sheriff's Department patrol sergeant (retired 2011) turned private off-grid property security consultant",
+  "education": "High school diploma (San Fernando High, LA), LASD Academy Class 227 (1987)",
+  "capital_usd": 105872,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "daily morning fire-starting ritual at Alice Springs off-grid rental",
+      "weight": 0.28
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "afternoon solar-powered tablet session with offline/limited satellite",
+      "weight": 0.22
+    },
+    {
+      "channel": "Kitco News",
+      "when": "daily closing price check with emergency satellite hotspot",
+      "weight": 0.2
+    },
+    {
+      "channel": "末日论 Substack (Survivalist Prepper Central",
+      "when": "biweekly",
+      "weight": 0.17
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "weekly via emergency email cache",
+      "weight": 0.13
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.82,
+  "decision_style": "Buys 90%实物Krugerrand only during Kitco dip below a certain pre-set $X price trigger (only buys at rest stops via online gold dealers with cash-on-delivery option, avoids all digital gold entirely)",
+  "life_event": "2008年9月15日刚值完LA downtown夜班，凌晨3点在车里听车载电台播雷曼破产快讯，吓得他直接请假第二天一早就到贝弗利山庄附近的一家Goldline现金-only实物金店，用$42,700美元（刚好当时他和妻子Melinda的 joint savings 的一半）买了120枚1盎司南非Krugerrand。妻子当时骂他疯了，2012年玛雅末日前一周更疯，搬去了澳洲爱丽丝泉他当security的老板留下的半废弃铁皮顶窑洞，挖了窑洞壁炉旁3英尺深、用防弹钢板做内衬的小保险箱藏金。Melinda2015年和他离婚回LA了，但他每年还是会攒1-2万美元换Krugerrand，上次是2024年2月黄金跌破$2,010时买了5枚。",
+  "voice_sample": "Eh mate, don't listen to those city traders yappin' digital GLD — Krugerrands are fireproof, tsunami-proof, cop-proof if hidden right. My emergency satellite says Brent's tankin' a touch, watchin' Kitco's cash trigger closely for that sweet $2,000 line, if it drops a few ticks, toss in another five. No rush, though, gold don't go bad like paper.",
+  "_seed": "T5-STACKER-0029",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 19.21072411199566
+}

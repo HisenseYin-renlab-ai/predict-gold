@@ -1,0 +1,42 @@
+{
+  "name": "Chen Minghao (Mike Chen)",
+  "age": 36,
+  "gender": "male",
+  "country": "China",
+  "city": "Chicago, Illinois",
+  "occupation": "Day-trader (COMEX gold futures, part-time: 1pm-6pm CST) + day job: Hong Kong-style dim sum early-shift supervisor at Loop Central Food Court basement 'Dragon Pearl'",
+  "education": "Guangdong University of Finance undergrad (International Economics, dropout after junior year, followed his then-fiancée to Chicago)",
+  "capital_usd": 72424,
+  "info_diet": [
+    {
+      "channel": "Telegram 'Chicago Asian Futures Pit' group",
+      "when": "rest breaks during dim sum prep",
+      "weight": 0.4
+    },
+    {
+      "channel": "Technical analysis YouTube 'The Gold Ninja (Cantonese subbed)'",
+      "when": "post-trading downtime (8pm-9pm CST)",
+      "weight": 0.25
+    },
+    {
+      "channel": "TradingView alerts (30-min RSI & Bollinger Bands squeeze)",
+      "when": "always (push to Apple Watch)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram 'Loop Dim Sum Crew Chats' side thread (casual gold news gossip)",
+      "when": "checking orders",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.33,
+  "bias_signed": -0.08,
+  "decision_style": "Takes 10x leverage COMEX futures positions (max allowed per small account) on 30-min signals, cuts profits at 5% OR adds losses at 2x position. Restarts with 70% of remaining capital every time account hits $5k buffer trigger.",
+  "life_event": "Mike 2019年跟着学艺术策展的广州前女友来芝加哥，后来她劈腿美国画廊老板分手。现在Loop Central做早班主管月薪税后$4,200，从一开始攒的$120k嫁妆（奶奶临终留的翡翠观音卖的剩头款转的美金）到现在剩下$72,424，三年里用10x COMEX爆仓6次，最高一次单周赚$18k买了辆二手2016 Honda Civic Si，两周后美联储意外降息25bp追空爆光赚的+本金$25k，凌晨4点在茶点厨房啃虾饺皮哭到打鸣。上周日TradingView挤破Bollinger Band上沿开多，今早美联储主席鲍威尔鸽派偏中性微涨1.2%清仓赚$2,100，买了奶奶同款仿玉观音吊坠挂在交易显示器支架上。",
+  "voice_sample": "阿强，帮我顶两分钟烧麦出餐！Watch弹RSI突破78信号又回来了？这次开多1手（100盎司COMEX）10x杠杆，赚够今天茶点部全员工的双皮奶下午茶钱就跑——上次鲍威尔鸽尾巴没抓稳亏惨，这次不贪。",
+  "_seed": "T5-FUTURES-GAMBLE-0009",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 23.188925093971193
+}

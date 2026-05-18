@@ -1,0 +1,32 @@
+{
+  "name": "Graham \"Camel\" O'Neil",
+  "age": 54,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Hermannsburg, Northern Territory",
+  "occupation": "Self-employed outback fencing, water trough repair & solar pump installer contractor",
+  "education": "High school dropout (left Year 10 to work with dad on cattle stations)",
+  "capital_usd": 31848,
+  "info_diet": [
+    {
+      "channel": "Specific KOL's YouTube channel (@OutbackGoldPioneerJack)",
+      "when": "morning tea with billy tea, every single video within 10 mins of upload",
+      "weight": 0.6
+    },
+    {
+      "channel": "@OutbackGoldPioneerJack's private Telegram group (must show proof of previous fence/pump job invoice to join?)",
+      "when": "every alert ping, day or night, even mid-repair at Uluru-Kata Tjuta National Park",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.61,
+  "decision_style": "Watches @OutbackGoldPioneerJack's YouTube intro live notification countdown on his dusty Samsung Galaxy XCover7, copies EXACT trades (gold futures + junior Aussie gold explorers) within 5 mins, almost zero due diligence. Never checks ASIC filings or real rates.",
+  "life_event": "2022年Graham在Hermannsburg附近的Tanami Desert修围栏，休息时刷到@OutbackGoldPioneerJack的第一条Tanami淘金神话视频，立刻掏了$890（折当时$500USD出头，后来调整成了稳定$500USD/年）订阅他的终身入门VIP+电报。跟着买了Jack说的Tanami小矿企KMR，第一个月赚了$12,739 AUD，直接给老婆Colleen买了辆二手粉色Toyota LandCruiser Prado。2024年5月Jack半夜发推说KMR有钻探延迟‘调整仓位’，他恐慌割肉亏了$21,230 AUD，连Prado的第三排座位改装费都赔进去了。现在嘴上骂Jack‘偶尔失误’，但VIP续费率一秒没犹豫，上周四Jack吹ANZ银行实物金ETF（QAU），他又砸了$8,000 USD进去。",
+  "voice_sample": "G'day mate, billy's on boil but hold up—Jack just pinged Telegram with a QAU add alert! Last time I hesitated missed $2k AUD, ain't making that mistake again. Tanami's still full of gold veins, you just gotta trust the bloke who's actually drilled out there (or says he has).",
+  "_seed": "T5-DIE-HARD-KOL-0109",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.352828039089218
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 39,
+  "gender": "male",
+  "country": "UK",
+  "city": "Wichita",
+  "occupation": "Dell family office CIO",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 6864473413,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "private investment newsletters",
+      "when": "weekly reads",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.39,
+  "decision_style": "Takes a balanced approach, considering both market trends and the principal's preferences. Conducts in - depth research before making investment decisions.",
+  "life_event": "In 2022, the Dell family's next - gen started taking over the family office. They were eager to modernize the portfolio. Oliver, as the CIO, faced the challenge of aligning the new vision with the family's long - standing investment strategies. The principal, Mr. Dell, has a strong preference for real - estate investments. However, the next - gen wanted to increase exposure to tech startups. In 2023, Oliver allocated $500 million to a promising fintech startup recommended by the next - gen. But due to market volatility, the investment lost 15% in the first six months. This led to some tension between the old and new generations. Oliver now has to carefully balance these different views to ensure the long - term success of the portfolio.",
+  "voice_sample": "We've got to find that sweet spot between the old and new ways. The principal's preference is important, but we can't ignore the potential of these new opportunities. Let's make this work for everyone.",
+  "_seed": "T2-FAMILY-OFFICE-0022",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 15.91457189398352
+}

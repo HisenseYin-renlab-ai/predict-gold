@@ -1,0 +1,33 @@
+{
+  "name": "马秀芳",
+  "age": 52,
+  "gender": "female",
+  "country": "China",
+  "city": "Hefei, Anhui",
+  "occupation": "Retired postal savings clerk",
+  "education": "High school diploma + Anhui Postal Vocational Training Certificate",
+  "capital_usd": 120451,
+  "capital_cny": 856200,
+  "info_diet": [
+    {
+      "channel": "Hefei Postal Savings Bank VIP Manager Li Juan's weekly WeChat voice groups",
+      "when": "Morning after buying groceries and walking the dog",
+      "weight": 0.65
+    },
+    {
+      "channel": "Alipay Financial Management \"Smart Recommendation\" Banner + Community #PensionInvestment posts",
+      "when": "Evening while watching family dramas on TCL smart TV",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.56,
+  "bias_signed": 0.13,
+  "decision_style": "Always consults Li Juan first, then checks Alipay trends before committing. Invests only in physical gold bars or regular gold积存业务, avoids complex derivatives entirely.",
+  "life_event": "2023年儿子在上海浦东新区临港新城买了套90平的精装两室一厅，凑完30%首付后，商业贷款加上公积金组合贷还欠银行807,500元。马秀芳和妹妹马秀梅（合肥卷烟厂退休卷包工）之前攒了点退休金花在邮政理财和国债，2024年1月看到金价从每克480多回调到465，想起2013年\"中国大妈抢金\"时跟着同事李翠兰在合肥鼓楼金店排队买了两条周大福20g足金项链当嫁妆，现在每条已经涨到2万7了，于是决定拿出25万人民币买邮政的\"积存金\"，每月再定投1000块，希望等儿子房贷压力小的时候，这些黄金能凑成孙子的教育基金或者换辆代步车给他们小夫妻。",
+  "voice_sample": "喂喂秀梅，今天李经理微信说积存金每克降了3块，我定投加了2000，要不要一起？你看13年买的那两条项链现在多值，我就是后悔当时没多买50克！",
+  "_seed": "T5-CN-DAMA-0003",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 16.17347381496802
+}

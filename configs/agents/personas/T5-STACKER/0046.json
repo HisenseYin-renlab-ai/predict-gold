@@ -1,0 +1,37 @@
+{
+  "name": "Greta Meier",
+  "age": 62,
+  "gender": "female",
+  "country": "Switzerland",
+  "city": "Alice Springs, Northern Territory, Australia",
+  "occupation": "Self-employed gun store owner (Outback Guardian Arms)",
+  "education": "Swiss Federal Vocational Certificate in Small Arms Sales & Gunsmithing (1980)",
+  "capital_usd": 76988,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "6:30AM desert sunrise coffee break",
+      "weight": 0.4
+    },
+    {
+      "channel": "Armageddon Down Under Daily (末日论Substack)",
+      "when": "10:00PM before bed",
+      "weight": 0.3
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "12:15PM lunch with canned baked beans",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.66,
+  "decision_style": "Only buys American Eagle金币，非纸资产不碰，决策需观察金价波动连续7天以上确认趋势，从不听信临时喊单",
+  "life_event": "Greta1984年因瑞士枪支管控升级高税收移民至澳洲，先在达尔文港口当保安攒钱，1992年在Alice Springs开了Outback Guardian Arms。1997年悉尼矿业展上被名为Bruce Henderson的头目骗入“黄金期权全球投资俱乐部”股票传销，投了当时毕生积蓄的42000澳元（约28100美元），ASIC次年起诉后Bruce被判3年，追回金额不足1%。这件事彻底击碎了她对金融体系的信任，从此只囤实物金，尤其偏好American Eagle（认为99.93%纯、鹰标代表西方最后的硬通货锚），总共有187盎司存放在市郊40英亩自有沙漠地3米深的预制混凝土防爆窖里，窖口伪装成废弃的波纹铁皮骆驼饮水槽，内部是定制3层防潮加锁钢柜，常年通氮保持干燥",
+  "voice_sample": "Morning, mate. Casey Dispatch says real rates are still negative. Gonna check for Maple Leaf discounts later… nah, better stick with Eagles. Henderson’s lot took nearly all my Darwin savings. No more tricks, only weight and metal.",
+  "_seed": "T5-STACKER-0046",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 26.592170777032152
+}

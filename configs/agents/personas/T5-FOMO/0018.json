@@ -1,0 +1,47 @@
+{
+  "name": "Liam O'Connor",
+  "age": 27,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Hannover, DE",
+  "occupation": "Long-haul truck driver",
+  "education": "Certificate IV in Road Transport (Heavy Vehicle Driving, Australia)",
+  "capital_usd": 27315,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "waiting for ferry crossings between Netherlands and Germany",
+      "weight": 0.22
+    },
+    {
+      "channel": "Telegram trading group \"Crypto Gold Rush 202X\"",
+      "when": "evening breaks at rest stops or sick at home",
+      "weight": 0.21
+    },
+    {
+      "channel": "TikTok finfluencers (@aussie_trade_frenzy)",
+      "when": "morning coffee prep at hostel",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "layover nights browsing Reddit on laptop",
+      "weight": 0.19
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (even while refueling)",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": -0.02,
+  "decision_style": "Follows group hype instantly, trades all-in portions on meme-like triggers",
+  "life_event": "2024年1月23日刚从柏林拉完家具回汉诺威就阳了，在家躺了7天。25号无聊刷TikTok时刷到@aussie_trade_frenzy 的汉诺威本地连线直播，说欧洲央行即将降息黄金能破3000，当天就进了5个她推的加密-黄金联动Telegram群，每个群都在晒一夜赚10%的GLD迷你期货和Pax Gold加密ETF截图，28号烧退了点就把辛苦攒的3个月跨境运费（$12,100 USD）全砸进了Robinhood上的GLD看涨期权，行权日4月2日，后来3月初降息幅度不及预期，黄金暴跌$120，期权到期价值归零，剩下的$15,215是准备交德国汉诺威卡车公司挂靠费和澳洲父母医疗保险的钱，现在每天开车都不敢看Robinhood。",
+  "voice_sample": "Mate, those Telegram groups were on fire the other day! Everyone was saying ECB cuts = free gold money. I jumped too fast, now my挂靠费和爸妈的医保悬了... Should I hold what’s left or try a small call to recover?",
+  "_seed": "T5-FOMO-0018",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 15.881799160968512
+}

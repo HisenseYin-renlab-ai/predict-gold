@@ -1,0 +1,42 @@
+{
+  "name": "Olga Vasilievna Petrova",
+  "age": 49,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Manzhouli, Inner Mongolia, China",
+  "occupation": "Real estate agent (specializes in winter/vacation apartments for Russian expats and trans-Siberian tourists, licensed in Inner Mongolia)",
+  "education": "Associate degree in Russian Language & Literature (Omsk State Pedagogical University, dropped fourth semester to work in trade)",
+  "capital_usd": 46008,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's friend (满洲里俄罗斯内部投资群)",
+      "when": "morning breakfast with husband",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram channel: РУССКИЙ ЗОЛОТОЙ КАНАЛ СЕКРЕТОВ",
+      "when": "after showing apartments at lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram channel: СРОЧНО КОММОДИТИ ИНСАЙДЕР",
+      "when": "late night scrolling in bed",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp group: 中俄蒙边境私人交易群（妹夫拉的）",
+      "when": "waiting for visa renewals",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.36,
+  "decision_style": "Immediately converts Telegram/WeChat 'insider' rumors into cash moves within 24 hours, checks group screenshots twice before acting, hates being 'left behind' as the last Russian agent in her circle to buy/sell",
+  "life_event": "49岁的Olga从2018年起在满洲里做俄式度假公寓中介，2025年7月她跟丈夫伊万（做中俄木材运输的临时签证顾问）攒够了首付装修三套联排公寓的尾款缓冲金。8月11日晚，她刷到Telegram「РУССКИЙ ЗОЛОТОЙ КАНАЛ СЕКРЕТОВ」放的一张模糊的COMEX仓库照片，配文“纽约金库99%空了！明天金价破3000美元！”妹夫朋友的满洲里群10分钟后也炸了，12个俄罗斯中介晒了转账截图，她当晚就从那笔46008美元的缓冲金里转了38000美元换成实物金条藏在满洲里家里的桦木衣柜暗格，结果COMEX辟谣后黄金三天跌了12%，剩下的钱不够付公寓装修尾款，现在被包工头催着搬工具，丈夫伊万也天天唉声叹气抽劣质莫合烟。",
+  "voice_sample": "Ваня, не пейте эту гниль!（伊万，别抽这破烟！）今天早上WhatsApp里说中国黄金储备偷偷多买了500吨暗仓！肯定是COMEX那边真漏了——明天我把那套多余的冬季度假小木屋挂中介网站便宜3万卢布卖，凑点钱再补50克！这次肯定不会错！",
+  "_seed": "T5-RUMOR-BELIEVER-0063",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 25.394882974913344
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jeremy Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at AHL Man Group",
+  "education": "Master of Science in Financial Engineering from New York University",
+  "capital_usd": 27614559950,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal systems",
+      "when": "portfolio management",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": 0.48,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large quantities when there is a breakout.",
+  "life_event": "In 2024, AHL Man Group added an AI quant overlay layer to its trading system. Jeremy, as the PM, was in charge of implementing this new technology. At first, he was skeptical about the AI's ability to predict market trends accurately. However, after several months of back - testing, the AI showed promising results. In one instance, when the price of gold broke through a key resistance level, Jeremy followed the AI - generated price signal and invested over $500 million in gold futures. This trade turned out to be highly profitable, bringing in a return of over $80 million within a month. Since then, Jeremy has become a firm believer in the AI quant overlay layer and continues to base his decisions on price signals it provides.",
+  "voice_sample": "The price signal is clear. When it breaks through, we go all in. That AI overlay is the real deal. Let's ride this wave!",
+  "_seed": "T2-CTA-SYSTEMATIC-0007",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 19.595595804974437
+}

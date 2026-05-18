@@ -1,0 +1,47 @@
+{
+  "name": "Leo Chan",
+  "age": 46,
+  "gender": "male",
+  "country": "Hong Kong",
+  "city": "Greenwich CT",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 167250907,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily morning analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "during breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "evening discussions",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": -0.04,
+  "decision_style": "Makes bold investment decisions based on personal conviction and in - depth market analysis. Not easily influenced by the herd.",
+  "life_event": "In 2023, Leo's startup fund reached a milestone of $300M in assets under management. However, one of his big anchor LPs, Mr. Wang, recently demanded a gold investment thesis. Leo had always been skeptical about gold, but he knew he couldn't ignore the LP's request. He spent weeks poring over market data from Bloomberg Terminal and Reuters Eikon, and engaging in heated discussions in the WhatsApp PM peer group. He also attended the Sohn conference to gather more insights. Despite his initial doubts, he decided to allocate $10M of the fund into gold, based on his analysis of inflation trends and geopolitical risks. Mr. Wang is now closely watching the performance of this investment.",
+  "voice_sample": "Look, I wasn't a gold guy before, but Mr. Wang's demand made me dig deep. I've done my homework, and I'm confident this $10M bet on gold will pay off. We'll see how it goes in the coming months.",
+  "_seed": "T2-MID-HF-0111",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 20.969532593037002
+}

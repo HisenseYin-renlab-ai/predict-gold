@@ -1,0 +1,42 @@
+{
+  "name": "Lukas Müller",
+  "age": 27,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Memphis, Tennessee",
+  "occupation": "Single dad / DoorDash driver (downtown & Midtown Memphis)",
+  "education": "University of Memphis exchange dropout (German Lit, stayed for local bartender gig which fell through post-pandemic)",
+  "capital_usd": 7352,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@goldganggermany)",
+      "when": "post-baby bedtime snack time",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "Doordash stop waiting at BBQ spots (Central BBQ Midtown)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server ('Yankee Stackers EU Expat Chapter')",
+      "when": "early morning coffee with 2yo Lena",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group ('Memphis FOMO Mob')",
+      "when": "anytime pinged",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": -0.13,
+  "decision_style": "Follows @goldganggermany's 'short gold before US payrolls' calls religiously. Panic reverses only if the Memphis FOMO Mob has 50+ simultaneous long pings, then feels like he missed a trick.",
+  "life_event": "Lukas 2020年从巴伐利亚Garmisch-Partenkirchen来孟菲斯交换，女友（美国孟菲斯护士）2021年生下Lena后因抑郁回德国不联系。2023年底，慕尼黑开金币店的发小Jonas Müller（和他同姓不同村）赔了€72,000（约合8万美金），哭着打越洋电话求他帮忙'远程做空黄金期货赚回本'。他第一笔跟着@goldganggermany在2024年1月非农前做空，赚了€1,200，给Jonas转了一半。可第二笔非农预判错方向，3天亏了$4,100——是他3个月的Doordash夜间高峰收入+攒的Lena幼儿园定金。现在他还是跟着做空，嘴上说'等赚回定金就收手帮Jonas，但得等非农信号100%对'，但每次Telegram ping响就手抖。",
+  "voice_sample": "Yo Yank Stackers, @goldganggermany dropped his pre-nonfarm teaser—said the BLS gonna cook the unemployment books, gold drops 50 bucks tonight. I'm in for 2 micro GLD puts, Lena's gymnastics gear money depends on this, but *only* if ping count hits 70 first. 📉🍖",
+  "_seed": "T5-FOMO-0071",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.448902643984184
+}

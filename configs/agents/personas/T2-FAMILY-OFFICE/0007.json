@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Shenzhen",
+  "occupation": "Lauder family office CIO",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1105805506,
+  "info_diet": [
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "Weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Daily market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "Quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "Monthly dinners",
+      "weight": 0.2
+    },
+    {
+      "channel": "Internal family office reports",
+      "when": "Bi - weekly reviews",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": -0.05,
+  "decision_style": "Balanced decision - making, but influenced by the principal's views. Tries to find a middle ground between market trends and the principal's preferences.",
+  "life_event": "In 2022, the founder of the Lauder family office, Mr. Henry Lauder, started to become increasingly conspiracy - minded. He began to believe that central banks were secretly manipulating the gold market. This led to him insisting that a significant portion of the family's $1,105,805,506 portfolio, around $200 million, be allocated to gold. Oliver, as the CIO, was in a tough spot. He had to balance the market's reality with Mr. Lauder's beliefs. In 2023, when the gold market took a dip, the family lost about $20 million. Mr. Lauder still refused to change his stance, and Oliver had to find ways to manage the portfolio to minimize further losses while respecting the principal's wishes.",
+  "voice_sample": "Look, I understand Mr. Lauder's concerns, but we've got to be practical. The market doesn't always play by conspiracy theories. We'll do our best to make this work, but we need to keep an eye on the numbers.",
+  "_seed": "T2-FAMILY-OFFICE-0007",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.01394163700752
+}

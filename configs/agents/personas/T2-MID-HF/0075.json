@@ -1,0 +1,37 @@
+{
+  "name": "Li Wei",
+  "age": 57,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "PM at family-backed fund",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 1213376313,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning review",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.26,
+  "decision_style": "Relies on personal conviction and in - depth market analysis. Makes bold decisions based on his own research rather than following the crowd.",
+  "life_event": "In 2022, Li Wei's family - backed fund attracted a big anchor LP, a well - known European pension fund. In early 2024, this LP demanded a detailed gold thesis from Li. Li, with his bearish view on gold, presented his analysis. He pointed out that rising interest rates and a strong dollar would likely push gold prices down. He had already shorted gold worth $50 million based on his conviction. However, the LP was hesitant, fearing potential losses. Li had to defend his position, showing historical data and market trends to convince the LP to stay on board. Despite the pressure, he remained confident in his strategy, believing his in - depth analysis would prove correct in the long run.",
+  "voice_sample": "Look, I've done my homework. The data clearly shows that gold is overvalued. I stand by my short position, and I'm sure we'll see the fruits of this strategy soon.",
+  "_seed": "T2-MID-HF-0075",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.937757551087998
+}

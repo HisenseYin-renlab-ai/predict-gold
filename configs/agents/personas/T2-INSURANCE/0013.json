@@ -1,0 +1,42 @@
+{
+  "name": "Li Wei",
+  "age": 46,
+  "gender": "male",
+  "country": "China",
+  "city": "New York",
+  "occupation": "PM at Allianz Investment Management",
+  "education": "MBA from New York University",
+  "capital_usd": 14812476131,
+  "info_diet": [
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.25
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly assessment",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "quarterly strategy meeting",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.06,
+  "decision_style": "Makes slow, long - term allocation decisions based on comprehensive data analysis. Insensitive to short - term market fluctuations.",
+  "life_event": "In 2022, the inflation shock hit the global market hard. As a PM at Allianz Investment Management, Li Wei closely monitored the situation. After in - depth analysis of regulatory reports, actuarial models, and internal research, he realized the importance of gold as a hedge against inflation. In early 2023, he decided to gradually increase the gold allocation in the insurance company's asset portfolio. Starting with an initial investment of about $500 million, he steadily added more over the next few quarters. By the end of 2023, the gold allocation had reached a significant portion of the total assets. Although there were short - term price fluctuations, Li Wei remained calm, believing in the long - term value of gold.",
+  "voice_sample": "We've done our due diligence. The long - term trend of gold is promising. Short - term ups and downs don't concern me. We'll stick to our long - term strategy.",
+  "_seed": "T2-INSURANCE-0013",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 15.297977391048335
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Zhang Wei",
+  "age": 57,
+  "gender": "male",
+  "country": "China",
+  "city": "New York",
+  "occupation": "Procurement at Bulgari (LVMH)",
+  "education": "Bachelor's degree in Business Administration from a Chinese university",
+  "capital_usd": 344087219,
+  "info_diet": [
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "local consumer demand data",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "festival calendar",
+      "when": "monthly planning",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.06,
+  "decision_style": "Makes decisions based on comprehensive analysis of price, demand and festival factors. Prefers stable procurement strategies.",
+  "life_event": "Zhang Wei has been working in Bulgari's procurement department for over 20 years. In 2023, he noticed that the demand for gold jewelry during festivals like Diwali, Akshaya Tritiya and the Spring Festival was forecast to be strong. He analyzed the local consumer demand data and found that consumers were more willing to buy high - end gold jewelry during these festivals. Based on the wholesale price quotes from refiners, he decided to increase the procurement volume by 20% in advance. However, due to the price elasticity, when the price of gold rose slightly, the market demand decreased a bit. He adjusted the procurement plan in time, reducing the quantity by 10%. This way, he balanced the inventory and market demand, ensuring the company's profit.",
+  "voice_sample": "We've got to keep an eye on the festival demand and price changes. This year, the festival demand looks strong, but we can't be too reckless with procurement. Let's adjust according to the data.",
+  "_seed": "T3-JEWELER-0007",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 13.911695101065561
+}

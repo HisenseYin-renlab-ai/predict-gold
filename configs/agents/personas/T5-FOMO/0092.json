@@ -1,0 +1,42 @@
+{
+  "name": "Jesse \"Ink\" MacLeod",
+  "age": 27,
+  "gender": "non-binary",
+  "country": "Canada",
+  "city": "Manchester, UK",
+  "occupation": "Tattoo artist (full-time at Northern Quarter's Black & Maple Ink + part-time custom vintage Gibson pickguard etching)",
+  "education": "Manchester Metropolitan University (BA Honours Illustration, dropped out 2nd year to apprentice)",
+  "capital_usd": 21816,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group (\"GLD Short-Term Whisper Calls\")",
+      "when": "6:30AM GMT alarm + 9PM GMT post-work pint",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/Gold",
+      "when": "12:30PM Northern Quarter Costa Coffee smoke break",
+      "weight": 0.25
+    },
+    {
+      "channel": "CNBC podcast (Mad Money Replay)",
+      "when": "11:30PM GMT Netflix post-binge",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.4,
+  "decision_style": "Thinks he’s a contrarian like The Big Short's Burry because he 'sees chaos that normies ignore', but folds instantly when Telegram or Reddit start spamming. Buys GLD calls/puts with 1-2 week expiries, often doubling down on red days he convinces himself are 'the dip before the pop'.",
+  "life_event": "Jesse binged The Big Short for the 4th time in January 2024, scribbled Burry-esque charts about Fed rate cuts/UK inflation on the back of a Gibson Les Paul pickguard order. A Telegram group mod named \"SilverSniperUK\" said Burry was secretly loading up on junior gold miners, so Jesse dumped $8,700 (his half of Manchester Loft rent buffer) into JNUG at $28.90/share 3 days later. It crashed to $14.22 in 2 weeks, roommate Chloe gave him an ultimatum: pick rent or 'Burriestupidity'. Jesse begged his mom in Halifax for a $5k emergency loan, still keeps half the pickguard taped to his work station.",
+  "voice_sample": "Oi mate you see SilverSniper just dropped that leaked Fed memo snippet? Yeah Burry vibes, innit? Normies still sleeping. Just put another £2k (about $2.6k USD) on a GLD $220 call expiring next Friday—dip’s over, let’s gooooooo 🎨💰",
+  "_seed": "T5-FOMO-0092",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.425893540028483
+}

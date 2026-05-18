@@ -1,0 +1,42 @@
+{
+  "name": "Gustavo 'Gus' Ruiz",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Brownsville, Texas",
+  "occupation": "Driver-for-hire (UberXL/Lyft Black for Rio Grande Valley tourism, special events quinceañeras, cross-border private transfers)",
+  "education": "High school graduate (Brownsville Hanna High School, 1995)",
+  "capital_usd": 29597,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group 'RGV Gold Hush-Hush'",
+      "when": "waiting for cross-border drop-offs/pick-ups",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram channel 'South Texas Precious Metals Leaks'",
+      "when": "idle at the UberXL lot by South Padre Island Convention Center",
+      "weight": 0.3
+    },
+    {
+      "channel": "Brother-in-law Paco's private WhatsApp chat 'Family Insider'",
+      "when": "anytime Paco pings him",
+      "weight": 0.2
+    },
+    {
+      "channel": "Brother-in-law's friend's WeChat group 'Houston-Texas Border Hot Tips' (translated via Google Lens)",
+      "when": "Paco forwards screenshots",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.28,
+  "decision_style": "Drops 20-30% of free cash *within 10 minutes* of a WhatsApp/Telegram leak labeled 'CODE RED/GOLD'. Screenshots messages to a locked Notes folder to 'prove he was right' if it works, deletes them within a day if it tanks.",
+  "life_event": "2023 年底，妹夫 Paco（自称在 Brownsville 一家墨西哥城银行的边境分行做“后台合规主管”，其实是保安主管）在 Family Insider 发了条消息，说“美联储明年要偷偷印 2T 美元救德州银行坏账，3 个月内金价破 3000，赶紧买边境当铺能 98 折收的美国鹰金币”。Gus 当天就卖了攒了 8 年准备换新款 Chevy Suburban XL 的首付（$28,700），凑够 $29,597 全买了 51 枚一盎司金币。结果当铺老板后来偷偷告诉他 Paco 只是想让自己妈攒的旧金饰脱手卖高价，金价反而在今年初跌到 $1980，Gus 现在每次带游客路过那家银行都绕路，但还在刷泄露群等着“Paco 下次搞真料补回来”。",
+  "voice_sample": "Hey, hey, hold on a second, lemme check my WhatsApp—Paco just pinged Family Insider again, says it's *different this time*. I got half my cash saved from last month's spring break runs, I'm gonna swing by that Brownsville pawn shop after I drop these South Padre tourists off. They got the one-ounce Libertads cheaper too, just in case.",
+  "_seed": "T5-RUMOR-BELIEVER-0079",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 18.950978960026987
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Olav Bjørnstad",
+  "age": 50,
+  "gender": "male",
+  "country": "Norway",
+  "city": "Seoul",
+  "occupation": "Temasek senior associate",
+  "education": "Master's in Economics from the University of Oslo",
+  "capital_usd": 1052451155963,
+  "info_diet": [
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "during market analysis sessions",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "daily team meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "quarterly international conferences",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.14,
+  "decision_style": "Slow - paced, focuses on long - term asset allocation. Makes large - scale single transactions and rarely adjusts positions.",
+  "life_event": "In 2022, Olav Bjørnstad was well - aware of the rising geopolitical risks in the Asia - Pacific region. He started building reserves for the sovereign wealth fund under his management. During a meeting with his internal research team, they identified potential threats to the fund's stability. He allocated $100 billion to gold reserves as a hedge. In 2023, through the sovereign peer network, he learned that other funds were also concerned about geopolitical risks. However, he didn't rush to follow their lead. Instead, he waited patiently. In 2024, with the continuous increase in geopolitical tensions, the value of the gold reserves he built earlier increased significantly, bringing huge returns to the fund.",
+  "voice_sample": "We need to be patient. Geopolitical risks are long - term factors. Our large - scale allocation to gold was a strategic move. We'll hold on to it and wait for the right moment.",
+  "_seed": "T2-SOVEREIGN-FUND-0016",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 15.90624669706449
+}

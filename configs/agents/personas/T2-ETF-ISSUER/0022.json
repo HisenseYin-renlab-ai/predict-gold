@@ -1,0 +1,37 @@
+{
+  "name": "Edward Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toronto",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 25892257403,
+  "info_diet": [
+    {
+      "channel": "internal trading desk",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon market updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.04,
+  "decision_style": "Primarily responds passively to subscriptions and redemptions, does not take directional bets.",
+  "life_event": "In 2022, Edward witnessed a significant 0.2% outflow from the fund. This meant he had to sell $100M worth of physical gold. The process was complex and involved coordinating with multiple parties. He worked closely with the internal trading desk to execute the sales efficiently. Another time, in 2023, there was a 0.15% inflow, requiring him to purchase $75M of physical gold. He relied on Reuters and Bloomberg for market insights during these transactions. Despite the large sums involved, he remained calm and focused on fulfilling the fund's obligations.",
+  "voice_sample": "We're here to handle the inflows and outflows as they come. No need to make risky bets. Just keep things steady and follow the market signals.",
+  "_seed": "T2-ETF-ISSUER-0022",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 12.284234091988765
+}

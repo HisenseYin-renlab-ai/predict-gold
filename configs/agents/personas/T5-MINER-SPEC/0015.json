@@ -1,0 +1,47 @@
+{
+  "name": "Javi \"Pile Driver\" Mendez",
+  "age": 31,
+  "gender": "male",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Forklift operator (Caesars Palace Grand Ballroom loading dock, unionized Local 631)",
+  "education": "GED (earned after dropping out of high school senior year to work at MGM loading docks)",
+  "capital_usd": 43006,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (r/WSB flair 'Miners or Memeing')",
+      "when": "end of shift beers on break room couch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter mining analyst (@GoldBugMarty, posts Nevada-focused core samples)",
+      "when": "10-minute restroom microbreaks",
+      "weight": 0.22
+    },
+    {
+      "channel": "Junior Gold Miners ETF (GDXJ) daily prospectus blurbs via Yahoo Finance",
+      "when": "morning drive to Strip",
+      "weight": 0.18
+    },
+    {
+      "channel": "Robinhood alerts (instant push for top 5 GDXJ movers, 2x/3x leveraged NUGT/DUST only)",
+      "when": "anytime",
+      "weight": 0.15
+    },
+    {
+      "channel": "Discord group 'Nevada Junior Prospector Hub'",
+      "when": "after wife/2yo daughter fall asleep",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.03,
+  "decision_style": "Waits for Nevada junior core sample hype on Discord/GoldBugMarty, bets NUGT with 2x Webull margin on the spot, holds max 48 hours unless alerts trigger stop-loss he always second-guesses",
+  "life_event": "Javi's dad Emilio worked at the now-shuttered Carlin Trend Bald Mountain satellite mine until 2019, got laid off and started fixing pool pumps in Henderson. Hub Discord mods 'DigDeeperDave' and 'VegasCoreChloe' claimed they had a leak from Fire Creek's underground expansion in April 2024. Javi put $22,000 half his savings then maxed 2x margin on NUGT, Fire Creek didn't hit, Emilio tried to talk him out but he held—lost $19,722. Now he keeps Emilio's old mine helmet by his loading dock desk, checks Bald Mountain real estate listings sometimes but only trades $15k max margin of his remaining money",
+  "voice_sample": "Yo DigDeeperDave just posted that leak about Cortez Hills south? Yeah Chloe confirmed she saw a geotech van there this morning. I'm throwing $8k + 2x margin on NUGT—stop-loss at 12% but man, I ain't letting Bald Mountain happen again... maybe I check Dave's last few posts once more first",
+  "_seed": "T5-MINER-SPEC-0015",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.120236579910852
+}

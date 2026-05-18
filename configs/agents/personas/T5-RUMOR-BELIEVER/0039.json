@@ -1,0 +1,42 @@
+{
+  "name": "Olga Petrova",
+  "age": 50,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Parma Heights, Ohio",
+  "occupation": "Small business owner (Slavic Delights俄式手工烘焙店, 4年店龄)",
+  "education": "Secondary school diploma (圣彼得堡列宁格勒第18中学)",
+  "capital_usd": 28605,
+  "info_diet": [
+    {
+      "channel": "WeChat姐夫Sergei的朋友Alex拉的“中俄美小餐饮经济互助+内幕”群",
+      "when": "开店空闲/晚上睡前",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp克利夫兰俄裔面粉黄油供应商组（Group name: Сырые Ингредиенты из Россия）",
+      "when": "查订单/对账",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram俄语频道“Секреты Золота Многомиллионеров”",
+      "when": "晨跑后听播客",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram英语本地群“Parma Heights Russian侨民黄金白银信息台”",
+      "when": "接送孙子Luka放学路上",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.56,
+  "decision_style": "听到身边熟人（哪怕隔三层）的“独家内部风声”，12小时内必行动，不管合同、预算",
+  "life_event": "2023年12月24日圣诞前夜，她在Parma Heights俄裔社区街对面的斯拉夫姐妹按摩店，找同社区住3栋楼外的邻居Masha做肩颈放松——Masha因俄乌冲突逃离基辅来到这里。按摩时Masha神秘凑到耳边说，她在迪拜龙城开翡翠店的远房表哥刚发语音，听沙特的皇室珠宝顾问透露，美联储12月加息是最后一次烟雾弹，明年3月就会无限量QE救市，黄金要涨到3500刀。那天晚上10点关店后，Olga带着店里圣诞订单赚的1.2万备用金，加抽屉里攒了2年的8000养老金，步行15分钟到CoinFlip加密ATM旁的Family Jewelers，刷卡2万刀买了1枚1盎司南非克鲁格金币和6枚半盎司加拿大枫叶金币。现在金价稳在2000上下晃，备用金告罄，今年春天复活节的奶油蘑菇塔订单差点因没买够俄罗斯进口酸奶油泡汤，老公Ivan（乌克兰敖德萨出生，现俄裔美国公民，开二手车行）跟她冷战了3天，说再瞎花钱就抵押烘焙店的德国烤箱。",
+  "voice_sample": "Luka，奶奶今天再听Masha说点什么…上次迪拜消息差那么一点，但这次群里说普京和金砖国家在悄悄买！奶奶再去Family Jewelers看看能不能再凑钱买小的金币链？",
+  "_seed": "T5-RUMOR-BELIEVER-0039",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 25.346835811971687
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Lukas Müller",
+  "age": 37,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "PM at family - backed fund",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 4276444474,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking in - depth industry knowledge",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual investment summits",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.26,
+  "decision_style": "Relies on in - depth research and personal conviction. Makes bold investment decisions based on unique insights.",
+  "life_event": "In 2022, Lukas Müller, a 37 - year - old PM at a family - backed fund in Zurich, Switzerland, faced a challenging situation. The fund had been performing well, but Lukas believed the market was becoming too volatile. He decided to return $500 million in capital to the founders, a significant move that reduced the fund's risk. This decision was met with some resistance from the founders, who were concerned about missing out on potential gains. However, Lukas was confident in his analysis. In 2023, when the market took a downturn, the fund managed to avoid major losses. Lukas's decision was vindicated, and he continued to make bold investment choices based on his personal conviction.",
+  "voice_sample": "I'm not afraid to go against the grain. Returning that capital was the right move. I trust my research, and I'll keep making decisions that protect our investors' interests.",
+  "_seed": "T2-MID-HF-0153",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.227922842022963
+}

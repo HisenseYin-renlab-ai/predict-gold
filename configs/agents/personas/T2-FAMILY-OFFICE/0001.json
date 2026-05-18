@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 50,
+  "gender": "male",
+  "country": "UK",
+  "city": "Bentonville",
+  "occupation": "Lauder family office CIO",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 2065645353,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.17,
+  "decision_style": "Relies on data from Bloomberg and industry insights. Adapts investment strategies according to the principal's preferences.",
+  "life_event": "In 2024, a significant geopolitical event, the escalating trade tensions between major economies, spurred the Lauder family principal to seek more gold in the portfolio. Oliver, as the CIO, had to re - evaluate the investment mix. The principal specifically requested that at least 15% of the $2,065,645,353 portfolio be allocated to gold. Oliver had to balance the moderate risk profile with the principal's new demand. He had to negotiate with PE/HF GPs and attend ultra - HNW industry events to find the best gold investment opportunities. Previously, the gold allocation was only 8%, so this was a major shift in strategy.",
+  "voice_sample": "The principal's call for more gold due to the geopolitical situation is clear. We've got to make this work while keeping our risk in check. Bloomberg's data will be crucial here.",
+  "_seed": "T2-FAMILY-OFFICE-0001",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 20.50675223500002
+}

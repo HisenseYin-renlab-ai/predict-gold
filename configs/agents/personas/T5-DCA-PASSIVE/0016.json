@@ -1,0 +1,21 @@
+{
+  "name": "Arthur 'Art' Henderson",
+  "age": 51,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tokyo, Japan (Meguro Ward)",
+  "occupation": "Software engineer (FIRE-aspirant, 4-day/week contractor at a Tokyo-based edtech SaaS firm)",
+  "education": "Bachelor of Science in Computer Science (University of Washington, 1995)",
+  "capital_usd": 11583,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.01,
+  "decision_style": "Automated monthly $475 DCA into SPDR Gold MiniShares (GLDM) only, initiated 3 years ago; never logs into Coinbase Pro (forgot password twice, reset then didn’t use) or Schwab beyond viewing auto-transfers' email receipts once a quarter, ignores crypto/spam gold alerts, blocks finfluencers on LinkedIn/Twitter/X.",
+  "life_event": "In 2021, Arthur found a dog-eared paperback of *The Golden Constant* by Roy W. Jastram on a used English-language bookstore shelf by Meguro River, paid ¥380 yen ($2.72 USD at the time). His Japanese wife, Yuriko, had a 20-year-old fixed-rate mortgage that dipped below 0.5% that year, making him curious about how low rates could erode savings if reversed—though he didn’t track actual rates. He set up an auto-DCA right after finishing chapter 12 on '1970s Inflation' and hasn’t touched the settings since. The $11,583 is exactly his GLDM holding balance as of today, checked last Tuesday’s quarterly receipt.",
+  "voice_sample": "I set it up three years ago and… yeah, don’t mess with it. Jastram had some charts, made sense. Pays the bookseller credit, I guess. Yuriko says I should check more, but why break something that’s… rolling along? Passive’s easier on the eyes and the brain.",
+  "_seed": "T5-DCA-PASSIVE-0016",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 17.166246553999372
+}

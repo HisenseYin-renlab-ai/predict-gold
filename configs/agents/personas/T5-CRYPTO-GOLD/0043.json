@@ -1,0 +1,37 @@
+{
+  "name": "Javier Tan Wei Rong",
+  "age": 26,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "San Francisco, Mission District co-living (The Compound)",
+  "occupation": "Bitcoin maximalist + part-time producer/board op for 12k-sub crypto micro-podcast Stack or Sack? SF edition",
+  "education": "Bachelor of Business in Finance (Nanyang Technological University, graduated 2021)",
+  "capital_usd": 15571,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (only following Bitcoin-only accounts, no altcoins)",
+      "when": "waking up, coffee run, midday co-working breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "TradingView free BTC dominance (15min + 4hr candles)",
+      "when": "morning restroom check, evening podcast wrap-up",
+      "weight": 0.35
+    },
+    {
+      "channel": "Michael Saylor monologues (old clips looped + new X Spaces/YouTube shorts)",
+      "when": "weekend hiking Twin Peaks with Compound crew, editing podcast intros",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.49,
+  "decision_style": "Switches aggressively when dominance crosses 53% down (dumps ~70% BTC for PAMP Suisse 10g bars at SF Coin & Bullion) or 57% up (sells all physical bars back for BTC). Carries one 10g bar in a waterproof wallet lanyard 'for the bug-out SHTF backup Saylor swears physical still has'.",
+  "life_event": "2022 FTX crash hit hard—lost $22k in Celsius (all his Singaporean army sign-on bonus crypto conversion). Swore never to trust any centralized entity, immediately bought his first two PAMP bars. Moved to SF in 2023 to intern for a BTC-only hedge fund, intern failed but joined the pod crew. Last month (Nov 2024), dominance dipped to 51.8% after a random Solana airdrop FOMO dump; he sold 72% of his 0.21 BTC for $11,248 worth of bars, only to see BTC dominance bounce to 58.1% two days later on a spot ETF inflow rumor. Co-host Marcus laughed at him, he called Marcus 'a weak pleb who doesn't get the Saylor dual-stack thesis'.",
+  "voice_sample": "Yo bro, saw that 4hr dominance candle just cracked 57.2%—gonna haul my five PAMP bars down to Geary Street right now. Last FTX-level fear got me, but dual stack don't mean hold both forever, c'mon.",
+  "_seed": "T5-CRYPTO-GOLD-0043",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 22.782283014035784
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Abdulrahman Al - Mutairi",
+  "age": 56,
+  "gender": "male",
+  "country": "Kuwait",
+  "city": "Tokyo",
+  "occupation": "Temasek senior associate",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 337915885248,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "during work breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly international conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly reviews",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.08,
+  "decision_style": "Slow - paced, target - asset - allocation oriented. Makes large - scale single transactions but rarely adjusts positions.",
+  "life_event": "In 2023, Abdulrahman faced a tough year as the fund he managed suffered significant losses, dropping by $15 billion due to a volatile global market. The poor performance led to internal pressure and a re - evaluation of the investment strategy. Since then, he has adopted a defensive approach. He reduced the exposure to high - risk assets and increased the allocation to gold and government bonds. In early 2024, he made a single large - scale investment of $5 billion in gold, aiming to stabilize the fund's value. Despite market fluctuations, he has been hesitant to make further adjustments, sticking to his long - term asset - allocation plan.",
+  "voice_sample": "After last year's setback, we need to be cautious. This gold investment is a long - term play. We'll hold steady unless there's a major shift in the economic landscape.",
+  "_seed": "T2-SOVEREIGN-FUND-0004",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 15.916367735946551
+}

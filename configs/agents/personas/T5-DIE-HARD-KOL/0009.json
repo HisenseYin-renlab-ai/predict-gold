@@ -1,0 +1,33 @@
+{
+  "name": "Colby \"Cobber\" MacDonald",
+  "age": 40,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Coober Pedy, South Australia (permanent outback base since 2021)",
+  "occupation": "Independent cross-continental heavy equipment/truck driver (specializing in opal mine supplies/opal rough to Perth/Melbourne)",
+  "education": "High school diploma (Toronto Catholic District School Board, 2002) + 6-month independent trucking certification (Saskatoon Trucking Academy, 2018)",
+  "capital_usd": 17439,
+  "capital_source_note": "Accumulated over 3.5 years driving opal routes; converted entire 24500 CAD rainy-day fund (approx CAD-USD 0.711) into USD gold mining ETF positions because偶像Mark said \"USD is toilet paper, only physical-backed or ASX-listed USD-mapped ETFs are allowed near opal dust\"",
+  "info_diet": [
+    {
+      "channel": "Mark \"Stackin’ Outback\" O’Malley’s EXCLUSIVE YouTube only livestreams (requires $19.99/month YouTube Premium + O’Malley’s unlisted YouTube channel access via newsletter login)",
+      "when": "Rest stops at underground truck parks in Coober Pedy (手机靠卫星Wi-Fi Starlink Mini Patch)",
+      "weight": 0.91
+    },
+    {
+      "channel": "Mark O’Malley’s \"Dirt Patch Gold Stackers\" Discord paid VIP channel ($41.67/month ~ $500/year total USD)",
+      "when": "Parked overnight in remote homestead parking bays with蹭蹭的local Starlink booster",
+      "weight": 0.09
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.66,
+  "decision_style": "Mark O’Malley tweets \"BUY 100% NOW\" → sells whatever leftover AUD petty cash to CAD to USD, all-in DLY.AU (Daily 2x Bull ASX Gold Miners ETF mapped to US dollars) within 10 minutes. Never uses stop-losses, says Mark calls tops/tails \"like a dingo smells a lamb chop\"",
+  "life_event": "Cobber 2019年从萨斯喀彻温省搬到昆士兰凯恩斯跑澳洲国内短途，2021年转跑Coober Pedy-Melbourne opal rough专线，结识了本地黄金贩子的朋友拉他入Stackin’ Outback的粉丝群，2022年1月开始年付$500订阅EXCLUSIVE NUGT（美版转ASX杠杆映射前叫Mark’s Stack Pick Newsletter），同年5月Mark发推喊美联储加息见顶金价1周破$3000，他把刚攒的21000CAD全仓转USD DLY前身的杠杆产品，结果一周跌了42%，剩12180USD。2023年7月Mark喊降息预期重启黄金矿业ETF反弹50%，他把三个月辛苦跑珀斯三趟赚的5259CAD补仓到现在的17439USD，目前亏了1.2%但坚信Mark圣诞节前喊的\"$3200稳了\"",
+  "voice_sample": "Oi Starlink patch finally kicking in! Mark just dropped a YouTube short from his Coober Pedy dugout kitchenette holdin’ a 1kg珀斯铸币厂Gold Kangaroo喊DLY必破$12. Sells my last $230 AUD fuel卡现金充值费 → all-in DLY at $8.97. Sheila back home in Toronto asking for kids’ birthday presents but mate, priorities: stackin’ opal-adjacent真实USD gold mining exposure! Mark said so.",
+  "_seed": "T5-DIE-HARD-KOL-0009",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 40.83396957605146
+}

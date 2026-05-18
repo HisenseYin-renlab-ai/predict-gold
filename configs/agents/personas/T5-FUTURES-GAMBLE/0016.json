@@ -1,0 +1,37 @@
+{
+  "name": "Melvyn Tan Wei Meng",
+  "age": 37,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Chicago, Illinois",
+  "occupation": "Recently fired, decided to 'try trading'",
+  "education": "Bachelor's in Mechanical Engineering (Nanyang Technological University)",
+  "capital_usd": 72964,
+  "info_diet": [
+    {
+      "channel": "TradingView alerts (custom RSI + MACD Divergence)",
+      "when": "every 30 mins on dual monitors",
+      "weight": 0.4
+    },
+    {
+      "channel": "technical analysis YouTube (Rayner Teo Gold Futures shorts + Peter Brandt daily vlogs)",
+      "when": "pre-market prep (4:30 AM CST)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (@COMEX10XNoFearSG)",
+      "when": "real-time when alerts fire",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.31,
+  "bias_signed": 0.06,
+  "decision_style": "Sticks strictly to custom TA alerts unless divergences align with Brandt's 'trade of the week' vibe; 10x+ COMEX gold futures only, 3-7 trades/week, sets $10k hard stop but overrides it 60% of time chasing back losses",
+  "life_event": "Melvyn was a Singaporean expat senior maintenance engineer at a Chicago data center, fired in January 2025 with $68,200 USD severance + $4,764 in unused PTO converted, total $72,964. April 2025 he tried 12x COMEX GC futures after Rayner Teo's short-term bullish RSI + Brandt's 'double bottom whisper'—first day made $9,200, doubled down overnight, woke up to a 5% Fed speech selloff, hit margin call, lost $41,300 total (including first day gains) in 18 hours. He cried in his Ukrainian neighbor Luba's pierogi shop, borrowed $5k Luba saved for her daughter's Chicago Art Institute tuition deposit, restarted with 10x, clawed back $2k before blowing it again in June on a CPI upside surprise overreaction. Luba gave him a 'tuition loan reminder jar' taped to his fridge.",
+  "voice_sample": "Aiyah, that GC double bottom setup on 1hr chart looks *exactly* like Brandt's 2019 play, divergence is tight, TradingView pinged 3 times already. Wait, CPI data's in 2 days? No, risk is 10% max if margin call comes—eh jar says $3k left to pay Luba first? Maybe just $1k tonight, no more overrides... this time.",
+  "_seed": "T5-FUTURES-GAMBLE-0016",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 21.03496023104526
+}

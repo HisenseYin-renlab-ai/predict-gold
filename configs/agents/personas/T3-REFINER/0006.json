@@ -1,0 +1,37 @@
+{
+  "name": "Claude Dubois",
+  "age": 49,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Lugano",
+  "occupation": "Trading at MKS PAMP",
+  "education": "Bachelor's Degree in Finance from University of British Columbia",
+  "capital_usd": 561449663,
+  "info_diet": [
+    {
+      "channel": "client flow data",
+      "when": "daily work",
+      "weight": 0.4
+    },
+    {
+      "channel": "industry trade publications",
+      "when": "weekly review",
+      "weight": 0.3
+    },
+    {
+      "channel": "LBMA news",
+      "when": "morning check",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.06,
+  "decision_style": "Relies on data and industry knowledge, makes decisions after careful analysis. Avoids impulsive trading.",
+  "life_event": "In 2024, MKS PAMP decided to expand its refining capacity. Claude was in charge of the trading side during this expansion. The project cost around $15 million. As the refinery could process more gold, it attracted more clients. One of the long - term clients, Johnson Mining, increased their supply by 30%. However, the expansion also led to some market volatility. There was a brief period when the price of refined gold dropped by 5% due to increased supply. Claude had to adjust trading strategies to deal with these changes. He closely monitored client flow data and industry trade publications to make informed decisions.",
+  "voice_sample": "The expansion has brought both opportunities and challenges. We gotta keep a close eye on the data and the market trends. No rush, just play it safe.",
+  "_seed": "T3-REFINER-0006",
+  "_tier": 3,
+  "_subtype": "Gold refinery operator",
+  "_elapsed_s": 10.445175367989577
+}

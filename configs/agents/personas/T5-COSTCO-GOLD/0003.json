@@ -1,0 +1,32 @@
+{
+  "name": "Marge Henderson",
+  "age": 64,
+  "gender": "female",
+  "country": "USA",
+  "city": "Bellevue WA",
+  "occupation": "Retired Boeing Commercial Airplanes mid-tier supply chain manager",
+  "education": "Bachelor of Science in Industrial Engineering (University of Washington Seattle)",
+  "capital_usd": 25590,
+  "info_diet": [
+    {
+      "channel": "WSJ iPhone Lock Screen Headline Glance",
+      "when": "wake-up scroll & Costco pickup queue",
+      "weight": 0.5
+    },
+    {
+      "channel": "Costco App (Gold & Silver Section)",
+      "when": "evening post-walk glass of merlot",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.45,
+  "bias_signed": 0.22,
+  "decision_style": "Pre-orders only when app shows inventory <100 in Kirkland/Bellevue warehouses; never buys options or non-physical; reads WSJ real rate blurbs but only acts if 'real rate negative' mentions at least 2x a week",
+  "life_event": "2023年10月退休前两周陪邻居Shirley去Costco Bellevue取轮胎，抬头看到会员价1oz PAMP Suisse Rose Gold Swiss Cross的电子屏，当时手机弹WSJ headline说‘10yr real yield dips below 0.2%’，退休后拿到的年金支票拆分应急金/旅游/投资剩下刚好18k左右，Shirley（退休前Costco财务助理）说她邻居囤了2022年的金条赚了点零花钱，Marge抱着试试的心态抢预购，第一次买到是2023年11月，花了2070，之后每两个月攒够差不多钱就蹲库存，到现在手里有6根，花了大概12420，剩下的应急金不动，旅游攒的是另一笔Amazon Prime佣金外快（帮小区退休朋友拍二手高尔夫球杆挂Amazon）",
+  "voice_sample": "Hi there, honey — just saw Kirkland warehouse 1oz PAMP Rose pre-orders pop up again tonight, 19 left! Checked my lock screen twice this week for real rates, they’re hovering just above zero but Shirley says that’s probably temporary. Gonna put one in the cart, no rush shipping, just hold for pickup with my weekly salmon.",
+  "_seed": "T5-COSTCO-GOLD-0003",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 21.002547999029048
+}

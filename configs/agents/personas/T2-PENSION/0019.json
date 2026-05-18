@@ -1,0 +1,32 @@
+{
+  "name": "Liam Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Toronto",
+  "occupation": "PM at AustralianSuper",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 339648337919,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.02,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on data from Bloomberg and Mercer for investment choices.",
+  "life_event": "In 2022, Liam noticed that the underfunded ratio of the pension fund was becoming a major concern. The board was worried about achieving an absolute return. Liam presented a plan to invest in gold to hedge against market volatility, but the board was hesitant. In 2023, after several meetings with external consultants from Mercer, it was estimated that a 5% allocation to gold could potentially improve the fund's performance. However, due to the slow - moving nature of board decisions, the plan was not implemented immediately. Liam is constantly under pressure to find a solution to the underfunded ratio issue while adhering to the board's constraints.",
+  "voice_sample": "Look, I know we need to address this underfunded ratio. The data from Bloomberg and Mercer shows that gold could be a good option, but the board's gotta make a call soon. We can't keep dragging our feet.",
+  "_seed": "T2-PENSION-0019",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 13.977738381014206
+}

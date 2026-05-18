@@ -1,0 +1,37 @@
+{
+  "name": "Hans Müller",
+  "age": 63,
+  "gender": "male",
+  "country": "Austria",
+  "city": "Lisbon",
+  "occupation": "National Central Bank Governor",
+  "education": "PhD in Economics from the University of Vienna",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "evening review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.28,
+  "decision_style": "Makes decisions based on in - depth economic analysis and historical precedents. Resistant to following market trends without solid evidence.",
+  "life_event": "Hans Müller, a staunch member of the Bundesbank faction, has been haunted by the specter of the Weimar Republic's hyper - inflation. In 2008, during the global financial crisis, he advocated for strict monetary policies to prevent inflation. In 2015, when the European Central Bank proposed quantitative easing, he strongly opposed it, warning of potential long - term inflationary risks. His colleagues often find him overly cautious, but he firmly believes in the importance of price stability. Despite having no personal capital invested, he is determined to safeguard the economy from the ravages of inflation, as he witnessed the economic collapse in the Weimar era during his studies.",
+  "voice_sample": "We must be vigilant against inflation. Just look at what happened in the Weimar Republic. I won't stand by and watch history repeat itself. We need to keep a tight rein on the money supply.",
+  "_seed": "T1-ECB-MEMBER-0008",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 14.512184586958028
+}

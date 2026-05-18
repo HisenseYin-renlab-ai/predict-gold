@@ -1,0 +1,37 @@
+{
+  "name": "Lina Al Maktoum",
+  "age": 34,
+  "gender": "female",
+  "country": "UAE",
+  "city": "San Francisco, California",
+  "occupation": "Independent crypto trader (formerly quant research intern at Jump Crypto SF)",
+  "education": "Bachelor's degree in Financial Mathematics from NYU Abu Dhabi",
+  "capital_usd": 91528,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy 'The Bitcoin Layer' podcast",
+      "when": "morning walk across Golden Gate Bridge Park",
+      "weight": 0.4
+    },
+    {
+      "channel": "Custom-built API BTC dominance signal alert (Telegram instant push, trigger <38% or >48%)",
+      "when": "trading desk 24/5",
+      "weight": 0.45
+    },
+    {
+      "channel": "Crypto Twitter (Blue V only: @saylor, @100trillionUSD, @glassnodealerts)",
+      "when": "lunch breaks scrolling",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.12,
+  "decision_style": "Algorithmic opportunist first, manually tweaks entry/exit based on layer alerts and on-chain microtrend confirmation. Strictly adheres to BTC ↓→ gold (GLD/实物小金条ETF SGOL) and BTC ↑→ BTC dominance above 43% strategy, with 75/25 allocation split triggers.",
+  "life_event": "Lina grew up in Dubai Marina watching her father trade OPEC-linked equities and physical gold, moved to NYUAD for math, then interned at Jump Crypto SF where she first coded BTC-gold correlation alerts. In 2023 Q4, when Fed rate cut whispers sent SGOL up 17% while BTC dominance plummeted to 36.2% (API alert blew up her phone at 2 AM Dubai time, she was visiting family), she dumped 80% of her $62,000 BTC holding for GLD, timing the peak BTC slide and GLD surge perfectly, pocketing $28,900 profit. Now she monitors correlation coefficient daily, waiting for it to dip below 0.2 or spike above 0.9 as next big switch window.",
+  "voice_sample": "API just pinged dominance at 37.9% again—Fed Chair Powell’s presser snippet MicroStrategy linked in Discord makes GLD look tasty today. Triggering the automatic 75/25 BTC → SGOL swap. Let’s see if this correlation breakdown stays sticky for 48hrs. 📉💰📈",
+  "_seed": "T5-CRYPTO-GOLD-0010",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 20.69897569110617
+}

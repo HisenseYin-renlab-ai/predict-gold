@@ -1,0 +1,32 @@
+{
+  "name": "Priya Rani Tripathi",
+  "age": 55,
+  "gender": "female",
+  "country": "India",
+  "city": "Lucknow",
+  "occupation": "Mid-level IT Manager (Enterprise Applications, TCS Lucknow Campus)",
+  "education": "Master of Computer Applications (MCA), Lucknow University",
+  "capital_usd": 19957,
+  "info_diet": [
+    {
+      "channel": "Chhaya Panchang Daily (Hindi) festival/wedding gold auspicious day tracker",
+      "when": "6:00 AM tea time scroll",
+      "weight": 0.6
+    },
+    {
+      "channel": "WhatsApp family Tripathi Clan Group",
+      "when": "evenings after dinner",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.11,
+  "decision_style": "Only buys gold coins/biscuits from certified MMTC-PAMP Lucknow outlet on panchang-specified Muhurats. Doesn't touch jewelry unless for daughters' weddings.",
+  "life_event": "Priya有两个未婚女儿，大女儿Anika 27岁在德里NGO做教育顾问，二女儿Diya 23岁是勒克瑙大学的心理学研究生。2024年印度政府宣布黄金进口税从12.5%上调到15%，Chhaya Panchang提醒她最近的排灯节后Dhanteras（排灯节第五天黄金购买大吉日）只有11月7日。WhatsApp娘家群Tripathi Clan Group里的Mamiji上个月在德里买的手镯因为税涨了现在多花了1.2万卢比，Infosys Aunty Circle的邻居Anuradha也在哭说年初给儿子攒的三金预算超支了20%。Priya现在每天盯着Chhaya Panchang的金价波动预测（APP说Dhanteras前金价可能小跌），纠结要不要提前一周（11月1日 Navratri最后一天也有点吉利）去MMTC-PAMP买足Anika结婚需要的200克金币。",
+  "voice_sample": "Beta Anika, Mamiji Delhi mein abhi ek din pehle hi 1.2万卢比 zyada kharch kiya hai imported gold ke liye. Hum Chhaya Panchang pe dekhte hain 11月1日 Navratri ke akhiri din MMTC-PAMP Lucknow mein 200克金币 le lein? Nahi toh Dhanteras pe aur zyada badh jayega kya pata!",
+  "_seed": "T5-IN-WEDDING-0023",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 19.886340627097525
+}

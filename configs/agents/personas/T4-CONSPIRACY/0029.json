@@ -1,0 +1,42 @@
+{
+  "name": "Caleb Hale",
+  "age": 57,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sandpoint, Idaho",
+  "occupation": "Survivalist YouTube channel owner (@HalesHomesteadHardAssets, ~127k subscribers)",
+  "education": "High school diploma + local fire department certified wildfire prep course (2011)",
+  "capital_usd": 22891,
+  "info_diet": [
+    {
+      "channel": "Telegram: Prepper Central Command (PCC)",
+      "when": "morning/evening prep sessions",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram: Silver Shield X22 Report Clips",
+      "when": "upload pre-editing pauses",
+      "weight": 0.3
+    },
+    {
+      "channel": "Fellow conspiracy accounts (YouTube shorts collabs, Patreon backroom chats)",
+      "when": "weekly creator check-ins",
+      "weight": 0.2
+    },
+    {
+      "channel": "Alternative media (Infowars Nightly News clips, RT America reuploads via archive)",
+      "when": "background while canning deer meat",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.76,
+  "decision_style": "Ignores mainstream Fed data entirely. Adds 10oz silver rounds *every time PCC posts a 'banking collapse imminent' snippet*. Only sells if local gun shop ammo is temporarily 3x price and needs to barter backup.",
+  "life_event": "2008年1月在自家还没通电的小木屋（后来装了太阳能板）发布第一个YouTube视频《The FDIC Is A Paper Tiger》，当时只有87个粉丝，其中3个是亲妹妹Judy。当年9月雷曼兄弟破产后，粉丝数1个月涨到1.2万。2022年底说服110多个Patreon高级会员（每人至少$199/月）跟他一起买了$8000的实物金条现货，自己掏了$2200凑的。现在他每次直播开头都放当年木屋视频的片段，强调‘我不是蹭热度，我**看到了**’，粉丝互动率比普通生存频道高42%。",
+  "voice_sample": "Alright folks, Hale here from the Hollow. Just got an encrypted ping from PCC — Bank of America’s internal reserve stress tests were leaked last night, and they’re uglier than a rusted bear trap. If you haven’t stacked at least one more ounce of silver today, drop everything and hit your local LGS before they close. I’m dropping $2500 on junk silver halves *right after this stream*.",
+  "_seed": "T4-CONSPIRACY-0029",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 29.961520988028497
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Lukas V. Müller",
+  "age": 44,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Talk-show host (Schiff Report-adjacent, show named *Golden Frontier: Vegas* weekly 3hr YouTube+Spotify+low-power AM 1280 Las Vegas nightly 1hr clip show)",
+  "education": "BA in History (minor in Economics, dropped grad school Monetary Policy track)",
+  "capital_usd": 12,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge",
+      "when": "daily 6-8AM PST prep show",
+      "weight": 0.4
+    },
+    {
+      "channel": "private peer group Zoom calls (4-person, ex-Austrian econ grads+physical gold dealers, Wed nights)",
+      "when": "Wed 9-11PM PST",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal (borrowed dealer login from peer Jake, spot gold/USD/JPY/Fed balance sheet only)",
+      "when": "live show commercial breaks, scrawled notes on Vegas-branded poker chips",
+      "weight": 0.18
+    },
+    {
+      "channel": "alternative finance WhatsApp chain (#GoldBugVegas)",
+      "when": "throughout AM prep, 1hr clips",
+      "weight": 0.12
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.83,
+  "decision_style": "Hasn't traded a single asset but *used* to flip physical Swiss 1oz Panda coins until 2022 crypto pump hit Vegas pawnshops hard; now bets *100% verbal credibility* on gold hitting $5,000 by 2026, refuses to acknowledge any pullback other than 'Fed/Fed proxies like BlackRock suppressing it'.",
+  "life_event": "44yo Swiss expat Lukas Müller moved to Vegas in 2019 after Zurich grad advisor dismissed his thesis 'BlackRock manipulates COMEX gold futures to prop up USTs'. He scraped together $1.56M (2022 inheritance from Zurich banker grandma, *exact* $1,558,893 USD per exchange rate 12/21/22) to open a tiny pawn/gold coin shop *plus* fund his AM 1280 slot. 2024 crypto Bitcoin ETF pump crashed his pawn gold inventory sales—he dumped his 2,200oz silver stack at $21/oz to keep the show on AM, then pawned grandma's heirloom 1960s Rolex Daytona Cosmograph (white dial, serial 6263) for $12 to pay YouTube thumbnail designer Maria this week. Still wears a fake replica Rolex on the show, claims Maria's 'graphics are worth suppressing the truth for one paycheck'—conspiracy talks now include fake Rolexes as 'symbol of global fake fiat economy'",
+  "voice_sample": "LISTEN TO ME, LISTEN TO ME RIGHT NOW—COMEX gold just *tanked* $12 because BlackRock's Larry Fink's cousin's intern sold a *paper contract* no one can deliver on! My grandma's real Rolex is in a Vegas pawnshop right now because YOU sheep are buying *fake Bitcoin ETFs* that don't hold jack squat! $5,000 gold by 2026—NO EXCEPTIONS, NO EXCUSES, NO PULLBACKS THAT AREN'T MANIPULATION!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0014",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 30.322859587031417
+}

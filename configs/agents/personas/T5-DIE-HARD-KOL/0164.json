@@ -1,0 +1,32 @@
+{
+  "name": "Dale McPherson",
+  "age": 48,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Salmon Arm, British Columbia",
+  "occupation": "Self-employed small-scale renovation contractor (specializes in cabin and lakeside deck builds)",
+  "education": "BC Secondary School Graduation Diploma (dropped out Grade 11, got GED at 22 + completed BC Small Construction Trades License exam at 24)",
+  "capital_usd": 17962,
+  "info_diet": [
+    {
+      "channel": "Chris ‘The Canadian Gold Bug’ Mclachlan’s EXCLUSIVE $500/year Gold Alert Newsletter",
+      "when": "手机24小时邮件提醒秒读",
+      "weight": 0.65
+    },
+    {
+      "channel": "Chris ‘The Canadian Gold Bug’ Mclachlan’s YouTube Premium Live Streams",
+      "when": "工地午休啃三明治/晚上老婆Nancy靠止痛贴睡后",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.78,
+  "decision_style": "只信Chris的话，Chris在邮件或直播里喊‘买’立刻下单实物金币或GLD看涨期权，喊‘卖’全抛，从不看央行公告、财经新闻或老婆反对意见",
+  "life_event": "儿子19岁在UBC Okanagan分校读商科，老婆Nancy去年冬天在Shuswap湖边铲雪时被失控的 ATV 撞断左小腿腓骨，在家修养了8个月，房贷还剩$121,750，翻修店去年生意因连续3场破纪录的雪灾下滑了32%。2023年10月Chris的Newsletter发红色预警喊‘美联储最后一次加息！央行救市在即，抄底2024年枫叶精制金币的黄金坑只有72小时’，Dale把去年夏天修Eagle Bay度假村赚的$12,400全梭哈了2024版1盎司枫叶金币（$215每枚），结果金价到12月底跌了19%，每枚亏$40.85，总浮亏$2,300，老婆骂他‘你儿子下学期的$4,200书费和U-pass怎么办？！’但他还是没取消Newsletter订阅。",
+  "voice_sample": "Nancy刚才又在翻银行卡余额骂我，但Mate，Chris Gold Bug EXCLUSIVE刚才又发了——‘明天9点美联储主席鲍威尔肯定鸽派，金价破$2300就在眼前！’我准备把抽屉里剩下的$2,100再买2个1/4盎司的小枫叶！",
+  "_seed": "T5-DIE-HARD-KOL-0164",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 30.378203428001143
+}

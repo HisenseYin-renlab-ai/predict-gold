@@ -1,0 +1,47 @@
+{
+  "name": "Jesse MacLeod",
+  "age": 25,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Newcastle, UK",
+  "occupation": "Used car salesman (Evans Halshaw Ford Newcastle Central)",
+  "education": "High school graduate (Nova Scotia, Canada)",
+  "capital_usd": 26443,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "break room scrolling",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord trading server (Gold Rush Titans)",
+      "when": "late night after shift",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (Precious Pips Elite)",
+      "when": "test drives / waiting for paperwork",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "Sunday mornings",
+      "weight": 0.1
+    },
+    {
+      "channel": "CNBC podcast (Squawk on the Street Highlights)",
+      "when": "commute to dealership",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.13,
+  "decision_style": "FOMO trigger by server/Telegram mods. Likes 'all-in' spikes from WSB screenshots. Sells 2 days later if no 10% jump, panics if mods flip bearish.",
+  "life_event": "Jesse left Cape Breton last March chasing girlfriend Chloe’s UK nursing job; they split/divorced in October, Chloe took full custody of 18-month-old Lila and ordered £850/month (≈$1,120 CAD/month) child support backdated to June. He’d saved £12k ($15,200 USD) in down payment + £7k ($8,843 USD) in cash tips/commission + £2,400 ($3,200 USD) leftover furniture sale CAD converted total $27,243 USD, already blown $800 on fuel bills to test high-mileage commuters for cheaper rent spots. Last week Gold Rush Titans mod @GoldGuruUK posted a fake BIS leak screenshot, Jesse all-in’d remaining $26,443 on UGLD call options expiring Feb 16th.",
+  "voice_sample": "Oi lads, mods at Titans just dropped another BIS snippet—central banks are hoarding physical faster than last time! Feb16 UGLD 37 strike let’s gooooo, I need to catch up on Lila’s support arrears quick.",
+  "_seed": "T5-FOMO-0102",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.81210443598684
+}

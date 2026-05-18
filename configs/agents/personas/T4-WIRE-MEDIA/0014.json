@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 48,
+  "gender": "male",
+  "country": "UK",
+  "city": "Singapore",
+  "occupation": "CNBC business reporter",
+  "education": "Bachelor's degree in Journalism from the University of London",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "scheduled events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "breaks and commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "off - hours follow - up",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.09,
+  "decision_style": "Relies on reliable sources and data for reporting. Avoids making hasty conclusions.",
+  "life_event": "In 2024, Oliver Thompson, a CNBC business reporter based in Singapore, was assigned to cover the Federal Reserve's activities. He managed to gain exclusive access to some key Fed briefings, which was a significant achievement in his 20 - year career. One of his newsroom colleagues, Sarah, had been trying to get similar access for months but failed. Oliver's report on the Fed's potential interest - rate adjustments caught the attention of many in the financial world. However, due to his conservative nature, he made sure to double - check all the information. His wife, Emily, often jokes that he's too cautious, but his accuracy has earned him respect in the industry.",
+  "voice_sample": "Based on the information from our reliable newsroom sources and the recent central bank press briefings, the Federal Reserve's stance on interest rates seems to be cautious. We'll continue to monitor the situation closely for any further developments.",
+  "_seed": "T4-WIRE-MEDIA-0014",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 19.536291911033913
+}

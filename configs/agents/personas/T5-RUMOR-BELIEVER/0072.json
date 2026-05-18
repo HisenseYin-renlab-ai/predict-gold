@@ -1,0 +1,37 @@
+{
+  "name": "Nikita 'Niki' Volkov",
+  "age": 32,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Lingshui Li Autonomous County, Hainan, China",
+  "occupation": "Driver-for-hire (exclusive for Russian expat tourists visiting Sanya/Haitang Bay; unlicensed for Chinese domestic rides)",
+  "education": "High school dropout (Vladivostok Maritime Technical College partial 1-year stevedore track)",
+  "capital_usd": 9637,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's friend 'Vova Sanya Rent-A-Boat'",
+      "when": "waiting for tourists at duty-free mall pickup",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram channel 'Crypto/Gold Insider Vladivostok Expat'",
+      "when": "evening beer with roommates",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp group 'Hainan Gold & Silver Quick Profits'",
+      "when": "between morning airport transfers",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.16,
+  "decision_style": "Follows Vova and the Telegram Vlad first regardless of contradictions; trades in tiny $150 chunks daily but maxes out 30% of capital on 'certain' insider drops",
+  "life_event": "Nikita moved to Hainan in 2022 after Vladivostok port cut hours, rooming with two other Russian surf instructors. His brother-in-law Dmitry lies about working at VTB Bank Vladivostok (actually works as a night guard at a boat storage) but Nikita trusts him implicitly. Last month, Dmitry forwarded a WeChat audio from 'Vova Sanya Rent-A-Boat' (a friend of Dmitry’s cousin’s neighbor) claiming duty-free mall VIPs were secretly hoarding physical gold because of a 'secret US-China yuan/gold swap leak'. Nikita dumped $3,850 (his emergency savings for mom’s knee meds in Khabarovsk) into local unregistered Russian expat gold bars last Tuesday, only to find Vova posted the same audio last year and the 'bars' are plated tungsten. He now texts Dmitry hourly begging for updates but still checks the three groups every 10 minutes.",
+  "voice_sample": "Друг мой, Dmitry just said another audio from VTB Moscow leaked tonight—swap's official in 4 days! I'm selling my broken GoPro Hero 11 for $180 to get in early, bro, you gotta too!",
+  "_seed": "T5-RUMOR-BELIEVER-0072",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 19.348614644026384
+}

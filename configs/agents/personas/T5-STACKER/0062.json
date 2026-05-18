@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 47,
+  "gender": "male",
+  "country": "Switzerland (dual citizenship USA, moved 2008)",
+  "city": "Bozeman MT",
+  "occupation": "Independent farmer (120-acre hay & grass-fed lamb operation)",
+  "education": "Diploma in Sustainable Swiss Alpine Farming (ETH Zurich Extension)",
+  "capital_usd": 80830,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "early morning before feeding",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local coin shop owner (Big Sky Coin Exchange, Bill)",
+      "when": "monthly Bozeman farmer's market detour",
+      "weight": 0.25
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "quick scan during lambing night breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "hay baling downtime on tractor radio + phone transcriptions",
+      "weight": 0.15
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "snowed-in winter evenings by fireplace",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.92,
+  "decision_style": "Only buys physical gold, never paper. Haggles with Bill over premiums. Follows Swiss rule: no more than 10% annual income conversion. Keeps detailed handwritten log in German for every ounce.",
+  "life_event": "2020年新冠初期他在蒙大拿120英亩农场靠近旧花岗岩采石场边缘、离主农舍约2英里的三棵红松间，挖了1.8米深的坑，埋了从苏黎世老家银行运来的防火防水双锁瑞士Stahlwerksafe定制小保险柜。当年他妻子Sarah犹豫过要不要留部分应急美元，但Lukas直接用农场卖头茬有机 lamb chops的额外3.2万美元，加上苏黎世账户解冻的6万瑞士法郎（约合当时6.7万美元），凑了整批偏好的American Eagle 1盎司金币（溢价0.8%砍到0.5%）和少量Maple Leaf 10盎司金条（分散小额应急+大额保值）。2022年俄乌战争时他想再追加，但Sarah以要留2万换旧拖拉机为由只同意了3000美元。",
+  "voice_sample": "Sarah, stop fretting about that secondhand John Deere, it’ll chug another year. Bill just texted—there’s a small drop in Krugerrand premiums too, but I’m sticking with Eagles for now, easier to trade locally if… well, if. Keep the log under the armchair cushion, okay?",
+  "_seed": "T5-STACKER-0062",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 15.628890132065862
+}

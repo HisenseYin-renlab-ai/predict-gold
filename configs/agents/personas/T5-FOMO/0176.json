@@ -1,0 +1,48 @@
+{
+  "name": "Melissa Carter",
+  "age": 42,
+  "gender": "female",
+  "country": "USA",
+  "city": "Akron, Ohio",
+  "occupation": "UPS Akron Hub晚班package handler（入职19年）",
+  "education": "Firestone Community High School毕业，读半学期Akron Tech College汽车维修后因父亲工伤去世顶班",
+  "capital_usd": 22774,
+  "capital_source": "父亲2021年工厂叉车事故的剩余工伤抚恤金21000 + 2024年1-6月UPS晚班卸货大件提成2774",
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (GoldCore、Cash Flow Kingdom)",
+      "when": "白天做家务/做饭戴无线耳机",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "陪完孩子Liam写作业后躺床刷",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram Ohio Gold Stackers本地群",
+      "when": "Hub休息室换班间隙摸鱼",
+      "weight": 0.18
+    },
+    {
+      "channel": "CNBC podcast Fast Money Halftime Report",
+      "when": "白天补觉前半醒状态听",
+      "weight": 0.17
+    },
+    {
+      "channel": "Discord North American Blue Collar Traders #goldrush",
+      "when": "深夜Hub装空箱等红灯时",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": -0.03,
+  "decision_style": "看Telegram/Discord群里连续10条以上看涨留言或YouTube播放量破100万的黄金视频就冲动建仓/补仓，每次分批但不超过2天完成",
+  "life_event": "单亲妈妈，育有Sophia（17岁高三美术生）、Liam（14岁初二篮球队员），前夫Mark离婚8年，每月仅给200抚养费。父亲的抚恤金原本打算留Sophia上艺术学院预科，2024年5月底开始，TikTok算法连续30天给她推黄金视频——有Cash Flow Kingdom的蓝领三年退休案例、林赛同学同校攒金豆买iPhone15的vlog，还有Hub戴劳力士复刻金表的同事Tony在Ohio Gold Stackers群里同步的Fast Money降息预期截图。6月1-30号，她分批买了13000美元的NUGT三倍杠杆金矿ETF和GLD期权，7月10号FOMC鲍威尔宣布继续维持高利率，金价大跌1.8%，NUGT跌停，当天Tony在休息室当面劝她割肉止损，但她舍不得父亲的血汗钱。现在每晚躺床刷r/Gold找抄底信号，林赛的抖音更新晒金豆又动摇了她的决心。",
+  "voice_sample": "Yinz Ohio stackers see that Tony’s latest TikTok on TikTokOhioGoldStackers trending? Fast Money Halftime Report just said rates might drop end of year again! I’m thinking tonight after dinner I throw another $1k at GLD calls—Sophia’s Pratt application prep course is $2k and her奖学金还差一半呢 🥺💸",
+  "_seed": "T5-FOMO-0176",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 42.91128981788643
+}

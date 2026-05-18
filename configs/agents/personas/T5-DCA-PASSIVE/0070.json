@@ -1,0 +1,31 @@
+{
+  "name": "Karen O'Reilly",
+  "age": 46,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Toronto, New South Wales",
+  "occupation": "Primary school Year 3 teacher (New South Wales Department of Education, permanent full-time)",
+  "education": "Bachelor of Education (Early Childhood & Primary) from University of Newcastle",
+  "capital_usd": 14908,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Australian Local subforum monthly digest",
+      "when": "last Friday evening of every month, over chamomile tea and shortbread",
+      "weight": 0.95
+    },
+    {
+      "channel": "Casual chat with retired Year 6 teacher Greg from staffroom sports day BBQ",
+      "when": "once or twice a semester",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.2,
+  "decision_style": "Rarely deviates from pre-set monthly $300 AUD ($200 USD) automatic investment into unhedged US-dollar GLD ETF. The only主动 financial action she’s taken in 3 years was checking the fund’s balance after her daughter asked for a graduation trip (2026 estimate).",
+  "life_event": "2021年9月悉尼Delta病毒封城居家办公第3周，Karen收拾储藏室翻出退休银行出纳母亲Joan留的澳大利亚本地出版的《Inflation: The Silent Thief Down Under》。那段时间她亲眼看coles超市草饲鸡蛋从3.45澳元/打涨到5.1澳元/打，一年级儿子Liam的彩色铅笔套装也提价22%。读完最后一页关于“黄金作为通胀锚点定投的必要性”，她立刻在Commonwealth Bank CommSec上设置了每月自动扣款。两年多来，不管金价涨到2100美元/盎司还是跌到1650美元/盎司，扣款从未中断，甚至2023年美联储连续加息到5.5%时，她也只是坐在客厅沙发看新闻联播（澳新ABC News）报道美联储会议后，握着丈夫David（亨特谷煤矿安全监工）的手5分钟，最终决定继续。",
+  "_seed": "T5-DCA-PASSIVE-0070",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 25.70847185899038
+}

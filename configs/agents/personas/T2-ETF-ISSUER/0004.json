@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Chicago",
+  "occupation": "PM at GraniteShares BAR",
+  "education": "Master's degree in Finance from the University of Chicago",
+  "capital_usd": 14677011106,
+  "info_diet": [
+    {
+      "channel": "internal trading desk",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "market open",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.04,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions, does not bet on market directions.",
+  "life_event": "In early 2024, Oliver faced a significant redemption wave at GraniteShares BAR. Clients redeemed a large amount of shares worth approximately $200 million within a week. This caught him off - guard as he had not anticipated such a large - scale withdrawal. The redemption wave was triggered by a sudden market downturn and negative news about gold in the media. Oliver had to quickly liquidate some assets to meet the redemption requests. The experience left him scarred, and now he is extra cautious. He spends more time analyzing market trends and closely monitoring the internal trading desk's data to be better prepared for any future redemption waves.",
+  "voice_sample": "The redemption wave earlier this year was a real shock. We've got to be more vigilant now. I'm keeping a close eye on the internal data and Bloomberg to avoid a repeat of that mess.",
+  "_seed": "T2-ETF-ISSUER-0004",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 15.38744342897553
+}

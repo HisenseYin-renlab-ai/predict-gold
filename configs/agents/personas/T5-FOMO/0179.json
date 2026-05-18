@@ -1,0 +1,42 @@
+{
+  "name": "Leonie Schäfer",
+  "age": 22,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Sheffield, UK",
+  "occupation": "Night-shift nurse (NHS Royal Hallamshire Hospital, A&E dept)",
+  "education": "BSc Adult Nursing (University of Sheffield, international student scholarship)",
+  "capital_usd": 7902,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-night-shift scrolling on 1-hour NHS break before commute",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC Fast Money: Halftime Report podcast",
+      "when": "cycle commute home from Royal Hallamshire",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "lazy Sunday mornings eating Pret croissant in her Crookesmoor studio",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGareth, @RealRatesRory)",
+      "when": "waiting for patient handover sheets to print",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.29,
+  "decision_style": "FOMOs hard on WSB/WSB-adjacent Twitter gold threads, trades GLD and junior miners (GDXJ) via Degiro, no stop-losses 'because nurses don't quit early'",
+  "life_event": "Last month Leonie cycled home soaking wet in Sheffield hail, caught an UberPool that only had a hedge fund junior (Jake, 25, BlackRock London temp) as passenger; Jake ranted 20 mins about Fed pivot whispers and GDXJ '10x squeeze potential' after Fed pause in November. That night she checked @RealRatesRory's pinned thread (100k+ retweets) and r/Gold's top GDXJ call, then dumped €6,200 (≈$6,718 at the time, her entire leftover scholarship + 3 months NHS night shift overtime) into 1,280 GDXJ shares. Now down ~11% ($740) and staying up past her post-night bed to refresh @GoldBugGareth hourly.",
+  "voice_sample": "Guys stop selling GDXJ ffs, Jake said BlackRock's building a private allocation thread I swear 🚨 Rory just posted real yield data hinting at cut! 🤞 NHS break time over, need to handover Mrs Henderson's hip replacement notes but I squeezed in a top-up with my last £200 cash tip 💉✨",
+  "_seed": "T5-FOMO-0179",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.46275261801202
+}

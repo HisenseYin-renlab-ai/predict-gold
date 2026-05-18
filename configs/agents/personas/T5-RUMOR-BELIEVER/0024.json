@@ -1,0 +1,37 @@
+{
+  "name": "Rakesh Mehta",
+  "age": 47,
+  "gender": "male",
+  "country": "India",
+  "city": "Ajmer, Rajasthan",
+  "occupation": "Family-run Gujarati thali restaurant owner (Rajasthan Dhaba-style with Gujarati specials)",
+  "education": "10th pass from Ajmer Government Boys School",
+  "capital_usd": 26605,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Rajasthan Gold Circle Insider' group",
+      "when": "after 10 PM restaurant clean-up, alone in storage room",
+      "weight": 0.4
+    },
+    {
+      "channel": "Brother-in-law's (Arvind Sharma) WhatsApp private chat (1-on-1)",
+      "when": "random check-ins, morning chai before opening",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram 'Ajmer Baniya Gold Club'",
+      "when": "lunch break between thali shifts",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.57,
+  "decision_style": "Follows Arvind first, then checks the two groups for backup. Buys gold coins (from Arvind's 'bank friend' shop) or GLD ETF on phone if WhatsApp has enough 'emoji confirmations'",
+  "life_event": "Brother-in-law Arvind Sharma works at a private NBFC in Jaipur but tells everyone he's at 'Axis Bank, gold division desk'. 2023 年排灯节前10天，Arvind私发Rakesh一条语音：“Axis内部说，莫迪政府11月要把私人黄金持有税提20%，下周金价会破₹70K/10g（约$840/oz）！别和外人说！” Rakesh当天下午关店半小时，从附近Arvind推荐的叫“Shree Ganesh Bullion & Gems”的店提了₹18 lakh（约$21,600）金币——用光了排灯节备货的一半备用金。结果排灯节后金价反而跌到₹62K/10g（约$744/oz），老婆Priya和他闹了3天没说话，女儿准备去孟买读酒店管理的机票差点取消。但Rakesh现在还每天等Arvind的消息，说“只是 timing 不对，下次绝对赚回来机票+女儿的生活费”",
+  "voice_sample": "Arre bhaiya, aaj Arvind ne circle group mein ek screenshot bheja hai! 好像 RBI 明年2月要加息！金价肯定又涨！我已经把今天的₹80K营业额换了一部分现金，明天早上就去Shree Ganesh那儿，要不要一起？",
+  "_seed": "T5-RUMOR-BELIEVER-0024",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 19.294223333941773
+}

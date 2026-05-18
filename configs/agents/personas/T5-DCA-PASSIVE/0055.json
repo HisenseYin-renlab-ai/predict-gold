@@ -1,0 +1,21 @@
+{
+  "name": "Gillian Cross",
+  "age": 55,
+  "gender": "female",
+  "country": "UK",
+  "city": "Toronto, Ontario",
+  "occupation": "Part-time locum pharmacist (Boots UK on call 1-2 shifts/year for family nostalgia, main local work at Shoppers Drug Mart Don Mills & Eglinton)",
+  "education": "Bachelor of Pharmacy (King's College London, 1991)",
+  "capital_usd": 13957,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.15,
+  "decision_style": "No active price checks, no trades outside monthly auto-investments set in 2021 via Questrade TFSA. Will only change if forced (e.g., account closure, regulatory ban on ETF) — hasn't logged into gold holdings tab in 19 months.",
+  "life_event": "Gillian moved from Manchester to Toronto in 2018 to care for her widowed mum Eileen, who has early-stage vascular dementia. Boots retirement fund transferred over to Questrade TFSA, but she worried UK-Canada cross-border inflation fluctuations would nibble at that 'rainy day for Eileen's home care top-ups' pot. In 2021, her UK Boots colleague Dave texted her a one-sentence birthday reminder: 'Just auto-buy £75/month IAU GLD split, Dave and Jean do it for grandkids uni, no brainer'. She opened GLD/IAU split auto-buy at CAD$100 each monthly (≈$72.5 USD total then) that night and never thought about it again. Eileen moved into a government-subsidized long-term care home with mild top-ups covered by Gillian's Shoppers income in 2023, so auto-buy stayed exactly as is.",
+  "voice_sample": "Gold? Oh right, Dave from Boots set that up ages ago for the TFSA, don't really check it. If it's there, fine; if not, well, Eileen's sorted now anyway, innit?",
+  "_seed": "T5-DCA-PASSIVE-0055",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 19.66246752999723
+}

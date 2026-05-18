@@ -1,0 +1,47 @@
+{
+  "name": "Jake Kowalski",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Independent residential plumber (Home Depot Pro Xtra affiliate, part-time subcontractor for Jake Sr.'s old crew)",
+  "education": "Toledo Public Schools graduate, Toledo Plumbing & Pipefitting Joint Apprenticeship Committee (3/4 completed, left early after VA disability cut off temp partial housing aid)",
+  "capital_usd": 8095,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (Toledo Vet Trader Lounge #gold-only sub)",
+      "when": "lunch breaks in service vans, evening after plumbing",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGaryVetClone, @VetStackerMike)",
+      "when": "morning coffee waiting for first call",
+      "weight": 0.2
+    },
+    {
+      "channel": "Instagram finance reels (@MidwestMoolahMama, @PlumberProfits)",
+      "when": "waiting for pipes to drain, waiting at supply houses",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "anytime phone pings",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late nights scrolling if睡不着",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.55,
+  "decision_style": "Vet loyalty + Midwest gut over charts. Waits for Discord Toledo vet group @mods to post a 'GO' signal before buying/selling big chunks. Panics 10% faster when GLD dips than when it spikes but still dives in deeper if the group says 'buy the dip'",
+  "life_event": "Jake left the Army Reserves in 2022 with a $7,200 lump sum VA disability (for a mild shoulder injury from lifting sandbags at Fort Campbell) and temp Pro Xtra tools from his dad. His Army buddy from basic, Rico Gonzalez (now a construction foreman in Cleveland OH), pulled him into the Toledo Vet Trader Lounge Discord in March 2024. Rico and the mods hyped GLD call options expiring April 19th saying 'Fed pivot leaked, vet stackers get first dibs' — Jake blew $3,800 of his VA reserve on those, expiring worthless. He made up $1,500 overtime fixing a flooded brewery in Perrysburg last month, but still checks the Discord hourly.",
+  "voice_sample": "Yo Toledo vet crew, @RicoGonzalez just pinged that GoldBugGary retweeted a Fed whisperer! Who else got their GLD limit buy set at $228? Can't let another payday slip like that Perrysburg overtime I lost waiting on that dip last week 💪🚀",
+  "_seed": "T5-FOMO-0186",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.29008579591755
+}

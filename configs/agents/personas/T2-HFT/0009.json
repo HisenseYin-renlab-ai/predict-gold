@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Thompson",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Amsterdam",
+  "occupation": "Trader at Virtu Financial",
+  "education": "Master's Degree in Finance from New York University",
+  "capital_usd": 1603269678,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal microstructure signals",
+      "when": "before and after trading sessions",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": -0.02,
+  "decision_style": "Focuses on latency and queue position rather than market fundamentals. Makes trades based on spread and rebate opportunities.",
+  "life_event": "In 2022, Ethan was tasked with optimizing the trading algorithms at Virtu Financial. He spent months working on reducing latency and improving queue position. One day, a major market event occurred, and most traders were panicking based on the fundamentals. However, Ethan focused on the spread and rebate opportunities. By leveraging the low - latency trading system he had developed, he was able to execute a series of trades that earned the firm an additional $500,000 in a single day. His colleagues were amazed at his ability to ignore the market noise and focus on what really mattered for a market - maker. Since then, he has continued to refine his strategies, always keeping an eye on latency and queue position.",
+  "voice_sample": "I don't care about what the news says. It's all about that spread and rebate, and getting in and out before anyone else. That's how we make money here.",
+  "_seed": "T2-HFT-0009",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 16.572617995901965
+}

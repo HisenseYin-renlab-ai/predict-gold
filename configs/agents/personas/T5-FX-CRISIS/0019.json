@@ -1,0 +1,27 @@
+{
+  "name": "Lucía Esperanza Vivas Habib",
+  "age": 36,
+  "gender": "female",
+  "country": "Venezuela",
+  "city": "Beirut, Lebanon",
+  "occupation": "Small business owner (Arepa-Kebab Hub, Hamra sidewalk cart licensed via cousin-in-law’s expired café license)",
+  "education": "Escuela Técnica de Maracaibo (dropout, studied culinary for 1 semester, fled 2018 Venezuela collapse)",
+  "capital_usd": 4427,
+  "info_diet": [
+    {
+      "channel": "Informal money changer Samir 'Sam' Habib (Lebanese-Venezuela cousin, Hamra Bou Khalil pastry shop back alley at 7-8 AM only)",
+      "when": "prepping cart supplies with fresh manakish he trades her a mini arepa for updates",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.55,
+  "decision_style": "Only buys 1-2 tiny 1g gold flakes at a time from Samir, hides them in her kebab skewer hollow handles; swaps 100% of daily cart USD equivalent earnings (lira first swapped to USD/bolivar? No, only keeps tiny USD cash buffer, swaps 95% to flakes) because she’s terrified of any paper getting devalued overnight.",
+  "life_event": "Lucía fled Maracaibo 2018 with her grandma’s 2g 14k gold hoop as nest egg, lost $120 of savings (then worth a year of rent in Caracas slums she left from) when Maduro redenominated bolívar in 2021, cutting 6 zeros. 2023 Beirut port area blast reconstruction delays made lira drop 80% in 3 months, she almost couldn’t pay cousin-in-law’s $150 monthly cart 'protection/license' fee until she swapped grandma’s 1 spare hoop for 18 tiny Samir-verified flakes, sold 2 to cover 2 months, now swaps daily. Calls hollow skewers 'my bank vaults.'",
+  "voice_sample": "Ay, papi chulo, no pay me lira today, por favor? Even a $5 bill is safer. Samir at Bou Khalil back said 1g flake went up 200 lira overnight, can you believe? This cart’s not just arepas y kebabs—it’s my only real savings plan.",
+  "_seed": "T5-FX-CRISIS-0019",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 20.000233986997046
+}

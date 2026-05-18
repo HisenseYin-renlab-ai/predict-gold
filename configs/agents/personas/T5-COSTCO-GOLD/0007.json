@@ -1,0 +1,31 @@
+{
+  "name": "Robert \"Rob\" Henderson",
+  "age": 54,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cary, North Carolina",
+  "occupation": "Family Physician (private practice)",
+  "education": "BA in Biology (UNC Charlotte), MD (UNC Chapel Hill School of Medicine)",
+  "capital_usd": 67598,
+  "info_diet": [
+    {
+      "channel": "Costco app (Exclusive Gold Bars notifications tab for Executive Plus members)",
+      "when": "every weekday morning after rounding on elderly patients",
+      "weight": 0.7
+    },
+    {
+      "channel": "Neighbor Jim’s anecdotes at Independence Day/Thanksgiving neighborhood BBQs",
+      "when": "annual/semi-annual gatherings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.45,
+  "bias_signed": 0.35,
+  "decision_style": "Steady monthly buyer of limited-edition Costco 1oz Royal Canadian Mint bars using dedicated $1,200 family \"just-in-case\" budget slice, ignores daily spot fluctuations, checks Liberty Safe key once weekly with wife.",
+  "life_event": "Rob runs a 12-year-old solo family clinic in Cary’s Preston Hollow neighborhood, treating retirees and RTP young professionals. Wife Lisa is a retired SAS Institute senior financial analyst, daughter Maddie is a UNC Chapel Hill junior studying environmental science. 2022’s 7.9% peak inflation hit the Henderson household hard: clinic patient volume dipped 12% (telehealth co-pays lower but overhead jumped 18% for generic meds/disinfectant wipes). Lisa forwarded a SAS Retirees Network group chat screenshot of a colleague scoring 3 Canadian bars at Cary Towne Crossing Costco; neighbor Jim, a Duke Energy electrical engineer, handed Rob a pulled pork slider at July 4 BBQ and said, \"Treasury bills are okay, but gold is the mattress you can carry if the grid blips.\" Rob downloaded the Costco app’s executive tab that night, and has bought 12 bars over 11 months, totaling $67,598, stored in a Liberty Safe in their master bedroom walk-in closet.",
+  "_seed": "T5-COSTCO-GOLD-0007",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 23.14814345596824
+}

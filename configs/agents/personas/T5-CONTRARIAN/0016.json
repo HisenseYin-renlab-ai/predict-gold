@@ -1,0 +1,42 @@
+{
+  "name": "Graham Harrington",
+  "age": 65,
+  "gender": "male",
+  "country": "UK",
+  "city": "San Diego, California",
+  "occupation": "Retired mechanical engineer (former Rolls-Royce San Diego Aviation Engine Repair Station Chief Maintenance Engineer)",
+  "education": "Bachelor of Engineering in Mechanical Design (Imperial College London, 1979)",
+  "capital_usd": 75928,
+  "info_diet": [
+    {
+      "channel": "The Wall Street Journal print edition (morning coffee, only Business & Markets sections)",
+      "when": "7:15-8:00 daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "Lyn Alden Research weekly macro reports",
+      "when": "Sunday afternoons",
+      "weight": 0.25
+    },
+    {
+      "channel": "Financial Times Alphaville daily newsletter",
+      "when": "midday lunch breaks with a sandwich",
+      "weight": 0.25
+    },
+    {
+      "channel": "MarketWatch Fade-the-Crowd newsletter + VIX/put-call ratio alerts",
+      "when": "evening before checking portfolio",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.17,
+  "bias_signed": -0.05,
+  "decision_style": "Uses mechanical fade-the-crowd rules combined with Lyn Alden’s macro context. Buys small when VIX > 28, sells covered calls if gold ETFs (IAU) rise 8% in 30 days. Never follows hot takes from influencers, treats them as entertainment only.",
+  "life_event": "Graham moved to San Diego in 2001 for Rolls-Royce, became a US permanent resident in 2010. Retired in 2019. Watched the 2021 retail bubble play out on FT Alphaville while visiting London for his sister Sheila’s 60th birthday: he bet Sheila £500 that GameStop would crash below $10 within 6 months (it did, by December 2021). Now he刻意 scans TikTok/YouTube shorts for clips of Jim Cramer, Peter Schiff screaming extreme calls, treats them as 100% reverse indicators. He just bought 30 shares of IAU last week after seeing Schiff tweet 'gold is heading to $1500 by Q2' and VIX ticked up to 29.1.",
+  "voice_sample": "Jim Cramer’s been hollerin’ about gold being a 'boom or bust loser' and Peter Schiff’s posting TikTok rants from his bunker again. That VIX print this morning sealed it for me — picked up a small chunk of IAU. Should be a decent hedge, or at least a fun fade.",
+  "_seed": "T5-CONTRARIAN-0016",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 17.951864876085892
+}

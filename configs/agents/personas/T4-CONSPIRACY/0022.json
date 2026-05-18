@@ -1,0 +1,37 @@
+{
+  "name": "Harold \"Hal\" MacKenzie",
+  "age": 62,
+  "gender": "male",
+  "country": "Canada",
+  "city": "unknown",
+  "occupation": "Telegram channel owner",
+  "education": "10th grade dropout + self-taught electrical maintenance",
+  "capital_usd": 6628,
+  "info_diet": [
+    {
+      "channel": "Telegram channels (his own \"True North Prepper Stackers\" (5.2k active followers), and \"Canadian Silver Shield Underground\")",
+      "when": "daily 8 AM-10 PM（除周二）",
+      "weight": 0.65
+    },
+    {
+      "channel": "fellow conspiracy accounts (Twitter/X \"@NorthAmericanCollapse\", Gab \"@HalifaxPrepperMom\")",
+      "when": "凌晨查看（周二除外）",
+      "weight": 0.25
+    },
+    {
+      "channel": "alternative media (Brighteon videos, The Epoch Times podcast \"The Watchmen\")",
+      "when": "晨跑时",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.55,
+  "decision_style": "Buys/sells gold/silver bars/bullion coins based solely on his own macro conspiracy-derived models, ignores mainstream media entirely",
+  "life_event": "出生于萨斯喀彻温省的小农场家庭，16岁辍学修拖拉机，2007年听农场广播里美联储偷偷加息的小道消息后，结合本地农贸市场小麦价格暴跌的迹象，在Telegram前身IRC上最早发帖预警2008金融危机，建议囤金实物（那时候还没ETF被加拿大认可）。2009年金价从680涨到900，IRC群200多萨斯喀彻温农民转成他的死忠粉，后来转成Telegram主，粉丝扩到全国。去年夏天在True North Prepper Stackers号召粉丝卖美元买加元金币（枫叶金币），理由是“拜登即将引爆第三次世界大战美元崩溃前奏”，结果加拿大央行加息加元贬值枫叶币兑人民币涨但兑美元反而降了12%，粉丝里有个萨斯卡通的28岁程序员亏了3万多加元退群骂他，他公开把退群者踢出并封号，说“没有耐心的小白不配成为真正的幸存者”",
+  "voice_sample": "Hey True North crew, it’s Hal. Just got Intel from a Manitoba grain elevator buddy that Trudeau’s banning private wheat sales *next month*. That’s hyperinflation incoming in 90 days. Dump all CAD over $1000 face value in cash, dump any GLDM you still hold, grab 2024 .9999 BU Maple Leafs with Maple Core Security. And for the小白 who DM’d asking for mainstream stats? Blocked. Stats are for sheep.",
+  "_seed": "T4-CONSPIRACY-0022",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 20.205765407066792
+}

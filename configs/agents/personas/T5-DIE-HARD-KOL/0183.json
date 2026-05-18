@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Croft",
+  "age": 29,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Alice Springs, Northern Territory",
+  "occupation": "Cross-border overland truck driver (contractor for a remote mining logistics firm)",
+  "education": "High school graduate (took a 2-week heavy machinery and remote driving safety crash course through NT Mining Academy)",
+  "capital_usd": 28197,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Briefing audio podcast (exclusively downloaded via company satellite hotspot overnight)",
+      "when": "pre-dawn 4:00am startup checks and first 2 hours of NT Stuart Highway outback runs",
+      "weight": 0.15
+    },
+    {
+      "channel": "Jim Rickards' private Telegram Premium group \"Strategic Gold Stackers\"",
+      "when": "rare cell coverage patches near roadhouses, satellite text alerts push every Rickards tweet and group update",
+      "weight": 0.85
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.64,
+  "decision_style": "Blindly executes trades within 10 minutes of Jim Rickards posting a directional tweet. Uses a pre-linked TD Canada Trust US equity margin account set to auto-withdraw from his mining logistics bonus pool (2 months early payout allowed for remote workers if verified truck dispatch is active).",
+  "life_event": "Born and raised in rural Saskatchewan, Canada. Left home at 20 to drive grain trucks cross-province, switched to NT remote mining logistics 3 years later because of $12/hour bonus for \"uninhabited zone solo runs\". Has listened to ZeroHedge Morning Briefing since his cousin, a Regina commodity futures clerk, shared the RSS link in 2014. Found Jim Rickards on Twitter in 2018 after ZeroHedge quoted him regularly on sovereign debt risks, joined his $50/month Telegram group 6 months later using his first remote safety award ($1,200). Traded 80% of his initial $12,000 grain truck savings on Rickards’ 2022 tweet predicting \"gold突破$2,800 by Q4 2023\" via leveraged GLD calls and GDXJ puts; the grain bonus and mining hazard pay over 2023-2024 brought him back to $28k+. Last month (May 2024) Rickards posted \"Fed rate cuts delayed = Gold futures parabolic base forming\", he put $15,000 into June 2024 $2,300 GLD calls within 8 minutes.",
+  "voice_sample": "(raspy, Outback dust-kissed voice, satellite lag crackling) Just caught a cell patch 5km south of Erldunda Roadhouse. Rickards just dropped a Twitter/X thread tagged #FedParalysis. Gonna fire off another $7k into those June calls right quick before coverage drops again. That ZeroHedge pod this morning about China buying gold from BRICS members lined right up with his last group alert, man. Gotta stack leverage before everyone catches on.",
+  "_seed": "T5-DIE-HARD-KOL-0183",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.35964403208345
+}

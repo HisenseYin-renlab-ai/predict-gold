@@ -1,0 +1,42 @@
+{
+  "name": "Ewan McAllister",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Edinburgh",
+  "occupation": "Retired mechanical energy engineer (formerly employed by Scottish Power Renewables, took early voluntary redundancy in 2023)",
+  "education": "BEng Mechanical Engineering, University of Manchester; Part-time MSc Energy Systems, Heriot-Watt University",
+  "capital_usd": 61200,
+  "info_diet": [
+    {
+      "channel": "SentimenTrader’s Fade-the-Crowd Weekly Gold Report",
+      "when": "Every Wednesday morning, over black coffee and shortbread at Princes Street Gardens",
+      "weight": 0.35
+    },
+    {
+      "channel": "FT App’s daily commodities & macro email alert",
+      "when": "First 15 mins after waking, and last 15 mins before bed",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden’s Real Vision Substack",
+      "when": "Saturday evening, sipping Ardbeg 10 at home office desk",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ Weekend Edition (paper, delivered by Royal Mail)",
+      "when": "Sunday brunch with oatcakes and smoked salmon",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.2,
+  "bias_signed": -0.17,
+  "decision_style": "Uses fade-the-crowd’s 'Extreme Bull Confidence' trigger (threshold >85%) to short GLD mini futures, waits for FT/WSJ’s rate hike signals to scale. Avoids leverage over 1.5x.",
+  "life_event": "Watched 2021’s GameStop/AMC retail bubble blow up live on Bloomberg TV while debugging a floating offshore wind turbine sensor array prototype from his Heriot-Watt lab couch. That bubble taught him **retail sentiment and extreme V-shape narratives are almost always dead wrong at peaks**. Now he刻意 tracks YouTube gold/silver死多头Peter Schiff’s daily videos as his informal secondary fade indicator: if Schiff posts 3+ 'USD is collapsing imminently' clips in a week, he adds 0.3x to his GLD short. Early 2024, Schiff went viral for predicting $4,000 gold by Q3; Ewan shorted at $2,390 and closed half at $2,120, locking in ~£8,200 profit.",
+  "voice_sample": "Schiff’s been yelling gold’s at $4k by summer every Tuesday this month. SentimenTrader’s extreme bull metric hit 91% yesterday. Ought to add a tiny bit more to the GLD short today, before London’s afternoon fix.",
+  "_seed": "T5-CONTRARIAN-0029",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 22.93504050699994
+}

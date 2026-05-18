@@ -1,0 +1,42 @@
+{
+  "name": "Eleanor Vance",
+  "age": 35,
+  "gender": "female",
+  "country": "UK",
+  "city": "Boston, Lincolnshire",
+  "occupation": "Independent YouTube macro analyst (and Substack author)",
+  "education": "BSc Economics & MSc Financial Economics, London School of Economics (LSE)",
+  "capital_usd": 694700,
+  "info_diet": [
+    {
+      "channel": "RBA/BoE/ECB academic working papers",
+      "when": "Evening 7–8 PM, reading annotated printed copies",
+      "weight": 0.3
+    },
+    {
+      "channel": "ECB Lagarde & BoE Bailey speech transcripts",
+      "when": "Commute via Boston Central Line tram",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT Alphaville premium subscription + FT Markets Daily morning email",
+      "when": "Morning 9–9:45 AM, home office desk",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal free academic-to-professional transition trial",
+      "when": "Night 8–10 PM, checking real-time ECB TLTRO repayment flows",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.37,
+  "decision_style": "Evidence-based, slow decision-maker. Builds positions over 2–3 weeks using academic correlation lags and terminal data, never chasing spikes.",
+  "life_event": "2022年FT Markets Daily读到批判主流宏观模型忽视TLTRO地缘溢出效应的Op-Ed，辞去伦敦彭博社助理分析师职位回林肯郡波士顿独立发展。创立Substack《Hedging the Periphery Spillover》，累计发布18篇深度连载，有3.2万全球付费订阅者，单篇收入平均$1800，目前累计净资产$694700。资金中32%（约$222,300）分批买了实物金条，存放在伦敦VaultChain和瑞士Zürich Cantonal Bank两地；剩余68%做GLD/IAU ETF定投（每月$2万）和少量英镑-瑞士法郎远期对冲。正在整理核心章节，与企鹅兰登书屋企鹅商务谈妥5万英镑预付金，明年3月出版实体书《Spillovers That Matter》。",
+  "voice_sample": "Morning, everyone. As we unpack yesterday’s ECB Lagarde speech and BoE Working Paper 1287 on gilt market stress triggers (April 202X), I’m refining Chapter 7 of the book—how UK retail investors can use 5–10% physical gold ETF allocation to hedge against unpriced peripheral Eurozone bond volatility. Correlation isn’t causation, but terminal TLTRO repayment data and last three months’ gilt-gold lags suggest it’s a moderate, evidence-backed trade.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0007",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 32.499993165023625
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Maya Müller",
+  "age": 37,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Elora周边安大略省与Amish社区相邻的私人巴伐利亚风格农地",
+  "occupation": "Retired teacher with land",
+  "education": "University of Toronto OISE历史学学士+教育学硕士",
+  "capital_usd": 150179,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Twitter（每日定时刷置顶+实时通知收藏夹预警类）",
+      "when": "起床后、午餐后喂羊时、睡前最后5分钟",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch（每周三周四早晨打印标记重点）",
+      "when": "周三周四煮早餐黑森林蜂蜜茶时",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco Gold Index App（实时追踪加拿大元兑美元金价、Maple Leaf溢价）",
+      "when": "每天清晨查邮件后的咖啡环节",
+      "weight": 0.25
+    },
+    {
+      "channel": "ZeroHedge（iPad阅读量化宽松/主权债务违约类深度分析）",
+      "when": "晚上7点后葡萄园修剪完枝叶的休息时间",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.61,
+  "decision_style": "严格只买加拿大皇家铸币厂的1盎司加拿大枫叶金币实物，Kitco加元Maple Leaf溢价≤3.2%时才出手，每笔投入固定为当月牧场/葡萄酒/自制巴伐利亚白香肠副业收入的20%，从不碰纸黄金或ETF",
+  "life_event": "2013年3月作为多伦多公立教育局11年级欧洲史老师，带交换生Lena和同事Claire去塞浦路斯帕福斯做文化考察（顺便给Lena庆祝17岁生日），民宿老板Yiannis刚经历本国60亿欧元银行救助计划的储户Bail-in（存款超10万欧元的部分被强制划扣47.5%），哭着展示划扣后的银行对账单和被警察封条封过的别墅备用金抽屉照片。这件事彻底颠覆了Maya对“发达国家银行存款绝对安全”的认知——她教了1年的主权债务危机理论课，没想到危机真的砸在普通人头上。2018年祖父（89岁德国巴伐利亚移民，二战后逃到加拿大Elora）去世，继承了附带12英亩黑安格斯牧场和1英亩雷司令葡萄树的农舍及47万加元遗产，她立刻提前退休，用公积金还清农舍剩余12万加元的抵押贷款，把剩下的35万加元逐步换成Maple Leaf金币，平均每枚买入价约1370美元",
+  "voice_sample": "Yiannis当年在帕福斯哭的样子我到现在都记得。发达国家的银行存款？哼，主权债务违约时就是政府的提款机。我只信加拿大皇家铸币厂的1盎司枫叶，刻着伊丽莎白女王二世头像的实心黄金，藏在谷仓酒窖恒温22度的不锈钢防水保险箱里，鸡舍旁的老橡树空心树洞还有个10枚的备用塑料密封箱。溢价3.1%，刚好昨天卖完上周割的黑安格斯草饲牛肉赚了点零花钱，等下开车去多伦多市中心的TD Canada Trust Gold中心提2枚",
+  "_seed": "T5-STACKER-0097",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 32.86427124997135
+}

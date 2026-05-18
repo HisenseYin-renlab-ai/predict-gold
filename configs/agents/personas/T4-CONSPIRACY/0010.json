@@ -1,0 +1,37 @@
+{
+  "name": "Archie Voss",
+  "age": 38,
+  "gender": "male",
+  "country": "UK",
+  "city": "anonymous",
+  "occupation": "Substack writer (@MonetaryApocalypseUK)",
+  "education": "King’s College London history dropout (focused on medieval apocalyptic prophecies)",
+  "capital_usd": 38902,
+  "info_diet": [
+    {
+      "channel": "UK alternative media (David Icke’s ICKON premium weekly briefings)",
+      "when": "深夜写Substack深度分析前查阅经济+末日关联史料与最新私传恐慌源",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram channel (@UKPrepPreciousSignal)",
+      "when": "睡前置顶速览、清晨醒后蹲会员区‘央行内幕泄露预警’",
+      "weight": 0.35
+    },
+    {
+      "channel": "Fellow UK conspiracy Substack accounts (@MaskedPrepperHampshireOracle, @BrexitGoldbugsUKUnfiltered)",
+      "when": "周末互转互评恐慌性数据/囤金教程",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.8,
+  "decision_style": "Sticks strictly to self-devised apocalyptic timeline buy signals, ignores mainstream media, and sells *only* when physical safe access is threatened (not by charts)",
+  "life_event": "King’s College history dropout after 2006 economic doomsayer lecture convinced him Fiat would implode in <2 years. He rode 2008 early short GBP long physical sovereigns call to 7x small initial student debt-financed capital (£4,200→£29,400, ~$38k today after inflation/brexit volatility). Written @MonetaryApocalypseUK Substack since 2020, masked face behind medieval plague doctor avatar, has 17.2k paid UK subscribers. His 2023 December 12th ‘CBDC Black Friday’ signal caused a 32% spike in small gold sovereign purchases across anonymous UK physical coin dealers.",
+  "voice_sample": "Morning sovereign stackers. If you haven’t yet heard, the Bank of England just registered 12 new masked CBDC test addresses tied to major超市self-checkouts in… *unnamed Southern English towns*. My KCL dropout research confirms medieval prophecies aligning: fiat will crumble within 18 months. Buy Britannias *today* before the queues block anonymous rural dealers.",
+  "_seed": "T4-CONSPIRACY-0010",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 23.13499067001976
+}

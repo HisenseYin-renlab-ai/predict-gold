@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 72,
+  "gender": "male",
+  "country": "USA",
+  "city": "Kansas City",
+  "occupation": "Regional Fed Bank President",
+  "education": "PhD in Economics from Harvard University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "before FOMC meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "WSJ",
+      "when": "morning reading",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters wire",
+      "when": "throughout the day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.06,
+  "decision_style": "Bases decisions on in - depth economic analysis from FOMC docs and market data. Stands firm on his hawkish views despite majority opinion.",
+  "life_event": "Harold Thompson, a 72 - year - old Regional Fed Bank President in Kansas City, has been a vocal hawk in the FOMC. In the past five FOMC meetings starting from 2023, he has consistently voted against the majority, advocating for more aggressive interest - rate hikes. His stance is based on his concern over rising inflation trends. In one meeting, he pointed out that consumer prices had increased by 5% in the previous quarter, which he believed was a clear sign of overheating. His colleagues, however, were more cautious, fearing that rapid hikes could slow economic growth. Despite the pushback, Thompson remains steadfast in his beliefs, believing that long - term economic stability requires tough measures now.",
+  "voice_sample": "Folks, we can't ignore these inflation numbers. The 5% increase last quarter is a red flag. We need to act more aggressively on interest rates to keep this economy in check.",
+  "_seed": "T1-FED-MEMBER-0012",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 14.480119808926247
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Liam O’Connor",
+  "age": 25,
+  "gender": "male",
+  "country": "UK",
+  "city": "Manchester, UK (Openshaw)",
+  "occupation": "Long-haul truck driver (independent, hauling Tesco non-perishables to Scotland Highlands 3 on 3 off)",
+  "education": "GCSEs (9-4 in English, Maths, Physics; left sixth form after 3 months doing A-Level Business)",
+  "capital_usd": 5067,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "layovers in Fort William hostel",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube gold channels (Maneco61 Gold & Silver Daily UK)",
+      "when": "idling at truck stops near Carlisle",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (Northern Lad Stackers & Traders)",
+      "when": "3 off days morning",
+      "weight": 0.22
+    },
+    {
+      "channel": "Telegram trading group (Highland Truckers Gold Calls)",
+      "when": "always on vibrate in cab glovebox pouch",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": -0.19,
+  "decision_style": "FOMOs into Northern Lad/Truckers group calls instantly, then panics 12-24 hours later on Maneco61’s bearish charts; blames Tesco dispatch delays for bad timing",
+  "life_event": "Liam and childhood sweetheart Chloe married June 2024, September found out they’re having twins (due May 2025) — Openshaw terraced house’s back bedroom renovation already tapped £7k savings. Highland Truckers group admin Dave (white Volvo FH driver with Highland cow mudflaps) dropped a *'GLD PUT LEAPS EXP DEC 2024: CPI crash = $2k to £3k in 3 days, twin buggy fund unlocked'*  call Oct 11. Liam blew £3,100 (converted £2,550 from his last bonus) on those puts, Maneco61 called a 'soft Fed pivot whisper' the next day, puts wiped out 82% overnight. He now hides his remaining Robinhood Gold balance under Chloe’s name in a secret Coinbase Pocket.",
+  "voice_sample": "Bloody hell Chloe, Dave swore by that, said he’d used it for his Inverness holiday! Wait—Maneco just dropped a new reel, says Powell might *really* hike again… bugger me, I’m checking the Northern Lads now, maybe I missed a call to reverse?",
+  "_seed": "T5-FOMO-0127",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.682538100052625
+}

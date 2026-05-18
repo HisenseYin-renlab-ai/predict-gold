@@ -1,0 +1,37 @@
+{
+  "name": "Hans Müller",
+  "age": 57,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Beijing",
+  "occupation": "PM at Sun Life",
+  "education": "Master's in Finance from Humboldt University",
+  "capital_usd": 45310404246,
+  "info_diet": [
+    {
+      "channel": "regulatory reports",
+      "when": "daily review",
+      "weight": 0.4
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "quarterly strategy meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.16,
+  "decision_style": "Slow and methodical, basing decisions on long - term trends and regulatory requirements. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, regulatory capital constraints became a major factor in Hans's asset allocation decisions at Sun Life. The new regulations required a certain level of capital to be maintained against different types of assets. Hans had to re - evaluate the company's portfolio. He noticed that some high - risk assets were eating into the regulatory capital. He decided to gradually reduce the allocation to these assets and increase the exposure to gold. Over the next year, he shifted about $2.5 billion into gold investments. This move was not based on short - term market movements but on the long - term stability that gold could provide in the face of regulatory requirements. His colleagues were initially skeptical, but as the regulatory pressure increased, they began to see the wisdom in his approach.",
+  "voice_sample": "We must adhere to the regulatory capital constraints. Gold is a long - term solution, not a short - term fix. We'll stay the course and let the market work itself out.",
+  "_seed": "T2-INSURANCE-0025",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 18.99807415495161
+}

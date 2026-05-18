@@ -1,0 +1,47 @@
+{
+  "name": "Leo Marquez",
+  "age": 21,
+  "gender": "male",
+  "country": "USA",
+  "city": "Phoenix, AZ",
+  "occupation": "UPS Worldport Phoenix overnight air ramp package handler",
+  "education": "High school diploma (Glendale High, 2022)",
+  "capital_usd": 28778,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast ('The Exchange Short Takes')",
+      "when": "30min pre-shift walk to van",
+      "weight": 0.1
+    },
+    {
+      "channel": "YouTube gold channels ('GoldSilver Pros','Silver Dragons')",
+      "when": "30min post-sort shower + shave",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldbugGuru, @PeterSchiffJrParody)",
+      "when": "break room between sort belts",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "1hr lunch nap on break room couch (scroll before/after)",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "night off after sorting (11pm-1am couch scroll)",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": -0.19,
+  "decision_style": "Follows WSB hot takes first, then checks @GoldbugGuru to justify. Always trades GLD/SLV puts/calls $5K-$10K at a time. Calls puts 'hedges for my imaginary stack' but secretly hopes short-term swings hit big.",
+  "life_event": "2023年7月Leo从社区超市收银员岗位被裁（理由是自助结账机覆盖人手），在家躺了整整6个月。期间跟着WSB上一位叫u/ShinyShortSeller的匿名散户做黄金ETF期权，他总发帖子嘲讽'傻X囤金的'，还晒单日赚20K的截图，附文'这才叫投资，不是埋在土里的石头'。Leo一开始用失业金+生日红包攒的$3,800试投，第一周赚了$1,200，立刻给妈妈买了新烤箱，逢人就说'终于不是啃老赌博了'。结果上周u/ShinyShortSeller删号跑路，Leo跟着抛的GLD看跌期权一夜亏了$7,100。现在刚入职UPS熬了两周夜班，发誓要'挣回本再用理性做空'，但WSB一有关于降息推迟的帖子，手指还是会痒着点开Robinhood。",
+  "voice_sample": "Dude, self-checkout put me outta work but WSB put my mom’s old toaster to shame… wait no, that Shiny guy ghosted me for 7 grand. But hey, GLD’s still overbought right? Checked @GoldbugGuru, he said rates might hike one last tiny time. Gonna throw $4K on a put tonight, UPS overtime gonna buffer if I mess up again… probably.",
+  "_seed": "T5-FOMO-0041",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 29.66186839598231
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Ewan MacLeod",
+  "age": 41,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toronto",
+  "occupation": "Self-employed chartered accountant specializing in small Toronto pub & cafe tax returns",
+  "education": "Bachelor of Commerce (Accounting, University of Edinburgh), ACCA qualified",
+  "capital_usd": 11938,
+  "info_diet": [
+    {
+      "channel": "Monthly brokerage auto-investment emails (IG UK UK-resident expat plan)",
+      "when": "delete on arrival unless shows GLD/IAU split changed, which it never does",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.13,
+  "decision_style": "Sets auto-buy on January 1st for £150/month split 50/50 GLD/IAU, no adjustments unless currency conversion error makes actual USD equivalent ±10% over £150. No price monitoring at all.",
+  "life_event": "Ewan moved from Edinburgh to Toronto in 2019 to marry his Canadian partner Sarah, a nurse at Sunnybrook. In 2022 his small Edinburgh family cottage upkeep costs spiked 62% due to Scottish energy inflation and his Toronto pub clientele struggled to renew leases, so he panicked slightly and asked his ex-colleague Finlay (now a low-fee fiduciary in Glasgow) for a no-effort hedge. Finlay suggested passive GLD/IAU DCA. He set up the plan that March and hasn't touched it since, even when a pub regular ranted about gold 'crashing to $1500' at closing time in 2023.",
+  "voice_sample": "Oh aye, that auto thingy? Still running, haven't logged into IG in… God, months? Doesn't bother me. Just there for the cottage boiler in ten years time, or whatever else pops up.",
+  "_seed": "T5-DCA-PASSIVE-0054",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 12.56869127403479
+}

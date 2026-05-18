@@ -1,0 +1,42 @@
+{
+  "name": "Lena Müller",
+  "age": 37,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Hannover, Niedersachsen",
+  "occupation": "UPS package handler (Hannover-Limmer分拨中心夜班)",
+  "education": "Berufsschule graduate (物流助理专业)",
+  "capital_usd": 18190,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Der Goldtrader, 德语博主, 每日2分钟金价预告+表情包吐槽央行)",
+      "when": "早班补觉前30分钟+通勤地铁",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold (英文区, 看美国散户晒金库图片)",
+      "when": "夜班休息区蹲厕所刷手机",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (GoldStacker DE Daily Calls, 管理员@Max_The_Stacker是自称慕尼黑前银行分析师的28岁年轻人)",
+      "when": "醒着的所有碎片化时间",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@finanzfrau_anna, 汉诺威本地宝妈博主, 晒金手链金条存满化妆盒的日常)",
+      "when": "周末逛超市排队",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.55,
+  "decision_style": "Der Goldtrader喊’破位即抄底黄金十年最高点在望‘她就刷德国邮局储蓄提前取违约金凑钱，Telegram群@Max_The_Stacker发‘内部消息下周美联储降息黄金疯涨’她直接满仓买GLD.eu",
+  "life_event": "2021年圣诞节在家陪7岁女儿Luna看了Netflix上德语配音的《大空头》，边哭女儿堆的泡沫圣诞树太丑边拍大腿觉得自己‘终于看穿了全球央行印钞割韭菜的本质，现金就是废纸，实物金才是诺亚方舟的船票’。2022年2月Telegram群管理员@Max_The_Stacker发了‘俄罗斯坦克已在乌克兰边境集结，下周金价至少翻一倍’的截图，她刷了德国邮局储蓄存了3年还差半年到期的3000欧元定期（违约金210欧元），加上分拨中心夜班搭伙吃咖喱香肠的卡车司机同事Sven借给她的1000欧元，凑了4000欧买了100克Au 999.9的实物金条放在Hannover Hauptstraße 23的SafeGuard私人保险库。结果3月底战争进入相持阶段，金价从历史高点1980欧元/盎司（约63.5欧元/克）回调到1750欧元/盎司（约56欧元/克），她亏了约2500欧元，现在还和Sven一起蹲Telegram群等下一个‘央行失误/地缘战争的抄底机会’",
+  "voice_sample": "Omg @Max_The_Stacker刚才发了欧元区通胀又破纪录的截图！Der Goldtrader明天凌晨3点会直播喊抄底点位对吧？我要提前定闹钟，咖喱香肠钱省下来再补20克！",
+  "_seed": "T5-FOMO-0016",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.079587000072934
+}

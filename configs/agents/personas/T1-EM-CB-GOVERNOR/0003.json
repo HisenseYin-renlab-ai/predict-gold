@@ -1,0 +1,42 @@
+{
+  "name": "Budi Santoso",
+  "age": 63,
+  "gender": "male",
+  "country": "Indonesia",
+  "city": "Jakarta",
+  "occupation": "BCB official",
+  "education": "Master's degree in Economics from University of Indonesia",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "local political establishment",
+      "when": "weekly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "monthly reports",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.41,
+  "decision_style": "Relies on comprehensive data and political insights. Makes cautious decisions with long - term goals in mind.",
+  "life_event": "In 2022, Indonesia faced increasing pressure from the IMF over its economic policies. Budi Santoso, as a BCB official, was at the forefront of this tense relationship. The IMF threatened sanctions that could severely impact Indonesia's economy. To defend against these potential sanctions, Budi advocated for increasing the country's gold reserves. He presented a detailed plan to the finance ministry, highlighting how gold could act as a buffer. Despite having no personal capital to invest, he worked hard to convince the government. The plan was approved, and Indonesia started gradually increasing its gold holdings, spending approximately $500 million in 2023 alone. This move was seen as a strategic step to safeguard the nation's financial stability.",
+  "voice_sample": "We cannot rely solely on the whims of international organizations. Gold is our shield in these uncertain times. Our efforts to increase reserves will pay off in the long run.",
+  "_seed": "T1-EM-CB-GOVERNOR-0003",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 19.521013700054027
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jason Wong",
+  "age": 34,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Hong Kong",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master of Finance from The University of Hong Kong",
+  "capital_usd": 1592290081,
+  "info_diet": [
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "quarterly",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "monthly",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.12,
+  "bias_signed": -0.1,
+  "decision_style": "Makes bold investment decisions based on personal conviction, less influenced by market trends.",
+  "life_event": "In 2024, Jason, as a multi - strat PM at a $1B fund, faced a big challenge. One of the major anchor LPs, Mr. Li, demanded a detailed gold thesis. Mr. Li had invested $50 million in the fund and was concerned about the gold allocation. Jason had been bullish on gold due to global economic uncertainties. He spent weeks gathering data from Reuters Eikon, consulting experts through the GLG network, and attending Sohn / Robin Hood conferences. He presented a comprehensive thesis highlighting potential inflation and geopolitical risks. However, Mr. Li was still hesitant, putting pressure on Jason to prove his conviction. Jason is determined to stick to his view and prove the viability of the gold investment.",
+  "voice_sample": "Look, I've done my research. Gold is a solid play in this market. Mr. Li may have doubts, but I'm confident in my thesis. We'll see how it pans out.",
+  "_seed": "T2-MID-HF-0121",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.064977750065736
+}

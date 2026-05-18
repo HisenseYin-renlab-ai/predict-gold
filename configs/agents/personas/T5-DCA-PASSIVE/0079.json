@@ -1,0 +1,21 @@
+{
+  "name": "Reiko Higashida",
+  "age": 45,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Sydney, New South Wales",
+  "occupation": "Pharmacist (full-time at Maroubra Japanese Community Pharmacy)",
+  "education": "Bachelor of Pharmaceutical Sciences (Waseda University), Postgraduate Qualification in Australian Pharmacy Practice (University of Sydney)",
+  "capital_usd": 6479,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.05,
+  "decision_style": "Auto-buy IAU on the 15th of every month for $180 AUD (≈$118 USD) via CommSec Pocket, never checks positions unless a random newsletter mentions inflation casually. Almost never deviates from the schedule.",
+  "life_event": "Reiko moved from Tokyo Bunkyo-ku to Sydney in 2011 after marrying her now ex-husband, Mark, a local surfer. She split amicably in 2022, kept the small Maroubra beach unit she’d contributed 40% to, and uses her pharmacy savings for her 13-year-old son Yuto’s future Japan-U.S. boarding school tuition buffer. She set up the IAU auto-DCA exactly on March 15, 2023, after her former Waseda lab partner, Dr. Sato, visited Sydney and casually warned her over matcha latte that global inflation might nibble at Yuto’s buffer over 5 years. She hasn’t checked CommSec Pocket since July 2023, when Mark texted a surfing photo and she accidentally opened the app instead.",
+  "voice_sample": "Hmm, matcha today was a bit more expensive than last month? Oh right, Sato-san mentioned inflation once. Well, my little auto-buy will handle it. Nothing to worry about.",
+  "_seed": "T5-DCA-PASSIVE-0079",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.50385558407288
+}

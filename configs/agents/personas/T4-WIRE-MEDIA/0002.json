@@ -1,0 +1,37 @@
+{
+  "name": "Yuki Tanaka",
+  "age": 44,
+  "gender": "male",
+  "country": "Japan",
+  "city": "New York",
+  "occupation": "Reuters precious metals correspondent",
+  "education": "Master's degree in International Journalism from Waseda University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Twitter financial accounts",
+      "when": "during work breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly scheduled briefings",
+      "weight": 0.4
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily newsroom meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on in - depth research and multiple reliable sources before reporting. Avoids making hasty judgments.",
+  "life_event": "In 2023, Yuki Tanaka, a seasoned geopolitical beat reporter, was reassigned to cover precious metals, specifically gold. He was initially nervous as the gold market was new territory for him. His first major story was about the impact of a central bank's decision to increase gold reserves. He spent hours poring over central bank press briefings and consulting newsroom sources. Despite his limited knowledge at the start, he managed to produce a well - received article. However, he also faced criticism from some financial analysts on Twitter for not fully grasping some market nuances. He is now determined to become an expert in the gold market and regain his reputation.",
+  "voice_sample": "Based on the latest central bank press briefing and information from our newsroom sources, it appears that the gold market may experience fluctuations in the coming weeks. While Twitter financial accounts offer some insights, we need to approach the data with caution.",
+  "_seed": "T4-WIRE-MEDIA-0002",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 12.900159823009744
+}

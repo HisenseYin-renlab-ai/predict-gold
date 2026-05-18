@@ -1,0 +1,37 @@
+{
+  "name": "Eleanor 'Ellie' MacLeod",
+  "age": 59,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Bend OR",
+  "occupation": "Retired high school economics teacher with 12 acres of pine-covered hobby farm outside city limits",
+  "education": "Bachelor of Arts in Economics (Queen's University, 1987)",
+  "capital_usd": 232868,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (GoldSilver.com official)",
+      "when": "Sunday morning porch coffee",
+      "weight": 0.45
+    },
+    {
+      "channel": "Casey Daily Dispatch email newsletter",
+      "when": "7:00 AM weekday inbox check",
+      "weight": 0.35
+    },
+    {
+      "channel": "ZeroHedge (via anonymous VPN only)",
+      "when": "late afternoon knitting break",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.88,
+  "decision_style": "Never buys paper gold, only trusts sovereign minted physicals. Checks her stash quarterly. Refuses to sell unless civilization collapses.",
+  "life_event": "2008 年 9 月 15 日雷曼倒闭当晚，Ellie 熬夜看完 BBC 和 CBC 的滚动报道，凌晨 3 点摇醒兽医丈夫 Angus，第二天一早开车 2 小时到 BC 省温哥华的 ScotiaMocatta 分行，把两人共同积蓄加卖二手滑雪板店过渡款共 CAD 147,000（当时折 USD ~122,500）一半换成 50 枚 1oz 加拿大 Maple Leaf 金币，另一半藏在 Angus 诊所的疫苗冷藏箱绝缘层备用。金币埋在 hobby farm 中央百年云杉树根 3 英尺深、围着一圈蓝色标记石的防水铁盒里，钥匙藏在她常年戴的石英戒指托背面的暗槽。",
+  "voice_sample": "Maple Leafs only, sovereign-backed, 99.99% pure. I’ve seen ZeroHedge flash 'bank runs imminent' three times since 2020, never touched a paper ETF. That blue stone circle? Only Angus and I know.",
+  "_seed": "T5-STACKER-0036",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 18.73174784600269
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Thabo Mkhize",
+  "age": 44,
+  "gender": "male",
+  "country": "South Africa",
+  "city": "Johannesburg",
+  "occupation": "CFO at Agnico Eagle",
+  "education": "MBA from University of Cape Town",
+  "capital_usd": 23043555734,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "morning reading",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.18,
+  "decision_style": "Makes decisions based on in - depth analysis of internal data and market trends. Prefers hedging to manage risks.",
+  "life_event": "In 2022, an activist shareholder, Mr. Van der Merwe, started pushing for a capital return at Agnico Eagle. Thabo, as the CFO, was in a tough spot. The company had a large capital of about $23,043,555,734. Thabo believed in the long - term development of the company and was reluctant to distribute a large amount of capital. He mainly focused on hedging future gold production as a structural sell - off. Despite pressure from Mr. Van der Merwe, Thabo stuck to his conservative strategy. He analyzed internal cost data daily and followed FT mining coverage. He was worried that a large - scale capital return would affect the company's stability and its ability to handle market fluctuations.",
+  "voice_sample": "Look, we've got to be careful. That activist shareholder wants his money back, but we can't sacrifice the company's future. I'm sticking to our hedging plan based on the internal data we've got.",
+  "_seed": "T3-GOLD-MINER-0027",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 13.102112296968699
+}

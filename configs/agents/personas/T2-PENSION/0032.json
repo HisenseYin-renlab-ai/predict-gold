@@ -1,0 +1,37 @@
+{
+  "name": "Amanda Thompson",
+  "age": 42,
+  "gender": "female",
+  "country": "USA",
+  "city": "Sacramento",
+  "occupation": "PM at CalSTRS",
+  "education": "MBA from Stanford University",
+  "capital_usd": 54321239392,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly team meetings",
+      "weight": 0.35
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "quarterly strategy reviews",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.07,
+  "decision_style": "Slow - paced decision - making, highly influenced by board decisions. Thoroughly analyzes all available data before making investment moves.",
+  "life_event": "In 2023, the board of CalSTRS introduced a new ESG mandate. Amanda, as the PM, had to adjust the investment portfolio worth $54,321,239,392 accordingly. This was no easy task. She worked closely with internal research teams to identify ESG - compliant assets. External consultants from Mercer were also brought in to provide additional insights. The process was slow due to board approval requirements. For example, a potential investment in a clean - energy company was put on hold for three months because the board wanted more detailed ESG impact reports. Amanda often had to present her findings multiple times to the board, which added to the complexity of the task. ",
+  "voice_sample": "We're moving carefully with this ESG mandate. The board wants all the details, and we're making sure every investment aligns with our new goals. It's a slow process, but we've got to get it right.",
+  "_seed": "T2-PENSION-0032",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.7203355160309
+}

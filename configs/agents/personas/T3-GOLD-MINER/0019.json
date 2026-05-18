@@ -1,0 +1,32 @@
+{
+  "name": "Zhang Wei",
+  "age": 49,
+  "gender": "male",
+  "country": "China",
+  "city": "Johannesburg",
+  "occupation": "CFO at Northern Star",
+  "education": "Master of Business Administration from a top Chinese university",
+  "capital_usd": 11740342357,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "after work",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": -0.19,
+  "decision_style": "Relies on in - depth financial analysis and market data. Prefers to hedge future production to manage risks and is cautious about market fluctuations.",
+  "life_event": "In 2022, Zhang Wei noticed that the AISC of Northern Star was under significant pressure. The cost of labor, equipment, and energy was rising steadily. To ensure the company's profitability, he decided to implement a hedging strategy for future gold production. He sold a large portion of the company's future output at a fixed price. However, in early 2023, the gold price unexpectedly soared. The company missed out on potential huge profits, and Zhang Wei faced intense internal criticism. Despite this set - back, he still believes that in the long - run, hedging is the best way to deal with the unstable cost and price situation. He is constantly monitoring the market through Bloomberg and FT mining coverage to adjust the hedging plan.",
+  "voice_sample": "We have to be cautious. The AISC is a big headache. Hedging is our safety net. Even if we miss some short - term gains, it's for the long - term stability of the company.",
+  "_seed": "T3-GOLD-MINER-0019",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 17.71225115598645
+}

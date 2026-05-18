@@ -1,0 +1,37 @@
+{
+  "name": "Gareth O'Flaherty",
+  "age": 57,
+  "gender": "male",
+  "country": "UK",
+  "city": "Midlands Anonymous Market Town",
+  "occupation": "Telegram channel owner (@TheVaultsUnlockedUK, ~32.1k followers)",
+  "education": "GCSEs (Maths, English Lit, Metalwork) only; self-proclaimed 'ex-Royal Mint whistleblower-in-training'",
+  "capital_usd": 49718,
+  "info_diet": [
+    {
+      "channel": "Alternative media (Press TV UK, InfoWars Europe stream links)",
+      "when": "7am-9am breakfast + late-night doom scroll",
+      "weight": 0.4
+    },
+    {
+      "channel": "Curated list of 27 Telegram conspiracy gold/silver accounts",
+      "when": "hourly check-ins",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp group of 11 ex-Royal Mint vault/assay staff",
+      "when": "random midnight pings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.66,
+  "decision_style": "Relies *exclusively* on 'veteran insiders' whispers' and 'alternative truth loops' — ignores Bloomberg/FT entirely; maxes out mini XAUUSD futures margin (2x) whenever COMEX delivery backlogs trend; hoards physical 1oz Britannias separate from leveraged capital",
+  "life_event": "Gareth was Royal Mint Bullion Vault’s night shift deputy supervisor (1988-2017) until he retired over unspoken 'frustration with inventory controls' (never filed formal complaints). Wife Clara moved to Edinburgh daughter Lucy’s in March 2023 after he blew the £8,200 planned 35th anniversary kitchen budget on 150 Britannias and 300 silver Maples. 2024年5月 midnight WhatsApp ping from ex-assayer Dave (who’d quit LME’s London refinery 2 weeks prior) claimed 17 COMEX-designated 9999 London Good Delivery bars were secretly swapped for tungsten-cored ones in a transit container last November. 2 days later Gareth posted a blurry but timestamped (2017, when he still had badge access) photo of a mint vault transit crate seal gap to @TheVaultsUnlockedUK; fanbase jumped from 412 to 29k in 72 hours. He now maxes out mini XAUUSD futures daily, convinced COMEX will collapse by Halloween 2024 and Britannias will trade for £10k+ each post-fiat",
+  "voice_sample": "Oi lads, listen up tight — that midnight WhatsApp ping hit again last night. Dave’s mate at the Heathrow gold handlers said the next COMEX delivery attempt’s gonna be *completely empty*. You best pile every spare quid you’ve got into mini futures RIGHT NOW — forget cash, forget crypto, forget Clara’s moaning. Britannias are the only thing that’ll buy bread when the ATMs spit out confetti 🚨",
+  "_seed": "T4-CONSPIRACY-0004",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 40.86515212000813
+}

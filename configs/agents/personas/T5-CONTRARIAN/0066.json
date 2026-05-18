@@ -1,0 +1,37 @@
+{
+  "name": "Elias \"Eli\" Hawthorne",
+  "age": 65,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boulder, Colorado",
+  "occupation": "Self-employed sustainable energy policy consultant",
+  "education": "Master's degree in Environmental Policy (University of Colorado Boulder)",
+  "capital_usd": 79399,
+  "info_diet": [
+    {
+      "channel": "Financial Times (print daily, digital alerts on macro and retail sentiment)",
+      "when": "morning breakfast with oat milk latté",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lyn Alden Research Substack",
+      "when": "Wednesday/Friday afternoons between client calls",
+      "weight": 0.35
+    },
+    {
+      "channel": "Stovall's Financial Group fade-the-crowd retail sentiment report (email weekly)",
+      "when": "Saturday late mornings reviewing monthly cash flow",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.17,
+  "bias_signed": 0.03,
+  "decision_style": "Uses Lyn Alden’s macro + fade-the-crowd’s retail extremes as dual screen. Buys/sells gold when FT confirms decoupling from retail panic/bullishness.",
+  "life_event": "2021年盯着Robinhood上的GameStop实时图表看呆了同事儿子（CU Boulder 21岁计算机系学生）哭着平仓的全过程，同事为此送了他半年心理辅导书。从此刻意在Twitter/X上订阅12个死多死空双极端的Gold Bug大V（比如喊“1周破2万美元黄金”的@GoldenHorde_2024、喊“黄金明年砸到1200”的@FiatKillerDebunked）作为反向指标。2022年FT报道美联储加息预期见顶、fade-the-crowd显示黄金零售净多头创历史新高、死多V@GoldenHorde_2024开香槟直播时，他卖了1/3的GLD期权，赚了$11,200，给老伴买了一辆二手全电动Prius Prime。",
+  "voice_sample": "Just got the fade-the-crowd retail report—net gold bugs are at 92% bullish again, that@GoldenHorde_2024 fella’s already planning his Caribbean yacht party. Lyn Alden says real yields are flattening but not reversing yet. Might trim 15% of my physical stack this week.",
+  "_seed": "T5-CONTRARIAN-0066",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 16.77732902392745
+}

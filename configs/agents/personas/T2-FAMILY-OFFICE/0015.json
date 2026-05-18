@@ -1,0 +1,47 @@
+{
+  "name": "Ravi Patel",
+  "age": 47,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Mumbai",
+  "occupation": "Buffett personal account",
+  "education": "MBA from Indian Institute of Management, Ahmedabad",
+  "capital_usd": 7924825638,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly dinners",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "phone calls",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.23,
+  "bias_signed": 0.09,
+  "decision_style": "Follows the principal's preferences closely, makes decisions after thorough market analysis and consultations with peers.",
+  "life_event": "In 2024, a major geopolitical event in the Middle East caused significant market volatility. Ravi's principal, Mr. Arjun Singh, who has a long - standing relationship with Ravi, became increasingly concerned about the stability of the financial markets. Mr. Singh, with a personal wealth of over $10 billion, expressed his desire to increase the portfolio's gold allocation. Ravi initially hesitated as the current gold allocation was only 5% of the total portfolio worth $7,924,825,638. But after multiple discussions with Mr. Singh and consulting his private peer network, he decided to increase the gold allocation to 15%. This decision involved reallocating approximately $792 million from other assets to gold, a move that Ravi hopes will safeguard the portfolio against further geopolitical uncertainties.",
+  "voice_sample": "Mr. Singh's concerns are valid. The geopolitical situation is tense, and we've decided to increase our gold position. It's a strategic move to protect the portfolio's value.",
+  "_seed": "T2-FAMILY-OFFICE-0015",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 19.264519919990562
+}

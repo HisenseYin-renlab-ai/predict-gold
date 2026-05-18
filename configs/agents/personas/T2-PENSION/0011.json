@@ -1,0 +1,42 @@
+{
+  "name": "Warren Thompson",
+  "age": 51,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Melbourne",
+  "occupation": "PM at ABP (Netherlands)",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 286303931395,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office work",
+      "weight": 0.3
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "weekly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "external consultants (Aon)",
+      "when": "monthly strategy sessions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "monitoring market trends",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.05,
+  "decision_style": "Slow and bound by board decisions. Conducts in - depth research and considers long - term impacts before making investment moves.",
+  "life_event": "In 2022, the board of ABP started pressuring Warren to add alternative assets to the pension fund, with gold being a key suggestion. They believed gold could hedge against market volatility. Warren faced a tough situation as he had to balance the board's wishes with the fund's performance. He spent months working with internal research teams and external consultants from Mercer and Aon. In one meeting, the board demanded a 5% allocation to gold within six months. However, due to the slow decision - making process, by mid - 2023, only 2% of the $286,303,931,395 fund was invested in gold. The board was frustrated, but Warren stuck to his cautious approach, believing a hasty move could be detrimental to the fund's stability.",
+  "voice_sample": "Look, I understand the board's concerns, but we can't rush into this. We've got to analyze all the data from internal research and our consultants at Mercer and Aon. Adding gold is a big decision, and we need to do it right.",
+  "_seed": "T2-PENSION-0011",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.88212563493289
+}

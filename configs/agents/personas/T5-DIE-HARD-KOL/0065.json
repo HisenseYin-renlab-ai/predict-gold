@@ -1,0 +1,27 @@
+{
+  "name": "Levi Carter",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Self-employed山间木屋翻修/扩建承包商",
+  "education": "North Idaho College建筑技术专业2学期辍学（实操为主自学成才）",
+  "capital_usd": 46812,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff的Twitter/X（蓝V认证主号+SchiffGold副号精选转发）",
+      "when": "早餐时蹲首发、午餐休息看评论、晚上睡前看直播回放",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.67,
+  "decision_style": "Peter Schiff一发与美联储/通胀/美元相关的推就立即在TD Ameritrade下单黄金ETF/GLD call，从不看K线、技术指标或其他分析",
+  "life_event": "2008年次贷危机时，Levi刚创业第3年，承接了Coeur d'Alene湖边3栋滑雪客投资的木屋翻新，客户全部因次级房贷违约，工程烂尾差点破产卖房还债。偶然在YouTube上刷到Schiff 2006-2007年预测次贷危机在CNBC被Jim Cramer等群嘲的片段，从此卸载了所有其他新闻APP，电视只搜CNBC的Schiff相关回放，2023年承接Sun Valley附属度假村扩建赚了$72,000，只留$25,188做家庭应急和儿子在UI黄石实习的备用金，其余$46,812全部准备随时跟着Schiff的推文重仓黄金。",
+  "voice_sample": "Hey honey, Schiff just转了美联储加息放缓但通胀核心PCE反弹的截图！我要把儿子实习剩下的$1,812凑成整数投GLD call，这次肯定能涨到$3,000！UI的学费还差半年呢！",
+  "_seed": "T5-DIE-HARD-KOL-0065",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.975151003920473
+}

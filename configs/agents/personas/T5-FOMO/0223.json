@@ -1,0 +1,47 @@
+{
+  "name": "Jake Hutto",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tulsa, Oklahoma",
+  "occupation": "Long-haul truck driver (Swift Transportation OTR solo run, Tulsa home base every 3 weeks)",
+  "education": "Tulsa Tech CDL-A training (2004, no prior college)",
+  "capital_usd": 28152,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group: Tulsa Local Stackers & Options Crew",
+      "when": "every 1hr break check notifications, group voice calls during overnight layovers",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok finfluencer: @DieselDawgTrades",
+      "when": "rest stop snack runs, fuel pump waits",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord trading server: Long Haulers United #diesel-and-derivatives",
+      "when": "evening motel microwave dinner + post-shower TikTok scroll gap",
+      "weight": 0.15
+    },
+    {
+      "channel": "Instagram finance reels: @GoldGainsGal",
+      "when": "morning Tulsa garage truck warm-up, packing work gear",
+      "weight": 0.15
+    },
+    {
+      "channel": "CNBC Fast Money Halftime Report Podcast",
+      "when": "afternoon Interstate 40 cross-country haul, background truck Bluetooth",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.5,
+  "decision_style": "Follows local trucker Telegram/DieselDawgTrades *exact* timestamps/contract sizes. Throws in full $10k+ chunks if group hits '100 emoji flood'. Panics only if DieselDawg deletes a TikTok.",
+  "life_event": "Jake just married Tulsa dental assistant Lila Mae in June 2024; September ultrasound showed twins. Lila Mae quit overtime to prep, so household income halved to ~$42k/year from Jake's solo OTR + her full-time. Tulsa Local Stackers' leader 'Big Earl' (who drives a midnight blue Peterbilt 579) posted Sept 28: 'GLD 210 Nov 22 calls are FREE lunch for twins this winter, I'm in $12k'. DieselDawgTrades dropped a 12-second TikTok same day slamming fist on dashboard GLD chart: 'MIDWEST DADS STOP SLEEPING'. Jake sold his 2019 Polaris Ranger XP 1000 (for $9,800) and dipped $17k into those calls, total $26,800 — twins' entire pre-nursery savings + half his tax refund buffer. Calls expired Nov 17 at $198 GLD. He hasn't told Lila Mae yet, hides his phone in truck glovebox when home.",
+  "voice_sample": "Y'all seen Big Earl and DieselDawg both drop on that GLD dip yesterday? Already sent $5k from my layover per diem slush fund. Twins ain't waitin' for no slow CDs, we ballin' or we cryin' later 🤠",
+  "_seed": "T5-FOMO-0223",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 34.70208649104461
+}

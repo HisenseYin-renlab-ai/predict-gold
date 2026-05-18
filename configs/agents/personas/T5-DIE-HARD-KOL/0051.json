@@ -1,0 +1,27 @@
+{
+  "name": "Gareth 'Gaz' Pritchard",
+  "age": 41,
+  "gender": "male",
+  "country": "UK",
+  "city": "Alice Springs, Northern Territory",
+  "occupation": "Mobile mining equipment welder (subcontracted to Rio Tinto satellite maintenance teams)",
+  "education": "NVQ Level 3 in Fabrication & Welding (Herefordshire & Worcestershire College)",
+  "capital_usd": 32107,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Twitter/X + YouTube live streams + SchiffGold email blast (only)",
+      "when": "lunch break in the shed, end-of-day shower beer scroll, every time his phone pings Peter's tweet alert",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.76,
+  "decision_style": "偶像一发推喊'gold bottomed'立刻把当月结余90%扫进 Perth Mint 实物金（20克袋鼠金币）或 NYSE 场外买 GDXJ/JNUG；喊'USD doomed'立刻把存款转成 Commonwealth Bank 离岸英镑挂钩但不碰的加密替代信托？不，是实物金凭证；喊其他资产都是泡沫立刻清空手里除了焊材赊销单以外的所有短期理财。",
+  "life_event": "2008年Gareth还在英国伯明翰焊接汽车排气管，当年雷曼倒闭前一周刷BBC新闻看到Peter Schiff警告‘美国次贷要炸，全球钱不值钱’，立刻把攒了3年的婚礼首付£12,000（约合当时USD21,500）换成了Maple Leaf金币。2010年和未婚妻Lila闹翻移民到澳洲Alice Springs干移动矿焊，跟着Peter Schiff至今陆陆续续加了$10,607（加上原来的升值波动现在刚好剩$32,107）。2022年Peter Schiff喊黄金要破$3000时，他借了老板Bruce临时预支的$8000焊金补贴全加了，后来跌回$1600多也没卖，坚信‘Peter说对2008，这次也对’，连Bruce劝他留钱修他开了12年的蓝色Toyota Landcruiser ute都不听。",
+  "voice_sample": "Oi Bruce, nah mate that ute can wait another oil change—Peter just retweeted that Fed pivot leak confirmation, gold’s gonna fly past 3k by Christmas I swear on me mum’s Herefordshire cider barrel. Gonna hit Perth Mint’s mobile Alice outlet first thing tomorrow arvo shift ends!",
+  "_seed": "T5-DIE-HARD-KOL-0051",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.9896578110056
+}

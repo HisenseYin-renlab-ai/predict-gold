@@ -1,0 +1,27 @@
+{
+  "name": "Oliver Thompson",
+  "age": 32,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "Tower Research trader",
+  "education": "Master's degree in Quantitative Finance from the London School of Economics",
+  "capital_usd": 2718865920,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": -0.04,
+  "decision_style": "Relies on internal microstructure signals to make high - frequency trades. Focuses on capturing spreads and rebates rather than taking directional bets.",
+  "life_event": "In 2023, Oliver's firm, Tower Research, decided to invest heavily in the latency arms race. They spent over $50 million on upgrading their trading infrastructure to reduce latency. Oliver was in charge of implementing these new systems. The initial results were promising, with an increase in trading volume and a boost in spreads captured. However, a few months later, a competitor introduced an even faster system, and Tower Research's edge diminished. Oliver had to quickly adapt and find new ways to optimize their trading strategies. He worked long hours with his team to fine - tune the algorithms and make the most of the new infrastructure. Despite the setback, he remains confident in the long - term benefits of the investment.",
+  "voice_sample": "The latency game is tough, but we've got to stay on top of it. The new systems have been great, but we can't rest on our laurels. We need to keep optimizing and finding new ways to capture those spreads.",
+  "_seed": "T2-HFT-0017",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 12.96751278010197
+}

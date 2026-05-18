@@ -1,0 +1,32 @@
+{
+  "name": "陈德根",
+  "age": 49,
+  "gender": "male",
+  "country": "China",
+  "city": "Jiangsu Province, Taixing City, Huangqiao Town",
+  "occupation": "Chen's Pancake & Huaiyang Restaurant owner (family-run, expanded from dad's breakfast stall)",
+  "education": "High school dropout (left at 17 to learn Huangqiao sesame pancake craft)",
+  "capital_usd": 22139,
+  "info_diet": [
+    {
+      "channel": "WeChat group: 'Qiang Ge Old Friends Global Gold Rush' (brother-in-law Xu Qiang's foreign exchange micro-agent friend group)",
+      "when": "after closing shop at 9 PM, sitting at the cashier counter eating leftover noodles",
+      "weight": 0.7
+    },
+    {
+      "channel": "Telegram channel: 'Underground Macro Intelligence Station (Chinese Only)' (Xu Qiang secretly installed the app and taught him basic Chinese input for his phone)",
+      "when": "bathroom breaks at the restaurant",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.17,
+  "decision_style": "Follows Xu Qiang and group announcements blindly first, then peeks at Telegram to double-check but doesn't dare contradict the majority. Uses family restaurant savings account to buy/sell, hides transactions from wife Liu Meiying",
+  "life_event": "On February 8, 2024 (Chinese New Year's Eve), neighbor Zhang Guilan's 24-year-old son Zhang Lei—who was a reserve intern at a Beijing brokerage macro group—drank half a bottle of Mengzhilan M3 at Chen's annual staff/neighbor potluck dinner. He slurred that he'd seen a private WeChat voice snippet from a former NY Fed intern his group head knew, claiming the Fed would cut rates by 0.5% in March instead of 0.25%. The next day, Chen pulled $22,000 from his savings, left $139 for emergency tofu and sesame oil purchases, and bought physical gold through 'Qiang Ge Old Friends' recommended online pawnshop advance service. In early March, Fed Chair Powell announced no cut, gold dropped; Chen sold everything through the same pawnshop, losing $7,231 USD. He still checks both groups every day, muttering 'Leilei was just too drunk to hear right'.",
+  "voice_sample": "Meiying, stop sweeping the pancake station floor! Qiang just sent a 10-second voice—says the intelligence station got another leak from London, says gold's gonna spike by 10% next week! Let's just put $3,000 this time, okay? Just $3,000, won't touch the kid's wedding money!",
+  "_seed": "T5-RUMOR-BELIEVER-0022",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 32.87742303905543
+}

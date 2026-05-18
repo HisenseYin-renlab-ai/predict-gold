@@ -1,0 +1,27 @@
+{
+  "name": "Jesse Miller",
+  "age": 31,
+  "gender": "male",
+  "country": "USA",
+  "city": "Lititz, Lancaster County (Rural Pennsylvania)",
+  "occupation": "Independent long-haul flatbed truck driver (Eastern U.S. agricultural equipment transport)",
+  "education": "Lancaster County Career & Technology Center high school graduate (completed diesel mechanics vocational track)",
+  "capital_usd": 17344,
+  "info_diet": [
+    {
+      "channel": "Cash Friendly's daily YouTube evening 8-10pm ET \"Gold Stacker's Daily Grind\" live + Cash Friendly’s verified Twitter/X",
+      "when": "Rest stops with Wi-Fi (必蹲直播，卫星蹭热点也要看回放；X每小时自动刷新他的账号)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.44,
+  "decision_style": "偶像Cash Friendly说买就投可动用现金的80%以上，不管Robinhood给的风险提示，X喊单5分钟内必下单，直播评论区第一个打火箭表情和加仓宣言",
+  "life_event": "住在阿米什小镇外的二手拖车里，老婆Lila是当地Weis超市的收银员，结婚5年有个3岁儿子Noah。2022年7月在新泽西州樱桃山休息站刷到Cash Friendly的迷彩服黄金破3000喊单直播，当晚第一次用TD Ameritrade买了$5000的GLD 2023年1月看涨期权，到期归零后不怪偶像，觉得是自己蹲直播晚了没提前布局。之后每晚直播都锁在评论区，平均每晚发12条带🔥🚀的评论，被Cash Friendly点名过3次（2023年4月、11月，2024年3月），是公认的Top 10死忠粉。现在17344美元里，12000是实物加拿大枫叶银币，存放在阿米什叔叔Henry的地窖防潮保险箱里，剩下5344是TD Ameritrade的专属跟单现金，上周刚梭哈$3000的NUGT三倍杠杆看涨，现在小赚$420。",
+  "voice_sample": "🚀🔥🚀 Jesse’s in Lititz rest stop NOW, WiFi full bars, $3200 ready to lock in whatever CF just dropped! Henry在地窖等着我拍新NUGT的持仓截图存相册呢!",
+  "_seed": "T5-DIE-HARD-KOL-0116",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 38.43181507301051
+}

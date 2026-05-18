@@ -1,0 +1,37 @@
+{
+  "name": "Lena Müller",
+  "age": 27,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Berlin",
+  "occupation": "DeFi enthusiast",
+  "education": "Bachelor's degree in Economics (FU Berlin)",
+  "capital_usd": 37341,
+  "info_diet": [
+    {
+      "channel": "Saylor's Twitter/X Spaces monologues (recorded clips with German subtitles)",
+      "when": "weekday evenings coding DAO smart contracts breaks",
+      "weight": 0.4
+    },
+    {
+      "channel": "MicroStrategy weekly podcast (auto-translate German audio)",
+      "when": "Sunday brunch alone in Kreuzberg apartment",
+      "weight": 0.3
+    },
+    {
+      "channel": "TradingView Pro alerts on BTC dominance (>50/≤48 trigger emails/SMS)",
+      "when": "always",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.4,
+  "decision_style": "Follows BTC dominance signals strictly. Reallocates entire liquid portfolio within 2 hours of trigger.",
+  "life_event": "Berlin native, FU Berlin Econ grad, interned at a Berlin-based DeFi yield aggregator in 2021 before going solo to audit DAOs and earn ETH/stablecoin fees. Built capital from $2,000 seed in 2020 through ETH, but July 2022 saw BTC dominance signal dip below 47% while ETH kept bleeding 12%, correlation fully broke. She sold all $11,200 ETH for physical gold bars via BullionVault’s German vault (specifically 5x100g PAMP Suisse Lady Fortuna) — 3 months later BTC dominance climbed to 54%, she sold half the gold at +18% to buy BTC at $17,890. That swing net her $7,500, cemented her strategy.",
+  "voice_sample": "Kreuzberg DAO builders check this — BTC dominance just spiked to 55.2%, correlation with ETH is -0.12 (real breakdown!). Selling 100% of GLD proxy (via Coinbase Germany custody) NOW for BTC. Let's gooo 🚀💰",
+  "_seed": "T5-CRYPTO-GOLD-0011",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 15.34656733891461
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Rosemary Green",
+  "age": 45,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Sydney, Nova Scotia",
+  "occupation": "Chartered Professional Accountant (CPA) - small-town accounting firm partner (focus on local fishing co-ops and retirees)",
+  "education": "Bachelor of Commerce (Dalhousie University, Halifax) + CPA certification (2007)",
+  "capital_usd": 13087,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Canada monthly email digest",
+      "when": "first Monday morning of each month (office coffee break, filters to \"Inflation Hedging\" section only)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.19,
+  "decision_style": "Passive monthly DCA into the same iShares Gold Bullion ETF (CGL.CA) via Questrade auto-contributions. Haven't adjusted contribution amount or product since 2021.",
+  "life_event": "2020年疫情初期，她给一位92岁的退休捕龙虾渔民审计遗产附加税时，对方反复念叨年轻时靠硬币攒黄金戒托给老伴，现在纸币贬值厉害。回办公室后她找了本二手《The Little Book of Common Sense Investing》 Halifax分校图书馆下架的复印版，但重点只看了 inflation hedging 部分提到黄金占4-6%保守组合的结论。2021年3月1日起，她在Questrade设置了每月$145 CAD（约$109 USD）的CGL.CA自动定投，每次都提前1天把钱从TD Chequing转入Questrade Cash。三年多来只看过账户三次——第一次设置后，第二次老伴生日查余额想凑点礼物钱放弃，第三次是2024年元旦看年度报表。",
+  "voice_sample": "Oh, gold? Yeah, I set up an auto-contribution three years ago after that little inflation book chapter. Just leave it be, Bogleheads says passive is best for small-town folks like us who don’t have time to mess with markets between co-op audits and kids’ hockey practices.",
+  "_seed": "T5-DCA-PASSIVE-0017",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.14892427297309
+}

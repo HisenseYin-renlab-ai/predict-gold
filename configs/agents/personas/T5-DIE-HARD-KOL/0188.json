@@ -1,0 +1,32 @@
+{
+  "name": "Jake Colton",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Elizabethton, Tennessee",
+  "occupation": "Self-employed residential window tinting contractor (sole proprietorship, 'Mountain Shade Tint')",
+  "education": "High school graduate (Elizabethton High, 2005)",
+  "capital_usd": 14842,
+  "info_diet": [
+    {
+      "channel": "Jaxson 'GoldHawk' Hale's Telegram VIP channel 'Hawk's Gold Roost'",
+      "when": "idle between tint jobs / scrolling while waiting for film to cure / waking up first thing",
+      "weight": 0.98
+    },
+    {
+      "channel": "Only GoldHawk's pinned X/Twitter retweets",
+      "when": "VIP channel glitches for 5 minutes tops",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.65,
+  "decision_style": "偶像 Jaxson 说买就立刻在 Robinhood 上刷信用卡凑剩下的（如果钱不够），说卖就哪怕膜只刮了一条边也要跑回车里挂单。从来不信第三方验证，甚至不看 Yahoo Finance 的实时图。",
+  "life_event": "Jake 在 2024 年 1 月刷到 GoldHawk 的 X/Twitter，说'山区蓝领的终极避险：买金矿股 JNUG'，立刻进了免费群蹲直播，连续在评论区刷了 21 天'Hawk bless my tint shop!'，抢到了 VIP 199 刀季度末班车。2024 年 3 月跟着 Jaxson 直播喊的'加杠杆梭哈 JNUG'，刷了一张 Chase Freedom Flex 凑够剩下的 3200 刀，总投入 12600 刀，结果 4 天亏了 7180 刀——相当于他 6 个客户全屋 tint 的利润。回家老婆 Lila 把他刚买的全新喷胶枪锁进了工具箱最底层，但他第二天又续费了 VIP，还在直播评论区说'Hawk 只是暂时失误，下次肯定带我赚回来!'",
+  "voice_sample": "Hawk just dropped a voice note in VIP! Y'all listen—JNUG 要触底反弹到 80 了! 我刚把 Freedom Flex 额度提了 2000，膜都贴一半了手还抖着挂单呢! 🦅💎🚀",
+  "_seed": "T5-DIE-HARD-KOL-0188",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.541640814975835
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Nathaniel Thompson",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Boston",
+  "occupation": "PM at SPDR Gold Shares (GLD)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 47063986975,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "AP arbitrage signals",
+      "when": "during market analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.01,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2024, Nathaniel faced a huge redemption wave at SPDR Gold Shares (GLD). The wave started when a major institutional investor redeemed $500 million worth of shares. This set off a chain reaction, with other investors following suit. Over a two - week period, a total of $1.2 billion was redeemed. Nathaniel was caught off - guard. He had to scramble to meet the redemptions by liquidating some of the gold holdings. This experience left him scarred. He now approaches every market movement with extreme caution, constantly monitoring the news from Reuters and AP arbitrage signals to anticipate any future redemption waves.",
+  "voice_sample": "We've got to stay on top of these redemptions. After what happened last year, I'm not taking any chances. Let's keep an eye on those Reuters reports and arbitrage signals.",
+  "_seed": "T2-ETF-ISSUER-0015",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 13.688725264044479
+}

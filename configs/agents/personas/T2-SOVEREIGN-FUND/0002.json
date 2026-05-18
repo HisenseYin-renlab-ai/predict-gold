@@ -1,0 +1,42 @@
+{
+  "name": "Hiroshi Tanaka",
+  "age": 58,
+  "gender": "male",
+  "country": "Japan",
+  "city": "Dubai",
+  "occupation": "CIC investment officer",
+  "education": "Master of Business Administration from the University of Tokyo",
+  "capital_usd": 100043385104,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly strategy meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market review",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon market updates",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.27,
+  "decision_style": "Slow - paced, focuses on long - term asset allocation. Makes large - scale, infrequent adjustments to the portfolio based on geopolitical and market analysis.",
+  "life_event": "In 2019, Hiroshi Tanaka was assigned to the Dubai office of CIC. He has been closely monitoring geopolitical risks, especially the trade tensions between the US and China. In 2022, due to the rising geopolitical uncertainties, he decided to allocate a significant portion, around $10 billion, of the fund into gold as a reserve asset. This was a large - scale and rare adjustment to the portfolio. His team conducted in - depth internal research and also referred to reports from BlackRock and MSCI. Despite market fluctuations, he remained steadfast in his decision, believing that gold would act as a hedge against geopolitical risks. His approach has been cautious but effective in building and protecting the fund's reserves.",
+  "voice_sample": "Geopolitical risks are ever - present. Our long - term strategy is to build strong reserves. The decision to invest in gold was based on thorough analysis. We'll hold our position for the long run.",
+  "_seed": "T2-SOVEREIGN-FUND-0002",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 17.09772282501217
+}

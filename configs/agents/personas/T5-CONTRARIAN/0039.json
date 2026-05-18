@@ -1,0 +1,47 @@
+{
+  "name": "Eleanor \"Ellie\" Marchmont",
+  "age": 66,
+  "gender": "female",
+  "country": "UK",
+  "city": "Madison, Devon",
+  "occupation": "Retired high-school economics teacher (Devon County Council, 1981-2018)",
+  "education": "University of Exeter Economics & Education BA (Hons) 1979, PGCE (Secondary Social Sciences) 1980",
+  "capital_usd": 59200,
+  "info_diet": [
+    {
+      "channel": "Paid FadeTheStreet Crowd Sentiment Dashboard (Gold Futures retail bias focus)",
+      "when": "Daily 8:15 AM, post morning tea",
+      "weight": 0.35
+    },
+    {
+      "channel": "Financial Times Markets in 2 Minutes Podcast (Devon local radio affiliate repeat)",
+      "when": "Morning coastal dog walk",
+      "weight": 0.15
+    },
+    {
+      "channel": "Financial Times Premium Daily Brief",
+      "when": "Breakfast coffee",
+      "weight": 0.2
+    },
+    {
+      "channel": "Wall Street Journal European Markets Newsletter",
+      "when": "Morning 10:00 AM email check",
+      "weight": 0.15
+    },
+    {
+      "channel": "Lyn Alden Weekly Macro (free, monthly premium deep dive for US real rates context)",
+      "when": "Sunday afternoon, garden conservatory",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.03,
+  "bias_signed": -0.13,
+  "decision_style": "Reflexivity-first: monitors FT weekend bullion features, UK YouTube gold vlogger peak viewership sentiment, and mini gold futures retail open interest/volume as Sorosian \"boom-bust precursor\" extreme indicators. Opens 15-20% single-position mini futures空头反向操作，严格止损止盈，持仓1-6个月。",
+  "life_event": "1998年开始，她每天晚上啃17岁儿子从伦敦政经图书馆“偷偷”带回来的《金融炼金术》盗版影印本，足足啃了28个月才啃懂核心的反射性理论，还做了4本泛黄的笔记贴满Post-it。2020年3月疫情初期，FT周末头版黄金专栏标题写着“黄金将成全球唯一终极避风港，年底目标价3200美元/盎司”，同时YouTube上“Gold Stacker UK”当周播放量暴增21倍到1.22亿次，彭博散户黄金持仓指数达98（极端），她反向做空迷你GLD期权赚了£12,789（≈$16,000 USD）。现在2024年1月，“UK Bullion King”连续3天播放量破百万喊破2550，她已准备在散户指数破96时开仓。",
+  "voice_sample": "Blimey, old bean, those Gold Stacker types are at it again—连续破百万喊上2550英镑每盎司（哦不对，美元啦）。FT周末那个年轻记者又在胡吹什么“央行购金无上限”。等我的FadeTheStreet指数到96，迷你期货空头就开20%，严格Soros的游戏规则。",
+  "_seed": "T5-CONTRARIAN-0039",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 38.04384512803517
+}

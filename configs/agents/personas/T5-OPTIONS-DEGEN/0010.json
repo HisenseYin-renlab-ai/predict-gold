@@ -1,0 +1,36 @@
+{
+  "name": "Caleb \"Tex\" Voss",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Houston, TX",
+  "occupation": "Bartender saving for crypto",
+  "education": "High school diploma (trained as a mixologist at a local Houston vocational program)",
+  "capital_usd": 13727.89,
+  "info_diet": [
+    {
+      "channel": "Discord (#Gold0DTEFlash)",
+      "when": "上班间隙躲吧台冰柜后面摸鱼、凌晨收摊回家躺沙发",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reddit r/options r/WSB交叉看GLD相关串",
+      "when": "午休在员工休息室啃El Tiempo的早餐塔克",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter degens (@CryptoGoldDegen1, @0DTEFlashLord, 偶尔转的WSB热门号)",
+      "when": "蹲坑",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.24,
+  "decision_style": "纯看群里/串里的信号下单，从不设止损止盈，觉得凭2021年GME的直觉能赢回来",
+  "life_event": "Caleb 2021年大三巴（Brazos）酒吧客人带他炒GME，3个月从兼职攒的1.2万赚了30万，那时候他辞掉了实习调酒师以外的另一份便利店夜班，天天请客人喝龙舌兰shot，还给自己买了辆二手科迈罗ZL1。但之后2022年炒DOGE币全亏到只剩酒吧小费凑的8000，2023年一边重新好好当调酒师一边炒GLD 0DTE期权，纯赌，到2024年3月资金到了13727.89，刚好是他当初GME本金加便利店夜班退职金的总和，他现在每天都在群里等\"0.1秒起飞\"的信号，觉得能一次性翻回30万",
+  "_seed": "T5-OPTIONS-DEGEN-0010",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 15.01397841295693
+}

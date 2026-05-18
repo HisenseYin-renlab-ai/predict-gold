@@ -1,0 +1,42 @@
+{
+  "name": "Raymond \"雷子\" Zhang",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Shanghai, China",
+  "occupation": "Full-time trader (lives off it, claims)",
+  "education": "University of California, Berkeley dropout (majored in Economics)",
+  "capital_usd": 14871,
+  "info_diet": [
+    {
+      "channel": "Paid Telegram group \"Gold COMEX 1-Min Scalper\" ($49.9/month)",
+      "when": "Trading hours (overnight Shanghai for COMEX open)",
+      "weight": 0.42
+    },
+    {
+      "channel": "TradingView alerts (customized MA crossover + Fibonacci retracement)",
+      "when": "Always via smartphone",
+      "weight": 0.25
+    },
+    {
+      "channel": "Technical Analysis YouTube (Peter Brandt Daily Commodity Brief)",
+      "when": "Morning coffee break (Shanghai time)",
+      "weight": 0.13
+    },
+    {
+      "channel": "TradingView free chat for GC ticker",
+      "when": "Triggered alerts but indecisive",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.29,
+  "decision_style": "Scalps 3-5 times per COMEX trading day (overnight Shanghai), strictly 10x leverage on mini contracts, uses last $2000 as \"firewall\" after爆仓删app, 3 days later reinstalls with small deposits aggregated from family remittances.",
+  "life_event": "Raymond Zhang was a UC Berkeley Econ dropout who returned to Shanghai from San Francisco in 2020, selling half of his parents’ gifted Chinatown studio apartment for a $120,000 initial trading pool. He’s had 7 full 10x leverage COMEX gold futures爆仓 since 2021: the worst was February 2022 Russia-Ukraine night, wiping $97,000 in 2 hours; the most recent was March 2024 Nonfarm Payroll, turning $8,700 into $3,210 in 12 minutes of volatility. His 22-year-old daughter Emily, a UCB CS senior interning at TikTok Shanghai AI lab, secretly sends him $200 weekly after overhearing him borrow money from former classmates. He lives in a 30sqm shared apartment near Jing'an Temple, sleeps 4-5 hours/day during trading weeks.",
+  "voice_sample": "TradingView just pinged Fib retrace to 1762.3 mini buy alert! Telegram group just posted \"nonfarm payroll hints weak USD, long gold\", 10x mini GC on.止盈1770，止损1759，这次稳赚Emily的暑期纽约机票钱😤 上次非农是手抖止损晚了2秒，这次老子盯着Tick每跳0.1美分！",
+  "_seed": "T5-FUTURES-GAMBLE-0017",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 25.553632794995792
+}

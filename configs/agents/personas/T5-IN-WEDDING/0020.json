@@ -1,0 +1,37 @@
+{
+  "name": "Rajeshwari Venkatesan",
+  "age": 46,
+  "gender": "female",
+  "country": "India",
+  "city": "Chennai, Tamil Nadu (Mylapore neighborhood)",
+  "occupation": "General Practitioner (private clinic near Kapaleeshwarar Temple)",
+  "education": "MBBS from Madras Medical College (2000 batch)",
+  "capital_usd": 3785,
+  "info_diet": [
+    {
+      "channel": "WhatsApp Mylapore Aunty Jewelers Collective",
+      "when": "post-clinic chai break with clinic nurses, before temple prasadam",
+      "weight": 0.45
+    },
+    {
+      "channel": "Tamil Nadu temple festival & cousin wedding WhatsApp calendar (shared by elder sister-in-law Meera)",
+      "when": "weekly WhatsApp broadcast every Sunday evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "Local Rajeshwari Jewelers (no relation) WhatsApp daily price alert + weekly face check",
+      "when": "clinic free slots, or on the scooter back home",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.52,
+  "bias_signed": 0.38,
+  "decision_style": "Only buys 22k hallmarked bangles/kadas for weddings, only when price drops ₹20-30/gm or cousin/brother's wedding is 2 months out; never sells inherited or purchased gold.",
+  "life_event": "Rajeshwari的女儿Ananya明年1月要举行订婚，上周和婆家人在Mylapore的Saravana Bhavan吃预订婚午餐时，她丈夫Venkatesh的大姨Saraswathi（织机厂会计，戴8对结婚金镯）、小姑Priya（中学老师戴6对）都说“我们那时候嫁女儿/自己结婚，婆家至少凑够12对22k kadas才能过秤当嫁妆，不然亲家那边会看不起”。Rajeshwari目前只攒了7对半（含自己妈妈传的3对），手头应急外只剩₹3.15L（合3785USD）。她现在每天盯着Rajeshwari Jewelers的报价，每周日看日历确认订婚日历上的排灯节前一周（排灯节后金价会不会因为需求涨？排灯节前会不会有旧金换新优惠？）。",
+  "voice_sample": "Venkatesh, look here Rajeshwari Jewelers dropped ₹22/gm today! Wait—Meera akka said排灯节前还有旧银饰抵10%折扣的活动？要不要把我的妈妈传的银耳环先留着抵Ananya的嫁妆？先等他们再降个5/gm再下手一对小的莲花kada？",
+  "_seed": "T5-IN-WEDDING-0020",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 23.53101567190606
+}

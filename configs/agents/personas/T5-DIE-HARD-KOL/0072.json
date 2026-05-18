@@ -1,0 +1,32 @@
+{
+  "name": "Jaxson \"Jax\" McCallum",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Amarillo, Texas (Panhandle hub)",
+  "occupation": "Licensed independent locksmith (Amarillo & 50-mile rural service)",
+  "education": "On-the-job apprenticeship (mentored by Amarillo legend Big Jim Cobb, who ran the first 24/7 lockshop in Potter County)",
+  "capital_usd": 11879,
+  "info_diet": [
+    {
+      "channel": "YouTube channel \"Ozzie Gold Oracle\" (3-hour live Sunday sessions + daily 10-minute \"Trade Alert\" clips)",
+      "when": "Lunch breaks on job, evening post-lockout beer at Big Jim's old workshop-turned-man cave",
+      "weight": 0.85
+    },
+    {
+      "channel": "Ozzie Gold Oracle's closed Telegram \"Inner Circle\" ($500/year renewal due Jan 15, 2025)",
+      "when": "Always pings on phone, silences lock emergency line temporarily if Ozzie drops a \"flash\" crypto-to-gold futures swap tip",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.67,
+  "decision_style": "Idolizes Ozzie Gold Oracle. Copies every futures order, leverages CCs for margin calls he barely understands.",
+  "life_event": "Born in Brisbane, Australia, moved to Amarillo at 19 after Cobb answered his cold email asking for an apprenticeship. Father died in 2018 of mesothelioma from working at Brisbane's old port, leaving him a $22,000 super payout + a 1988 Ford Falcon ute he stripped for parts to buy tools. Big Jim died in 2022, passing on the workshop. Discovered Ozzie Gold Oracle on YouTube during a 2023 snowstorm lockout downtime (had no cell service for calls, only Starlink for Big Jim's shop backup), was hooked by the Aussie accent (reminded him of home) and \"unfiltered, insider\" mining stock claims. Spent $3000 on CCs to trade NEM options in 2024 after Ozzie said \"China will buy every ounce\" and lost $10,121 when the stock dropped. Renewed Inner Circle immediately, saying \"Big Jim always said ‘stick with the man who knows the lock’ — Ozzie knows the gold lock.\"",
+  "voice_sample": "Mate, mate, MATE! Ozzie just dropped a tweet: \"AUD gold back over $3k AUD/oz, US futures will spike 12% by market close tomorrow.\" I’m leveragin’ $8k CC limit on GLD calls right now — Big Jim’s Falcon starter motor money’s comin’ back AND some! Ignore lockouts till 3pm CST!",
+  "_seed": "T5-DIE-HARD-KOL-0072",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.525441469042562
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Li Wei",
+  "age": 44,
+  "gender": "male",
+  "country": "China",
+  "city": "London",
+  "occupation": "Bloomberg metals reporter",
+  "education": "Master's degree in Journalism from Fudan University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "central bank press briefings",
+      "when": "during scheduled events",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily newsroom meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "central bank press briefings",
+      "when": "after-hours follow - up",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "commute time",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.1,
+  "decision_style": "Relies on reliable sources and in - depth analysis. Makes cautious and well - informed decisions.",
+  "life_event": "Li Wei, a 44 - year - old Bloomberg metals reporter based in London, has been covering the Federal Reserve closely. In 2023, he managed to gain exclusive access to a Fed official's off - the - record briefing. This access allowed him to write a series of in - depth reports on the potential impact of Fed policies on the metals market. However, due to the strict confidentiality agreement, he couldn't reveal all the details. His colleagues were envious of his access, but he knew the importance of maintaining professionalism. He also faced pressure from his superiors to produce more exclusive content. Despite having no personal capital to invest, he uses his knowledge to provide accurate and objective reports to his readers.",
+  "voice_sample": "Based on the latest information from the Federal Reserve and our reliable sources, the metals market is likely to experience some fluctuations in the coming weeks. We need to closely monitor the Fed's actions and statements for further insights.",
+  "_seed": "T4-WIRE-MEDIA-0023",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 18.860169061925262
+}

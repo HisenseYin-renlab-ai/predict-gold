@@ -1,0 +1,37 @@
+{
+  "name": "Jake Pearson",
+  "age": 24,
+  "gender": "male",
+  "country": "UK",
+  "city": "Newcastle upon Tyne, UK",
+  "occupation": "Single dad / DoorDash driver",
+  "education": "GCSEs (A-C in Maths, English, History; D in Physics)",
+  "capital_usd": 10070,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "while waiting for DoorDash orders",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (@UK20sFinWarriors)",
+      "when": "evening after putting 2yo Lily to bed",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord trading server (#Derivatives-NorthEast-Network)",
+      "when": "morning Lily watches Peppa Pig",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.66,
+  "bias_signed": -0.14,
+  "decision_style": "Trades weekly expiry GLD puts/calls based on first 3 unread alerts in his Telegram/Discord. Calls himself a 'quant-adjacent beginner'.",
+  "life_event": "2yo daughter Lily’s mom left them in November 2023 to move to Spain for a yoga retreat with her online boyfriend. Jake worked as a barista at a craft beer pub until March 2024 when it shut down after losing the license. Unemployed for 6 months, he signed up for DoorDash to cover nappies and formula, but spends 4-5 hours daily after Lily sleeps炒Robinhood上的GLD/GC期权。6月初被UK20sFinWarriors的admin Lewis（自称former prop trader）带节奏，一次性押了£3800（约$4800）在GLD周到期看跌期权，理由是'美联储要第12次加息，伦敦金会崩穿1900'。结果金价反弹到2025，期权归零。他现在靠DoorDash每天赚£70-£90，但还是忍不住投£100-£200在短期看跌上，嘴硬说'上次是踩雷加息预期，这次技术面KDJ死叉肯定准'。",
+  "voice_sample": "DoorDash just dropped me off in Jesmond. @UK20sFinWarriors just pinged: GC Jun 28 puts at 1.15 strike 2000. Nappies cost £25 a pack, let’s turn that £150 DoorDash lunch run into 3 months of supplies 🚀💎🙅♂️",
+  "_seed": "T5-FOMO-0188",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 14.658756099990569
+}

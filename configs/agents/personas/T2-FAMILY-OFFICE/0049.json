@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Patel",
+  "age": 50,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Mumbai",
+  "occupation": "CIO at Walton Family Office",
+  "education": "MBA from the Indian Institute of Management, Ahmedabad",
+  "capital_usd": 3149104324,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.08,
+  "decision_style": "Considers principal's preferences first, uses information from various sources for well - informed decisions, and focuses on long - term wealth preservation.",
+  "life_event": "Ravi Patel has been the CIO at Walton Family Office for over 15 years. In 2018, the principal of the family office, Mr. Walton, emphasized the importance of generational wealth preservation over high returns. Ravi had to re - evaluate the portfolio. He reduced the allocation to high - risk assets by 20%, worth approximately $629,820,865. Instead, he increased investments in stable, long - term assets like real estate and blue - chip stocks. In 2022, during a market downturn, his strategy paid off as the family's wealth remained relatively stable. However, he constantly faces pressure to balance the principal's preference with market trends and potential returns.",
+  "voice_sample": "We've got to keep the family's wealth intact. Mr. Walton's clear on that. We'll make moves based on what's best for the long - run, not chasing short - term gains.",
+  "_seed": "T2-FAMILY-OFFICE-0049",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 16.60326563299168
+}

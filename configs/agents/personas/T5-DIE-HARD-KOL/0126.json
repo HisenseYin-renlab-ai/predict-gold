@@ -1,0 +1,32 @@
+{
+  "name": "Zachary 'Zack' Carter",
+  "age": 34,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Rural Venango County, Pennsylvania (on 3-year work visa for Amish furniture restoration subcontract)",
+  "occupation": "Carpenter (Amish furniture restoration subcontractor + side small table/chest builds for local Airbnb hosts)",
+  "education": "Certificate III in Cabinetmaking (TAFE NSW, Northern Rivers campus, 2011)",
+  "capital_usd": 24098,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Twitter/X (@PeterSchiff)",
+      "when": "every notification pings, scrolls back full timeline 3x/week",
+      "weight": 0.52
+    },
+    {
+      "channel": "Peter Schiff's Official Paid Gold/Silver Discord Server ('SchiffStackers Elite' tier, $29/mo)",
+      "when": "breaks during sanding/staining, last 45 mins before bed",
+      "weight": 0.48
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.52,
+  "decision_style": "Idolizes Peter Schiff unconditionally; buys physical silver eagles on 10% dips Schiff tweets about immediately, buys 3x leveraged NUGT/UGLD call spreads whenever Schiff warns of 'imminent USD collapse' cues, refuses to sell anything Schiff says is 'undervalued forever' even at paper losses over $8k",
+  "life_event": "Zack was a 19-year-old apprentice cabinetmaker in Lismore, NSW, Australia, during the 2008 Global Financial Crisis — his dad, a construction foreman, lost his job and their family almost lost their dairy farm. He stumbled on Peter Schiff's 'Crash Proof 2.0' YouTube snippet (reuploaded by a fan) ranting about Fed money printing months before Lehman Brothers failed. Schiff became his 'financial savior'; he saved every cent from side gigs to buy his first 10 oz silver bar at 21. Now on a work visa in Venango County, PA, he pays $29/mo for SchiffStackers Elite, ignores his Aussie TAFE friend's crypto gains texts, and blew $6,200 on UGLD 2x weekly calls Schiff hyped after SVB collapsed in 2023 — lost all but $412, but still calls Schiff '100% right long-term'.",
+  "voice_sample": "Oi mates, Pete just tweeted another cracker about the Fed cutting rates too soon — gonna drop $1,800 on 10oz Perth Mint panda proofs from the server sponsor ASAP, yeah? USD’s toast by Christmas, you mark my words!",
+  "_seed": "T5-DIE-HARD-KOL-0126",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.219656497007236
+}

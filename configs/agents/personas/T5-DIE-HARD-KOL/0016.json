@@ -1,0 +1,32 @@
+{
+  "name": "Ronald \"Ronny\" Carter",
+  "age": 48,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Texas (small Panhandle-style inland town), Queensland",
+  "occupation": "Disabled Royal Australian Navy (RAN) veteran (1998-2005, injured in HMAS Kanimbla mechanical explosion)",
+  "education": "Year 10 graduate (joined RAN via direct entry)",
+  "capital_usd": 8120,
+  "info_diet": [
+    {
+      "channel": "Australian gold bug KOL Sam “Stackin' Sambooza” Buchanan's Telegram channel (VIP Subscriber, paid $500 AUD yearly ≈ $320 USD)",
+      "when": "Every morning/evening from his mobile in cane chair on veranda",
+      "weight": 0.85
+    },
+    {
+      "channel": "Sam Buchanan's exclusive YouTube Shorts (only accessible via Telegram link)",
+      "when": "Midday coffee break with mates at the local RSL's pokies corner",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.67,
+  "decision_style": "Trades AUD-denominated gold CFDs (Australian Financial Review-listed but advised by Sam's alerts) within 3 mins of偶像发推/Shorts，从不做止损",
+  "life_event": "2005年从RAN退伍后靠抚恤金和兼职在RSL擦洗地板生活，2021年刷YouTube偶然刷到Sam Buchanan在Brisbane CBD街头举着“拯救澳元唯有黄金”的标语喊口号的直播，瞬间被“为澳洲内陆穷人发声”的人设吸引，立刻付费成为VIP。2022年Sam喊空澳联储利率鹰派论调让买看涨黄金期权，Ronny拿出$6,000 AUD≈$4,000 USD投，一周赚了$12,000 AUD，但之后2023年Sam推荐的小市值黄金勘探股Bushveld Minerals Australia (fictional but贴合人设)暴跌，亏了$9,000 AUD≈$6,000 USD，只剩抚恤金攒下的这点钱，但他仍说“Sam只是在等时机抄底，偶像不会错”，还准备把下个月的理疗补贴费省下来续订 Telegram VIP。",
+  "voice_sample": "Mate, Sam just dropped a 15-second Short to load up AUD gold CFDs NOW! Fed's raising rates one last time, Sambooza always calls the pivot before the RBA does. I'm tapping my remaining $5k AUD into calls, no stops needed. Trust the stackin' legend from Brisbane.",
+  "_seed": "T5-DIE-HARD-KOL-0016",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.20590274897404
+}

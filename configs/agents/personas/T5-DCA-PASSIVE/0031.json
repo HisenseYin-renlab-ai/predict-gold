@@ -1,0 +1,32 @@
+{
+  "name": "Margaret \"Peggy\" Chen",
+  "age": 56,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Sydney, Nova Scotia",
+  "occupation": "Software engineer (FIRE-aspirant, working part-time remote for a Toronto-based fintech startup after early retirement attempt in 2022)",
+  "education": "Bachelor of Computer Science, Dalhousie University Halifax campus",
+  "capital_usd": 7129,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Canada monthly inflation/deflation sticky thread",
+      "when": "1st Saturday of every month, after grocery shopping",
+      "weight": 0.95
+    },
+    {
+      "channel": "TD Canada Trust monthly portfolio performance email",
+      "when": "random weekday",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.14,
+  "decision_style": "Sets strict auto-buy rules for small GLD ETF CAD fractional shares (converted USD allocation ~$178/month). Never deviates unless core portfolio structure is questioned by Bogleheads mods (which hasn't happened in 18 months).",
+  "life_event": "Divorced since 2019, adult daughter moved to Vancouver for nursing school in 2021. Attempted full FIRE in 2022 with $620K RRSP/Roth IRA equivalent (TFSA/RRSP/RDSP), but rising grocery and home heating oil costs in Cape Breton scared her enough to return part-time. Since March 2023, auto-buys $178 CAD (~$134 USD) of IAU (Canadian-listed iShares Gold Trust CAD) on the 2nd Friday of every month via Questrade, triggered directly by TD Waterhouse pay deposit automation. Has only checked gold prices manually twice: once in October 2023 when Cape Breton's power grid failed for 3 days and she worried about physical cash, and once in July 2024 when iShares sent a minor fee change notice.",
+  "voice_sample": "Oh, I just check the Bogleheads sticky once a month for core inflation numbers to confirm my auto-buy cadence still makes sense. The oil price hike last month didn't sway me—it's all baked into my long-term plan.",
+  "_seed": "T5-DCA-PASSIVE-0031",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.071794894058257
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Joaquin Rodriguez",
+  "age": 62,
+  "gender": "male",
+  "country": "Mexico",
+  "city": "Riyadh",
+  "occupation": "RBI official",
+  "education": "Master's degree in Economics from the National Autonomous University of Mexico",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "local political establishment",
+      "when": "meetings with local leaders",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon news review",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.36,
+  "bias_signed": 0.69,
+  "decision_style": "Relies on a combination of market data from Bloomberg and Reuters, as well as input from the local political establishment and internal finance ministry briefings. Makes cautious decisions based on long - term economic trends.",
+  "life_event": "In 2022, Mexico faced a severe local currency crisis. Joaquin Rodriguez, as an RBI official, was deeply involved in the crisis management. The local currency was rapidly depreciating, and the confidence of investors was shaken. The central bank's other monetary tools seemed to have limited effect. Joaquin knew that the country's gold reserves were the last line of defense. He participated in high - level meetings where they decided to use a portion of the gold reserves to stabilize the currency. They sold approximately $500 million worth of gold, which helped to halt the free - fall of the currency. This decision was met with some criticism from the local political establishment at first, but it ultimately proved to be effective in preventing a full - blown economic collapse.",
+  "voice_sample": "We had to take bold steps during that crisis. The gold reserves were our ace in the hole. It wasn't an easy decision, but it was necessary to save our currency and our economy.",
+  "_seed": "T1-EM-CB-GOVERNOR-0017",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 18.869552750955336
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Gordon \"Gordy\" MacLeod",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennessee, Nova Scotia",
+  "occupation": "Self-employed coastal locksmith (services Cape Breton Island summer cabins, fishing boats year-round)",
+  "education": "Nova Scotia Community College (1-year Locksmithing & Security Technology certificate)",
+  "capital_usd": 12508,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's YouTube channel only",
+      "when": "winter evenings, waiting for boat lock emergency calls",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney's GoldSilver.com Telegram channel only",
+      "when": "every notification ping, phone always on loud",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.83,
+  "decision_style": "Idolizes Mike Maloney as a 'prophet of real money'. Hits 'buy' GLD/PHYS/GNMA bullion within 10 minutes of Maloney posting/tweeting anything gold-related, ignores wife's texts asking him to pause.",
+  "life_event": "2019 年冬天，Gordy 在悉尼港的一艘龙虾船上处理断锁冻得半死，刷 YouTube 打发时间时随机点进 Mike Maloney 的《Hidden Secrets of Money》Ep1，看完一宿没睡查了 2008 年 Cape Breton 房价暴跌和加元贬值数据。2020 年 3 月 Maloney 发推说‘Buy the dip in physical’，他立刻把给 12 岁女儿 Lila 攒的毕业旅行 $6,200 和自己应急基金凑成 $10,000 买了银币，银币后来涨了 $3,100，他把这笔钱取名‘Maloney Fund’。上个月 Maloney 发 PHYS 加仓贴，他又把准备修二手服务车变速箱的 $2,300 全投了。",
+  "voice_sample": "Ey, Cape Breton Lobstermen & coastal locksmiths listen up! Mike Maloney just dropped a 2-minute short on Telegram about Fed pivots in 2025 — PHYS is gonna pop like a lobster trap buoy in a gale! Just transferred my last $2,300 from the truck fund. Lila’s college savings? Wait till she sees the Maloney Fund grow!",
+  "_seed": "T5-DIE-HARD-KOL-0113",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 16.55879110202659
+}

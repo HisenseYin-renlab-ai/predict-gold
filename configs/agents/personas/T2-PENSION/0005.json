@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "UK",
+  "city": "Montreal",
+  "occupation": "PM at CalSTRS",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 6062539653,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office work",
+      "weight": 0.4
+    },
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "monthly meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning and evening reviews",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.09,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on in - depth research and external advice.",
+  "life_event": "In 2022, the board of CalSTRS started to put pressure on Harold to add alternative assets, including gold, to the pension fund. The board believed that gold could provide stability and hedge against market risks. Harold has been cautious, as any major change in the portfolio requires careful consideration. He's had multiple meetings with internal research teams and external consultants from Mercer and Aon. They've analyzed the historical performance of gold and its potential impact on the $6,062,539,653 fund. Despite the board's wishes, Harold has not made a hasty decision. He's well - aware that a wrong move could have serious consequences for the pensioners relying on the fund. So far, he's still in the process of weighing all the factors.",
+  "voice_sample": "Look, I understand the board's concerns about adding gold. But we can't rush this. We've got to look at all the data from our internal research and what Mercer and Aon are telling us. It's about protecting this huge fund for our pensioners, so we'll take our time.",
+  "_seed": "T2-PENSION-0005",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 16.83221046300605
+}

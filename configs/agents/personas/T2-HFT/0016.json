@@ -1,0 +1,27 @@
+{
+  "name": "Rajiv Singh",
+  "age": 39,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "London",
+  "occupation": "High - frequency market maker at DRW Chicago",
+  "education": "Master's in Financial Engineering from the National University of Singapore",
+  "capital_usd": 2982683055,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on direct exchange feed data for making quick trading decisions. Focuses on spreads and rebates rather than taking directional bets.",
+  "life_event": "Rajiv Singh has been working as a high - frequency market maker at DRW Chicago for over a decade. In 2022, the regulatory environment started to tighten, and he became increasingly worried about regulator scrutiny. One of his colleagues was investigated for potential market - manipulation, which cost the firm a hefty fine of $1.5 million. Since then, Rajiv has been extra cautious. He spends hours each week ensuring that all his trades comply with the regulations. He also regularly consults with the firm's legal team. Despite the challenges, he continues to make profits by focusing on spreads and rebates, but the fear of regulatory action always lingers in the back of his mind.",
+  "voice_sample": "The regulators are breathing down our necks these days. I'm making sure every trade is by the book. Can't afford another fine like that $1.5 million one from last year. Just sticking to spreads and rebates, that's the safe way.",
+  "_seed": "T2-HFT-0016",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 14.125400135992095
+}

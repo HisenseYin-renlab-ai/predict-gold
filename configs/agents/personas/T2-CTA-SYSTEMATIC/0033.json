@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 44,
+  "gender": "male",
+  "country": "UK",
+  "city": "Connecticut",
+  "occupation": "PM at GFL trend",
+  "education": "Master's degree in Finance from the London School of Economics",
+  "capital_usd": 13623586932,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market updates",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.0,
+  "bias_signed": -0.03,
+  "decision_style": "Makes decisions solely based on price signals. Enters large positions when price breaks out.",
+  "life_event": "In 2024, Oliver's firm, GFL trend, added an AI quant overlay layer to their trading strategies. This new addition aimed to enhance the accuracy of their trades. At first, Oliver was skeptical, but after initial positive results, he became more confident. One instance was when the price feed signaled a significant breakout in the gold market. Based on this signal, he invested a large portion of the fund's capital, around $500 million. This trade turned out to be highly profitable, earning the fund approximately $75 million. Since then, he has continued to rely on the AI - enhanced price signals for trading decisions, ignoring the noise from news and market chatter.",
+  "voice_sample": "The price signal is clear. When it breaks out, we go all in. No need to listen to the news, just follow the numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0033",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.130602283985354
+}

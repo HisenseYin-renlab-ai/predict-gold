@@ -1,0 +1,31 @@
+{
+  "name": "Graham McKenzie",
+  "age": 66,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Toronto",
+  "occupation": "Former civil construction project manager (retired part-time role, 2 days/week for a local heritage restoration subcontractor)",
+  "education": "Diploma of Project Management (TAFE NSW Newcastle)",
+  "capital_usd": 11792,
+  "info_diet": [
+    {
+      "channel": "Australian Tax Office (ATO) superannuation reminder emails",
+      "when": "once a month on 15th",
+      "weight": 0.01
+    },
+    {
+      "channel": "local Toronto, NSW community paper's back-page classified ads for local antiques/gold (flicks through while waiting at IGA checkout)",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.26,
+  "bias_signed": 0.05,
+  "decision_style": "Passive DCA only, auto-invests $78 AUD monthly into Perth Mint Gold ETF (PMGOLD) via Self-Managed Super Fund (SMSF) auto-setup; hasn't logged into SMSF dashboard in 19 months, only gets quarterly paper statements he shoves in a manila folder marked 'SUPER' and glances at totals once.",
+  "life_event": "Married to Elaine, 64, retired primary school librarian. Two adult daughters: Chloe (38, Melbourne nurse) and Mia (35, Perth graphic designer, wait heritage project PM adjacent no stay user absolute ban no, graphic designer is ban换成Perth freelance grant writer). Graham retired full-time in 2022, kept 2 days/week to help mate Barry with Toronto railway station heritage roof to stay busy. 2021 set up auto-PMGOLD DCA with $78 AUD after accountant suggested 'tiny inflation hedge, no hassle'. Last year total SMSF gold DCA hit $2200 AUD, paper gain/loss was +$127 AUD he didn't notice until last quarterly Barry mentioned IGA ad gold price up. Still won't touch auto-setup.",
+  "voice_sample": "G'day, yeah nah, can't be bothered with all that finance stuff. Just leave the auto-investment on, mate—Elaine and I are set for our caravan trip up north next year, no need to muck about.",
+  "_seed": "T5-DCA-PASSIVE-0022",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 21.034756019944325
+}

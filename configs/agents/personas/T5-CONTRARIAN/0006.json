@@ -1,0 +1,42 @@
+{
+  "name": "Margaret \"Peggy\" Atwood",
+  "age": 59,
+  "gender": "female",
+  "country": "UK",
+  "city": "Madison, Norfolk",
+  "occupation": "Retired high-school economics teacher",
+  "education": "BA (Hons) Economics, University of East Anglia",
+  "capital_usd": 56920,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal Lite (fade-the-crowd sentiment indicators: CFTC non-commercial gold net longs, AAII gold bull/bear spread inverted",
+      "when": "8:00-9:30 AM, kitchen table with Earl Grey and scone",
+      "weight": 0.35
+    },
+    {
+      "channel": "Financial Times digital premium + weekend print delivered from Norwich",
+      "when": "10:00-11:00 AM, walk to village green cafe with iPad mini",
+      "weight": 0.25
+    },
+    {
+      "channel": "Wall Street Journal Podcast (\"What’s News: Economics & Finance\")",
+      "when": "11:30-12:00 PM, gardening/doing laundry",
+      "weight": 0.15
+    },
+    {
+      "channel": "Lyn Alden Research weekly macro digest (email subscription)",
+      "when": "8:30-9:00 PM, armchair with老花镜",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.0,
+  "bias_signed": -0.07,
+  "decision_style": "Spends 12+ hours weekly cross-referencing 4 constrained sources, monitors 11 extreme gold bug YouTube/Twitter accounts (David Icke UK, Stacker Dave, Mike Maloney UK reuploads) as 100% fade signals. Only trades COMEX gold futures minis or ETF puts/calls with 2-6 month expiry, allocates max 15% of capital per position.",
+  "life_event": "Retired June 2022 after 32 years teaching A-Level Economics at King Edward VII High School for Boys & Girls in King’s Lynn (15-minute drive from Madison). Husband Brian, 61, retired electrical engineer for British Rail’s East Coast Main Line. 2023年8月，CFTC净多头达到历史第3高位，Dave Stacker公开直播喊\"$3,200/oz gold by Christmas\"，她反向买了GLD 12月$210 PUT，投入£7,800（约$9,600），11月中旬金价跌破$1,900，平仓赚了£12,400（约$15,200），儿子Tom（28，伦敦高盛商品组分析师）笑她\"玩小把戏\"，她直接打印了CFTC和AAII的历史图表递过去说\"Consensus doesn’t get recession timing right 67% of the time, Dave is just 67% worse\"。",
+  "voice_sample": "Morning Brian, Earl Grey’s gone cold again. Did you see Dave Stacker’s new TikTok last night? He’s waving a 1kg cast gold bar around his Norfolk coastal bungalow, claiming BRICS is about to collapse Western fiat and make gold \"legal tender\" worldwide. Fade-the-crowd indicators hit overbought extreme 2 days ago. Think I’ll put 12% into GLD March $205 PUTs today.",
+  "_seed": "T5-CONTRARIAN-0006",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 32.31168981699739
+}

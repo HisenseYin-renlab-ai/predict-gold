@@ -1,0 +1,42 @@
+{
+  "name": "Jake Carter",
+  "age": 28,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Birmingham, New South Wales",
+  "occupation": "Electrician's apprentice",
+  "education": "Certificate III in Electrotechnology (TAFE NSW Hunter Institute dropout 1mo before completion, switched to 2nd-year residential wiring apprentice locally)",
+  "capital_usd": 29230,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (#aussiegoldstacking, #ozoptionstrader)",
+      "when": "commute to worksite via ute radio streaming, coffee breaks",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter gold KOLs (@aussiegoldbull, @oztraderpro)",
+      "when": "evening beer on ute tray with apprentice buddy",
+      "weight": 0.25
+    },
+    {
+      "channel": "YouTube gold channels (Australian Gold Stacker, Cash Cow Down Under)",
+      "when": "weekend DIY projects for his van conversion",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast (Squawk Australia",
+      "when": "shower time",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.22,
+  "decision_style": "Follows #oztraderpro real-time calls without checking expiry or IV, trades first questions later",
+  "life_event": "Married to 26yo local nursery assistant Mia Carter, her Vietnamese-Australian parents in Sydney’s Cabramatta催首付悉尼西南利物浦的两居室联排，双方凑了24万澳元≈15.7万USD，还差≈5万USD。2023年11月听TAFE宿舍刚毕业的option新秀@aussiegoldstacking TikTok吹GLD mini call在降息预期下能翻4倍，瞒着Mia投了1.8万USD本金，结果美联储鹰派超预期金价回调，一周亏了$11,200，Mia发现后冷战3天，最后在岳母哭劝下和好，现在发誓只投小仓位call但仍忍不住刷KOL实时单。",
+  "voice_sample": "Mate Mia’s Cabra parents are breathing down my neck for that Liverpool deposit. @aussiegoldbull just dropped a screenshot of the 4-hour GLD chart, says resistance is cracked—dropped $3k on a 3-week call right now 🚀",
+  "_seed": "T5-FOMO-0152",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 15.906899392022751
+}

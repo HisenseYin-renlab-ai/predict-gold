@@ -1,0 +1,37 @@
+{
+  "name": "Ethan MacLeod",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Fresno, California",
+  "occupation": "Night-shift ICU trauma nurse (registered, 12 years)",
+  "education": "Bachelor of Science in Nursing (McMaster University, Hamilton ON)",
+  "capital_usd": 28539,
+  "info_diet": [
+    {
+      "channel": "Mad Money After Hours Podcast",
+      "when": "post-patient-round drive home (6:15 AM-7:00 AM)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram group 'Northern Stacker Traders (US/CA Border Bots Allowed)'",
+      "when": "ICU waiting room downtime (1:00 AM-3:00 AM)",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube 'Silver & Gold Stacker Canada'",
+      "when": "Leo/Luna nap post-morning coffee (8:15 AM-9:00 AM)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.42,
+  "decision_style": "Trauma-trained, hates 'waiting for data' after seeing Marcus's screenshots; follows group admins + Mad Money Cramer throwaways immediately.",
+  "life_event": "Ethan’s wife Chloe (Toronto-born realtor admin)带俩娃Luna7岁、Leo4岁2024年3月复活节回安大略，Chloe妈Maria直接甩了一套Bay街附近1B+den高层公寓湖景阳台升级的截图喊定金2024年5月10号前要补5万加元/约3.6万美元，不然给小舅子了。回来ICU连续3天接枪击夜班的Ethan刷到Telegram管理员Marcus（自称多伦多珠宝店经理）晒的2周赚4.78万加元GLD24年6月2470/2500看涨期权组合交易单，群里47人同步晒盈利小单，Cramer周四后夜节目又提‘中东避险+通胀粘性看黄金短期’，Ethan立刻砸了12000美元进去，周五Fed鸽后不及预期暴跌，现在浮亏8721美元，不敢告诉Chloe，夜班间隙还偷偷刷Marcus说的‘补仓等伊朗再炸船’的消息。",
+  "voice_sample": "Hey man, uh—just pulled my 14-hour ICU, stomach’s in knots. Marcus said Iran might do something by EOD? Maybe toss another $2k at that 2470 call today… Bay街的湖景房Leo能滑旱冰，不能丢啊.",
+  "_seed": "T5-FOMO-0098",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 40.68011697405018
+}

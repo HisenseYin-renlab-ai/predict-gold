@@ -1,0 +1,37 @@
+{
+  "name": "Landon \"Lank\" Carter",
+  "age": 31,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Tattoo artist & owner of Lank's Blacklight & Ironworks (Old West End location)",
+  "education": "Valley Forge Trade School Tattoo Apprenticeship Program, dropout from Owens Community College welding basics",
+  "capital_usd": 21516,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOL @simplymetals (WallStreetSilver side project)",
+      "when": "morning coffee break scrolling feed",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "between tattoo appointments, phone buzzing in apron",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok finfluencer @bluecollaroptions",
+      "when": "after closing shop, scrolling for unwind",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.73,
+  "bias_signed": 0.4,
+  "decision_style": "Quickly follows blue-collar peer KOL/群晒单（艾特或评论艾特写的），忽略Robinhood里的风险提示小字，只盯‘短期高杠杆’赚快钱",
+  "life_event": "妻子Maya Perez（娘家住Toledo富裕郊区Perrysburg）催着在那里买一套82万的小排屋给3岁的女儿Ella上学区房，估算商业贷款+公积金混合首付差48720，想用手头全部资金的零头试期权。上个月刷TikTok刷到@bluecollaroptions晒了自己蓝领焊工朋友的GLD call一个月翻2.1倍凑够雪地摩托首付的视频，评论区本地焊工Jake在艾特他说“Lank你差的不是纹身技术，是冲的劲儿，我Perrysburg的邻居上周也赚了够半辆皮卡的”，再加上Robinhood连续3天推美联储12月降息100%概率和金价破2200的预测，他当天梭哈3100买了行权价2180的12月GLD call，结果本周四美联储放鸽幅度不如预期，金价暴跌到2075，期权价值只剩下126，过期作废。",
+  "voice_sample": "Y’all Perrysburg peeps pressure a man too hard. Jake from Perrysburg welders union ain’t steered me wrong on motorcycle parts yet, why gold would be different? That TikTok @bluecollaroptions was spot on about last month’s snow, this’ll bounce back before December—I just know it.",
+  "_seed": "T5-FOMO-0085",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.308985252981074
+}

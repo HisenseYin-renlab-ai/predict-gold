@@ -1,0 +1,47 @@
+{
+  "name": "Philippe Müller",
+  "age": 66,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Austin",
+  "occupation": "Tencent founder office",
+  "education": "Master of Business Administration from the University of Zurich",
+  "capital_usd": 8746559500,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "regular meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "annual summits",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "quarterly discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily news updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "private investment briefings",
+      "when": "monthly reports",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.31,
+  "decision_style": "Takes into account principal's personal preferences, reviews data from multiple sources before making decisions, and is open to new investment concepts introduced by the next - gen.",
+  "life_event": "In 2022, Philippe Müller, as the CIO of the Tencent founder office, was facing a major transition. His son, Lukas Müller, a tech - savvy 32 - year - old, was gradually taking over the reins. Lukas wanted to modernize the portfolio by increasing investment in emerging technologies like AI and blockchain. Philippe was initially hesitant as the principal had a long - standing preference for traditional industries. However, after a series of in - depth discussions at private peer network meetings and ultra - HNW industry events, Philippe started to see the potential. In 2023, they allocated $500 million to AI startups, a move that was met with some internal resistance but also showed promise as the market for these technologies grew.",
+  "voice_sample": "Lukas has some fresh ideas, and I've seen the data from Bloomberg and our PE/HF GP relationships. We'll give these new investments a chance, but we must always keep the principal's preferences in mind.",
+  "_seed": "T2-FAMILY-OFFICE-0047",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.1001654160209
+}

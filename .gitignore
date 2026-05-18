@@ -1,0 +1,45 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend (if a separate npm/pnpm install lands)
+node_modules/
+.next/
+dist/
+build/
+
+# Logs / runtime
+*.log
+logs/
+runs/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local data
+data/cache/
+data/snapshots/
+*.sqlite
+*.sqlite-journal
+
+# Persona cache (generated, large, don't bloat git)
+configs/agents/personas/*.yaml
+!configs/agents/personas/.gitkeep

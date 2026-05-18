@@ -1,0 +1,32 @@
+{
+  "name": "Douglas Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Denver",
+  "occupation": "CFO at Zijin Mining",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 27075667428,
+  "info_diet": [
+    {
+      "channel": "internal cost data",
+      "when": "daily work",
+      "weight": 0.6
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "weekly review",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": -0.13,
+  "decision_style": "Relies on internal cost data and FT mining coverage. Makes decisions based on long - term financial stability and risk control. Mainly hedges future production as a structural sell - off.",
+  "life_event": "In 2023, Zijin Mining acquired a new gold mine in the outskirts of Denver. Douglas Thompson, as the CFO, was in charge of integrating the new acquisition. The acquisition cost was approximately $1.5 billion. He faced challenges in aligning the new mine's cost structure with the company's existing financial model. There were also issues with the new mine's production efficiency. To manage the risk, he set up a hedging plan to sell future gold production. However, due to the complexity of the new mine's operations, the initial integration led to a short - term cost increase of about $500 million. He is now focused on streamlining the operations to improve the bottom - line.",
+  "voice_sample": "We've got to make this new mine integration work. The numbers from internal cost data are showing some red flags. We'll stick to our hedging plan and get this ship back on course.",
+  "_seed": "T3-GOLD-MINER-0011",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 18.246449455968104
+}

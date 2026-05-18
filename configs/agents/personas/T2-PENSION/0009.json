@@ -1,0 +1,32 @@
+{
+  "name": "Douglas Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Melbourne",
+  "occupation": "PM at CalSTRS",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 378347791428,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "external consultants (Mercer)",
+      "when": "monthly meetings",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.07,
+  "decision_style": "Slow decision - making, highly influenced by board decisions. Relies on data from Bloomberg and Mercer for investment choices.",
+  "life_event": "In 2023, CalSTRS received a new ESG mandate which added significant complexity to Douglas's job. The board required him to re - evaluate the entire investment portfolio to ensure it met the new ESG standards. Douglas had to work closely with Mercer consultants to analyze each investment. One major challenge was a $500 million investment in a traditional energy company. The ESG criteria meant it no longer fit the fund's new goals. After months of deliberation with the board, they decided to divest in early 2024. This decision was slow - moving due to the need for board approval at every step, and it required a lot of data collection and analysis from Bloomberg to find suitable replacement investments.",
+  "voice_sample": "Well, this ESG mandate has really thrown a wrench in our plans. We've got to be careful with every move, and the board's got the final say. We're taking our time to make sure we get it right.",
+  "_seed": "T2-PENSION-0009",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 16.573881631018594
+}

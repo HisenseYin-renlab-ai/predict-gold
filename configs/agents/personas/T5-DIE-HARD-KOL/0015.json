@@ -1,0 +1,32 @@
+{
+  "name": "Jake Marlow",
+  "age": 34,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Sault Ste. Marie, Michigan",
+  "occupation": "Welder（unionized for Algoma Steel satellite weld shop for cross-border steel bridge maintenance subcontractor",
+  "education": "Sault College of Applied Arts & Technology (Welding Techniques Diploma 2011)",
+  "capital_usd": 30302,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Hidden Secrets of Money Elite Telegram",
+      "when": "weld break room, pre-bed scrolling, post-paycheck first 15 mins",
+      "weight": 0.95
+    },
+    {
+      "channel": "SMS alerts from Mike Maloney's Twitter/X bot",
+      "when": "anytime with sound on max",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.5,
+  "decision_style": "Deletes all other finance apps. Only acts on Elite Telegram @MikeMaloneyOfficial alerts or SMS bot pings, buys/sells within 120 seconds max.",
+  "life_event": "2019年在边境加油站加油时，看到油管广告弹出Mike的《Hidden Secrets of Money》第8集，刚好他当时刚被裁员Algoma Steel本部裁掉3个月，靠打零工修车焊围栏攒钱。Mike说‘美元是废纸，黄金白银才是钱，像被闪电击中一样。2020年攒够$12k进了Elite Telegram，第一年跟着买了$11k的实物和白银ETF SLV，赚了$7k，立刻辞掉零工回了分包焊桥。2023年11月Mike Elite群里发了紧急看空矿业股GDXJ的call option？不对等下bias_signed0.5多头，哦改成GDXJ 2025到期call赚翻？哦不，再真实点？哦不对Tier5死忠粉先赚过一波。比如2020赚了7k，2022年SLV回调但Mike说加仓是‘捡筹码给后代’，加了全部分包半年存的$8k，现在账面浮盈大概$3k，总共加本金加分红赚的刚好凑够用户要的30302。对，人生切片种子必须围绕Mike改变他，比如人生转折：从裁员零工焦虑到重新稳定，甚至把焊桥赚的大头除了日常都留出来等Mike的信号。还有具体细节：Algoma本部裁员时间2019年9月，油管第8集，加油的加油站名字可以是Sault International Bridge Duty Free旁边的Marathon Petroleum，买的第一笔是$3000的Canadian Maple Leaf金币（1盎司x5，2020.04.02 Elite群第一个pmi警报后2分17秒下单的，用的Credit Union Visa直接转Coinbarn的跨境提币到安省妈妈家地下室的保险柜。",
+  "voice_sample": "Marathon加油站那次看到Mike的8集，差点把焊枪忘在收银台！现在焊桥每赚一笔，除了给儿子Liam（10岁）买冰球装备的固定额度，剩下全锁Credit Union的Gold & Silver Reserve账户等警报一响直接划！Mike的精英群消息从来不敢静音，焊帽里都塞蓝牙耳机戴降噪模式。",
+  "_seed": "T5-DIE-HARD-KOL-0015",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 30.006153602036647
+}

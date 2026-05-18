@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Müller",
+  "age": 32,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Tulsa, Oklahoma",
+  "occupation": "Licensed residential/commercial plumber (Tulsa local union 457 apprentice turned journeyman)",
+  "education": "Tulsa Tech Pipefitting & Plumbing Certificate",
+  "capital_usd": 11420,
+  "info_diet": [
+    {
+      "channel": "Telegram group \"Gold Rush Tulsa Reels Squad\" (拉他进群的是抖音喊单前同事Tommy Hansen)",
+      "when": "午休蹲工地角落、睡前躺沙发刷",
+      "weight": 0.45
+    },
+    {
+      "channel": "Twitter gold KOLs (@PeterSchiff俄克拉荷马分号、@CryptoGoldBug)",
+      "when": "堵车等红灯、排队买工具",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (#goltulsa #plumbertrading)",
+      "when": "带薪拉屎、等客户开门",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.46,
+  "decision_style": "追群里Tommy Hansen的实时消息和KOL的次日预测，出手快，敢满仓小部分本金玩黄金CFDs，止损点设得很宽",
+  "life_event": "Lukas父母是1989年柏林墙倒塌后来到俄克拉荷马州的东德管道安装移民，从小耳濡目染学会修修补补，22岁拿到Tulsa Tech的证后跟着Tommy在Union 457旗下的小公司干了7年。2022年Tommy辞工开了抖音账号@PipeTommyTrades，靠喊单黄金CFDs和俄克拉荷马当地石油期货赚了24.8万粉。2023年8月Tommy拉他进专属Telegram付费体验群，前半个月免费赚了$1,100后，Lukas付费入群并拿出$4,000满仓了GLD的看涨期权，结果9月黄金从2050暴跌到1880，期权到期归零，亏了$3,890，相当于他三个月修3套独栋别墅的提成。现在他嘴上骂Tommy“割老兄弟韭菜”，但还是每天蹲群里看有没有新消息捡漏，本金剩$11,420全攥在Robinhood和eToro的黄金账户余额里随时准备冲。",
+  "voice_sample": "Tommy just sent a voice note in the Telegram saying Peter Schiff posted俄克拉荷马石油开采量下滑利好黄金！刚才Robinhood提示金价又涨了$8，我要不要梭哈$5,000的GLD？这次止损点设到1920总行了吧？Ya know，上次是太贪心了，这次Tommy说有内幕！",
+  "_seed": "T5-FOMO-0013",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 29.516216589021496
+}

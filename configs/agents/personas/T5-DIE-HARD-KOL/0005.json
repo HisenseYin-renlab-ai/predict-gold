@@ -1,0 +1,32 @@
+{
+  "name": "Liam MacLeod",
+  "age": 31,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Self-employed HVAC contractor",
+  "education": "Ontario College of Trades HVAC technician certificate",
+  "capital_usd": 20717,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's YouTube channel (only Hidden Secrets of Money + weekly gold alerts reels)",
+      "when": "安装/维修间隙蹲在皮卡里、睡前",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney Official Telegram Gold Alerts",
+      "when": "手机实时通知",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.42,
+  "decision_style": "Mike Maloney的内容（视频提示、推、电报）直接全仓/高杠杆下单，从不查证其他财经数据",
+  "life_event": "Liam 2021年在加拿大汉密尔顿读HVAC college时，YouTube算法推了《Hidden Secrets of Money》第一集，熬夜连刷8集到凌晨4点，彻底推翻了他对信用货币的认知。2022年拿到加拿大+美国互认的HVAC license后，攒了$12845移民到德州Amarillo，这里极端的气候让他的维修单排到2个月后，一年多时间接单+省吃俭用攒到20717。去年底Maloney发推喊“$2100是黄金腾飞的起跑线”，他立刻用Robinhood全仓买了$21400的GLD看涨期权，行权价$2300，到期日2024年12月，只留$317作为应急加油费。",
+  "voice_sample": "Hey Mike just dropped another Hidden Secrets shorts! Said real rates are flipping negative again 🚀 I’m about to check my Telegram Gold Alerts—if he says add more, I’m gonna put that last $317 on margin too!",
+  "_seed": "T5-DIE-HARD-KOL-0005",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 28.39594068401493
+}

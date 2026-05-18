@@ -1,0 +1,37 @@
+{
+  "name": "Wolfgang \"Wolf\" von Sternberg (neé William \"Bill\" MacPherson)",
+  "age": 76,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Zurich, Switzerland",
+  "occupation": "Austrian school economics podcaster (\"The Fiat Funeral Hour\")",
+  "education": "Bachelor of Arts in History (University of British Columbia) + self-taught Austrian Economics (Mises Institute函授课程、Hayek读书会)",
+  "capital_usd": 1387120,
+  "info_diet": [
+    {
+      "channel": "private peer group of fellow goldbugs (\"The Last Stand for Sound Money\")",
+      "when": "weekly Zoom dinners",
+      "weight": 0.5
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "daily before recording",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg/Reuters (只看货币供应M2、国债收益率、美联储/欧洲央行/加拿大央行货币政策会议纪要）",
+      "when": "剪podcast货币政策片段时",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.07,
+  "bias_signed": 0.95,
+  "decision_style": "All-in gold/silver since 2008 Lehman collapse aftermath. Never sells, occasionally adds more. Doubles down harder after wrong calls.",
+  "life_event": "原加拿大温哥华广播电台财经记者，2008年从BC省举家移民瑞士祖格州避税天堂，2012年转型全职播客。2023年10月美联储宣布暂停加息预期放缓但未降息后，他在第1782期节目《Fed Will Blink by Thanksgiving》里号召粉丝清空所有非贵金属资产押注GLD期权到期翻10倍，结果12月非农就业超预期加息重启，GLD期权行权价7倍价差归零，他个人账户136万美元黄金期权（占总资金的98%）灰飞烟灭，只剩祖格州公寓阁楼里的2.7万克（约900盎司）实物金条。现在播客语气更歇斯底里，每天开头3分钟必骂耶伦是“美联储的婊子”、特鲁多是“加拿大的叛国者”，号召听众买“末日金豆罐头”（自己播客商店在卖的Mises头像金币+生存应急包套餐）。",
+  "voice_sample": "LISTEN UP, SHEEPLE! That last call was NOT a mistake—it was a DELIBERATE manipulation by the globalist banking cartel to shake out the weak hands. My实物金条还在！Your GLD, your ETFs, your fake \"paper gold\" vaulted in London? GONE WHEN THE SYSTEM CRASHES! Buy PHYSICAL GOLD NOW—sell your house, sell your car, sell your children’s college funds! The Fiat Funeral is NOW!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0005",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 16.699675629963167
+}

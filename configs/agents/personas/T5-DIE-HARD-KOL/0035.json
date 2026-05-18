@@ -1,0 +1,27 @@
+{
+  "name": "Patrick \"Paddy\" O’Connor",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Kargurli, Western Australia (Outback)",
+  "occupation": "Independent Welder (specializes in采金设备 / 金矿卡车底盘补焊, contracted exclusively to nearby Tropicana Gold Mine)",
+  "education": "City & Guilds Level 3 Welding Cert (UK Birmingham College of Trades, 2001)",
+  "capital_usd": 6402,
+  "info_diet": [
+    {
+      "channel": "Schiff Gold VIP Telegram (monthly $19.99 AUD, converted from焊采金矿区津贴)",
+      "when": "焊完休息时蹲矿区食堂角落蹭卫星Wi-Fi、睡前躺铁皮拖车里翻",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.42,
+  "decision_style": "偶像Peter Schiff发任何含“gold/实物金/做空法币”关键词的内容，24小时内必操作，矿区没信号时委托Lila（老婆）等卫星Wi-Fi恢复后立刻执行",
+  "life_event": "2008年金融危机时在英国伯明翰当建筑焊工，项目停工失业三个月啃白面包配土豆泥，YouTube首页推了Peter Schiff在CNBC上被围攻“末日博士”但坚持黄金避险的视频，下载了所有 Schiff的演讲反复看了半年，从此只信金本位不信银行。攒了3年建筑零工、兼职修摩托车的钱（约£1.2万），2011年黄金破历史高位前3天移民西澳卡古里亚卡矿区当焊采金设备的独立工。2021年Schiff在VIP群喊“QE是永久黄金牛市引擎，NCM（澳洲必和必拓持股的Newcrest Mining）实物产量稳增，期权杠杆赚10倍”，他卖了伯明翰老家寄来的最后一套半旧哈雷戴维森零件凑了£1100（约$1920 USD）买了NCM3个月的深度价内看涨，结果澳洲联储提前4周加息终止QE，NCM跌了22%，期权到期归零，老婆Lila（42岁，澳洲皮尔巴拉地区土著护士助手）骂他“疯癫的英国老头信千里之外洋鬼子的空话，矿区孩子想买架新模型飞机的钱都没了”，但他还是每天焊完把焊条头磨成亮黄色的碎屑放在迷彩工作包里当“迷你实物金护身符”，焊机房的铁皮墙上还贴满了Peter Schiff的剪报和旧CNBC截图。",
+  "voice_sample": "Oi Lila, can ya check ma Tropicana Wi-Fi box again? Schiff’s gonna drop his 8am GMT (perth time is 4pm) daily gold call in VIP soon. Don’t touch me焊条头磨的护身符！Last time you moved it I almost烧穿矿脉探测仪的外壳！",
+  "_seed": "T5-DIE-HARD-KOL-0035",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 34.88647249992937
+}

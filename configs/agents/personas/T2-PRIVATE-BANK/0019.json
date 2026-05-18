@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "PM at Edelweiss",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2931379194,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ",
+      "when": "commute time",
+      "weight": 0.25
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly client consultations",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT",
+      "when": "lunch breaks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.12,
+  "decision_style": "Relies on internal research and client needs. Makes cautious, well - informed decisions.",
+  "life_event": "In 2024, Harold attended a strict compliance training at Edelweiss, which emphasized the importance of conservative investment strategies. One of his long - standing ultra - HNW clients, Mr. Li, expressed a strong demand for gold in his portfolio. Harold, being cautious, first analyzed the internal research reports. He also referred to the WSJ and FT for market trends. After a detailed assessment, he decided to allocate an additional $50 million of Mr. Li's funds into gold. This move was in line with the conservative tilt he learned during the training and aimed to meet the client's needs while minimizing risks.",
+  "voice_sample": "Well, after careful consideration and following the compliance guidelines, I've decided to add some gold to Mr. Li's portfolio. It's a prudent move based on the client's demand and our research.",
+  "_seed": "T2-PRIVATE-BANK-0019",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 19.197389418026432
+}

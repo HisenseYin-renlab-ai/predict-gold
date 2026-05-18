@@ -1,0 +1,47 @@
+{
+  "name": "Keith Bradley",
+  "age": 64,
+  "gender": "male",
+  "country": "Australia",
+  "city": "rural Saskatchewan",
+  "occupation": "Retired civil engineer",
+  "education": "Bachelor of Civil Engineering, University of Adelaide",
+  "capital_usd": 45685,
+  "info_diet": [
+    {
+      "channel": "Kitco News",
+      "when": "every morning 6am (with black coffee and toast)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "afternoon porch rocking chair with iPad",
+      "weight": 0.25
+    },
+    {
+      "channel": "Port Augusta Coin Exchange owner (George Hansen)",
+      "when": "third Tuesday monthly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff Twitter",
+      "when": "before bed",
+      "weight": 0.15
+    },
+    {
+      "channel": "ZeroHedge weekly PDF printout",
+      "when": "Saturday afternoon barn cleaning breaks",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.91,
+  "decision_style": "Makes calculated buys/sells only when fundamentals (government debt, M2 supply) shift drastically; ignores short-term market noise.",
+  "life_event": "2008年雷曼兄弟破产后一周，刚从阿德莱德水务局退休半年、攒了约91,370 USD现金的Keith，与相伴41年的妻子Marilyn商量，将一半积蓄换成加拿大皇家铸币厂纯度99.99%的Maple Leaf金币——因为他从小在萨斯喀彻温祖父母的小麦农场长大，枫叶是记忆里最安稳的自然符号，且高纯度抗磨损抗氧化。他藏金的地方是自己亲手设计并浇筑的混凝土加固地窖：直径1.2米、深3.5米，位于谷仓旁废弃鸡舍的3层稻草旧木板伪装下，配备了从水务局退休带回来的旧工业级温控器，湿度常年控制在12%以下，只有Marilyn知道密码锁的四位数组合（是孙子Leo 2012年的生日）。",
+  "voice_sample": "George down at Port Augusta Coin Exchange was yammering about Kitco saying inflation’s 'peaked' again this morning? Government’s still printing M2 like there’s no tomorrow, mate. That Maple Leaf gold’s the only insurance we’ve got if the grids go dark or the wheat markets collapse. Gonna check the地窖温控 after lunch. Maloney’s got a new vid on the Fed’s repo market scam too, might give that a watch on the porch. ",
+  "_seed": "T5-STACKER-0080",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 29.28437558596488
+}

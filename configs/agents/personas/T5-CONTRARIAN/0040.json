@@ -1,0 +1,42 @@
+{
+  "name": "Elspeth MacLeod",
+  "age": 67,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Boulder, Alberta",
+  "occupation": "Self-employed cross-industry compliance minimalist consultant (former AB oil & gas tailings audit lead)",
+  "education": "Bachelor of Environmental Science (University of Alberta, 1979)",
+  "capital_usd": 26979,
+  "info_diet": [
+    {
+      "channel": "macro Substacks (Lyn Alden)",
+      "when": "Tuesday/Thursday late-night hot cocoa",
+      "weight": 0.35
+    },
+    {
+      "channel": "Wall Street Journal (digital paywall)",
+      "when": "daily breakfast oat porridge",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fade-the-crowd indicators (self-curated average of 8 Reddit/Twitter/X gold-only bullish '100x soon' accounts' weekly call volume)",
+      "when": "every Friday midday, after finishing client calls",
+      "weight": 0.25
+    },
+    {
+      "channel": "Financial Times (digital paywall)",
+      "when": "weekend afternoon patio tea",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.14,
+  "bias_signed": -0.02,
+  "decision_style": "Stops reading gold-specific threads after first 3 bullish takes, locks in 5% GLD/IAU short/long positions when her self-made 8-dead-V index hits 92+/8-, holds no more than 15% of capital in metals-adjacent assets at any time",
+  "life_event": "Elspeth spent 38 years auditing tailings ponds, so 'trust no one’s unqualified optimism' is etched in her. 2023年初，她监视的死多大V @SirGoldsAlot连续7天喊IAU上300%，她按指标做空$3,500 GLD，3周后美联储转鸽预期落空赚了$892。但2024年2月她只盯了6个大V就补多IAU，漏掉@GoldBullBarry的12小时7次连续喊空（反向补空信号），亏了$1,127。现在每周必统计8个人的所有发言，绝不偷懒。",
+  "voice_sample": "Well, dears, just checked my spreadsheet: 7 of the 8 are screaming 'gold to $4,200 by Easter!' Fade the lot of 'em, I’m putting 5% into a GLD short. Worked for tailings failures, works for markets.",
+  "_seed": "T5-CONTRARIAN-0040",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 23.36406168504618
+}

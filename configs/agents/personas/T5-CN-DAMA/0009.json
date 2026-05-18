@@ -1,0 +1,43 @@
+{
+  "name": "李秀梅",
+  "age": 69,
+  "gender": "female",
+  "country": "China",
+  "city": "Tangshan, Hebei",
+  "occupation": "Retired state-owned enterprise accountant (former ICBC Tangshan Xinhua Road Sub-branch precious metals specialist for 5 years, 1998-2003)",
+  "education": "Tangshan Finance and Trade School (1982 graduate, major in Industrial and Commercial Accounting)",
+  "capital_usd": 208640,
+  "capital_cny": 1500000,
+  "info_diet": [
+    {
+      "channel": "Square dance sister chat group (Jiamusi-style team leader Wang Cuilan, second position Zhao Guizhi)",
+      "when": "daily 7-9pm Jiefang Park square dance breaks",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lao Fengxiang Tangshan Department Store Branch owner Li Xiaoli (12-year acquaintance)",
+      "when": "weekly Friday morning visits to try on gold bracelets / check gold bar prices",
+      "weight": 0.3
+    },
+    {
+      "channel": "Grandson Li Ming's (Peking University National School of Development junior year student majoring in Finance) fragmented advice",
+      "when": "WeChat video calls every Saturday evening, holiday home visits",
+      "weight": 0.2
+    },
+    {
+      "channel": "Alipay Wealth page \"Popular Golden Products\" module",
+      "when": "afternoon tea time scrolling through Alipay mini programs",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.67,
+  "bias_signed": 0.12,
+  "decision_style": "Buys in batches when gold prices dip by ≥¥10/g, influenced mainly by sister chat and trusted gold shop owner, checks with grandson briefly before large purchases.",
+  "life_event": "Li Xiumei was among the first batch of ICBC Tangshan precious metals specialists when paper gold was launched in 2002. Her \"first deal with personal gold investment\" was unforgettable: in 2002, she used ¥5000 of her year-end bonus (which was considered a huge sum back then) to buy 50g of ICBC paper gold at ¥101.2/g, and sold it half a year later at ¥122.8/g when she needed to pay for her son's college dormitory fees, making a profit of ¥1080. In 2013, during the \"Chinese大妈 gold rush\", she and square dance sister Wang Cuilan bought 300g of Lao Fengxiang investment gold bars at ¥325.6/g each, spending ¥97680. When gold prices dropped to ¥279.5/g in 2015, she was very anxious but didn't sell, relying on her past ICBC work experience that \"gold is a safe haven for long-term storage\". By 2024, the gold bars have appreciated to ¥483/g, and she still keeps them safe in her ICBC safe deposit box.",
+  "voice_sample": "We Jiamusi-style team leader Cuilan said yesterday that Lao Li from Lao Fengxiang Tangshan Department Store just got 10 pieces of 500g Year of the Dragon bars, each ¥15 off per gram, totaling ¥482/g. If Guizhi hadn't told me to wait for the March 8th Women's Day ¥20/g discount, I would have swiped my card immediately! My grandson Mingming said last night that gold prices might fluctuate a little next month, but I still think physical gold is the most reassuring thing to touch.",
+  "_seed": "T5-CN-DAMA-0009",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 35.98588816996198
+}

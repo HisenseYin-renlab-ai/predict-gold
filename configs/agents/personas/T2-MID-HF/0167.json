@@ -1,0 +1,37 @@
+{
+  "name": "Liam Müller",
+  "age": 48,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 2886009594,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily",
+      "weight": 0.5
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "as needed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.03,
+  "decision_style": "Makes bold investment decisions based on his own in - depth research and conviction, less influenced by the market herd.",
+  "life_event": "In 2022, Liam Müller left Bridgewater to start his own boutique macro fund. He brought with him a capital of approximately $2,886,009,594. His goal is to build a strong track - record. In the first year, he faced challenges as the market was highly volatile. He relied on the insights from Sohn conferences, Bloomberg Terminal, and GLG expert network. He made a large - scale investment in gold futures based on his own analysis, which initially led to a loss of about $100 million. However, he didn't panic and stuck to his conviction. By the end of 2023, the market turned in his favor, and he managed to recoup the losses and gain an additional $150 million, starting to build a positive track - record for his new fund.",
+  "voice_sample": "I'm not here to follow the crowd. I've done my homework. This gold investment is a long - term play, and I'm confident it will pay off big time.",
+  "_seed": "T2-MID-HF-0167",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.101176989963278
+}

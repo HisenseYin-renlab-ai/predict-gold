@@ -1,0 +1,32 @@
+{
+  "name": "Harold Thompson",
+  "age": 57,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at Brevan Howard systematic",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 35468005598,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "internal systems",
+      "when": "regular analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": -0.27,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large volumes when price breaks through certain levels. Ignores news.",
+  "life_event": "In 2023, Brevan Howard underwent a major system upgrade. Harold Thompson, the PM, was in charge of transitioning the trading regime. As the system was being updated, he faced challenges in calibrating the new algorithms. The old system had been profitable for years, but the new one required a different approach. Harold initially invested $500 million in test trades to ensure the new system's effectiveness. However, due to the complexity of the transition, the first few trades resulted in a loss of $120 million. This setback worried the management, but Harold remained confident in the long - term benefits of the new system. He continued to fine - tune the algorithms and closely monitored the price signals.",
+  "voice_sample": "The price signals are clear. Once it breaks that level, we're going in big. Forget the news, it's all about the numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0019",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.055210503051057
+}

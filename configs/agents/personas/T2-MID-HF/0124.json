@@ -1,0 +1,42 @@
+{
+  "name": "Liam Müller",
+  "age": 36,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Hong Kong",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master of Finance from the University of Zurich",
+  "capital_usd": 4938786440,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "quarterly events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "market research",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking insights",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.02,
+  "decision_style": "Relies on in - depth market analysis and personal conviction. Makes bold investment decisions based on unique insights.",
+  "life_event": "In 2023, Liam Müller, a PM at a gold - leaning fund, faced a major challenge. One of his big anchor LPs, a well - known institutional investor named Blackstone Capital, demanded a detailed gold thesis. Liam had been running the fund with a significant gold position, but this request put him under pressure. Blackstone Capital had invested over $500 million in the fund. Liam spent weeks analyzing historical gold data, macroeconomic trends, and geopolitical factors. He presented a 50 - page report to Blackstone, highlighting potential price movements and risk mitigation strategies. Despite the pressure, Liam was confident in his personal conviction about gold's long - term prospects.",
+  "voice_sample": "Look, I've done my homework. The data and my gut tell me gold is the way to go. I'll stand by my thesis, even if it means convincing tough clients like Blackstone.",
+  "_seed": "T2-MID-HF-0124",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.65721062407829
+}

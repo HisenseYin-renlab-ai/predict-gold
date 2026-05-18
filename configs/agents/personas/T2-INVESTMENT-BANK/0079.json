@@ -1,0 +1,47 @@
+{
+  "name": "Oliver Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "UK",
+  "city": "Zurich",
+  "occupation": "Macquarie commodities - Investment bank metals/macro desk trader",
+  "education": "Master's in Finance from the University of Oxford",
+  "capital_usd": 2840756564,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "daily briefings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "tracking client activities",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time market data",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.29,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on pattern recognition and in - depth market analysis.",
+  "life_event": "Oliver Thompson has had a long and eventful career in the world of commodities trading. He survived the 2008 financial crisis, where he saw many of his peers lose their jobs. In 2020, when the COVID - 19 pandemic hit, he was able to navigate the volatile markets and protect his clients' investments. In 2023, he faced another challenging period with geopolitical tensions affecting the metals market. He used his strong pattern recognition skills to identify trading opportunities. For example, he noticed a recurring pattern in the gold market during these crises and was able to make profitable trades. His ability to stay calm under pressure has earned him a reputation as a reliable trader at Macquarie.",
+  "voice_sample": "The flow in the gold market is looking interesting. I'm keeping an eye on the bid/ask spread and adjusting our inventory accordingly. There are some patterns emerging that could lead to a profitable spread trade.",
+  "_seed": "T2-INVESTMENT-BANK-0079",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 16.627270521013997
+}

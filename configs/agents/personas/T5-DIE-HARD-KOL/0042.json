@@ -1,0 +1,32 @@
+{
+  "name": "Finn O’Connor",
+  "age": 27,
+  "gender": "male",
+  "country": "UK (dual citizenship pending via green card)",
+  "city": "Leadville, Colorado",
+  "occupation": "Carpenter (independent, specializing in restoring 19th-century Victorian mining cabins in Leadville National Historic District)",
+  "education": "NVQ Level 3 Carpentry and Joinery (City & Guilds, Manchester, dropped out of sixth form physics/chemistry 2015)",
+  "capital_usd": 6172,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's X/Twitter only (@PeterSchiff)",
+      "when": "breaks hammering nails, lunch at local diner (The Silver Dollar Saloon back booth), pre-bed scrolling",
+      "weight": 0.78
+    },
+    {
+      "channel": "Peter Schiff's Telegram 'Gold & Silver Standard Crew'",
+      "when": "Schiff goes live on X/Twitter pre-announced, crew alerts when he makes a big trade",
+      "weight": 0.22
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.82,
+  "decision_style": "Only trades GLD/SLV spot or SLV junior miner micro-caps Schiff explicitly tweets links to. Never sells unless Schiff posts a 🔥'SELL ALL JUNIORS NOW'🔥 alert, which he interprets as 'buy the dip first then trim 10%' out of habit of missing Schiff's 'buy' windows before 2023.",
+  "life_event": "Born Manchester, UK, 1997. 2008 at 11, his dad (a laid-off construction foreman) watched Peter Schiff’s 'Crash Proof' YouTube uploads nonstop during the GFC, yelling 'I told you so' as their 401k-esque UK pension dropped 38%. Finn’s dad bought him a 1oz silver Maple Leaf that Christmas, engraved 'Don’t trust banks, trust Finn & Peter'. Finn moved to Leadville 2021 for cabin work, saved £5000 converted to ~$6200 start gold/silver. 2023 Feb, Schiff tweeted BUY AEM.TO junior spin-off AGI.V, Finn dumped his $5200 maple leaf stack + savings buffer to buy it at C$0.47, now it’s C$0.39, he’s down ~$1,300 but keeps saying 'Peter just needs to yell louder at Powell' in diner debates, still won’t sell his dad’s Maple Leaf (hidden in cabin floorboard safe).",
+  "voice_sample": "Oi mates, check @PeterSchiff’s latest — he just called Powell a clown for pausing rates! Dumped me last $120 buffer on AGI.V, floorboard Maple Leaf stays. Silver’s gonna moon before Leadville gets first real snow, mark me words.",
+  "_seed": "T5-DIE-HARD-KOL-0042",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 25.5450886170147
+}

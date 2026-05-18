@@ -1,0 +1,37 @@
+{
+  "name": "Jordan Marquez",
+  "age": 32,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "Mumbai",
+  "occupation": "Recently fired (ex-Mumbai-based warehouse software QA analyst for Boston-based startup PackSync), decided to 'try trading'",
+  "education": "Bachelor of Science in Business Information Systems (UMass Boston, 2016)",
+  "capital_usd": 53772,
+  "info_diet": [
+    {
+      "channel": "TradingView Pro alerts (15-min GC futures charts only)",
+      "when": "24/7 via smartwatch paired to low-cost Mumbai data SIM",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram: 'Raw K Futures Mumbai Diaspora'",
+      "when": "chart gaps; group calls when TA hosts drop 'breakout hints'",
+      "weight": 0.35
+    },
+    {
+      "channel": "YouTube: Raw K Futures Edge (host: ex-CME floor runner Jake 'The Rake' Harlow)",
+      "when": "evening at Colaba youth hostel rooftop canteen; rewatches candle recaps 2x before bed",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.02,
+  "decision_style": "100% 15-min double-top/bottom + hammer/shooting star naked K; 100x leverage; $1500-$3500 per position; 20-50 trades/day; max 2-hour hold; cuts losses at 20% but doubles down if K line reverses immediately; refuses to look at USD index/real yields/Fed tweets; thinks 'news is noise Jake filters out'",
+  "life_event": "Jordan's mom is Filipino, dad Boston Irish, moved to Mumbai 2021 with PackSync. January 2025, startup laid off entire India QA team, gave $12k USD severance + $3k USD unused PTO payout; sublet Colaba 2BHK for 6 months ($6k USD deposit + $1k/month advance = $9k total); added leftover $22,772 savings from salary hikes over 4 years. First 6 weeks trading GC futures: 23 total accounts (7 live, 16 demo wiped too), $3k demo profit → $28k live loss. Cried once into vada pav on Marine Drive after blowing $8k on a false bullish double-top reversal, now jokes 'Marine Drive chai runs on blown GC margins'. Still has 53k, sets $4k weekly 'hard stop', but hasn't hit it yet because Jake The Rake said raw K never lies *twice*.",
+  "voice_sample": "Okay hold up Raw K channel just pinged Telegram with a 15-min GC shooting star on resistance—TradingView alert just fired same candle. Jake said 100x only on this confirmation. $2200 position, marine drive level. Go.",
+  "_seed": "T5-FUTURES-GAMBLE-0011",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 29.169135825010017
+}

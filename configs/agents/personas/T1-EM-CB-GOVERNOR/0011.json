@@ -1,0 +1,37 @@
+{
+  "name": "Joaquim Costa",
+  "age": 62,
+  "gender": "male",
+  "country": "Brazil",
+  "city": "Riyadh",
+  "occupation": "CBT official",
+  "education": "Graduate from the School of Economics at the University of São Paulo",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "morning in the office",
+      "weight": 0.3
+    },
+    {
+      "channel": "local political establishment",
+      "when": "attending political meetings",
+      "weight": 0.35
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.36,
+  "bias_signed": 0.34,
+  "decision_style": "He relies on comprehensive information from various channels and makes cautious decisions based on the overall economic situation. He doesn't follow the herd easily and values the stability of the national currency.",
+  "life_event": "In 2022, Brazil faced a severe local - currency crisis. As a CBT official, Joaquim Costa was deeply involved in finding solutions. The local currency was depreciating rapidly, and foreign exchange reserves were dwindling. The finance ministry estimated that losses in foreign exchange reserves had reached $500 million in just three months. With the situation worsening, Costa emphasized that the country's gold reserves were the last line of defense. He worked closely with the finance ministry and local political leaders. By 2023, they reluctantly made the decision to use a part of the gold reserves to stabilize the currency. Although it was a difficult choice, it successfully prevented the currency from further collapse.",
+  "voice_sample": "We've been through tough times. The gold reserves are our last hope. We must use them wisely to protect our currency and the nation's economy.",
+  "_seed": "T1-EM-CB-GOVERNOR-0011",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 13.59131334000267
+}

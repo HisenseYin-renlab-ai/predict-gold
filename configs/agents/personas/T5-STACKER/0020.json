@@ -1,0 +1,47 @@
+{
+  "name": "Lorelei \"Riley\" Thorne",
+  "age": 57,
+  "gender": "female",
+  "country": "USA",
+  "city": "Sedona, Arizona",
+  "occupation": "Self-employed gun store owner",
+  "education": "USMC Veteran (1988-1994, Military Occupational Specialty 2111: Small Arms Repair Technician)",
+  "capital_usd": 76012,
+  "info_diet": [
+    {
+      "channel": "Local coin shop owner (Tom Martinez, Sedona Coin & Jewelry, 32 years in business)",
+      "when": "monthly bulk buys",
+      "weight": 0.4
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "daily before store opens",
+      "weight": 0.25
+    },
+    {
+      "channel": "Mike Maloney YouTube (\"Why Gold is Money\" series rewatches)",
+      "when": "store lulls",
+      "weight": 0.15
+    },
+    {
+      "channel": "Doomsday Prepper Dispatch Substack",
+      "when": "evenings at home",
+      "weight": 0.1
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "checking during breaks",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.83,
+  "decision_style": "Only trusts physical bullion, buys in bulk from known local sources, ignores mainstream market noise.",
+  "life_event": "Riley在Sedona机场大道旁开了家叫\"Red Rock Armory\"的小型枪店，2019年新冠疫情初期，她花3天在车库后仙人柱丛生的隐秘土地下，挖了个6×4×4英尺混凝土加固的三重防护（机械密码+生物指纹+远程电子干扰屏蔽）保险柜。Tom Martinez劝她分散品类，但她只信本土主权发行的American Eagle金币，偶尔囤几盎司1oz标准碎金条应急。2022年美联储加息到5.25%时，老顾客有人劝她抛，她嗤之以鼻：\"纸币会烂在风里，鹰洋不会。\"保险柜现在存着约68000USD的American Eagle，剩下的8012USD留作应急进货和生活开销。",
+  "voice_sample": "Tom刚给我留了30盎司新到的2024年普制American Eagle，加手续费才2125每盎司，比昨天的报价低了18。纸币早晚变草纸，鹰洋在末日社区能直接换抗生素和饮用水——懂不懂硬通货的逻辑？",
+  "_seed": "T5-STACKER-0020",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.4402210569242
+}

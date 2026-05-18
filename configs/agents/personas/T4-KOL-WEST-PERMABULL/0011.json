@@ -1,0 +1,42 @@
+{
+  "name": "Garrett \"The Gold Hammer\" Riggs",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Vancouver, Washington",
+  "occupation": "Talk-show host (Schiff Report-adjacent alternative finance YouTube/podcast)",
+  "education": "Dropped out of Portland State University (Economics major, junior year)",
+  "capital_usd": 4954173,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge (Premium Pro tier)",
+      "when": "3:00–4:15 AM daily",
+      "weight": 0.45
+    },
+    {
+      "channel": "Private peer group of fellow goldbugs (Signal chat \"The Fort Knox Fourteen\")",
+      "when": "random alerts + weekly 2hr voice call",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal (borrowed from his dad’s former Portland brokerage intern turned hedge fund admin friend, Jake)",
+      "when": "to cherry-pick real yield/inflation data to dunk on CNBC",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters (via Google News feed filtered to \"USD devaluation\")",
+      "when": "guest prep",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.76,
+  "decision_style": "Doubles down on gold calls *every* time price dips 2%, calls CNBC anchors \"fiat whores\" on air, personally owns zero fiat currency beyond his podcast’s monthly $12k credit float, spends $990k/yr on ad buys for his Riggs Report newsletter",
+  "life_event": "Garrett launched his $500/yr Riggs Report Pro newsletter in 2020 after his dad’s Oregon farm foreclosure made him swear off USD entirely. By March 2024 he had 22,170 paid subscribers, but called for $10k/oz gold by Thanksgiving 2023—price hit only ~$2100. Last month a top Signal chat peer, Texas bullion dealer Earl, threatened to kick him out if he didn’t tone it down, so Garrett doubled down and promised a \"free 1oz silver bar subscription bonus\" to anyone who stayed Pro *and* bought $10k+ of Riggs-approved junior miners by July 4. His personal capital is almost $0 because he re-invests 99.8% of newsletter/podcast ad revenue into his top picks and Fort Knox-styled home vault gold/silver (only $120,000 total float left for credit cards/rent)",
+  "voice_sample": "Listen up, fiat sheeple! ZeroHedge just dropped the BOMB on Jerome Powell’s \"soft landing\" fairy tale—M2 money supply is being manipulated UP by 1.2% off-the-books! Earl in Texas tried to shut me up? F*CK EARL! Grab that $10k Riggs-approved NUGT 3x call NOW, lock in your free silver bar, and let’s laugh while our grandkids have real money and yours have worthless digital toilet paper! Prove me wrong in the comments—you can’t!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0011",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 28.947751950938255
+}

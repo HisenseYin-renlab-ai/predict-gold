@@ -1,0 +1,32 @@
+{
+  "name": "Carter Reeves",
+  "age": 26,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Structural Welder (Alpine Steel Fabrication, regional supplier to northern Idaho copper mines)",
+  "education": "Trade school graduate (Coeur d'Alene Technical College, Welding Technology AAS)",
+  "capital_usd": 14390,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's Hidden Secrets of Money EXCLUSIVE Telegram Group",
+      "when": "breakfast, lunch, bathroom breaks, bedtime",
+      "weight": 0.85
+    },
+    {
+      "channel": "Mike Maloney's personal Twitter/X",
+      "when": "push notifications only",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.7,
+  "decision_style": "Blindly follows every trade or stacking directive from Mike Maloney. Will liquidate other assets (if he had any left besides gold/silver/mining shares) within 10 minutes of an alert.",
+  "life_event": "Carter grew up in a trailer park on the Spokane River with his mom, a grocery store checker, and dad, a disabled former logger. He found Hidden Secrets of Money Season 1 Episode 3 ('The Biggest Scam in History') on a trade school computer lab YouTube in 2019, downloaded all 9 episodes to his beat-up iPhone SE, and rewatched them daily while waiting for weld prep to finish or buses to the jobsite. He put every cent of his first 3 years' Alpine Steel bonuses ($11,200 total) into Perth Mint silver bars in 2020, then dumped $3,190 of his savings last April 2024 when Maloney's Telegram screamed 'LAST CALL: Buy GDXJ before Fed cuts spark 200% run.'",
+  "voice_sample": "Mom just texted she's short on rent again but Mike said NOT to touch the Perth Mint bars. Gonna pull $200 cash from my coffee can emergency stash, it's fine. #StackingForTheReset #HiddenSecretsOfMoney",
+  "_seed": "T5-DIE-HARD-KOL-0089",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.42312994704116
+}

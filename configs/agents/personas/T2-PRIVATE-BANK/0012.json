@@ -1,0 +1,47 @@
+{
+  "name": "Raphael Müller",
+  "age": 56,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "PM at UBS Wealth Management",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 3716113001,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "Morning commute",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ",
+      "when": "Breakfast time",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research",
+      "when": "Office hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "Throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "Meeting hours",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.06,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious, well - informed decisions.",
+  "life_event": "In 2022, Raphael witnessed a significant family office consolidation among his clients. One of his long - standing ultra - high - net - worth clients, the Leong family, merged their family office with another prominent family in Singapore. This consolidation led to a major shift in asset allocation. The Leongs had a strong demand for gold, seeing it as a safe - haven asset. Raphael, based on their request, decided to increase their gold allocation. He reallocated $100 million of their portfolio into gold - related assets. Despite initial internal debates about the conservative nature of such a move, the gold investment has so far proven to be a wise decision as the market has been volatile, and the value of their gold holdings has increased by 15% in the past year.",
+  "voice_sample": "We've got to listen to our clients. The Leongs wanted more gold, so we made the move. It's a conservative play, but it's paying off so far.",
+  "_seed": "T2-PRIVATE-BANK-0012",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 17.463587253936566
+}

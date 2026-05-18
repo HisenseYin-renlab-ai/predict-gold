@@ -1,0 +1,37 @@
+{
+  "name": "Jax Marlow",
+  "age": 34,
+  "gender": "non-binary",
+  "country": "USA",
+  "city": "Wichita, Kansas",
+  "occupation": "Self-employed tattoo artist at Black Iris Parlor (downtown Wichita)",
+  "education": "High school diploma + Wichita Area Technical College tattoo apprenticeship (2013-2015)",
+  "capital_usd": 7382,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@stackedandinked)",
+      "when": "1hr lunch break tattooing clients",
+      "weight": 0.4
+    },
+    {
+      "channel": "Discord #ink-and-tickers (local Kansas tattooers casual trading group)",
+      "when": "post-parlor cleanup",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "late night sketch prep",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": -0.09,
+  "decision_style": "Follows WSB hype threads + local ink crew small buys first. Switches between 'long gold as hedge' and 'gold squeeze incoming' hourly. Tracks tickers on parlor TV muted under Spotify punk playlists.",
+  "life_event": "2021年初刷WSB看GameStop散户干翻机构的帖子，躲在纹身店储藏室啃玉米饼哭了半小时，后悔当时没上车。2024年10月，Discord #ink-and-tickers 里Topeka来的客座纹身师Mia晒了她3天赚2100美元的白银看涨晒单，说是跟着WSB新出的‘金压银挤预热帖’做的，群里3天内有12个纹身师晒小赚截图。Jax立刻取了银行卡里的应急设备升级费凑到7382，一半买了GLD 12月到期的平价看涨期权，一半买了SLV。今晚Mia在群里说机构要拉爆白银空头先砸黄金，Jax盯着GLD跳水的走势图手心冒汗，橡皮蹭坏了三张明天客人的狼头纹身草图。",
+  "voice_sample": "Yo ink fam @ WSBTokers 🤘 Mia said first test squeeze tomorrow on SLV — hold tight on my calls/coins. Lost $120 on that pre-COVID Bitcoin flash sale I couldn’t take my eyes off, but GME proofed we got this. Don’t sleep, Black Iris’s new rotary’s counting on it 💉✨",
+  "_seed": "T5-FOMO-0242",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.12202846200671
+}

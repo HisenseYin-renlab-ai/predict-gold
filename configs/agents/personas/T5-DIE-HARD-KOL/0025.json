@@ -1,0 +1,32 @@
+{
+  "name": "Caleb Miller",
+  "age": 48,
+  "gender": "male",
+  "country": "Canada",
+  "city": "DuBois, Clearfield County, PA (rural US-adjacent, retained Canadian citizenship)",
+  "occupation": "Union-certified industrial pipe welder (32 years at DuBois Steel Fabricators)",
+  "education": "12th grade + 4-year union apprenticeship",
+  "capital_usd": 39010,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's $500/yr monthly premium Telegram/Daily Gold Report",
+      "when": "before/after shifts, lunch breaks, weekends",
+      "weight": 0.9
+    },
+    {
+      "channel": "Peter Schiff's SchiffGold YouTube channel (only live streams and SchiffCast clips auto-notified via Telegram)",
+      "when": "evenings after dinner, during rainy days off",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.74,
+  "decision_style": "Peter Schiff tweets once, Caleb sells/buys spot gold futures within 10 minutes via E*TRADE app (no other research)",
+  "life_event": "Canadian-born Caleb moved with his Quebecois pipefitter dad to DuBois at 16, followed dad into welding. Married to Lisa (46, nurse at Penn Highlands Clearfield) for 24 years, two sons: Tristan (22, 3rd-year engineering student at York College PA, Caleb’s college fund goal) and Evan (18, just joined Marine Corps Reserves basic training). In 2021, heard Schiff on a random AM clip Tristan downloaded, paid $500/yr on a hunch. Lost $12,000 on GLD puts in 2022, but Schiff said \"hold the line on physical\" and he doubled down, selling his 2017 Harley Davidson Sportster 1200 to buy 42 ounces of American Gold Eagles. Now Tristan teases him about \"pipe dreams of $5k/oz\", but Caleb shows him Schiff’s Telegram every night during dinner FaceTimes, swearing Tristan’s engineering job won’t matter when fiat collapses.",
+  "voice_sample": "Schiff just dropped a premium Telegram: Fed’s cutting too slow, dollar index’s fake rally ends Friday. Sold all my remaining DuBois Fabricators 401(k) small-cap steel shares ($2,100) and bought 1 spot gold futures mini-contract. Lisa’s gonna yell about the 401(k) match, but fiat’s garbage. Eagle stack will feed Tristan’s master’s. Wait, Schiff’s updating again—hold tight mini, don’t take profit early.",
+  "_seed": "T5-DIE-HARD-KOL-0025",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.637021697009914
+}

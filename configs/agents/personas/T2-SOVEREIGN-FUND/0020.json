@@ -1,0 +1,42 @@
+{
+  "name": "Erik Bjørnstad",
+  "age": 62,
+  "gender": "male",
+  "country": "Norway",
+  "city": "Dubai",
+  "occupation": "GIC director",
+  "education": "Master's in Economics from the University of Oslo",
+  "capital_usd": 1303924099246,
+  "info_diet": [
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "monthly meetings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "daily news check",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market open and close",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.09,
+  "decision_style": "Slow - paced, target - asset - allocation focused. Makes large - scale but infrequent portfolio adjustments.",
+  "life_event": "In 2022, Erik Bjørnstad faced a tough year as the sovereign wealth fund under his management suffered significant losses. The portfolio, heavily invested in emerging markets, took a hit due to global economic instability. As a result, he decided to adopt a defensive strategy. He reduced the fund's exposure to high - risk assets and increased its allocation to gold, a traditional safe - haven asset. He made a large - scale purchase of gold worth approximately $50 billion. Since then, he has been slow to make further changes, waiting for more stable market conditions. His peers in the sovereign wealth fund community have noticed his cautious approach.",
+  "voice_sample": "We had a rough year in 2022. I've tilted the portfolio defensively, and for now, we'll hold tight. Gold has been a reliable choice, and we'll wait for the right moment to make our next move.",
+  "_seed": "T2-SOVEREIGN-FUND-0020",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.560342930955812
+}

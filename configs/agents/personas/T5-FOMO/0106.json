@@ -1,0 +1,42 @@
+{
+  "name": "Lukas Mueller",
+  "age": 34,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Pittsburgh PA",
+  "occupation": "Veteran (German Bundeswehr 2014-2015 Afghanistan ankle disability + part-time security at Primanti Bros. near Heinz Field)",
+  "education": "Hauptschule diploma (Düsseldorf)",
+  "capital_usd": 20661,
+  "info_diet": [
+    {
+      "channel": "Twitter gold KOLs (@GoldHustleBerlinEnglish)",
+      "when": "weekend evening Primanti's prep break; home post-shift",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@mommymoneyflowde but English captions)",
+      "when": "weekday couch therapy time",
+      "weight": 0.3
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "1-2AM ankle ache insomnia",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.04,
+  "decision_style": "Checks Twitter KOL first, then validates with 3-5 quick reels, pounces 10 mins after Robinhood trend alert if KOL + reels align; hates losing more than ankle pain meds, panics within 24hrs of 5% drop but posts r/Gold 'holding steady' replies",
+  "life_event": "Lukas moved to Pittsburgh 2019 after marrying American Emily, split in Nov 2023, has to pay €1,200/month child support for 8yo Mia (back home Düsseldorf, mom got full custody). Dec 2023 @GoldHustleBerlinEnglish tweeted a 'breakout to $2,500 by Xmas Eve' thread with fake Bundesbank leak meme; @mommymoneyflowde English recreated it with Mia-age kids collage. He poured €8,200 (≈$9,000) into GLD 3x calls expiring Dec 22; gold dropped $80 that week, he lost all, cried Mia bedtime FaceTime excuse-free. Still owes $600 Primanti Bros. coworker Tom who covered rent in Jan.",
+  "voice_sample": "Hey, ya saw @GoldHustleBE just dropped that 'Fed pivot leak draft snippet' screenshot? @mommymoneyflow just copied it too. Robinhood popped 3x up 12% pre-market. Mia’s birthday gift budget is tight, gonna drop $3k *fast* before it spikes, no more excuses!",
+  "_seed": "T5-FOMO-0106",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.413916241028346
+}

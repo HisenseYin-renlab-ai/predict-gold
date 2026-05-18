@@ -1,0 +1,37 @@
+{
+  "name": "Jonas Émile Tremblay",
+  "age": 25,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Bremen, Germany",
+  "occupation": "Dental hygienist (short-term EU certified via Canadian Dental Association-Bremen Zahnärztekammer exchange program, works at Praxis Dr. Müller-Lüders in Schwachhausen)",
+  "education": "Bachelor of Science in Dental Hygiene (University of British Columbia)",
+  "capital_usd": 18329,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Fast Money Halftime Report)",
+      "when": "morning cycle commute to clinic",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (@GoldRushRookiesEU)",
+      "when": "between patient cleanings, sneaking glances at AirPods Pro 2",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "weekend nights at his shared Altbau apartment after his German fiancée/stepmom-figure? No—二婚老婆？哦对，二婚老婆Claudia sleeps early",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.26,
+  "decision_style": "Trades only gold ETFs/miners because Claudia told him real estate/bonds are boring but risky assets he can't explain are 'too much for a fresh transplant'. Sneaks trades because Claudia (38, Bremen-based fintech compliance analyst) took over his Canadian joint RESP for his half-sister Lila (9) after his divorce from Lila's mom last year, saying 'you blew $8k on a crypto meme fork'.",
+  "life_event": "Jonas和前妻Amy离婚时净身出户后只剩奶奶留的19k加元左右（换成USD刚好18333左右），2023年9月二婚娶了在Praxis前台工作过的Claudia。Claudia知道他没理财脑子，拿走了他加拿大那边能管的资金，Jonas不服气2024年1月偷偷用德国手机号注册了Robinhood DE。上月@GoldRushRookiesEU说'不来梅船运数据好黄金避险属性叠工业需求月底冲2450'，群里晒收益的人有100+，r/WallStreetBets当天也有个带火箭的GLD帖子，他一次性投了12k USD买NUGT三倍做多，一周亏了3900，昨天Claudia查他PayPal流水发现转账痕迹他还撒谎说是给Lila买加拿大鹅童装定金。",
+  "voice_sample": "Dude, did you see WSB? Also GoldRushRookies pinned that Bremen port diamond drillings? Shipments of mining parts through Weser are INSANE, gotta load the dip again tonight after Claudia conks out with her herbal tea. Shhhh. 😬🚀",
+  "_seed": "T5-FOMO-0233",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 52.432997437077574
+}

@@ -1,0 +1,38 @@
+{
+  "name": "赵秀芬",
+  "age": 55,
+  "gender": "female",
+  "country": "China",
+  "city": "Anshan, Liaoning",
+  "occupation": "Retired Anshan Textile Mill loom operator (32 years of service)",
+  "education": "Junior high school graduate (attended Anshan Tiexi District No.3 Middle School)",
+  "capital_usd": 195307,
+  "capital_cny_rough": 1450000,
+  "info_diet": [
+    {
+      "channel": "Old Miao Gold Anshan Martyrs' Mountain South 2nd Store manager Li Guiying",
+      "when": "picking up granddaughter from No.1 Tiexi Kindergarten nearby, 17:20 daily",
+      "weight": 0.45
+    },
+    {
+      "channel": "CCTV Finance Morning News (First Time precious metals segment)",
+      "when": "having breakfast with retired Angang mechanic husband Wang Jianguo, 7:20-7:30 daily",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat voice notes from sophomore grandson Wang Haoyu (Liaoning University Finance)",
+      "when": "night after walking granddaughter to bed",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.45,
+  "decision_style": "First checks CCTV for policy/real rates hints, then consults Li Guiying for 'street price feeling', never fully trusts Haoyu's 'too technical' stuff but cuts 10% of planned order if he says 'too hot right now grandma'",
+  "life_event": "赵秀芬的145万资金里，102万是2021年鞍纺铁西区老家属楼动迁的，剩下是和建国30多年的公积金加挡车工高温补贴攒的。2013年她和大姐赵秀兰、二姐赵秀云凑了28万在李桂英的老店抢金条，秀兰要给儿子娶媳妇，自己当时只掏了6万打了两只50克的手镯，眼睁睁看着金价从288元/克跌到后来的220元，悔了好几年。今年3月烈士山二店工商银行新装修换了年轻男经理，天天下午三点半她织毛衣的时候打电话推销积存金，上周秀云说楼下张叔家积存金赚了2万多，李桂英也说‘美元贬了点，这波应该稳’，她正琢磨要不要拿动迁款的10%（10.2万）试试。",
+  "voice_sample": "建国啊，今早第一时间说美联储利率不动了？等会儿接完朵朵拐李姐那儿瞅瞅她那儿回收价今天调没调，浩宇昨天半夜发语音说短期别all in，但你说张叔都赚了，我先拿十万零两千打个底吧？就十万零两千，不多不多，不会像13年那样慌了。",
+  "_seed": "T5-CN-DAMA-0035",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 32.64491041796282
+}

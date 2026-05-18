@@ -1,0 +1,42 @@
+{
+  "name": "Li Wei",
+  "age": 52,
+  "gender": "male",
+  "country": "China",
+  "city": "Moscow",
+  "occupation": "PBOC official",
+  "education": "Master's degree in Economics from Peking University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning reading",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.45,
+  "decision_style": "Relies on a combination of local political insights and international financial news. Makes decisions based on long - term strategic goals rather than short - term market fluctuations.",
+  "life_event": "In 2022, the relationship between the PBOC and the IMF became increasingly tense. Li Wei, as a key PBOC official in Moscow, was at the forefront of this situation. The IMF's sanctions and pressure on China's financial policies were a major concern. Li Wei led his team to study the role of gold in the face of potential sanctions. They estimated that a strategic gold reserve could help China withstand up to $50 billion in external financial shocks. In 2023, he participated in multiple high - level meetings to discuss increasing China's gold reserves as a defense mechanism. Despite having no personal capital to invest, he played a crucial role in formulating national - level strategies.",
+  "voice_sample": "We must look at the long - term picture. Gold is our shield against external financial pressures. We need to strengthen our gold reserves to safeguard our financial stability.",
+  "_seed": "T1-EM-CB-GOVERNOR-0015",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 14.095802930998616
+}

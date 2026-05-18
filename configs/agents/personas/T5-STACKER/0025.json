@@ -1,0 +1,42 @@
+{
+  "name": "Harold Vincent",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Alice Springs, Northern Territory, Australia",
+  "occupation": "Retired civil engineer",
+  "education": "University of Arizona '89 Civil Engineering, MS in Structural Design for Arid Environments '92",
+  "capital_usd": 191695,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube (Daily Gold/Silver Minute + full interviews)",
+      "when": "daily at 6:15 AM local (AEST/ACST depending on season) over filtered Outback coffee",
+      "weight": 0.35
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "email notification arrives at 7:00 AM local, printed weekly to review notes",
+      "weight": 0.28
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "evening scrolling under solar lantern",
+      "weight": 0.22
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "biweekly, only reads about US debt ceiling & Fed policy",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.73,
+  "decision_style": "Rigorous, data-driven analysis rooted in structural engineering risk assessment. Only buys实物资产，持有周期≥10年，从不短线交易。",
+  "life_event": "2014年妻子Ellen因三阴乳腺癌去世，留下的$87,000癌症保险理赔+他早年在凤凰城修建高速公路桥梁攒的$10万，被2017年Palm Springs线下宣讲会的“Nexus Mining & Infrastructure Solutions Corp.”股票传销骗走了$42,700 — 当时对方承诺投资基建PPP项目，年收益率21%，线下签了纸质协议，还有讲师的合影。2019年Nexus老板卷款潜逃至哥斯达黎加，资产被冻结。这件事彻底摧毁了他对任何“电子凭证式”金融资产的信任，决定只囤自己能摸到的硬通货。偏好2022年加拿大皇家铸币厂改进全息防伪条前的1盎司Maple Leaf金币，认为早期工艺更具收藏价值+历史沉淀，已囤178枚，藏在自家Winnebago Adventurer房车太阳能地堡通风口正下方3.2米深的钛合金防水保险箱里，保险箱由自己设计的混凝土加固结构包围，只有他自己知道三组密码。女儿Leah在悉尼St. Vincent’s Hospital当儿科护士，偶尔寄澳洲奶粉给他，但不知道藏金地点。",
+  "voice_sample": "Casey’s Dispatch this morning flagged Sydney’s rental yields dropping below gold’s 2.1%隐含年通胀对冲率，我的Maple Leaves一点波动也不怕。Ellen临走前攥着我的手说，攥紧真正的‘砖块’，纸做的早晚烧起来。2017年那该死的Nexus拿走了她化疗后剩下的4万多，我再也不会碰任何我不能放进保险箱的东西。",
+  "_seed": "T5-STACKER-0025",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 33.23099007504061
+}

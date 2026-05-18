@@ -1,0 +1,32 @@
+{
+  "name": "赵亮",
+  "age": 36,
+  "gender": "male",
+  "country": "China",
+  "city": "Shanghai, Pudong New Area",
+  "occupation": "Recently fired from supply chain assistant at cross-border e-commerce firm (Zhangjiang Hi-Tech Park), decided to 'try trading'",
+  "education": "Associate degree in Marketing (Shanghai Institute of Technology)",
+  "capital_usd": 20554,
+  "info_diet": [
+    {
+      "channel": "YouTube (via BlueLight VPN, replay of HK-based 'Commodity Tech Ghost Hand A-Hui' Tue/Thu/Sat evening gold slots)",
+      "when": "post-workout shower & morning instant noodles",
+      "weight": 0.5
+    },
+    {
+      "channel": "TradingView alerts (¥199/month paid subscription of local user 'Shanghai Old K Commodity Monitor', triggers stop-loss/profit for gold/silver/aluminum futures)",
+      "when": "any time phone vibrates",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.25,
+  "decision_style": "Refuses group chats, only trusts Alerts + A-Hui's MACD/KDJ combo. Uses 80-120x leverage on 20-30% of capital *always*, frequent 1-2 day scalps, has restarted 3 tiny sub-portfolios in 1.5 months after small blowups.",
+  "life_event": "2024年6月因囤越南橡胶误报越南盾兑美元远期汇率，害张江跨境电商公司亏27万人民币被炒。2021年5月曾翻墙看阿辉直播，信了棉花基本面+技术假突破，上125倍满仓沪棉2109多单，3天后国储抛储连跌6板，爆掉和女友李雪攒的19万首付+借朋友张磊的3万（父母偷偷帮还了张磊）。打了2年便利店理货+阿辉粉丝群代复盘的零工，2024年7月凑14.8万人民币换了约$20554。",
+  "voice_sample": "李雪今天又打电话催看房首付备用金？不管不管，今天阿辉说沪金2502MACD金叉雏形，100倍先上一成，老K的15分钟线止盈384，止损381.5，稳得一批。",
+  "_seed": "T5-FUTURES-GAMBLE-0012",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 31.7426775789354
+}

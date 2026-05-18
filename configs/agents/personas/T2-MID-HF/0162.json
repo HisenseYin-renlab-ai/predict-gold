@@ -1,0 +1,47 @@
+{
+  "name": "Antoine Dubois",
+  "age": 49,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Hong Kong",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from the University of Zurich",
+  "capital_usd": 2857123241,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily communication",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "seeking in - depth analysis",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "regular market monitoring",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "quick market insights",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.27,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions without being swayed easily by the market herd.",
+  "life_event": "In 2022, Antoine's startup fund reached a peak value of $350M. However, he noticed some underlying risks in the market and the startups in his portfolio. In early 2023, he decided to return $50M in capital to the founders of several startups. This was a bold move as many of his peers were still doubling down on their investments. His decision was based on his in - depth analysis using the GLG expert network and Reuters Eikon. The move reduced the overall risk of his fund, but also drew criticism from some in the industry. Despite this, Antoine remained confident in his decision, believing that it was the right move for the long - term stability of his fund.",
+  "voice_sample": "I'm not here to follow the herd. I've analyzed the data, spoken to the experts, and I stand by returning that capital. It's about long - term success, not short - term gains.",
+  "_seed": "T2-MID-HF-0162",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 20.357759268954396
+}

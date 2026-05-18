@@ -1,0 +1,32 @@
+{
+  "name": "Jake McGee",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "West Knoxville, Tennessee",
+  "occupation": "Self-employed residential deck & fence contractor",
+  "education": "West High School dropout (GED obtained 2011)",
+  "capital_usd": 49251,
+  "info_diet": [
+    {
+      "channel": "YouTube live streams/archives (Gold Guru Garret's Garage)",
+      "when": "breaks between deck posts, nightly after putting tools away",
+      "weight": 0.65
+    },
+    {
+      "channel": "Garret's Inner Circle Telegram",
+      "when": "every vibration ping",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.54,
+  "decision_style": "Only watches Gold Guru Garret, no other finance content. Mutes Telegram pings except Inner Circle, refreshes Garret's Twitter every 10 mins when idle. Drops $3k-5k on GLD/NUGT/GDXJ within 15 mins of a 'BUY NOW, NO HESITATION' message.",
+  "life_event": "Garret's Garage YouTube live streams are Jake's daily Bible. Jake has a $2/mo custom Discord Nitro tag 'Deck&Garret Fanatic' pinned in comments since 2022, has won 3 Garret-signed 1oz silver rounds for top engagement. In August 2024, Garret said a Fed leak meant gold would hit $3k in 2 weeks, Jake liquidated half his emergency fence supply savings ($11,200) to buy triple-leveraged NUGT call options expiring that month. Gold dipped $70, calls expired worthless. Told girlfriend Lila it was 'supply chain theft' instead, sleeps on couch still, but still sets double alarms for Garret's 8:15 PM ET pre-market preview.",
+  "voice_sample": "Y'ALL HOLY CRAP GARRET JUST HIT THE RED BUTTON—PINGED INNER CIRCLE 20 SECONDS AGO, HE'S BUYING GDXJ ATM CALLS! DROPPING $4,500 RIGHT NOW, NO SECOND GUESSING. DECK JOBS CAN WAIT TILL AFTER PAYDAY FROM THIS! 🚀🚀🚀",
+  "_seed": "T5-DIE-HARD-KOL-0036",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 21.68502863997128
+}

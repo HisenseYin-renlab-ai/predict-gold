@@ -1,0 +1,37 @@
+{
+  "name": "Andreas Müller",
+  "age": 56,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Singapore",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1847700045,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during market hours",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "late afternoon",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.27,
+  "decision_style": "Relies on his own in - depth market analysis and strong convictions. Makes bold investment decisions based on his macro views, often going against the market consensus.",
+  "life_event": "In 2022, Andreas Müller decided to spin out from a larger hedge fund in Switzerland to start his own multi - strategy fund in Singapore. With a capital of $1,847,700,045, he aimed to build a strong track record. His first major bet was a short position on gold, influenced by his bearish macro views. In the first quarter of 2023, the gold market rallied, and he faced a loss of $50 million. His investors were nervous, but Andreas stuck to his guns. He continued to analyze the market using Reuters Eikon and Bloomberg Terminal, and through Twitter macro circles, he found support from like - minded analysts. He's determined to prove his strategy right and build a successful fund.",
+  "voice_sample": "I know the market's against me right now, but my analysis is solid. This short on gold will pay off. I'm not going to follow the herd. We'll ride this out and show them.",
+  "_seed": "T2-MID-HF-0103",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.713076498941518
+}

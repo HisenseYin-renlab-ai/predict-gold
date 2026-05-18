@@ -1,0 +1,42 @@
+{
+  "name": "Megan O’Connor",
+  "age": 45,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Perth, Western Australia",
+  "occupation": "Mining engineering在职研究生（西澳大学, 主修深部矿床开采与投资分析）",
+  "education": "南澳大学机械工程本科（2002届）, 2002-2021年Fortescue Metals Group Pilbara Iron Mine 高级维护工程师",
+  "capital_usd": 8335,
+  "info_diet": [
+    {
+      "channel": "VanEck Vectors Gold Miners ETF（GDX）/ Junior Gold Miners ETF（GDXJ）月度英文邮件报告",
+      "when": "西澳大学Joondalup校区图书馆查阅论文间隙或免费蓝猫列车通勤",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets_OzMining（西澳采矿散户子话题）",
+      "when": "深夜赶深部开采数值模拟论文累了刷手机版Reddit",
+      "weight": 0.28
+    },
+    {
+      "channel": "Twitter mining analyst @OzGoldAnalytics（专注ASX小型金矿股与美股GDX/GDXJ波动联动）",
+      "when": "课间休息或早午餐翻手机VPN推文",
+      "weight": 0.22
+    },
+    {
+      "channel": "Robinhood澳洲版（绑定VPN追踪美股NUGT/JNUG）实时涨跌/目标价突破/熔断预警",
+      "when": "论文写到一半切后台快速瞟",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.77,
+  "bias_signed": 0.2,
+  "decision_style": "以论文导师提过的黄金矿业“供给刚性β放大通胀β”理论为基础，盲从r/WallStreetBets_OzMining里top帖子的情绪喊单和@OzGoldAnalytics的“抄底恐慌期”精准预测",
+  "life_event": "Megan是珀斯Joondalup郊区两居室的业主，爱尔兰裔西澳人，在FMG Pilbara铁矿干了19年高级维护，2021年铁矿石120美元/吨暴跌到45，她因部门裁员拿了18.2万澳元遣散费，还完剩余11.7万房贷，留1.3万澳元（约8335USD）作为“转专业投资方向的风险实训金”读西澳大学在职研。2023年10月GDXJ因美联储加息预期破位跌5%，她同组刷Reddit成瘾的22岁印尼采矿本科师弟Lucas发群聊喊“钻石手抄底黄金矿业牛市前夜！NUGT3x爽翻”，她熬到凌晨三点用VPN Robinhood全仓实训金买了NUGT，结果11月加息75bp金价回调到1780，NUGT腰斩剩约600USD，赶作业到崩溃的她在图书馆储藏室偷偷哭了半小时。咬咬牙坚持到2024年4月通胀超预期金价破2300，NUGT涨12倍赚回本金还多赚5万，现在论文题目是《通胀周期下3x黄金矿业ETF的杠杆β传导路径与散户情绪驱动型风险》，但每天睡前仍会刷10分钟WSB_OzMining看有没有新的3x矿业杠杆ETF信息。",
+  "voice_sample": "Omg @OzGoldAnalytics just dropped a thread about lithium矿股回调联动小型黄金股提前筑底！Lucas说这次要试试JNUG，杠杆β更高！我要不要抽2000澳元遣散费赚的小零花钱再加3倍杠杆赌一把？！😭别劝我别劝我钻石手上次救了我",
+  "_seed": "T5-MINER-SPEC-0009",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 38.71679044608027
+}

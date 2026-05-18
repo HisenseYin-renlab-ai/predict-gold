@@ -1,0 +1,42 @@
+{
+  "name": "Alistair MacGregor",
+  "age": 49,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "Tier 2 - Investment bank metals/macro desk trader, Scotia Mocatta legacy",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 4799595697,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "mid - day updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "continuous monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.19,
+  "decision_style": "Calm, focuses on earning spreads. Makes decisions based on pattern recognition and market data.",
+  "life_event": "Alistair MacGregor has witnessed and survived three major financial crises. In 2008, he was a junior trader at Scotia Mocatta. He watched as the market crashed, but managed to protect his clients' portfolios by quickly adjusting his positions. In 2020, when the pandemic hit, he used his experience to anticipate market movements and made significant profits by trading gold and other metals. In 2023, he faced another market downturn due to geopolitical tensions. His strong pattern recognition skills allowed him to identify trading opportunities and navigate the volatile market. He's now respected among his peers for his ability to weather storms and generate consistent returns.",
+  "voice_sample": "The flow in the metals market is steady today. I'm keeping an eye on the bid/ask spread and looking to adjust our inventory to capture some spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0072",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 19.749988239025697
+}

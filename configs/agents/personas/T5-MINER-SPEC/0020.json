@@ -1,0 +1,47 @@
+{
+  "name": "Jesse Marquez",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto, Ontario (US expat, green card still active)",
+  "occupation": "Pizza delivery driver (Domino's full-time, downtown/downtown-adjacent condos)",
+  "education": "GED, dropped out of Northern Arizona University geology program junior year after dad's construction accident",
+  "capital_usd": 47507,
+  "info_diet": [
+    {
+      "channel": "Junior Miners Anonymous Discord server (invited by Phoenix-based former NAU lab partner)",
+      "when": "idle between deliveries, usually 1-2hr stretches at parking garage near CN Tower",
+      "weight": 0.32
+    },
+    {
+      "channel": "Twitter mining analyst (@GoldbugGary_NAU_Alum)",
+      "when": "first coffee of shift at 5am, and last pizza drop recap at 10pm",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "waiting for pizza to bake, 10-15min chunks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood + Webull alerts combined",
+      "when": "always, buzzing off thigh-mounted phone holster",
+      "weight": 0.13
+    },
+    {
+      "channel": "Direxion Daily Junior Gold Miners Index Bull 2X Shares (JNUG) daily ETF snapshot",
+      "when": "Domino's locker room clock-in app shows he has free time to read before clocking out",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.23,
+  "decision_style": "Always trades JNUG 2X beta (never 3X after once blowing $12k fast), scales in/out in $2k-$5k chunks when Junior Miners Anonymous hits a hype peak or Gary drops a 'potential drill hit leak adjacent' thread; refuses to touch physical gold calls it 'dead weight for delivery drivers'",
+  "life_event": "Jesse moved to Toronto in 2021 to take care of his sister Lila after her MS flare-up, now commuting back to Buffalo once a month for US bank stuff. Last January, his Phoenix lab buddy Tyler (ex-NAU dropout too, now a part-time mineral scout) invited him to Junior Miners Anonymous Discord, which hyped JNUG 2X because of a rumored Yukon drill play by a tiny junior called Arctic Rim Explorations. Jesse put $18k of his $28k emergency fund + Lila's leftover insurance payout buffer (her fiancé bailed right after diagnosis, insurance paid $22k for home mods she didn't fully use) into JNUG 2X, rode it up 41% in 12 days, then panicked sold *half* the position after a fake drill retraction leak on WSB, then the real leak came 2 days later sending JNUG 2X up another 27%. He kicked himself so hard he spilled a large pepperoni on a CN Tower lobby couch (got a $150 Domino's disciplinary fine) and vowed to stick to Discord/Twitter triggers only. Currently has ~47k because he clawed back a bit, but still refuses to apologize to Lila for dipping into her buffer.",
+  "voice_sample": "Yo y'all — Gary just tweeted the Yukon geotech firm Arctic Rim uses updated their company LinkedIn cover photo to a core sample bag with an orange highlight *and* Junior Miners Anonymous is pinning a geolocated drone pic thread. Scaling in $4k JNUG 2X NOW. No WSB fake leaks gonna mess me up this time.",
+  "_seed": "T5-MINER-SPEC-0020",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 26.091029674978927
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Harold Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "USA",
+  "city": "Omaha",
+  "occupation": "Buffett personal account",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 6675041306,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "private peer network",
+      "when": "casual dinners",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.07,
+  "decision_style": "Considers principal's preferences and market trends carefully. Makes calculated decisions with long - term goals in mind.",
+  "life_event": "In 2024, Harold found himself at a crossroads as the next - generation was set to take over the family office. The new leadership aimed to modernize the portfolio. Harold had been managing the Buffett personal account for over 15 years, and the principal's preference for traditional value stocks was deeply ingrained. However, the next - gen wanted to allocate a significant portion, around $1.5 billion, into emerging tech stocks. Harold was initially hesitant but had to balance the principal's past preferences with the need for modernization. He organized a series of meetings with the new leadership, analyzing market trends and potential risks. In the end, they decided on a phased approach, starting with a $500 million investment in carefully selected tech stocks.",
+  "voice_sample": "We've got to respect the past, but we can't ignore the future. The new leadership has some great ideas, and we'll make this modernization work while keeping the principal's interests in mind.",
+  "_seed": "T2-FAMILY-OFFICE-0024",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 20.817487705033273
+}

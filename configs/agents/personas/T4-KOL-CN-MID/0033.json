@@ -1,0 +1,37 @@
+{
+  "name": "周明磊",
+  "age": 42,
+  "gender": "male",
+  "country": "China",
+  "city": "Suzhou, Jiangsu",
+  "occupation": "Former financial reporter (Sina Finance Suzhou correspondent, 2010-2021) → mid-tier KOL focusing on gold/silver & commodity futures (WeChat official account '明磊聊苏沪大宗' + Douyin '阿磊讲真金', monthly ad/consulting income ~¥45k)",
+  "education": "Bachelor's in Finance, Soochow University",
+  "capital_usd": 169816,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Chinese (annual paid subscription)",
+      "when": "early morning jog + breakfast prep",
+      "weight": 0.4
+    },
+    {
+      "channel": "Cailian Press APP (real-time push + morning/evening special reports)",
+      "when": "work breaks & Douyin script preparation",
+      "weight": 0.35
+    },
+    {
+      "channel": "Old friends from CITIC Futures Suzhou Branch",
+      "when": "bi-weekly hot pot at old Guanqian Street alley",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.34,
+  "decision_style": "Mostly sticks to 70% savings (USD-denominated gold coins stored in his hometown Kunshan safe deposit box, linked to daughter's high school fund) + 30% trading on COMEX mini gold futures; stops loss at 5% strictly per KOL '人设' but occasionally sneaks in a 1% extra trade for himself; only shares his Kunshan coin story on paid WeChat knowledge星球 for 99¥/month.",
+  "life_event": "妻子林莉40岁意外怀了二胎，预产期2025年3月，之前2022年周明磊从新浪财经离职后想全职做股权投资PE咨询但亏了¥120万卖了一套工业园区小户型公寓首付补窟窿，现在一家四口（女儿周朵朵今年12岁念星湾中学初二）挤在姑苏区平江新城100平老房子里，妻子全职在家照顾朵朵和待产，周明磊只能把KOL从副业拉成救命稻草——上周星球刚涨了32个付费粉丝，其中2个是上周老火锅局听他提美元金止盈8%后被安利的。",
+  "voice_sample": "家人们、苏州老乡们早上好！我是前新浪财经驻苏的阿磊。今早彭博和财联社同时提了美联储降息预期又拉满了一点点，昨天中信小李偷偷说COMEX迷你金那边今天早盘可能有个小高开但别追高——朵朵星湾的钢琴续费下周要交，我自己今天设的止盈就卡4%哈，不贪心！",
+  "_seed": "T4-KOL-CN-MID-0033",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 27.043789686984383
+}

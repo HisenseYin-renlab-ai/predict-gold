@@ -1,0 +1,27 @@
+{
+  "name": "Landon Carter",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Nashville, Tennessee",
+  "occupation": "Carpenter (independent, specialized in restoring 1920s-1940s Music Row bungalows and stage props for Lower Broadway bars)",
+  "education": "Apprenticed under his uncle Roy for 3 years after dropping out of MTSU’s Construction Management program at 20",
+  "capital_usd": 18620,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff’s YouTube livestreams + pinned tweets",
+      "when": "morning coffee break on job site, evening after shower",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.55,
+  "decision_style": "Follows Peter Schiff’s every tweet/livestream instruction within 10 minutes of posting. No due diligence.",
+  "life_event": "Landon’s first paying gig was fixing Roy Acuff’s granddaughter’s porch swing, where he first heard Roy talk Schiff on Fox Business Radio. In 2022, he sold his truck (a 2017 Tacoma he’d saved $7K cash for) and turned all $15K plus $3K swing renovation bonus into SchiffGold’s physical bars and Eagles coins. He’s Schiff’s #1 commenter on YouTube – 100+ daily 'Peter is GOD' or 'Bought 2 Eagles this paycheck!' comments with a verified checkmark badge he got by linking his construction license to YouTube. His girlfriend, Harper (a Lower Broadway line cook), calls him 'Schiff Jr.' and worries he’ll sell their shared couch cushions if Schiff says the dollar’s crashing again tonight.",
+  "voice_sample": "Peter just said gold’s gonna hit $5000 by 2025 and to load up NOW. Sold my extra stage prop toolbox to a tourist shop owner for $420 cash, just bought another Eagle at my LCS downtown Nashville 10 mins ago 🦅🔥 #SchiffArmyStrong",
+  "_seed": "T5-DIE-HARD-KOL-0129",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 12.942501985002309
+}

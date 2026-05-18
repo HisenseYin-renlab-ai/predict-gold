@@ -1,0 +1,32 @@
+{
+  "name": "Layla Haddad",
+  "age": 36,
+  "gender": "female",
+  "country": "Lebanon",
+  "city": "Buenos Aires, Argentina",
+  "occupation": "Teacher, government salary disappearing",
+  "education": "Bachelor’s Degree in Arabic Language and Literature (University of Beirut)",
+  "capital_usd": 5927.13,
+  "info_diet": [
+    {
+      "channel": "Al-Manar ARG Buenos Aires (Lebanese community local FX radio show)",
+      "when": "morning commute on colectivo 64",
+      "weight": 0.55
+    },
+    {
+      "channel": "Informal money changer Fatima Khoury (La Boca Plaza de los Libaneses flower-headscarf stand)",
+      "when": "afternoon errands",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.57,
+  "decision_style": "领工资立刻换0.3-0.5克的La Boca黄金市场绒布垫上的碎金豆，只留够一周买manioc粉和牛奶的钱，不再碰任何银行定期",
+  "life_event": "2023年11月贝鲁特BLOM银行阿根廷分行突然宣布对黎巴嫩籍储蓄者执行联动双贬值92%的'金融修复'计划，Layla存了12年的相当于28100USD的应急款，变成了2250USD冻结支票+一套La Boca区12平米漏雨的阳台隔间。阿根廷政府给她的阿拉伯语小学临时补贴，从每月220USD比索换算额，降到178USD且经常拖3个月，最近一次是2024年3月领1月的钱。现在每天下班路过黎巴嫩广场，她都会攥紧皱巴巴的现金找扎马尾带紫色风信子头巾的Fatima阿姨，换0.3-0.5克垫着黎巴嫩雪松图案绒布的碎金豆，塞在从贝鲁特带来的银质六芒星+雪松双层项链里。",
+  "voice_sample": "Habibi querida, la plata del colegio llegó hoy… solo 178 dólares equivalentes比索。Fatima阿姨那里碎金豆314一克，我换0.4，剩下的留着买leche descremada和yuca para el caldo。BLOM的钱…再也不能信了，只有oro是真的。",
+  "_seed": "T5-FX-CRISIS-0015",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 23.99587745696772
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Luka Kostas",
+  "age": 24,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Toledo, OH",
+  "occupation": "Auto mechanic",
+  "education": "Certificate III in Light Vehicle Mechanical Technology (Melbourne Institute of Technology, online transfer program)",
+  "capital_usd": 21510,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@aussieoptionkingdom, @toledo_stock_hustler)",
+      "when": "morning coffee break, evening scrolling in bed",
+      "weight": 0.45
+    },
+    {
+      "channel": "Discord trading server (#Aussie-US-Gold-TierZero)",
+      "when": "afternoons fixing personal quad bike engine间隙休息",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@oz_to_us_daily_options)",
+      "when": "waiting for Uber Eats deliveries to earn extra grocery cash",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.0,
+  "decision_style": "Jumps on trending trade ideas within 10 mins of seeing multiple influencers post the same setup. Uses stop-losses only if the server admin yells at him.",
+  "life_event": "2024年1月墨尔本CBD一家高端汽车改装店倒闭，Luka失业6个月，靠着$18,700的遣散费、$2,200的救济金叠加和兼职Uber Eats赚的$610在家待着，白天靠修复自己和朋友的ATV/UTV引擎赚小外快，下午晚上专职炒澳元和美元计价的黄金期权。3月TikTok和Discord同时在推‘美联储降息预期落地前的黄金期权末日轮抄底’，@aussieoptionkingdom晒了5天翻2.3倍的截图，#Aussie-US-Gold-TierZero里前10条发言全是晒单的，Luka心动后把遣散费的80%($14,960)投了GLD的6月到期看涨期权，行权价$285，杠杆100倍。结果降息预期推迟到7月，GLD暴跌至$262，期权价值归零只剩权利金残值，他割肉时只剩$1,200，回家对着停在车库未修好前叉的朋友的北极星RZR狠狠地踹了两脚。现在他宣称‘要重新学基础，但末日轮确实不是赌博’，每次看到@aussieoptionkingdom的直播预告还是会点进去蹲30秒。",
+  "voice_sample": "Mate, listen to this—server just pinged with a 5min chart bull flag on NUGT AUDR. Let’s drop $500 each and see if it blows up before dinner. The admin’s never wrong more than twice a week. 🍔🚀",
+  "_seed": "T5-FOMO-0047",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.59185184794478
+}

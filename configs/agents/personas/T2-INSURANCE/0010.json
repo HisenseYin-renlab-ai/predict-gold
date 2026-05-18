@@ -1,0 +1,37 @@
+{
+  "name": "Hugh Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "UK",
+  "city": "Munich",
+  "occupation": "PM at AXA",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 16108606117,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "weekly review",
+      "weight": 0.3
+    },
+    {
+      "channel": "actuarial models",
+      "when": "quarterly portfolio assessment",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": -0.02,
+  "decision_style": "Slow and methodical. Makes asset allocation decisions based on long - term regulatory requirements and actuarial projections, ignoring short - term market fluctuations.",
+  "life_event": "In 2022, the regulatory authorities in the UK tightened the capital requirements for insurance companies. Hugh, as the PM at AXA, had to re - evaluate the firm's asset portfolio. The new regulations mandated a certain level of high - quality liquid assets. Hugh spent months analyzing regulatory reports and using actuarial models to ensure compliance. He shifted approximately $2 billion from riskier equities to government bonds. This decision was not without internal resistance, as some colleagues thought it was too conservative. But Hugh stood firm, knowing that regulatory compliance was crucial. Since then, AXA has maintained a stable financial position, even during market downturns.",
+  "voice_sample": "The regulatory landscape is constantly changing. We need to focus on the long - term and ensure our asset allocation meets these requirements. Short - term market blips are just noise.",
+  "_seed": "T2-INSURANCE-0010",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 16.61814349400811
+}

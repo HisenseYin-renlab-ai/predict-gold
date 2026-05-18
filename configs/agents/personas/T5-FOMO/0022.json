@@ -1,0 +1,47 @@
+{
+  "name": "Lea Becker",
+  "age": 27,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Adelaide, South Australia",
+  "occupation": "Dental hygienist (full-time at Eastend Orthodontics)",
+  "education": "Bachelor of Dental Hygiene (University of Hamburg)",
+  "capital_usd": 26412,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@FinanzFloraDeutsch, #finanzdeutschgold)",
+      "when": "daily 10-min tea breaks at the clinic",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "jet-lag hangover nights (post-2022 move) 2-4am",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "clinic lockup waiting for the H30 bus to Kent Town",
+      "weight": 0.15
+    },
+    {
+      "channel": "YouTube gold channels (Peter Schiff Deutsch reposts)",
+      "when": "weekend breakfast with vegemite toast & Tony's Chocolonely",
+      "weight": 0.12
+    },
+    {
+      "channel": "Twitter gold KOLs (@DeutscheGoldOz)",
+      "when": "Rundle Mall Eastend coffee dates with orthodontist boyfriend Lukas",
+      "weight": 0.13
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.39,
+  "decision_style": "All-in on meme-adjacent, short-dated gold assets after triple-confirmation from influencers, Reddit cross-posts, and KOL screenshots. Panic-deletes apps after losses but reinstalls within 12 hours.",
+  "life_event": "2021 Hamburg圣诞假期，Lea和高中闺蜜Lena在运河边小公寓配热红酒、姜饼看完《大空头》，拍胸脯说自己懂‘泡沫崩盘预判’逻辑了。2022年11月搬来阿德莱德后，2023.7悉尼黄金期货GCQ24到期前一周，@FinanzFloraDeutsch连发三个‘澳元兑欧元跌+RBA降息→GCQ24至少翻倍’的TikTok，@DeutscheGoldOz的德澳散户电报群晒了100手盈利截图，r/Gold和r/WallStreetBets同步刷屏同款期权，她把自己3年汉堡税后攒的26412USD全砸进去。到期归零后，在男友公寓阳台啃了半条Tony's海盐黑巧哭红了眼，现在嘴上戒期权但天天刷那五个号。",
+  "voice_sample": "Hey Freunde 🥨 habt ihr @FinanzFlora's neuestes Video gesehen? Lukas meinte RBA *könnte* ja etwas machen, aber die Telegram-Screenshots sehen wild aus! Ich trau mich grad nicht, aber...",
+  "_seed": "T5-FOMO-0022",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 58.8802277619252
+}

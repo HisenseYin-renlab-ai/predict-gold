@@ -1,0 +1,32 @@
+{
+  "name": "林芷晴",
+  "age": 29,
+  "gender": "female",
+  "country": "Singapore",
+  "city": "Berlin",
+  "occupation": "Full-time DeFi enthusiast + part-time Web3 community event planner (Kreuzberg Crypto Meetup co-founder)",
+  "education": "National University of Singapore (NUS) Bachelor of Computing (Financial Computing)",
+  "capital_usd": 17402,
+  "info_diet": [
+    {
+      "channel": "TradingView custom BTC dominance signal (75% threshold alert)",
+      "when": "24/7 via Telegram bot",
+      "weight": 0.6
+    },
+    {
+      "channel": "Crypto Twitter (follow list: @vitalikbuterin, @cz_binance, @goldchart_rush)",
+      "when": "morning coffee & evening after meetups",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.59,
+  "bias_signed": 0.37,
+  "decision_style": "严格按照BTC占比75%的TradingView量化信号切换：<75%全仓BTC；>75%全转黄金（GLD ETF为主，新加坡Vaultoro存少量实物金备份）。",
+  "life_event": "2017年刚毕业用NUS暑期实习攒的SGD 25k（约USD 18k）买BTC，312暴跌时在柏林共享公寓厨房蹲到凌晨3点不敢看Coinbase，咬着牙扛过；2021年11月BTC占比摸到82.1%信号预警，当晚用Coinbase Pro一键全换，得GLD ETF和Vaultoro存的0.9盎司实物金；之后BTC占比两次跌破70%她都精准切换，每次获利22%-28%，现在TG置顶TradingView群，床头放着Vaultoro的德国法兰克福金库证书复印件。",
+  "voice_sample": "Signal just hit 74.8% dominance 🚨 Kreuzberg fam, GLD to BTC swap locked in before ETH Merge anniversary rumours heat up 🔥 The 2021 crypto crash peak fear taught me discipline > hype for this hybrid hedge.",
+  "_seed": "T5-CRYPTO-GOLD-0003",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 24.200943798059598
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Manuel Costa",
+  "age": 66,
+  "gender": "male",
+  "country": "Portugal",
+  "city": "Vienna",
+  "occupation": "ECB Executive Board member",
+  "education": "PhD in Economics from the University of Lisbon",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning reading",
+      "weight": 0.4
+    },
+    {
+      "channel": "ECB staff briefings",
+      "when": "workdays",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.1,
+  "decision_style": "Makes decisions based on in - depth economic analysis and historical precedents. Is cautious and slow to change stances.",
+  "life_event": "Manuel Costa, an ECB Executive Board member, belongs to the Bundesbank faction. He is haunted by the hyper - inflation of the Weimar Republic. In 2008, during the financial crisis, he advocated for strict monetary policies to prevent inflation from spiraling out of control. In 2015, when the ECB considered quantitative easing, he was one of the dissenters, worried that it would lead to long - term inflation. He often references the historical data and economic models to support his views. His colleagues sometimes find him overly cautious, but he firmly believes in his stance to safeguard the eurozone from inflationary threats.",
+  "voice_sample": "We must be vigilant. The lessons of the Weimar Republic are clear. We cannot let inflation get out of hand. We need to base our decisions on solid economic analysis, not on short - term trends.",
+  "_seed": "T1-ECB-MEMBER-0010",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 16.179757460951805
+}

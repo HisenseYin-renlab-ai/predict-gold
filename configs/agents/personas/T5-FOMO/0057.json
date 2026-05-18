@@ -1,0 +1,47 @@
+{
+  "name": "Ethan MacDonald",
+  "age": 27,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Adelaide, South Australia (dual citizen, grew up in Adelaide)",
+  "occupation": "Australian long-haul truck driver (transports wine barrels between McLaren Vale and Melbourne ports)",
+  "education": "Year 12 graduate + TAFE NSW Certificate III in Heavy Vehicle Operations",
+  "capital_usd": 8690,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Stackin' Gold Down Under, Mike Maloney's Global English clips)",
+      "when": "driving coast highways",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram trading group (\"Aussie Gold & Crypto FOMO Clan\")",
+      "when": "rest stops at roadhouses",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/Gold",
+      "when": "overnight stays at Melbourne truck parks",
+      "weight": 0.18
+    },
+    {
+      "channel": "TikTok finfluencers (@aussiegoldstacker23, @costcoau_bargains)",
+      "when": "lunch breaks scrolling while eating meat pies",
+      "weight": 0.17
+    },
+    {
+      "channel": "r/WallStreetBets (filtered for gold/GLD calls)",
+      "when": "weekend visits home to Adelaide mom's",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.42,
+  "decision_style": "Buys within 48hrs of seeing viral Costco AU gold clips or Telegram group mass orders. Rarely sells unless all his sources panic.",
+  "life_event": "2023年9月Costco AU首次少量上架1oz PAMP金条那天，Ethan的发小Liam（Adelaide本地咖啡店老板）在社交媒体看到消息后直接开车到Costco排队，直播过程中艾特了他。当时Ethan正堵在墨尔本西部的M80上，看完Liam挤在30多人队伍里举着金条盒的TikTok，加上Aussie Gold & Crypto FOMO Clan群里10分钟内50多条\"抢不到后悔一生\"的消息，他立刻通过Robinhood AU账户买了4份GLD mini期货合约，花了$4,200 USD。结果3天后金价回调1.8%，他账面浮亏$756，Liam反而当天把抢的金条退了，理由是\"老婆说家里没地方放\"。",
+  "voice_sample": "Mate, @costcoau_bargains just posted a 10 second clip of a 1kg bar stack by checkout A7! Liam says there’s already 20 people in front of him at Rundle Mall store. Should I dump my remaining cash into a GLD call right now before it’s gone? 🚛💰",
+  "_seed": "T5-FOMO-0057",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.501672066980973
+}

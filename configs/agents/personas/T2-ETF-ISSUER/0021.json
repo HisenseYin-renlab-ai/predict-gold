@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 48,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boston",
+  "occupation": "PM at Sprott Physical Gold PHYS",
+  "education": "Master's in Finance from the University of Cambridge",
+  "capital_usd": 76721744503,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "Reuters",
+      "when": "evening analysis",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.03,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets. Relies on data from Bloomberg and Reuters for analysis.",
+  "life_event": "In 2022, Oliver noticed a significant increase in retail investors' interest in gold through the ETF flows of Sprott Physical Gold PHYS. The inflow of funds reached $100 million within a month. This was mainly due to the economic instability at that time. He also observed that many retail investors were influenced by market news. In 2023, during a period of gold price fluctuations, there was a large - scale redemption. Oliver and his team had to handle these redemptions in an orderly manner. He always reminds himself not to make directional bets but to focus on the passive management of the ETF.",
+  "voice_sample": "The ETF flows are showing a clear picture of retail sentiment. We'll just keep handling the subscriptions and redemptions as they come, no need to take unnecessary risks.",
+  "_seed": "T2-ETF-ISSUER-0021",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 10.799408323015086
+}

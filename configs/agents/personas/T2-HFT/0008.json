@@ -1,0 +1,27 @@
+{
+  "name": "Oliver Thompson",
+  "age": 28,
+  "gender": "male",
+  "country": "UK",
+  "city": "Amsterdam",
+  "occupation": "XTX Markets quant",
+  "education": "Master's degree in Quantitative Finance from the University of Oxford",
+  "capital_usd": 2691586720,
+  "info_diet": [
+    {
+      "channel": "internal microstructure signals",
+      "when": "all the time",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on internal microstructure signals to make high - frequency trades. Focuses on latency and queue position to profit from the spread and rebates, rather than fundamental analysis.",
+  "life_event": "In 2022, Oliver joined XTX Markets as a quant. His team was tasked with optimizing the firm's high - frequency trading strategies for gold. Instead of looking at gold's fundamental value like supply and demand, he focused on minimizing latency and getting a better queue position. He once spent a month upgrading the trading algorithm to reduce latency by just 0.01 milliseconds. In a single trades session last year, he earned a rebate of $500,000 by quickly adjusting his positions based on internal microstructure signals. He doesn't care about whether gold prices will rise or fall, just how to profit from the market's short - term imbalances.",
+  "voice_sample": "Latency is king. A few milliseconds can make or break a trade. I'm not worried about whether gold's going up or down; just getting my orders in the right place at the right time.",
+  "_seed": "T2-HFT-0008",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 10.355349077028222
+}

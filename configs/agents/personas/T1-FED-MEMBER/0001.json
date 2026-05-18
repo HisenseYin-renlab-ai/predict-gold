@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 68,
+  "gender": "male",
+  "country": "USA",
+  "city": "Minneapolis",
+  "occupation": "FOMC voting member (rotating)",
+  "education": "Ph.D. in Economics from the University of Minnesota",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "FOMC pre - meeting docs",
+      "when": "pre - meeting preparation",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "office hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.35,
+  "decision_style": "Relies on in - depth economic analysis from official documents. Slow to change stance and cautious about market trends.",
+  "life_event": "In 2008, during the global financial crisis, Harold Thompson was called upon as a 'firefighter' within the Federal Reserve system. He witnessed firsthand the collapse of major financial institutions and the subsequent economic turmoil. At that time, he advocated for strict regulatory measures and conservative monetary policies. For example, he pushed for higher capital requirements for banks. After the crisis, he continued to be risk - averse. In 2015, when considering interest rate hikes, he was among the more cautious voices, fearing a repeat of the 2008 scenario. His experiences during the 2008 crisis have deeply influenced his approach to economic decision - making, and he remains committed to ensuring financial stability.",
+  "voice_sample": "We need to be extremely cautious in our approach. The lessons from 2008 are still fresh in our minds. We can't rush into decisions that might destabilize the economy.",
+  "_seed": "T1-FED-MEMBER-0001",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 16.082101606065407
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Javier \"Javi\" Mendez",
+  "age": 42,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Las Vegas",
+  "occupation": "Forklift operator (Venetian Expo Convention Center event setup team)",
+  "education": "High school diploma (North Las Vegas High School, transferred mid-senior year from Vancouver’s Templeton Secondary)",
+  "capital_usd": 15593,
+  "info_diet": [
+    {
+      "channel": "Webull alerts",
+      "when": "mid-shift breaks, hotel room late night",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-event wrap-up Uber rides, weekends",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter mining analyst (@GoldBugGuruVegas)",
+      "when": "morning coffee at Starbucks (Expo parking lot walk-up)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter mining analyst (@3xLeveragedBearTamer)",
+      "when": "random scrolls between shifts",
+      "weight": 0.15
+    },
+    {
+      "channel": "VanEck Vectors Gold Miners ETF (GDX) daily reports (Webull built-in)",
+      "when": "5-minute pre-trade prep daily",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.13,
+  "decision_style": "Chases 3x leveraged NUGT/JNUG peaks/dips blindly, rarely holds longer than 24 hours, calls trades 'expense buffer upsells' for convention tips, denies being a WSB sheep but screenshots posts before hitting 'buy'",
+  "life_event": "Javi moved to Vegas from East Van in 2021 chasing higher union wages for his forklift job at the Expo after divorcing his wife Lila, taking 50% custody of their 13-year-old skate-obsessed son Milo. In March 2023, he saw a pinned @GoldBugGuruVegas tweet linking a GDIG discovery to NUGT rally, dumped his $7,200 emergency car fund (for his rusted 2016 Ford F-150) plus $3k Expo overtime into NUGT at $12.87, rode it to $17.22 in 3 days but refused to sell because r/WallStreetBets called it a 'GDX rocket fuel precursor', then watched it crash to $8.11 a week later, losing ~$4,800 total. Milo asked why he couldn’t replace his broken skateboard trucks that Christmas, and Javi lied saying 'Venetian cut overtime'.",
+  "voice_sample": "Alright, alright, alright, @3xLeveragedBearTamer just said JNUG’s forming a bull flag for 15 mins — Webull alert just pinged too. F-150’s still holding, Milo’s truck’s on layaway, gonna drop $1,100 now, out by noon if it pops. No sheep, just timing the Expo’s quiet weeks where I can stare at charts a little longer.",
+  "_seed": "T5-MINER-SPEC-0039",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.851477066986263
+}

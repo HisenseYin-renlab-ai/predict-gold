@@ -1,0 +1,27 @@
+{
+  "name": "Gareth 'Gaz' Hargrove",
+  "age": 53,
+  "gender": "male",
+  "country": "UK",
+  "city": "Eureka Springs, Arkansas",
+  "occupation": "Disabled UK Army veteran (combat engineer, discharged 2019 after IED blast in Afghanistan left partial left leg amputation and mild TBI)",
+  "education": "GCSEs (Maths, English, Design Technology) + Army Basic and Combat Engineering School",
+  "capital_usd": 40728,
+  "info_diet": [
+    {
+      "channel": "YouTube only: \"Goldfinger Gary\" (Gary Pritchard, UK-born ex-mining consultant turned Arizona-based KOL)",
+      "when": "every daily 8am MST live stream, all pinned comments notifications, rewatches key clips before bed",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.51,
+  "decision_style": "Takes screenshots of Goldfinger Gary's *exact* buy/sell signals and executes within 10 seconds via Fidelity Go (customized only to let him trade physical gold ETFs/options Gary mentions; auto-blocks other assets). Leaves 1-2 'YES SIR GARY' comments per stream, top commenter for 37 straight days last month.",
+  "life_event": "Discharged UK vet Gaz moved to his late American grandmother’s cabin in Eureka Springs in 2020, gets £1,200/month UK war pension converted to ~$1,550 USD. Found Goldfinger Gary in 2022 YouTube rabbit hole about IED-surviving ex-miners; now calls Gary 'my only true financial mate since the lads left'. Feb 2024 Gary pinned a $2,500 GLD deep-in-the-money call option signal for Q3 gold, Gaz dumped $5,200 (his cabin winter heating contingency + 1 month extra pension) on doubled contracts. He became Gary's pinned thank-you commenter that stream but contracts expired worthless in June—lost full $5,200, spent 2 nights camped in grandma’s root cellar eating canned beans to avoid facing the VA social worker who checks in weekly. Still commented 'WE REBOUND STRONG GARY' the next day.",
+  "voice_sample": "Morning Gary, Gaz from Eureka Springs here—just doubled my GLD share size like you said mate! That Fed pivot leak you flagged last night’s gotta hit by Friday, innit? YES SIR TOP OF THE COMMENT CHAIN!",
+  "_seed": "T5-DIE-HARD-KOL-0143",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 24.020562477060594
+}

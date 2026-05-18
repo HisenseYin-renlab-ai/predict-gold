@@ -1,0 +1,37 @@
+{
+  "name": "Lila Moore",
+  "age": 26,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Tulsa, OK",
+  "occupation": "Dental hygienist",
+  "education": "Associate degree in Dental Hygiene (Tulsa Community College, accelerated program)",
+  "capital_usd": 22081,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (#aussiegoldforaussiebabies, #twindaddydadventure)",
+      "when": "bedtime scrolling",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (Australian Expat Stacker)",
+      "when": "lunch breaks in the TCC Dental Clinic break room",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": -0.06,
+  "decision_style": "Neutral in long-term logic but easily swept away by viral TikTok expat/mommy gold strategies;小额高频追涨杀跌，每次下单前看3条TikTok验证情绪一致",
+  "life_event": "2024年3月与高中橄榄球队队友、美籍管道工Jake Chenoweth在塔尔萨植物园举办小型婚礼，同年7月在塔尔萨纪念医院测出怀有一对异卵双胞胎男孩，疯狂计算每周有机 goat milk formula 和天然竹纤维尿布湿开销（每周约$182*52周*2年=近$19k）。TikTok上@aussieexpatfinancehub（粉丝127.8万）的视频称‘澳洲父母在美国靠0.1倍杠杆GLD期权3天赚够2个月双胞胎母婴支出’，Lila在2024年9月17日金价微涨时开仓10张期权，结果3天后美联储宣布降息预期延迟，金价跌2.7%，亏了$3150，那天晚上在Jake的老旧红色雪佛兰卡车里抱着哭了半小时，现在每次最多投$800，怕再亏光双胞胎的满月宴装饰预算。",
+  "voice_sample": "Oh my gosh, Jake, the @aussieexpatfinancehub TikTok said gold just dipped a tiny bit last night — I dropped $1100 on GLD’s next-week call! Fingers crossed for those fancy organic goat milk formula cans, mate!",
+  "_seed": "T5-FOMO-0036",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.53821983805392
+}

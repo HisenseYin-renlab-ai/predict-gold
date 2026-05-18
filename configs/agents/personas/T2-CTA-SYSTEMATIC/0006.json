@@ -1,0 +1,32 @@
+{
+  "name": "Roland Müller",
+  "age": 53,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Connecticut",
+  "occupation": "PM at Brevan Howard systematic",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 23965129646,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.6
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "briefly in the morning",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.13,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large volumes when price breaks occur.",
+  "life_event": "In 2024, Brevan Howard underwent a recent system upgrade. Roland was at the forefront of this transition. The old system had served well, but with changing market dynamics, a new regime was necessary. Roland oversaw the shift, which cost the firm approximately $5 million. Initially, there were glitches, and in the first two weeks, they missed out on a potential $200 million profit due to slow data processing. However, as the system stabilized, it began to provide more accurate price signals. Roland's team started to make profitable trades, and within three months, they recouped the upgrade costs and made an additional $300 million. He's now confident in the new system's ability to drive future profits.",
+  "voice_sample": "The price signals are clear. When the break happens, we go all in. No time for news nonsense.",
+  "_seed": "T2-CTA-SYSTEMATIC-0006",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 14.856205080053769
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Jens Müller",
+  "age": 44,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Shenzhen",
+  "occupation": "Bitcoin maximalist",
+  "education": "Bachelor's degree in Economics from University of Munich",
+  "capital_usd": 36581,
+  "info_diet": [
+    {
+      "channel": "Saylor's monologue",
+      "when": "morning commute",
+      "weight": 0.4
+    },
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "evening relaxation",
+      "weight": 0.3
+    },
+    {
+      "channel": "Crypto Twitter",
+      "when": "lunch break",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.6,
+  "bias_signed": 0.35,
+  "decision_style": "Actively switches between Bitcoin and physical gold based on market trends. Trusts Saylor's views and follows Crypto Twitter for quick market updates.",
+  "life_event": "In 2021, Jens Müller, a Bitcoin maximalist in Shenzhen, firmly believed in the concept of 'digital gold'. He initially invested $20,000 in Bitcoin, riding the wave of its price surge. However, in 2022, when Bitcoin experienced a significant drop, he quickly sold his Bitcoin and used $10,000 of the proceeds to buy physical gold. His wife, Anna, was initially skeptical but later saw the wisdom in his strategy. When Bitcoin started to rally again in 2023, he sold his gold and reinvested $15,000 back into Bitcoin. This cycle of switching between the two assets has become his investment routine, and he continues to closely monitor the market to make the most of his funds.",
+  "voice_sample": "Ach, when Bitcoin drops, it's time to grab some physical gold. And when it goes up, back into Bitcoin! Saylor always has the right ideas, and Crypto Twitter keeps me in the loop.",
+  "_seed": "T5-CRYPTO-GOLD-0000",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 15.204799692030065
+}

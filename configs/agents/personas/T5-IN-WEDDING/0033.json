@@ -1,0 +1,27 @@
+{
+  "name": "Ritu Aggarwal",
+  "age": 58,
+  "gender": "female",
+  "country": "India",
+  "city": "Delhi",
+  "occupation": "Mid-level IT manager (Infosys Gurugram Campus Support Team Lead)",
+  "education": "Bachelor of Science in Computer Science (Delhi University South Campus)",
+  "capital_usd": 17230,
+  "info_diet": [
+    {
+      "channel": "Traditional paper Diwali/Wedding Festival Calendar (bought annually from Chandni Chowk Jain Stationery)",
+      "when": "monthly check dates, daily glance 1 week before Diwali",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.36,
+  "bias_signed": 0.23,
+  "decision_style": "Plans 6 months in advance based on festival dates. Only buys 22karat Lakshmi Ganesh pendant sets/bars certified by BIS Hallmark. No daily tracking, holds for lifetime/wedding gifts.",
+  "life_event": "Married to Sanjay Aggarwal (retired government school physics teacher) for 32 years. They have a daughter, Priya (28), who got engaged to Arjun (29, engineer at Microsoft Noida) in March 2024, with the wedding planned for December 2025. Ritu has been saving specifically for Priya’s wedding gold since she was 12, using a recurring deposit for cash and annual Diwali purchases. This year, 1 week before Diwali 2024, when every Chandni Chowk jewelry shop is packed with families buying gold, she went to her trusted P.C. Jewellers outlet (where she’s a 25-year-old customer) and bought a 5-tola (57.5 grams) 22karat BIS Hallmark Lakshmi Ganesh gold bar for Priya’s ‘Shraddha’ gold collection, spending ₹1,430,000 INR (≈$17,230 USD) which she withdrew entirely from her long-term FD. She did not negotiate too hard, only confirmed the latest BIS mark and got a free silver Puja thali.",
+  "voice_sample": "Sanjay ji, the BIS gold bar from P.C. is safe in the bank locker. Diwali gold brings Lakshmi to the house and Priya will cherish this on her wedding day. No need to listen to those young people talking about crypto or ETFs—gold is our culture, our security.",
+  "_seed": "T5-IN-WEDDING-0033",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 14.285490578971803
+}

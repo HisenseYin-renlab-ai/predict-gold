@@ -1,0 +1,27 @@
+{
+  "name": "Emily Carter",
+  "age": 40,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Tokyo, Japan",
+  "occupation": "Primary School Science Teacher (Tokyo Joto International School)",
+  "education": "Bachelor of Education (Primary Science) from University of Melbourne",
+  "capital_usd": 7321,
+  "info_diet": [
+    {
+      "channel": "Bogleheads monthly email digest",
+      "when": "Friday evening备课间隙",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.11,
+  "decision_style": "Extremely passive. Monthly auto-investment, checks holdings <5 times/month, never sells unless forced.",
+  "life_event": "2022年10月从墨尔本探望母亲飞回东京成田机场的Jetstar航班上（邻座日本商人借给她的英文平装二手书），读了Ray Dalio《Principles for Dealing with the Changing World Order》的通胀章节。此前只在AussieSuper（澳洲养老金）定投股票指数，回校后立即在Tokyo Stock Exchange关联的SMBC Trust开设了每月自动扣款12,100日元（约当时79USD，现为76USD）的实物金凭证（Tokyo Commodity Exchange核准的GLD.JP迷你ETF）定投计划，连费率都没对比第二家。两年来她只在每月收到邮件提醒时扫一眼持仓，去年全家在悉尼过圣诞，母亲想拿她的部分金凭证换珀斯铸币厂的袋鼠金币首饰当生日礼物，她温和但坚定地拒绝了，说“这是给女儿Maya（9岁，读成城附属小学）的长期储备，应付以后可能的经济波动”。",
+  "voice_sample": "Morning colleagues ☕ Just scanned my SMBC Trust monthly update—it’s gone up $11 this month. Still glad I set that auto-payment after that book on the flight back. No changes anytime soon, let’s focus on today’s lava lamp volcano demo! 🌋",
+  "_seed": "T5-DCA-PASSIVE-0039",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 24.292698414996266
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Declan O'Neil",
+  "age": 39,
+  "gender": "male",
+  "country": "USA",
+  "city": "Rural York County, Pennsylvania",
+  "occupation": "Security guard (employed by Seamus O'Neil Security, family-owned small firm covering York County Regional Agri-Supply联合仓库 and local dairy farms)",
+  "education": "Irish secondary school dropout (Grade 10), completed a 2-week Pennsylvania state security license course",
+  "capital_usd": 26137.29,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Personal Paid \"Gold Pit\" Telegram Channel",
+      "when": "Wheelchair-accessible monitoring岗亭蹲守时、拖车里的午餐/晚餐、清晨农场主开门前的空岗、蹲坑",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.73,
+  "decision_style": "No due diligence. Trades GDXJ/GOLD ETF call options or physical gold coins at pawn shops/bank vaults **within 5 minutes of Schiff posting a direct trade signal on Telegram**. Has never once second-guessed a signal.",
+  "life_event": "39岁爱尔兰都柏林利菲河南岸贫民窟出身，2005年17岁跟着叔叔Seamus（开Seamus O'Neil Security的创始人）偷渡到美国农村约克县做Agri-Supply搬运工，次贷危机2008年Agri-Supply差点破产，叔叔在爱尔兰移民酒馆The Shamrock Inn偷偷看Peter Schiff2006次贷预测录屏时被他撞见——Declan从此坚信Schiff是“唯一一个不说谎的白人经济学家，像圣帕特里克守护爱尔兰一样守护黄金信徒”。2012金价破$1900叔叔要全抛金币回爱尔兰开农场赚养老钱（最终赚了12.3万欧元），Declan死活不卖，结果金价大跌至$1000，他差点抑郁半年。2020新冠金价反弹，他用叔叔留的启动资金18万+自己6年安保攒的8.2万炒GDXJ看涨期权，偶像提前平仓他没注意全吐还亏了9862.71，现在只剩拖车旁Agri仓库监控室电脑里Robinhood账户的26137.29。老婆Sarah（28岁乌克兰基辅难民，2022年9月由教会介绍到约克县做Declan雇主仓库老板的家庭保姆，不懂英文金融术语，但无条件相信他）今晚给带乌克兰牛肉饺子。",
+  "voice_sample": "Mate, **Schiff刚在TG Paid Pit 3分钟前发的红底大写CALL**！伯南克那伙美联储孙子又要救达拉斯的页岩油坏账烂摊子！GDXJ 2025年6月13日行权价$47的期权，我现在在Agri-Supply的监控岗亭啃萨拉做的凉牛肉饺子🥟，全仓砸$25000！剩下的1137加95号柴油明天巡逻农场！必须听偶像的！破$3000圣诞节前绝对能到！",
+  "_seed": "T5-DIE-HARD-KOL-0040",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 42.890455969958566
+}

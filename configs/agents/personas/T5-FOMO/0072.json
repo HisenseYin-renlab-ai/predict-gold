@@ -1,0 +1,37 @@
+{
+  "name": "Harrison \"Harry\" Cookson",
+  "age": 21,
+  "gender": "male",
+  "country": "UK",
+  "city": "Spokane, Washington",
+  "occupation": "Retail assistant manager (Target, North Division Spokane Valley)",
+  "education": "A-levels in Business Studies/Psychology/English Language (Manchester Grammar School, 2022)",
+  "capital_usd": 27795,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "lunch breaks in break room booth",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/Gold",
+      "when": "overnight at his shared Valley Vista apartment",
+      "weight": 0.25
+    },
+    {
+      "channel": "Telegram: UK-to-US Young Retail Traders Gold Chat",
+      "when": "bus rides home from late shifts",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.01,
+  "decision_style": "Neutral on initial price research, but immediately acts on high-upvote WSB/Gold memes or chatroom majority moves. Tends to panic-trade small portions daily if volatility spikes 5%+",
+  "life_event": "Manchester native who came to Spokane Valley Community College for a 1-year exchange (Business Admin), dropped out to take Target’s fast-track assistant manager program after 6 months. Capital is from Mum and Dad’s £20k (≈$25k) gap year grant + 1.5 years of Target overtime. Last month, picked up a WSB-famous red Lamborghini Uber客人（hedge fund junior at BlackRock London’s temporary Seattle office, visiting Spokane’s mining tech startups），聊了20分钟，客人说“mining stocks correlated to spot gold but volatility 3x, SPDR GLD Calls 2mo out $215 strike cheap as dirt for stagflation rumors”。当晚他就去WSB找相关DD，看到r/Gold同时顶了“BlackRock London buying Spokane-area junior miners”的帖子，于是在TD Ameritrade投了12k买NUGT（金矿ETF看涨期权）和10k买KGC（金科资源矿业股），一周后金价回调0.8%，期权腰斩，KGC跌3.2%，亏了6300刀，现在天天蹲Target休息室看WSB找反弹meme",
+  "voice_sample": "Bloody hell, lads on WSB just posted another DD on junior miners — SPDR strike hit $213 spot overnight, that Lamborghini Uber bloke was *so* close. Mate, I’m dropping $3k more tomorrow morning to average down. YOLO, right? Stagflation’s still coming, Target’s grocery aisle prices are proof!",
+  "_seed": "T5-FOMO-0072",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 26.816431708983146
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Declan O'Rourke",
+  "age": 45,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Emerald, Queensland",
+  "occupation": "Disabled Australian Army Afghanistan veteran (retired cavalry trooper, 2003-2011, left knee shrapnel injury)",
+  "education": "Diploma of Agriculture (TAFE Queensland Rockhampton, completed online post-injury)",
+  "capital_usd": 39900,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Twitter/X",
+      "when": "Every hour on phone notifications + 2x daily deep scrolls",
+      "weight": 0.75
+    },
+    {
+      "channel": "Peter Schiff's Telegram Premium channel ($29/mo)",
+      "when": "Morning coffee + Evening after pain meds kick in fully",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.43,
+  "decision_style": "Follows Schiff’s every tweet and premium Telegram alert *instantly*. Uses stop-losses Schiff mentioned once but ignores them if Schiff doubles down.",
+  "life_event": "Discovered Peter Schiff’s YouTube interviews predicting the 2008 GFC when he was recovering in Brisbane’s Greenslopes Private Hospital from Afghanistan combat injuries in 2008. Started trading gold CFDs with his initial $12,000 ADF discharge bonus converted to USD ($10,800 at 2008 exchange rate) that year, hit $72,000 by 2011 peak gold prices, then lost 45% in 2013 taper tantrum when Schiff called it a 'buying opportunity' and he doubled down. Retired from casual farm work (damaged knee couldn’t handle long days) in 2020, now lives off $2,100 AUD/mo disability pension + trading returns,偶像说澳元金价溢价虚高时会把AUD bullion换成USD CFDs对冲。",
+  "voice_sample": "Mate Schiff’s *just* dropped a Premium alert saying Fed’s gonna pivot in July, gold’s going to $3k USD by Christmas. Just dumped $18k on CFD long. Ignore the naysayers, 2008 taught us everything else is fake.",
+  "_seed": "T5-DIE-HARD-KOL-0150",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 14.19941183901392
+}

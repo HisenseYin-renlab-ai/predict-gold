@@ -1,0 +1,37 @@
+{
+  "name": "Lucas Dubois",
+  "age": 47,
+  "gender": "male",
+  "country": "France",
+  "city": "New York",
+  "occupation": "PM at AHL Man Group",
+  "education": "Master of Finance from HEC Paris",
+  "capital_usd": 6254643995,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal systems",
+      "when": "daily portfolio review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": 0.06,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large volumes when there is a price breakout.",
+  "life_event": "In 2023, AHL Man Group decided to upgrade its trading system. Lucas was in charge of the transition. The old system had served them well for over a decade, but the new one promised more accurate trend - following. During the upgrade, there was a brief period of market volatility. Lucas had to rely on his experience and the new system's price signals. He noticed a significant price breakout in gold. Without hesitation, he directed a large - scale investment of $500 million. However, the market quickly reversed, and the fund lost $100 million. This setback made him more cautious, but he still firmly believes in the power of price signals. He's now closely monitoring the new system's performance to ensure better results in the future.",
+  "voice_sample": "The price signals are clear. When we see a breakout, we go all in. No time for news, just follow the numbers.",
+  "_seed": "T2-CTA-SYSTEMATIC-0028",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.853131525916979
+}

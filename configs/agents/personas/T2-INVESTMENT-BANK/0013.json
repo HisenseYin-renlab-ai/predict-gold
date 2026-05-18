@@ -1,0 +1,47 @@
+{
+  "name": "Friedrich Müller",
+  "age": 47,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Senior trader at GS commodities",
+  "education": "Master's in Finance from ETH Zurich",
+  "capital_usd": 3257720564,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning briefing",
+      "weight": 0.2
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "monitoring market trends",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "real - time data tracking",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.03,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market data thoroughly before making decisions.",
+  "life_event": "Friedrich is two years away from retirement and has a conservative bias. In 2021, he made a significant profit of $15 million by trading gold futures, capitalizing on a short - term market imbalance. His colleagues often seek his advice due to his long - standing experience. Last year, he had to manage a large client's inventory of silver. He carefully monitored the bid/ask spread and executed trades at the right time, resulting in a $7 million gain for the client. As retirement approaches, he's more cautious, aiming to preserve his capital and ensure a smooth transition out of the industry.",
+  "voice_sample": "The flow in the gold market is steady today. The inventory levels are in check. I'm watching the bid/ask spread closely to make the right move.",
+  "_seed": "T2-INVESTMENT-BANK-0013",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.640772107988596
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Lucas Müller",
+  "age": 47,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "Master of Business Administration from the University of Zurich",
+  "capital_usd": 1043976215,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily market updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time data analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.13,
+  "bias_signed": -0.01,
+  "decision_style": "Relies on personal conviction and in - depth market research. Makes bold investment decisions based on his own analysis rather than following the herd.",
+  "life_event": "In 2022, Lucas Müller, as the Multi - strat PM at a $1B fund, faced a challenging market environment. The fund had been underperforming due to some high - risk bets. After careful analysis, he decided to return $200 million in capital to the founders. This was a difficult decision as it meant reducing the fund's size and potential returns. His wife, Emily, was initially worried about the impact on their family's financial stability. But Lucas believed it was necessary to reduce risk. Since then, he has been more cautious in his investment approach, focusing on high - quality assets and using the GLG expert network to gain more in - depth market insights.",
+  "voice_sample": "I made the call to return capital. It wasn't easy, but it was the right move. We're focused on quality now, and I trust my analysis. The market's tough, but we'll come out on top.",
+  "_seed": "T2-MID-HF-0052",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.918809170019813
+}

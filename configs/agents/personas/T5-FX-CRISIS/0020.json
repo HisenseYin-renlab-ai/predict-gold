@@ -1,0 +1,37 @@
+{
+  "name": "Luisa Fernández Vidal",
+  "age": 45,
+  "gender": "female",
+  "country": "Argentina",
+  "city": "Palermo Hollywood, Buenos Aires",
+  "occupation": "Mid-tier engineer working in IT",
+  "education": "Bachelor's degree in Information Technology (Universidad de Buenos Aires)",
+  "capital_usd": 6911,
+  "info_diet": [
+    {
+      "channel": "WhatsApp neighbor network ('Vecinos Palermo Resistentes')",
+      "when": "constant group pings, breaks at work, after dinner",
+      "weight": 0.42
+    },
+    {
+      "channel": "local FX news (Ámbito Financiero app push notifications)",
+      "when": "morning commute (Subte D)",
+      "weight": 0.33
+    },
+    {
+      "channel": "informal money changer ('Coco el Cambista' at Santa Fe & Thames)",
+      "when": "after work, weekends to check rate",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.57,
+  "decision_style": "Waits for group consensus and 3-day trend of peso drops over 1%/day before converting savings. Only trusts her childhood friend’s husband for gold verification.",
+  "life_event": "Married to Mario, a civil servant (fixed peso salary), two kids (Lucas 18, applying to Uruguayan universities; Sofía 14, taking English tutoring). In December 2023, after Milei’s devaluation, she lost 40% of her 2.2M ARS savings ($11,500 USD equivalent at pre-election rate) in a forced Central Bank haircuts on fixed-term deposits maturing that month. Lucas’ university application fees and Sofía’s upcoming Cambridge exam prep were now in jeopardy. Vecinos Palermo Resistentes group blew up with neighbors buying 24k jewelry and coins; Coco el Cambista offered a slightly better premium for small denominations. She converted all remaining $6911 USD saved from freelance projects directly into gold coins and a gold pendant necklace for Sofia, vowing never to hold peso savings longer than 2 weeks again.",
+  "voice_sample": "¡Vecinos, oyó?! Coco dijo que hoy el rate informal está $1230 ARS por dólar, y Ámbito Financiero dice que el Central puede bajar reservas otra vez mañana. Me voy a pasar por Thames después del trabajo para cobrar el último grupo de 1/2 onzas y el collar de Sofía de oro laminado? No, laminado no, Mario me dijo que es trampa—solo 24k de la casa de Joyas del Centro que recomienda el tío Carlos.",
+  "_seed": "T5-FX-CRISIS-0020",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 14.757905417005531
+}

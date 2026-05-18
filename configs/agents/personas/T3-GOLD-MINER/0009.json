@@ -1,0 +1,42 @@
+{
+  "name": "Vladimir Petrov",
+  "age": 54,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Moscow",
+  "occupation": "Treasurer at Newmont",
+  "education": "Master's degree in Finance from Moscow State University",
+  "capital_usd": 16869054026,
+  "info_diet": [
+    {
+      "channel": "FT mining coverage",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "office hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "industry conferences",
+      "when": "twice a year",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal cost data",
+      "when": "weekly analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.28,
+  "decision_style": "Relies on data and long - term trends. Makes decisions based on in - depth analysis of market conditions and internal cost structures.",
+  "life_event": "In 2023, Vladimir was in charge of Newmont's quarterly hedging program. The company had a large future gold production. He noticed a favorable forward curve and decided to sell forward a significant portion of the future output. This was a structural sell - off. However, during the third quarter, a sudden geopolitical event caused the gold price to spike. Newmont's forward sales locked in a lower price, resulting in an opportunity loss of about $500 million. His colleagues criticized his decision, but he stood by it, stating that the hedging was based on long - term risk management. He continued to closely monitor the market and internal cost data to fine - tune future hedging strategies.",
+  "voice_sample": "We need to stick to our long - term risk management plan. Yes, we missed out on some short - term gains, but we can't let emotions drive our decisions. The market is unpredictable, and our hedging program is crucial for the company's stability.",
+  "_seed": "T3-GOLD-MINER-0009",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 17.302088229102083
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Henry Tan",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "BofA metals trader",
+  "education": "Bachelor's degree in Finance from the National University of Singapore",
+  "capital_usd": 1006724259,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "morning briefing",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "afternoon meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "late - day analysis",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.12,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market data thoroughly before making trades.",
+  "life_event": "Henry Tan, a 52 - year - old BofA metals trader, is just two years away from retirement. He has a conservative bias when it comes to trading. In 2022, he made a significant profit of $50 million by carefully analyzing the bid - ask spreads in the gold market. His experience has taught him to rely on multiple information sources, like the internal research desk and Bloomberg Terminal. He once passed on a high - risk trade recommended by a peer in the sell - side analyst chat, which later turned out to be a loss. Now, with his large capital of over a billion dollars, he's more cautious than ever, aiming to secure his retirement funds.",
+  "voice_sample": "The flow in the market today is steady. Our inventory levels are good. I'm watching the bid/ask spread closely to make a profitable move.",
+  "_seed": "T2-INVESTMENT-BANK-0022",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 19.119899388053454
+}

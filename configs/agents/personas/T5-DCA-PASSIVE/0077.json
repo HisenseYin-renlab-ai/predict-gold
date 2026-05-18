@@ -1,0 +1,21 @@
+{
+  "name": "田中薰子（Kaori Tanaka）",
+  "age": 60,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Berlin, Germany",
+  "occupation": "Chief Administrative Officer (Retired, pre-2024) of Cultural & Educational Section, Consulate-General of Japan in Berlin",
+  "education": "Tokyo外国语大学德语系文学学士",
+  "capital_usd": 8510,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.04,
+  "decision_style": "Extremely passive. Never checks gold prices; monthly fixed amount auto-debited from Frankfurt Mitsubishi Tokyo UFJ Bank account to local bank gold counter, only buys 1g Vienna Philharmonic coins. Counts physical gold weight vs. annual auto-deduction statements once yearly.",
+  "life_event": "2012年调派至柏林总领馆文化教育课，2015年丈夫田中健一（原三菱商事法兰克福分公司业务部课长）突发心梗去世，获一次性抚恤金约12万欧元。同年在柏林日本文化中心图书馆借阅了日语版《ドイツ・マルクのインフレと安定 ワイマール共和国からユーロまで》，读完后担忧欧元区长期通胀风险，决定每月从日元年金账户固定转10000日元（≈当时102欧元，按定投汇率累积到2024年5月为8510美元），只买最小规格的1g维也纳爱乐金币，从不主动调整金额或停止定投，金币锁在使馆分配公寓的日本原装电子保险柜里，钥匙随身带备用密码放在东京妹妹的家里。",
+  "voice_sample": "わたしは値段の変動を全然気にしないの。2015年に借りた本で学んだことだけを信じて、月1万円を金貨に換えているだけ。いつも銀行の自動振り込みで、手を出すことはない。",
+  "_seed": "T5-DCA-PASSIVE-0077",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 23.6980373240076
+}

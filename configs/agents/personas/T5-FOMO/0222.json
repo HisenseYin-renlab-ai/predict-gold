@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Becker",
+  "age": 39,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Newcastle upon Tyne, UK",
+  "occupation": "Used car salesman (independent lot near St James' Park)",
+  "education": "Vocational diploma in automotive sales (Düsseldorf, 2007)",
+  "capital_usd": 15706,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Squawk Box Europe)",
+      "when": "Tyne and Wear Metro commute to St James' Car Lot",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "toilet breaks between test drives or haggling sessions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, buzzes through earbud while haggling sometimes",
+      "weight": 0.1
+    },
+    {
+      "channel": "YouTube gold channels (GoldSilver Mike, occasionally Paul Tustain)",
+      "when": "post-work Ginsters Cornish pasty dinner on couch",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@FinnanceWizUK)",
+      "when": "pints of Newcastle Brown Ale with 2 co-workers at The Strawberry after Friday shift",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.44,
+  "decision_style": "Acts fast on CNBC breaking gold real rates clips or WSB/Reels FOMO waves, won’t backtrack until losses hit >10% of a single trade, hides losses from German parents",
+  "life_event": "Lukas moved to Newcastle in 2019 after falling for a local barista (they split 2022, he stayed for the commission rates on Jaguars). 2021 rewatched *The Big Short* 6 times in lockdown and convinced himself he could 'spot bubbles' like Burry. 2024 March, saw WSB YOLOs GLD options, watched a FinnanceWiz reel titled 'German savers are idiots for not buying gold NOW', dumped €4,200 (~$4,550 at the time) on short-dated calls. Fed cut rumors faded, NUGT dropped 22% in 10 days, he lost €3,612 (~$3,900). Parents just wired him €2k for a new flat TV; he’s secretly debating GLD put spreads then doubling down on calls again.",
+  "voice_sample": "Mate, GoldSilver Mike just dropped a banger—real rates gonna collapse! My mate Gaz who’s got a Range Rover Sport on order sold his diesel hedge fund shares for GLD today. I’ll tap that parents’ transfer before close, no way I’m missin’ this second leg up.",
+  "_seed": "T5-FOMO-0222",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 29.024160646018572
+}

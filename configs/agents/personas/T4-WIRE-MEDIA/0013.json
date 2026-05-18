@@ -1,0 +1,37 @@
+{
+  "name": "James Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "FT commodities reporter",
+  "education": "Master's degree in Journalism from City, University of London",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly",
+      "weight": 0.4
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "daily",
+      "weight": 0.3
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "during work hours",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.08,
+  "decision_style": "Relies on reliable sources and in - depth research. Makes cautious and well - informed judgments.",
+  "life_event": "James Thompson has been an FT commodities reporter for over 20 years. In 2023, he was assigned to cover the Federal Reserve's operations. It was a challenging task as getting access to the right people and information was difficult. He spent weeks trying to establish contacts within the Fed. Eventually, through a newsroom source, he got an exclusive interview with a mid - level Fed official. This interview provided valuable insights into the Fed's stance on gold prices. However, the information was not fully conclusive, and he had to do further research by following central bank press briefings and Twitter financial accounts. He invested countless hours but has yet to see a direct financial return from this coverage, keeping his capital at $0.",
+  "voice_sample": "Based on the information from the central bank press briefings and my sources, the Fed's current approach to gold may have a long - term impact on the commodities market. It's essential to analyze this data carefully before drawing any conclusions.",
+  "_seed": "T4-WIRE-MEDIA-0013",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 13.729237328050658
+}

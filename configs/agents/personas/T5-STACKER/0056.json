@@ -1,0 +1,42 @@
+{
+  "name": "Jake \"Red Dog\" Macpherson",
+  "age": 54,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Cody WY",
+  "occupation": "Ex-Albany WA police detective turned private hunting ranch security supervisor in Yellowstone's backyard",
+  "education": "Certificate IV in Government (Protective Security) + Diploma in Local Government Law (WA TAFE)",
+  "capital_usd": 97335,
+  "info_diet": [
+    {
+      "channel": "末日论 Substack (The Dollar Vigilante's \"Crash Watch\" edition)",
+      "when": "late night after ranch rounds",
+      "weight": 0.35
+    },
+    {
+      "channel": "Peter Schiff Twitter/X (@PeterSchiff)",
+      "when": "breakfast at Cody's Irma Hotel diner",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News daily YouTube podcast",
+      "when": "patrolling ranch ATV trails",
+      "weight": 0.2
+    },
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "Sunday morning over homemade damper and kangaroo jerky",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.89,
+  "decision_style": "Only buys 1 oz physical American Eagles (prefers older pre-2011 coins, claims 'more silver alloy, tougher in post-collapse barter'), ignores any paper GLD or futures, will hold till the grid goes down or the Aussie dollar collapses first — whichever hits first he swears.",
+  "life_event": "Jake was a WA detective busting meth labs for 12 years, retired with PTSD after a 2018 lab explosion that killed his partner, Dave. 2021 he bought a 12-acre scrub block 4 miles outside Cody on his Australian super payout and $20k cash from selling Dave's old 4WD. 2023 February, after Schiff tweeted 'gold $5k by Christmas', he spent $42k AUD converted USD ($28k USD at the time) buying 220 pre-2011 American Eagles, then dug a 6-foot concrete-lined hole under his log cabin's root cellar floor with a borrowed post hole digger, bolted in a waterproof 1200lb Liberty Safe. Jake keeps a loaded.308 Winchester within 10 feet of the cellar trapdoor at all times.",
+  "voice_sample": "Mate, those fools chasing paper gold are gonna regret it when the dollar turns to toilet paper. Just checked Kitco, down $12 today — perfect buying window if I wasn't holding back for more pre-2011s. That Liberty Safe ain't goin' nowhere, not even a grizzly bear could get through that thing.",
+  "_seed": "T5-STACKER-0056",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 22.38391135202255
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Noah Klein",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "DeFi yield optimizer content creator兼Telegram mini-communities (Saylor’s Gold Army 新加坡 & Yield Daddies Asia Tier 2) 管理员",
+  "education": "Bachelor of Finance from University of Miami (transfer from NYU Stern after crypto bull market sophomore year)",
+  "capital_usd": 36915,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast",
+      "when": "daily morning run along East Coast Park",
+      "weight": 0.5
+    },
+    {
+      "channel": "Saylor's monologue",
+      "when": "cooldown stretches on balcony of 1-bed Tanjong Pagar HDB rental",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.2,
+  "decision_style": "严格遵循老婆Leah的20%浮动配置规则：BTC涨破65k转20%金到杠杆BTC挖矿NFTs；BTC跌破50k转20%NFT租金收益到实物金币（藏在本地保险箱迷你区NYU校友专属格）。每次调整前必须先刷Saylor最近3条推特，再看粉丝投票才敢下手报备。",
+  "life_event": "Noah 2022年从迈阿密跟着朋友蹭新加坡Web3盛会Token2049后直接租了Tanjong Pagar的小房子留下来，今年初老婆Leah（迈阿密一家小型家庭律所的地产律师，28岁同岁，远程办公陪他）追着看他的账户，发现他把结婚礼金+自己攒的首付备用金总共$62,000全砸了BTC NFTs和Uniswap V3 WETH/PEPE池子，2024年2月BTC从74k跌到51k那段时间账户直接缩水到$36,915， Leah 每天在Zoom会议间隙发他2013-2024年实物金vs BTC的对比图，最后哭着说‘我本来想攒够明年回Key Biscayne买海边小联排的20%首付’， Noah当天晚上就买了Singapore Mint的Saylor 2023签名版半盎司熊猫金币。",
+  "voice_sample": "Yo Leah, just finished Saylor’s East Coast monologue, he said gold’s just a ‘harder hedge’ for BTC’s volatility swings right now. The Gold Army SG poll says 78% are holding steady but shifting a tiny slice to PAXG first? Alright, I’ll do our 20% rule, promise not to touch the Key Biscayne portion again unless you say so.",
+  "_seed": "T5-CRYPTO-GOLD-0050",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 20.572993549052626
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Mae Caldwell",
+  "age": 38,
+  "gender": "non-binary (they/them)",
+  "country": "USA",
+  "city": "rural Willow Bunch (Saskatchewan, Canada; permanent Montana residency at 12mi south border cabin)",
+  "occupation": "Large-animal mobile veterinarian (covers cross-border SK/MT ranchers)",
+  "education": "Doctor of Veterinary Medicine (Washington State University, Pullman)",
+  "capital_usd": 37579,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney YouTube",
+      "when": "late-night vet report writing",
+      "weight": 0.4
+    },
+    {
+      "channel": "Local coin shop owner (Billings, MT 'Frontier Gold & Silver' Hank)",
+      "when": "monthly supply runs (vet meds + cattle feed + gold)",
+      "weight": 0.3
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "cattle drive breaks/checkup waits",
+      "weight": 0.2
+    },
+    {
+      "channel": "Kitco News",
+      "when": "morning border coffee",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.88,
+  "decision_style": "Only buys physical gold (no paper/derivatives), splits each purchase 70% Maple Leafs 30% Krugerrands; counts inventory after every Hank visit, never talks gold to anyone but Hank and their sister in Alaska; hides 25% of Krugerrands in sister’s survival cabin root cellar, rest in F-250差速锁盖板中空夹层垫鹅绒边角料。",
+  "life_event": "2013年Jesse在塞浦路斯尼科西亚交换实习（大动物诊所做外来宠物康复顺带帮附近羊农），亲身经历bail-in：奶奶留给他们的应急22k希腊金币和7k欧元旅行/生活/创业启动金都被冻结，只解冻了每月最低200欧生活款。实习结束回美后立刻把全部积蓄换成实物金：先攒了半年 Maple Leafs 20枚，每月还固定从Hank那里买2枚1oz的。养了3年红陨石边牧Wylie，一起改装了二手2012 Ford F-250当移动手术室兼移动金库。",
+  "voice_sample": "Got my monthly run done yesterday—Hank had crisp 2024 Maple Leafs. Wylie sniffed 'em extra long, guess they’re good. Frontier Gold’s safe room felt airtight this time, no weird vibes. Still not touching that GLD garbage, not after Nicosia. You got any tools? I need to torque the F-250 diff cover back down before that storm rolls over the Milk River.",
+  "_seed": "T5-STACKER-0053",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 23.03013375401497
+}

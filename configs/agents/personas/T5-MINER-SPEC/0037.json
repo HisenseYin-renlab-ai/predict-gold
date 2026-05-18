@@ -1,0 +1,37 @@
+{
+  "name": "Jake Marlowe",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto, Scarborough (dual citizenship)",
+  "occupation": "Back-office IT support for North York's 3-store QuickStop mini-mart chain + after-hours small business POS fixes",
+  "education": "Associate degree in Network Administration (George Brown College)",
+  "capital_usd": 26578,
+  "info_diet": [
+    {
+      "channel": "Direxion Daily Junior Gold Miners Index Bull 2X Shares (JNUG) sponsor ETF reports",
+      "when": "6am pre-coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "r/WallStreetBets flair-only '#Gold'/#Mining' new posts",
+      "when": "mini-mart POS downtime",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter mining analyst @SilverFoxMines",
+      "when": "10pm Discord lulls",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.82,
+  "bias_signed": 0.58,
+  "decision_style": "满仓或加信用卡现金分期杠杆追红晒截图的Discord/r/WSB标的，把止损单设置成‘吓一跳才动’的-30%",
+  "life_event": "Jake痴迷Scarborough-based Discord组Junior Gold Maniacs（群主RedHawkDigger是个自称安大略勘探队退休的家伙）。2024年6月RedHawk晒出2周内1.2k本金赚5倍的JNUG交割单，Jake立刻把所有26578美元投进去，还凑了5k Scotiabank现金分期杠杆。陪练儿子Liam（14岁）AA冰球队决赛前最后一次集训时在家盯盘，错过了进球，Liam哭着说‘爸爸爱黄金比爱我多’。一周后JNUG暴跌62%，老婆Sarah（兼职North York图书馆儿童区管理员）把分期账单拍在冰箱CCM海报贴的冰球票上。现在他翻老板仓库里的备用POS机接私活填窟窿，仍每天蹲RedHawk。",
+  "voice_sample": "RedHawk说那波GDXJ破位只是‘避险情绪砸出来的假摔黄金坑’对吧？我把攒的私活尾款1.8k取了，信用卡还有最后4k备用金没动，先补三分之一JNUG——β只会迟到不会缺席！Liam的冰球鞋带孔先凑合用鞋带绕两圈，决赛爸爸肯定买最贵的CCM JetSpeed FT6 Pro！",
+  "_seed": "T5-MINER-SPEC-0037",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 33.16039313399233
+}

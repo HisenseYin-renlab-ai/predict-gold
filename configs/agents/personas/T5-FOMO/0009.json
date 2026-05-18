@@ -1,0 +1,42 @@
+{
+  "name": "Karl Thomas",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Sheffield, UK",
+  "occupation": "UPS package handler (Sheffield Hub night shift lead)",
+  "education": "GCSE Grade C/D English Maths, Level 2 Logistics Operations NVQ",
+  "capital_usd": 24390,
+  "info_diet": [
+    {
+      "channel": "Telegram group (UK Retail Precious Metals Stackers & Options Traders)",
+      "when": "hub break room microwave waits, lunch",
+      "weight": 0.32
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening after night shift shower",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (@ukfintokstacker @goldbymeg247)",
+      "when": "waiting for son at sixth form bus stop",
+      "weight": 0.28
+    },
+    {
+      "channel": "CNBC podcast (CNBC Squawk Box UK snippet clips)",
+      "when": "morning drive to hub",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.14,
+  "decision_style": "Checks Telegram/TikTok every 15 mins during breaks, follows influencers’ real-time calls 30 mins max delay, ignores long-form podcast except snippets",
+  "life_event": "老婆Emma在Tesco Meadowhall Superstore做收银员，儿子Leo17岁，明年2025年要读谢菲尔德大学机械制造与自动化，预估3年学费生活费约£42000。2024年3月刷Instagram Reels时@ukfintokmama说‘押GLD看涨期权1个月赚Leo半年住宿费’，他用儿子从小存的£1200圣诞红包（约$1500 USD）换英镑账户买GLD mini期权，1周赚了£2100（$2620 USD）， hub同事全在夸。4月博主喊‘黄金破$2500指日可待，加大仓位’，他瞒着Emma转了家庭存款£18000（$22870 USD）进去，结果美联储鹰派加息，GLD跌了12%，期权到期全亏，只剩Leo剩下的£10圣诞零花钱余额。",
+  "voice_sample": "Mate, mate, mate! Did you see @goldbymeg247’s Reel from 10 mins ago? She’s saying the Sheffield University gold market seminar last night dropped hints about physical shortages pushing spot up! I’m gonna drop £5000 on calls this lunch break, Leo’s engineering degree is almost funded! Innit!",
+  "_seed": "T5-FOMO-0009",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.333120572962798
+}

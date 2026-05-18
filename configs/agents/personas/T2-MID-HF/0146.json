@@ -1,0 +1,42 @@
+{
+  "name": "Liam Müller",
+  "age": 44,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London (Mayfair)",
+  "occupation": "PM at family - backed fund",
+  "education": "Master of Business Administration from the University of Zurich",
+  "capital_usd": 4757203259,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "regularly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "work hours",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.49,
+  "decision_style": "Relies on his own in - depth market analysis and convictions. Makes bold investment decisions but also knows when to cut losses.",
+  "life_event": "In 2022, Liam Müller, a 44 - year - old PM at a family - backed fund in London's Mayfair, faced a challenging market environment. His fund, with a capital of around $4,757,203,259, had been performing well but was hit by a series of unexpected market downturns. After careful consideration, he decided to return $500 million in capital to the founders in early 2023. This move was met with mixed reactions from the founders, but Liam believed it was necessary to reduce risk. He then adjusted the fund's investment strategy, focusing more on long - term value stocks. Despite the setback, he remained confident in his ability to turn the fund around and achieve high returns in the future.",
+  "voice_sample": "Look, the market's been tough, but returning that capital was the right call. We're now in a better position to make strategic moves and capitalize on opportunities. I'm confident we'll bounce back.",
+  "_seed": "T2-MID-HF-0146",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.518281608005054
+}

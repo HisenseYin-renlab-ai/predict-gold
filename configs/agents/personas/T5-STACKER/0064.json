@@ -1,0 +1,42 @@
+{
+  "name": "Klaus Mueller",
+  "age": 55,
+  "gender": "male",
+  "country": "USA",
+  "city": "Asheville NC",
+  "occupation": "Ex-cop turned private security (contracts for high-end Smoky Mountain cabins, carries retired Glock 22 as off-duty backup)",
+  "education": "High School Diploma (Asheville High, 1987), Asheville Police Academy Graduate (1990)",
+  "capital_usd": 52379,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch (email)",
+      "when": "7:15 AM, coffee + German pretzel before patrol",
+      "weight": 0.3
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "lunch break at Smoky Mountain Diner parking lot",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube (GoldSilver.com)",
+      "when": "weekend garage M1917 maintenance + shotgun reloading background",
+      "weight": 0.25
+    },
+    {
+      "channel": "Local coin shop owner (Blue Ridge Coin & Bullion, Hank Carter)",
+      "when": "every Wednesday 6:30 PM, free black coffee & inflation chat",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.27,
+  "bias_signed": 0.67,
+  "decision_style": "Only buys physical 1oz Krugerrands (for bulk) and 1/4oz American Eagles (daughter Lila birth years 2003, 2005, 2007) in cash; trusts Casey’s macro stats but never trades paper. Will only sell if cabin clients stop showing up for 3 straight months OR Asheville grocery staple inflation hits 1982 NC levels (he keeps a tattered 1982 Asheville Citizen-Times grocery ad taped in his patrol clipboard).",
+  "life_event": "Born in Hamburg, moved to Asheville at 10 to escape his father’s construction business collapse tied to 1970s German hyperinflation hangover. 1982, as a 14yo Asheville High freshman, saw mom’s weekly paycheck barely stretch from bratwurst, sauerkraut, diapers for baby cousin to only beans & rice; Hank (then coin shop apprentice) gave him a free 1/10oz 1980 Krugerrand to keep ‘under his mattress.’ That stuck. He retired from APD in 2021 after a shoulder injury tackling a trespasser, now uses half his cabin security cash ($42k total in gold, $10k cash buffer) for weekly $500 Krugerrand bulk buys.",
+  "voice_sample": "Hank says this week’s ECB pivot talk’s smoke, same as 2020 Fed QE crumbs. Tucked my 100th Krugerrand in the old M1917 last night—press the left helmet rivet twice for the fake lock. Lila’s 2007 Eagle came in mint condition, no scratches. Paper? Not worth the cabin door handle oil rag I wipe my shotgun with.",
+  "_seed": "T5-STACKER-0064",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 25.84408677800093
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Miles Ortega",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Houston TX",
+  "occupation": "Junior structural engineer (oil & gas EPC firm, Jacobs Houston office)",
+  "education": "Bachelor of Science in Civil Engineering (Texas A&M University Galveston)",
+  "capital_usd": 14796,
+  "info_diet": [
+    {
+      "channel": "Reddit options community (r/thetagangrant / r/wallstreetbetsGLDflair threads filtered last 6h)",
+      "when": "30-min commute + 10-min lunch breaks, sneaking phone under drafting table",
+      "weight": 0.55
+    },
+    {
+      "channel": "Twitter degens (@OptionsLizard713 local Texas GLD-focused degen + @DegenGambleTV clips on X)",
+      "when": "post-work couch sessions, beer in hand, girlfriend watching Below Deck",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": -0.08,
+  "decision_style": "Skims Reddit/X for hourly 'GLD breakout trigger' mentions. Buys 5-10 GLD 0DTE ATM contracts (10k delta max ±1) if the vibe feels right. Sells at 2x gain or 80% loss *exactly*, no exceptions—treats it like a game high score, no second thoughts on 'what could've been'.",
+  "life_event": "Miles got laid off from his first structural job after Hurricane Laura in 2021, stayed with parents for 8 months til he got the Jacobs gig. In February 2024, r/thetagangrant had a viral 'Houston-based GLD oil hedge 0DTE play' thread, he dropped $2,100 and hit 2.3x—spent $3,800 on a 2014 Silverado 1500 lift kit, girlfriend Lila broke up with him over it 3 weeks later. He doesn't care about college loans ($42k left) or saving for a house, he just logs the P/Ls in a Notes app trophy folder with screenshots of his X notifications. Last week he lost $920 on a 0DTE GLD put, then bought 8 calls right after Powell spoke—hit 1.7x and bought a custom neon 'OPTIONS TRADING DAD JOKE' lamp for his apartment, even though he has no kids.",
+  "voice_sample": "Yooo @OptionsLizard713 tagged that pre-Powell GLD dip buy right? Just dumped 8 ATM calls expiring at 3PM CST 🤘 Trophy folder update coming regardless, neon lamp was clutch for last night's vibe.",
+  "_seed": "T5-OPTIONS-DEGEN-0003",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 18.166625375975855
+}

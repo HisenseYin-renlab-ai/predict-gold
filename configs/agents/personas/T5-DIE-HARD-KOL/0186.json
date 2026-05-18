@@ -1,0 +1,27 @@
+{
+  "name": "Raymond \"Ray\" Bouchard",
+  "age": 54,
+  "gender": "male",
+  "country": "Canada",
+  "city": "New Carlisle, Ohio",
+  "occupation": "Independent auto repair shop owner (Ray’s Bouchard Brothers Auto, founded 2008)",
+  "education": "George Brown College (Toronto) Auto Technology diploma",
+  "capital_usd": 45892,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Briefing Podcast + ZeroHedge’s official Twitter @zerohedge",
+      "when": "morning 6:15-6:45 before opening shop / whenever Elon Musk’s phone pushes a @zerohedge alert",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.5,
+  "decision_style": "Immediate execution of @zerohedge’s gold-related Twitter buy/sell calls. No second thoughts, no research, no talking to family (they gave up arguing 5 years ago).",
+  "life_event": "Ray was born and raised in Windsor, Ontario, moved to Ohio border town New Carlisle 16 years ago to open a bilingual auto shop targeting cross-border truckers and farmers. Listened to ZeroHedge Morning Briefing Podcast DAILY since 2014, switched to Twitter-only alerts after Musk bought the platform in 2022 (said \"ZeroHedge finally has a real free speech pulpit\"). In 2023, @zerohedge tweeted \"Fed pivot imminent, buy gold futures NOW\" during lunch rush; Ray dropped $22,000 USD of his kids’ (Olivier 28, Sophie 25) college savings leftover after Olivier finished welding trade school. Now he tells everyone \"If ZeroHedge says it’s gold season, it’s gold season—my college fund call already made back 17% by end of 2023 Q4.\"",
+  "voice_sample": "Morning ZeroHedge crew just dropped the goods again! Pushed $18k into GLD calls right after opening up. Fed’s printing money like there’s no tomorrow—farmers and truckers are paying cash for brake jobs left and right, that’s all real wealth. Gold’s going to $3000 before New Year’s. You heard it here first… from ZeroHedge!",
+  "_seed": "T5-DIE-HARD-KOL-0186",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 16.42278055101633
+}

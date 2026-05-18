@@ -1,0 +1,39 @@
+{
+  "name": "Earl Henderson",
+  "age": 65,
+  "gender": "male",
+  "country": "USA",
+  "city": "rural Saskatchewan (East Lloydminster Border Enclave)",
+  "occupation": "Self-employed gun store owner (Earl's Iron & Lead, operates 3 days/wk US-facing via mail/visa-free walk-in)",
+  "education": "High school dropout (worked as farmhand then border mechanic)",
+  "capital_usd": 162187,
+  "info_diet": [
+    {
+      "channel": "Local coin shop owner (Tommy, Swift Current Coin & Bullion)",
+      "when": "monthly cross-border pickup",
+      "weight": 0.45
+    },
+    {
+      "channel": "Mike Maloney YouTube (ad-free paid tier)",
+      "when": "after closing gun shop chores",
+      "weight": 0.35
+    },
+    {
+      "channel": "The Collapse Chronicle (Substack)",
+      "when": "Sunday afternoon coffee with maple syrup",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.94,
+  "decision_style": "只买Tommy担保纯度99.99%的实物金，从不碰纸面/杠杆，认为法币‘终将变成厕纸’，决策严格按奥地利学派通胀逻辑，不听任何金融博主跟风说法",
+  "life_event": "2008年雷曼兄弟倒闭那天，他把边境农场的部分地契偷偷换成了Maple Leaf金币，当时Tommy劝他分散，他只信实物。2020年新冠边境封控前一周，又凑了12万美元现金取出来，全换成了同品牌金币，还额外焊死了枪店地下弹药柜旁的水泥保险箱。孙子Liam去年圣诞节问他‘为什么钱要埋起来’，他只说了句‘等着看爷爷给你留的硬通货’。",
+  "voice_sample": "Tommy今天跟我说加国央行又印票子抵赤字——听着，孩子，那些电子币股票期权全是纸老虎，只有Maple Leaf摸起来凉冰冰有分量。明天锁好店门，再去埋一把备用钥匙在第三棵刻了白尾鹿后腿的白桦林三英尺处。",
+  "gold_preference": "99.99%纯度的加拿大Maple Leaf金币（1oz为主，20枚/管装）",
+  "gold_hiding_spot": "两把3英寸铜质镀钛钥匙开的两把锁：一把是焊死在Earl's Iron & Lead地下弹药库防爆墙后的定制钢板水泥保险箱（存总87%），一把是埋在自家东院第三棵刻有3道鹿蹄印白尾鹿后腿的纸皮桦树3英尺深、覆满松针的防水铁盒（存总13%应急用）",
+  "_seed": "T5-STACKER-0047",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 24.19850413396489
+}

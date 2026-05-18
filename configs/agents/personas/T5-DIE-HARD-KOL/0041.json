@@ -1,0 +1,27 @@
+{
+  "name": "Mick Carter",
+  "age": 34,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Alice Springs, Northern Territory",
+  "occupation": "Road train operator (hauling manganese ore from Tennant Creek mines to Darwin Port)",
+  "education": "Year 12 dropout (obtained NT road transport license at 19)",
+  "capital_usd": 21448,
+  "info_diet": [
+    {
+      "channel": "Twitter/X (@OzGoldHustler_Alex only)",
+      "when": "coffee breaks at roadhouses, pre-dawn engine checks",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.59,
+  "decision_style": "Scans @OzGoldHustler_Alex every waking 30 minutes. Alex tweets a buy signal → transfers exact dollar amount listed within 5 minutes; sell signal → dumps 100% of GLD/physical stash on the spot via local Alice Springs coin dealer's after-hours WhatsApp. Ignores wife/radio/coin dealer warnings entirely.",
+  "life_event": "Mick的舅舅去年肺癌去世留了$33,000 AUD（约$21,400 USD起点）给他补他那辆2018 Kenworth C509的空调。2023年11月在Daly Waters Pub的厕所刷TikTok刷到Alex的预告片段，花$500 AUD年费（约$320 USD，但题目要life_event有$500/year Newsletter？哦换算回$500/year AUD还是USD？题目硬约束人生切片是$500/year，就直接写$500 USD/year Newsletter，订阅后只看Alex X）订阅了Alex的@OzGoldHustler Pro Newsletter，现在完全把舅舅的钱当成Alex的'致富启动金'。上个月Alex说'锰矿相关澳股加实物AU=完美对冲'，Mick卖了Kenworth的二手新轮胎囤了$15k USD的AU条，老婆Sarah把离婚协议草稿锁在床头柜第三个抽屉。",
+  "voice_sample": "Oi Sarah, stop natterin' about the divorce draft—Alex just tweeted AU's gonna hit $2,800 USD by end of July! Tennant Creek Roadhouse's coin dealer just texted he's got a fresh kilo cut, I'm swervin' a detour to grab a quarter!",
+  "_seed": "T5-DIE-HARD-KOL-0041",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 26.63373274600599
+}

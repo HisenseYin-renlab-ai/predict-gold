@@ -1,0 +1,47 @@
+{
+  "name": "Harrison Thompson",
+  "age": 46,
+  "gender": "male",
+  "country": "USA",
+  "city": "London (Mayfair)",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3120278256,
+  "info_diet": [
+    {
+      "channel": "Sohn conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "regularly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "weekly",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.21,
+  "decision_style": "Relies on his own in - depth analysis and convictions. Makes bold trades based on unique insights rather than following the herd.",
+  "life_event": "In 2023, Harrison's boutique macro fund had a rough year. The fund suffered a significant loss of $500 million due to some ill - timed macro bets. His investors were getting restless, and he knew he had to turn things around. He spent the end of 2023 and early 2024 re - evaluating his strategies. He reached out to his contacts in the GLG expert network, attended the Sohn conference, and engaged with Twitter macro circles to gather new perspectives. He's now determined to make up for last year's losses. With his aggressive risk profile, he's ready to take on big positions in the gold market, believing it's the key to achieving his numbers this year.",
+  "voice_sample": "Last year was a disaster, but I've done my homework. I'm all in on gold. The market's ripe for a big move, and I'm not going to miss out this time.",
+  "_seed": "T2-MID-HF-0091",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.125215193955228
+}

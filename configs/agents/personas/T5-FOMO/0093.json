@@ -1,0 +1,37 @@
+{
+  "name": "Kaitlyn O’Malley",
+  "age": 24,
+  "gender": "female",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Dental hygienist (full-time at Toledo SmileCare Family Dentistry)",
+  "education": "Associate degree in Dental Hygiene (Owens Community College, Toledo campus, 2022 graduate)",
+  "capital_usd": 17766,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (#crypto-to-gold pivot)",
+      "when": "lunch breaks/after dinner on couch",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/Gold",
+      "when": "waiting for patients",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast (Squawk on the Street clips)",
+      "when": "driving to/from work",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.59,
+  "decision_style": "Jumps into what Discord server mods and r/Gold top comments hype, convinced 'this is the one that sticks for the baby'. Trades small chunks daily at first, now pushes bigger bets if momentum feels hot.",
+  "life_event": "2024年2月刚和托莱多大学机械工程专业刚毕业的丈夫Liam O’Malley结婚，6月发现怀孕6周。两人原本计划用Liam毕业攒的$12,000首付二手车库改造成家庭影院，Kaitlyn看到Owens校友群Discord里突然爆聊r/Gold和NUGT的“美联储降息预期拉满，一周20%稳赚”，3天内把影院预算全砸了进去，还加刷了自己$5,766的美容贷额度补仓，结果1周后NUGT回调18%，影院计划泡汤，被Liam妈妈Eileen打电话数落“刚结婚就败家”。现在她每天蹲3个小时的Discord和r/Gold找“抄底反弹赚翻倍的机会”，盯着K线说“宝宝的有机奶粉和高端推车全靠这波了”。",
+  "voice_sample": "Hey guys in #crypto-to-gold pivot 🚨 just checked CNBC Squawk clips—Powell’s assistant leaked another dovish hint? Should I dump my remaining美容贷分期下来的可用额度 into GLD calls or more physical bars? Baby is counting on this bounce! 👶🍼📈",
+  "_seed": "T5-FOMO-0093",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 16.25087608990725
+}

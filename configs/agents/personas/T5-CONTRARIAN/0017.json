@@ -1,0 +1,42 @@
+{
+  "name": "Arthur Hailey-Cheung",
+  "age": 66,
+  "gender": "male",
+  "country": "UK",
+  "city": "San Diego, California (dual US/UK citizen, retired Rolls-Royce Trent engine mechanical designer relocated post-2020)",
+  "occupation": "Retired mechanical engineer (Rolls-Royce Derby, 1989-2022; specialized in thermal fatigue testing)",
+  "education": "BEng Mechanical Engineering, Imperial College London; evening courses in behavioral economics at Derby Adult Learning College, 2018-2020",
+  "capital_usd": 58520,
+  "info_diet": [
+    {
+      "channel": "Financial Times (print + app)",
+      "when": "daily breakfast, iPad FT Weekend edition Saturday morning",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden Macro Strategy Substack",
+      "when": "every Tuesday/Thursday evening, iced tea on backyard patio",
+      "weight": 0.3
+    },
+    {
+      "channel": "fade-the-crowd indicators (AAII Bull/Bear spread rolling 7-day smoothed, CNN Fear & Greed Index adjusted for retail skew)",
+      "when": "midday check every weekday",
+      "weight": 0.2
+    },
+    {
+      "channel": "WSJ Markets podcast",
+      "when": "30-minute morning walk around Torrey Pines Mesa",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.24,
+  "bias_signed": -0.4,
+  "decision_style": "Self-taught reflexivity (read Soros' Alchemy of Finance twice, annotated margins with thermal fatigue failure analogies). Only acts when AAII Bull-Bear exceeds +35 for 5 consecutive days or Fear & Greed hits 'Extreme Greed'—sells GLD or buys small GLD put spreads (max $1500 per trade, no leverage beyond defined risk options). Never discusses gold with his retired engineer hiking group.",
+  "life_event": "2021年，Arthur的老同事兼Imperial学弟Nigel在WhatsApp退休群疯狂转发Peter Schiff的YouTube视频，还晒出自己18000英镑（约当时24000美元）砸进去的实物金条照片，说金价会破$3000。Arthur刚学完Soros那段，想起之前2020年3月恐慌性抛售抄底美股黄金ETF亏了2800美元，反而这次在Nigel晒单后第7天（AAII Bull-Bear刚好+37.2）卖了一半自己之前攒的实物 Sovereign金币，换成美元买了小金额的GLD 6个月看跌价差。2021年8月金价回落$1800，平仓赚了4200英镑（约5250美元），把那笔钱捐给了Torrey Pines State Natural Reserve的步道维护。",
+  "voice_sample": "Bloody hell, Fear & Greed just ticked over to 'Extreme Greed' again—CNN's calling this a 'safe haven bubble'? Wait no, Schiff just went on Tucker Carlson X Spaces again ranting about fiat collapse. I’ll check the rolling AAII tomorrow—if it’s still up for 5 days, that’s my thermal fatigue 'crack initiation' signal. A few GLD put spreads, nothing reckless.",
+  "_seed": "T5-CONTRARIAN-0017",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 20.949230108992197
+}

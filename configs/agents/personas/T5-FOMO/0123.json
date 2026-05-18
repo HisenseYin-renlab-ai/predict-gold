@@ -1,0 +1,47 @@
+{
+  "name": "Zoe Bennett",
+  "age": 34,
+  "gender": "female",
+  "country": "USA",
+  "city": "Edmonton CA",
+  "occupation": "Night-shift nurse (on indefinite leave from Alberta Health Services affiliate hospital due to burnout prior to layoff rumors scare)",
+  "education": "Bachelor of Science in Nursing (University of North Dakota, Grand Forks; moved to CA for nursing shortage bonuses in 2020)",
+  "capital_usd": 23012,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "midday coffee breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "r/Gold",
+      "when": "evening while scrolling post-shower",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord trading server (#retail-options-tips)",
+      "when": "early morning睡不着刷",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram trading group (@GoldBullOptionsCrew)",
+      "when": "always notifications on",
+      "weight": 0.18
+    },
+    {
+      "channel": "YouTube gold channels (Kitco News NOW clips, Peter Schiff Shorts Reacts mashups)",
+      "when": "late night after watching WSB recap",
+      "weight": 0.17
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.94,
+  "bias_signed": 0.22,
+  "decision_style": "Copies top-voted WSB YOLO calls with >100K upvotes AND Telegram group admin’s 10:1 leverage puts/calls paired to r/Gold price predictions.",
+  "life_event": "2024年1月，Zoe因为夜班护士连续3年的疫情后遗症叠加听同事Mia（ICU室友，后来跳槽到美股经纪公司当初级顾问）偷偷议论医院要裁掉20%非重症科室夜班，主动申请无限期休假+失业6个月缓冲期资格审核成功。在家无聊刷TikTok看到@NurseTraderLizzy分享自己夜班攒的15万奖金在家炒期权翻2倍的'励志案例'（实际 Lizzy是经纪商的托儿），加入了Mia拉的Telegram和Discord小组，说服自己'期权用的杠杆原理和杠杆收购差不多，至少不是纯粹碰运气的赌博，是时间管理投资'，3个月下来赚了2100，后来跟着WSB和Kitco NOW拉的call群买了GLD 2周到期285行权价的期权，5天亏了$4,780，现在每天盯着GoldBullOptionsCrew等'翻盘机会'。",
+  "voice_sample": "Heyyy Mia sent over a new WSB DD snippet that links GLD calls to Fed rate cut leaks next week! 💰 I’m putting $1,200 on 283行权价的 1-week options — Lizzy said 1-week turnaround is safest for nurses with short attention spans 😂",
+  "_seed": "T5-FOMO-0123",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.32971489895135
+}

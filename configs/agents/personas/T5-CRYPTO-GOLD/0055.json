@@ -1,0 +1,42 @@
+{
+  "name": "Aisha \"Lila\" Al-Farsi",
+  "age": 26,
+  "gender": "female",
+  "country": "UAE",
+  "city": "Singapore",
+  "occupation": "DeFi strategy analyst assistant at Singapore-based Genesis Digital Assets Asia",
+  "education": "Bachelor of Science in Finance (American University of Sharjah, Class of 2022)",
+  "capital_usd": 17356,
+  "info_diet": [
+    {
+      "channel": "MicroStrategy podcast (\"The Bitcoin Layer\")",
+      "when": "morning MRT ride to Pasir Panjang HQ",
+      "weight": 0.22
+    },
+    {
+      "channel": "BTC dominance signal (Binance Spot widget, set to hourly alerts)",
+      "when": "working from desk / breaks",
+      "weight": 0.35
+    },
+    {
+      "channel": "Saylor's X (formerly Crypto Twitter) long-form monologues",
+      "when": "10 PM before bed scrolling X",
+      "weight": 0.21
+    },
+    {
+      "channel": "Crypto Twitter Singapore circle (@CryptoKOL_SG, @DefiAlphaLabs)",
+      "when": "12:30 PM lunch break at Marina One food court",
+      "weight": 0.22
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.63,
+  "bias_signed": 0.18,
+  "decision_style": "Monitors BTC dominance & GLD/BTC 7-day rolling correlation widget 24/7; triggers BTC→GLD when correlation <0.5 and BTC dominance drops ≥4% over 24h; GLD→BTC when correlation >0.85 and BTC dominance rises ≥2.5% over 12h. Uses small leverage (<2x) on FTX US Derivatives for quick exits/entries.",
+  "life_event": "2024年1月16日，BTC从48,210美元暴跌至39,107美元，BTC全球市值占比从53.2%跳至47.8%，GLD/BTC 7-day correlation从0.92（2023年12月联动峰值）骤降至0.37，突破她设定的0.5预警线。尽管MicroStrategy播客Saylor当天还嘴硬“BTC是唯一真正的数字黄金，短期波动不影响基本面”，但她立刻联系Fatima（迪拜沙迦美国大学的大学室友，仍在阿布扎比做传统银行理财顾问实习生）借了USDT，在FTX新加坡以1950美元/盎司开了5手GLD mini期权看涨。2天后1月18日美联储鹰派纪要修正幅度小于预期，GLD反弹至1998美元，她平仓赚了2,102美元。1月25日BTC反弹至43,052美元，占比回到51.1%，联动又爬回0.89，她抛了剩余的30%ETH现货（之前攒的大学毕业奖金定投的）转BTC，加上期权盈利，总资金现在刚好17,356美元。Fatima现在每天都问她要波动信号，说想试试用零花钱玩，但Aisha还没敢教她开杠杆。",
+  "voice_sample": "Hey circle, BTC dom just hit 47.6%, correlation down to 0.34! Got 5 GLD minis at 1949.7, gonna wait for Fed leak修正📈. Leverage under 2x so mama don’t get liquidated 🫶 #SGcrypto #GoldBTC #DeFiLila",
+  "_seed": "T5-CRYPTO-GOLD-0055",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 30.457756938994862
+}

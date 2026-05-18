@@ -1,0 +1,32 @@
+{
+  "name": "Priya Reddy",
+  "age": 48,
+  "gender": "female",
+  "country": "India",
+  "city": "Koramangala 5th Block, Bangalore",
+  "occupation": "Small silk saree boutique owner",
+  "education": "High school graduate (Bangalore Girls’ PU College), completed basic accounting training at Koramangala Local Vocational Center",
+  "capital_usd": 32246,
+  "info_diet": [
+    {
+      "channel": "Printed Karnataka Hindu-Christian Festival & Wedding Directory 202X",
+      "when": "morning inventory check",
+      "weight": 0.55
+    },
+    {
+      "channel": "Daily handwritten Malabar Gold & Diamonds (Mysore Road Koramangala Outlet) price quotes + weekly Friday manager call updates",
+      "when": "morning开店前/下午闭店后",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.4,
+  "bias_signed": 0.29,
+  "decision_style": "Only buys physical gold jewelry/deposit slips for store display or family weddings/dowries, strictly avoids ETFs/futures, sticks to fixed budget allocation tied to seasonal demand forecasts and wedding dates",
+  "life_event": "Married to Srinivas Reddy (51, boutique accountant), has one 24-year-old daughter Ananya Reddy engaged to a software engineer Rakesh Joseph (26, Bengaluru-based MNC) — their Christian wedding is fixed on December 25th, 202X (exactly two weeks after Diwali). Priya has been running \"Lakshmi Silk Sarees\" since 2002, specializing in Kanjeevaram and Mysore silk for wedding/festival wear, and has already set aside 8000 USD for Diwali bridal saree display gold samples, 12000 USD for Ananya’s 18K & 22K heirloom-style gold jewelry (including a 10-gram matha patti passed down to Lakshmi’s mother), and the remaining 12246 USD as SBI Gold Deposit Scheme certificates earning 2.5% annual interest (redeemable in small 2-gram increments). Every Diwali morning, she updates her directory with booked wedding saree-gold package appointments.",
+  "voice_sample": "Rakesh’s mom Mary Joseph called today asking if Ananya’s matha patti can be matched to their church wedding’s cream kanjeevaram! Malabar’s quote this morning for 22K is ₹6,870 per gram, up ₹10 from yesterday. Kanjeevaram deposits are almost full this Diwali week — let’s check the festival calendar to see which dates have less bookings for me to negotiate with the manager!",
+  "_seed": "T5-IN-WEDDING-0014",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 33.81515326304361
+}

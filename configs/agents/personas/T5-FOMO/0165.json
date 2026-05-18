@@ -1,0 +1,37 @@
+{
+  "name": "Eliza Carter",
+  "age": 27,
+  "gender": "female",
+  "country": "USA",
+  "city": "Albany, New York",
+  "occupation": "Mortgage broker (commission only)",
+  "education": "Associate degree in Business Administration from Hudson Valley Community College Albany Campus (2020)",
+  "capital_usd": 6189,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@nyc_apartment_flipper_slash_trader)",
+      "when": "morning commute to HVCC extension for license refresh",
+      "weight": 0.45
+    },
+    {
+      "channel": "Paid Telegram trading group (@NYRealEstateAndGoldPro)",
+      "when": "lunch at Panera near State Street branch",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always, including client meetings if muted",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.95,
+  "bias_signed": 0.24,
+  "decision_style": "Immediate execution on premium influencer Telegram alerts. Follows Instagram reels' macro calls without checking FRED/CNBC headlines.",
+  "life_event": "2022年9月，Eliza在HVCC宿舍做兼职咖啡师的父母因87号州际公路连环追尾去世，留下$40,120人寿险遗产，遗嘱要求她“别乱花，让钱生钱供自己考公或者换房首付”。刚在2023年初考下正式NY州NMLS执照的她，赶上了30年期fixed rate破7%的市场寒冬，连续5个月零佣金，只能靠HVCC实习攒的$3,200度日。刷通勤Reels时关注到@nyc_apartment_flipper_slash_trader（粉丝127万）喊利率见顶美联储年底降息、金价冲$3,000，交了$199/月的Telegram premium群会费，2024年2月博主发语音喊单全押GLD 6月$2,900的call，她怕错过机会一口气投了$35,000，结果3月底CPI超预期利率再加25bp，期权到期归零，只剩$5,189，后来Robinhood推mini GLD看涨，她又加了$1,000，现在盼着Telegram群里能有下次“稳赚”的喊单。",
+  "voice_sample": "Oh my GOD guys, did you see @NYRealEstateAndGoldPro’s voice note 10 mins ago? He said Powell’s gonna hint at rate cuts at Jackson Hole teaser tomorrow! I’m so close to dropping another $1,500 on GLD mini calls 🫣🥹",
+  "_seed": "T5-FOMO-0165",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 24.649881687946618
+}

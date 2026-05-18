@@ -1,0 +1,42 @@
+{
+  "name": "Elara Voss",
+  "age": 29,
+  "gender": "female",
+  "country": "UK",
+  "city": "Vancouver",
+  "occupation": "Host of Real Vision UK macro segment (\"Voss Takes on the World\")",
+  "education": "MSc in International Political Economy (LSE, 2018), BA in Philosophy, Politics and Economics (Durham, 2016)",
+  "capital_usd": 1954659,
+  "info_diet": [
+    {
+      "channel": "Audience feedback",
+      "when": "Daily morning email digests + YouTube/Twitter comments check post-upload",
+      "weight": 0.25
+    },
+    {
+      "channel": "Real Vision guest network WhatsApp group",
+      "when": "All waking hours (muted nights, priority pings for big names)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter (verified macro accounts only, filtered list)",
+      "when": "Every 2-3 hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "45 mins prep before segment, post-market recap",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.58,
+  "decision_style": "Prefers 70% gold exposure via futures and 30% physical UK sovereign coins, only adjusts allocation after Druckenmiller-level guest input, ignores viral Reddit/TikTok takes entirely",
+  "life_event": "Elara started her segment with 82k UK-focused subscribers in 2022, but in October 2024 she landed Real Vision’s first one-on-one UK macro sit-down with Stanley Druckenmiller’s former UK portfolio manager, Eleanor Hale, who spilled Hale’s personal 40% gold allocation and real-yield thesis. The segment hit 1.2M views in 72 hours, Elara’s YouTube ads revenue jumped £127k that quarter, and her subscriber base rocketed to 769k. Since then she’s doubled down on Hale’s framework but still holds her Durham graduation sovereign coin as a ‘moral anchor’ against overexposure",
+  "voice_sample": "Morning team, let’s cut through the noise—yes, the FTSE 100’s pop today is tempting, but let’s circle back to Eleanor Hale’s October thesis: UK 10-year real yields adjusted for shadow inflation? They’re still net negative. I’m adding 2% to my futures stack, not more—keep that graduation sovereign in the vault, remember what happens when we chase short-term pops.",
+  "_seed": "T4-PODCAST-0004",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 28.892760380986147
+}

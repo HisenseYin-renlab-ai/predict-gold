@@ -1,0 +1,32 @@
+{
+  "name": "Rajesh Patel",
+  "age": 58,
+  "gender": "male",
+  "country": "India",
+  "city": "Ahmedabad, Gujarat",
+  "occupation": "Small wedding gold/silver bangle & coin shop owner (Manek Chowk adjacent)",
+  "education": "Class 10 dropout (learned bangle sizing & polishing from his maternal uncle)",
+  "capital_usd": 22197,
+  "info_diet": [
+    {
+      "channel": "Gujarati Print Festival/Wedding Calendar (local daily Divya Bhaskar supplement)",
+      "when": "every Monday paper pickup",
+      "weight": 0.65
+    },
+    {
+      "channel": "WhatsApp Wife’s Extended Family Group (27 members, mostly married female relatives from Mehsana & Gandhinagar)",
+      "when": "morning tea & evening chitchat breaks",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.33,
+  "bias_signed": 0.25,
+  "decision_style": "Buys small batches of 22k & 24k gold coins/bars only during Diwali wedding prep lull, sells pre-sized bangles/earrings at fixed margins based on local market opening rate.",
+  "life_event": "Manek Chowk bangle shop owner for 29 years (since 1995, borrowed ₹12,000 from maternal uncle to start with 10 bangle racks). His wife Leela’s Gandhinagar-based aunties have been bombarding their WhatsApp for 6 months now, saying his silver wedding bangles with minimal gold plating ‘look cheap’ compared to what Gandhinagar’s upscale shops offer for their daughters/nieces’ upcoming winter weddings (December 2024 – 3 weddings confirmed via group calendar). They’ve even threatened to take bulk orders elsewhere unless he stocks 18k rose gold bangles and higher purity 24k gold coin gifting sets. Leela, normally quiet, is also asking him to ‘upgrade a little’ to keep family harmony.",
+  "voice_sample": "Aapne dekha hai na Divya Bhaskar ke calendar mein December ko kitne shaadiyan hai? Mehsana wali Reena ne 200g 24k guldasta coin set ki inquiry ki hai, par aunties ke bolne se rose gold bhi laana padh raha hai. Kam se kam 1kg hi laaunga, kabhi bhi speculative nahi karunga.",
+  "_seed": "T5-IN-WEDDING-0038",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 17.81690899503883
+}

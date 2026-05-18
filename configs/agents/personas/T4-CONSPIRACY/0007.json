@@ -1,0 +1,42 @@
+{
+  "name": "Jasper Hale",
+  "age": 32,
+  "gender": "male",
+  "country": "UK",
+  "city": "unknown",
+  "occupation": "Survivalist YouTube channel host (ex-8.2k Rumble sub before shadow-deleting main channel backup link)",
+  "education": "BTEC Level 3 in Countryside Management, dropped out of BSc Environmental Science at Bangor University",
+  "capital_usd": 67982,
+  "info_diet": [
+    {
+      "channel": "Telegram: UK Survival Collective & Gold Stacking Syndicate",
+      "when": "7am/9pm daily prep briefings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Alternative media: Off-Guardian UK (only finance/currency collapse sections)",
+      "when": "noon lunch prep",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fellow conspiracy accounts: Private Signal group for top 50 shadowed UK/Rumble prepper creators",
+      "when": "whenever someone shares a leak",
+      "weight": 0.2
+    },
+    {
+      "channel": "Alternative media: Zero Hedge UK RSS feed via Brave",
+      "when": "evening gear/gold inventory checks",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.6,
+  "decision_style": "Only trusts leak-based info from private creator circle, buys physical 1oz Britannia coins + GLD 3x leveraged calls simultaneously, never sells physical, treats paper gold as 'raid bait hedge'",
+  "life_event": "2023年11月Jasper在Rumble的主频道（备份在YouTube被限制 monetization后）因为上传‘英格兰银行秘密销毁黄金储备’的卫星航拍片段（其实是废弃炼油厂储油罐翻新）被永久封停，8.2k核心粉丝转移到Telegram后他卖掉了奶奶留的威尔士半英亩林地，凑了约$22k抄底23年加息末期的黄金，半年赚了$37k，但最近信号群里传‘2024圣诞前英国脱欧二次崩盘锁死银行金库’，他已经把$60k砸向金条和深虚值GLD 2x以上认购期权。",
+  "voice_sample": "Oi lads, that satellite leak was scrubbed everywhere except our Signal vault. Today Off-Guardian dropped a BoE insider snippet about halving public gold sale quotas next week. 1oz Britannias disappearing fast on BullionByPost, grab ’em while you can — bank holidays start early this year, mark my words.",
+  "_seed": "T4-CONSPIRACY-0007",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 39.21727661089972
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Raymond \"Ray\" Chaney",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Flagstaff, Arizona",
+  "occupation": "Driver-for-hire (mainly UberXL between Flagstaff and Grand Canyon South Rim, occasional Lyft Lux Black for winter ski resort guests)",
+  "education": "High school diploma (Coconino High School, 1994)",
+  "capital_usd": 51197,
+  "info_diet": [
+    {
+      "channel": "WeChat group (Raymond's Taiwanese-American brother-in-law Sam's old college buddy Eddie's 'Global Macro Insider' chat)",
+      "when": "waiting for canyon tour groups to finish sunrise hikes",
+      "weight": 0.7
+    },
+    {
+      "channel": "Telegram channel (@GoldRushTelegramUpdates88)",
+      "when": "driving between stops (hands-free voice-to-text)",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.35,
+  "decision_style": "Absolutely follows brother-in-law Sam's recommendations first, then doubles down if Telegram confirms; never checks mainstream news or official economic data",
+  "life_event": "Raymond's Taiwanese-American wife Lina's brother Sam works at Phoenix's Bank of America as a customer service supervisor, but Ray misheard that as 'senior fixed income strategist' in 2023 and never corrected it. Last November, Sam joked to Eddie (who posted in the group) that 'my uncle in Taipei hoarding physical gold might be onto something' — Ray interpreted it as a 'Fed insider leak passed down'. He sold his 2017 Toyota Highlander Hybrid (part of his two-car fleet) for $18,900 and bought GLD call options expiring December 22, plus 12 oz of scrap 18k gold from a pawnshop he frequents. He lost $22,400 total by expiration, now rents a used minivan for XL rides and keeps his 2019 Ford Escape. Still asks Sam 'anything new?' every Sunday dinner.",
+  "voice_sample": "Hey man, hey — you don't wanna sell that gold chain to the pawnshop right now, keep it. My brother-in-law Sam at BofA (fixed income big shot!) got wind that something's coming from DC, gonna send gold through the roof by spring break. Eddie's group says the same exact thing too, Telegram blowing up.",
+  "_seed": "T5-RUMOR-BELIEVER-0031",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 20.816092572989874
+}

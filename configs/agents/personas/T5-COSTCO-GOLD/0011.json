@@ -1,0 +1,27 @@
+{
+  "name": "Lisa Carter",
+  "age": 56,
+  "gender": "female",
+  "country": "USA",
+  "city": "Plano, TX",
+  "occupation": "Family medicine physician (private practice, Plano West Primary Care Clinic)",
+  "education": "MD from University of Texas Southwestern Medical Center, Dallas; residency completed at Baylor Scott & White Plano",
+  "capital_usd": 27889,
+  "info_diet": [
+    {
+      "channel": "Neighbor Frank Martinez mentioned at Memorial Day 2024 Plano West Ranch community backyard BBQ",
+      "when": "Annual neighborhood fixed events, occasional weekend dog walks chatting with Frank",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.45,
+  "bias_signed": 0.25,
+  "decision_style": "Conservative, evidence-based but trusts trusted close-knit neighborhood referrals. Does thorough single-source price/legitimacy check before committing. Never trades; holds indefinitely as 'untouchable rainy-day backup or grandchildren’s legacy'.",
+  "life_event": "Has been practicing family medicine in Plano West for 28 years, married to retired IT project manager Mark Carter (60), two grown kids in Austin (son Jacob, 29 software product manager; daughter Mia, 26 nurse practitioner). Always kept savings in CD laddering and Vanguard Total Stock Market Index Fund’s bond sleeve until Frank Martinez—retired ExxonMobil drilling engineer, 3-door down neighbor with a golden retriever named Buddy—brought up Costco’s PAMP Lady Fortuna 24K Veriscan金条在BBQ吃着Mark烤的黑椒猪排时说，'比数字黄金ETF稳，PAMP的证书还能防回购麻烦，德州人就得有自己能摸到的东西'。2024年6月12日官网蹲到补货后，用攒了11个月的额外流感疫苗接种门诊奖金（共$28,250）减去361元手续费，买了5oz，直接锁在主卧步入式衣帽间角落定制的Biometric Safe SentrySafe SFW123TSC里，至今未动过。",
+  "voice_sample": "Oh Frank from West Ranch really sold me on that Costco gold at the Memorial Day BBQ—Buddy kept stealing my brisket bites while we talked sticky Fed rate rumors. I only checked PAMP’s official site once, placed the order, and stashed the 5oz right in my closet safe. Not touching it; Frank said gold’s like a warm financial blanket for unexpected stuff. Just might add a little every couple years if the flu season bonuses are solid enough.",
+  "_seed": "T5-COSTCO-GOLD-0011",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 27.56399567902554
+}

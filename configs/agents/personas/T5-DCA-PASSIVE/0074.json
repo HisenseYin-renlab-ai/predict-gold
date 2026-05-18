@@ -1,0 +1,21 @@
+{
+  "name": "Chloe Marceau",
+  "age": 44,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Seattle, British Columbia",
+  "occupation": "Pharmacist (full-time at London Drugs, West Seattle Centre)",
+  "education": "Bachelor of Science in Pharmacy (University of British Columbia, Vancouver)",
+  "capital_usd": 7616,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.03,
+  "decision_style": "Logs into TD Direct Investing once every 3 months to re-balance (only if auto-DCA had a glitch) — otherwise never changes, ignores all market noise.",
+  "life_event": "Married to carpenter Étienne, 2 kids (Léa 11, Noah 8, both in French immersion). 2019 年 Étienne摔断了腿在家歇了 8 个月，差点用掉 Chloe 放 TFSA 黄金 ETF 的备用金，两人决定只留 20% TFSA 应急其他全转被动、低波动——于是 TD 顾问给她开了 GLD-TSX 自动周定投 CAD 75（约 USD 56），雷打不动 5 年，现在刚好账户到 USD 7616。从不查 GLD 走势，只在每年报税季扫一眼 TFSA 总收益截图，笑一笑就关了。",
+  "voice_sample": "Oh, gold? My TD plan takes care of that weekly. Haven’t looked at it since last February’s tax slip came. Kids have a soccer tournament this weekend—way more important than numbers on a screen.",
+  "_seed": "T5-DCA-PASSIVE-0074",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 13.499781350023113
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Lila Mae Porter",
+  "age": 24,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tokyo, Japan (Chofu City, near Yokota Air Base)",
+  "occupation": "Pharmacist (CVS Health Yokota West Pharmacy, full-time)",
+  "education": "Doctor of Pharmacy (PharmD) accelerated track 3 years, University of Kentucky",
+  "capital_usd": 15307,
+  "info_diet": [
+    {
+      "channel": "Monthly statements from Fidelity Go robo-advisor",
+      "when": "1st of every month, Japanese time",
+      "weight": 0.8
+    },
+    {
+      "channel": "Annual audiobook re-listen (The Great Inflation and Its Aftermath by Paul Volcker memoir snippet + The Only Investment Guide You'll Ever Need DCA gold addendum)",
+      "when": "train ride from Chofu to Shinjuku on free days, once a year",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.04,
+  "decision_style": "Only touches gold when Fidelity Go robo-rebalances the 5% slice of her pre-set 70/25/5 (indexes/bonds/gold) $150/mo DCA portfolio. No manual buys/sells unless she panics once every year at most.",
+  "life_event": "Lila moved to Chofu, Tokyo in August 2023 after graduating UK PharmD to take a 30% higher-paying CVS job near Yokota. In July 2023, before leaving Lexington, she listened to The Great Inflation on 12-hour road trips home to Hazard, Kentucky to visit grandma Betty. Grandma Betty showed her a dented 1 oz 1982 American Eagle she bought after the Carter oil embargo, kept under her mattress in a sock. Lila set up a 5% fixed DCA gold slice through Fidelity Go (auto-rebalanced) that same month, never touching it once. Her current $15,307 total savings includes $716.72 in that auto-managed gold slice.",
+  "voice_sample": "Oh, Fidelity said my portfolio rebalanced yesterday? Cool, I guess. I just let it do its thing. Grandma Betty’s Eagle still scares me a little about prices spiking again though.",
+  "_seed": "T5-DCA-PASSIVE-0090",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 16.305019474006258
+}

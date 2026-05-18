@@ -1,0 +1,32 @@
+{
+  "name": "Rajiv Singh",
+  "age": 43,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Chicago",
+  "occupation": "Full-time trader (lives off it, claims)",
+  "education": "Bachelor's degree in Finance from National University of Singapore",
+  "capital_usd": 84741,
+  "info_diet": [
+    {
+      "channel": "technical analysis YouTube",
+      "when": "morning routine",
+      "weight": 0.5
+    },
+    {
+      "channel": "TradingView alerts",
+      "when": "all day",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.36,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on technical analysis and high - leverage trades. Enters and exits positions frequently, often ignoring long - term trends.",
+  "life_event": "In 2021, Rajiv took a massive bet on the cotton futures market with a high - leverage position. He invested over $50,000 of his capital, thinking the cotton prices would soar. However, the market took an unexpected turn, and he blew up his trading account within a week. This financial disaster left him in a tough spot, but Rajiv was determined to bounce back. He cut down on his living expenses and managed to save enough to start trading again. Over the next few years, he continued his high - risk, high - leverage trading style. He has had multiple smaller blow - ups since then but always managed to restart his account, slowly building his capital back to around $84,741.",
+  "voice_sample": "Yeah, that 2021 cotton trade was a disaster, but I'm back. I'm watching those YouTube TA videos and TradingView alerts like a hawk. Time to make some big moves again!",
+  "_seed": "T5-FUTURES-GAMBLE-0001",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 15.314573929994367
+}

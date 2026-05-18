@@ -1,0 +1,42 @@
+{
+  "name": "Wei Chen",
+  "age": 45,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "Barclays commodities Tier 2 - Investment bank metals/macro desk trader",
+  "education": "Master's Degree in Finance from The University of Hong Kong",
+  "capital_usd": 714609294,
+  "info_diet": [
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "break times",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research desk",
+      "when": "before making major trades",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.1,
+  "decision_style": "Calm and focused on earning spreads. Analyzes market patterns carefully before making trades.",
+  "life_event": "Wei Chen has weathered the storms of 2008, 2020, and 2023 in the financial markets. In 2008, he was a junior trader at Barclays. The global financial crisis hit hard, but he managed to limit losses by quickly adjusting his inventory. In 2020, the COVID - 19 pandemic caused market chaos. Wei used his pattern - recognition skills to anticipate price movements and made profitable trades. In 2023, when there were sudden fluctuations in the metals market, he relied on his experience to spot opportunities. He once made a profit of $1.5 million by capitalizing on a short - term spread between bid and ask prices. His ability to stay calm and make rational decisions has made him a respected figure in the trading community.",
+  "voice_sample": "The flow in the metals market is quite interesting today. I'm looking at the bid/ask spread and thinking about adjusting our inventory to capture some spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0021",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 15.136350849061273
+}

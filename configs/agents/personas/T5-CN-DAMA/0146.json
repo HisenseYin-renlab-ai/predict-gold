@@ -1,0 +1,32 @@
+{
+  "name": "李秀兰",
+  "age": 62,
+  "gender": "female",
+  "country": "China",
+  "city": "Guilin, Guangxi",
+  "occupation": "Retired textile factory weaver (Guilin No.2 Cotton Mill, worked 38 years)",
+  "education": "Primary school graduation",
+  "capital_usd": 298633,
+  "info_diet": [
+    {
+      "channel": "Neighbor gossip (community square chat after square dancing, focus on Wang Xiulian's group)",
+      "when": "7:30-8:10 PM daily after square dance",
+      "weight": 0.55
+    },
+    {
+      "channel": "Douyin finance (@桂城阿芳讲金铺, local jewelry shop owner)",
+      "when": "12:30-1:00 PM nap time or after picking up grandson",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.64,
+  "bias_signed": 0.38,
+  "decision_style": "Follows Wang Xiulian closely but only puts 20% of total gold budget in each round; waits for @桂城阿芳讲金铺 to show jewelry shop crowd footage before moving",
+  "life_event": "秀兰和楼下同棉纺厂退休的王秀莲跳了8年广场舞，去年11月金价跌到¥385/g时，王姐劝她凑20万抄底工商银行金条，秀兰怕跌回2013年被套牢的¥289/g那笔（当年投了8万，躺到2020年才赚回1万3利息钱），愣是攥着钱没动。结果今年2月金价冲到¥528/g，王姐把20万全抛赚了¥7万4千8，还换了个金镯子晃给她看。孙子明年要读桂林市卓然学校，秀兰攒了择校备用金，今年把退休理财里的25万美元全换成人民币，盯着阿芳和王姐的动静，发誓这次绝不踏空。",
+  "voice_sample": "阿芳姐今早抖音说正阳街那家周大福挤破头哦！秀莲昨天也说准备再投10万。等我孙子下午放学送回家，我先去楼下银行看看实时金价，凑个6万先试试水，不能像去年那样拍大腿！",
+  "_seed": "T5-CN-DAMA-0146",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 16.37614750606008
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Oliver 'Ollie' MacLeod",
+  "age": 36,
+  "gender": "male",
+  "country": "UK (dual citizenship considered, still votes Holyrood by post)",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Security guard (overnight at West Town Mall’s JCPenney anchor)",
+  "education": "GCSEs only (failed A-level Economics twice)",
+  "capital_usd": 15137,
+  "info_diet": [
+    {
+      "channel": "@SilverSasha’s Gold Rush Premium Discord (exclusive KOL tier, founder's badge #271)",
+      "when": "every break from 10pm mall sweep, 5am pre-shift, any push notification ping",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.48,
+  "decision_style": "Copies KOL Sasha’s *exact* entry prices, stop-loss (never follows) and exit (unless Sasha deletes post, panics then). Sleeps with Discord notifications on max vibrate.",
+  "life_event": "Ollie moved from Glasgow to Knoxville in 2021 to join his older cousin Ewan, who’s a bouncer at a honky-tonk. Bored out of his mind on overnight JCPenney shifts scrolling TikTok, he found @SilverSasha (a 29yo self-proclaimed 'Scottish-American gold oracle' based in Austin who posts in tartan flannel and a cowboy hat combo). Burned through £1,200 ($1,480) savings in Bitcoin in 2022, so shelled out $500 for Discord founder’s tier last March. Last June, Sasha pinned a 'ALL-IN GOLD CALL, FED IS DONE HIKING FOREVER' post at 11:17pm Knoxville time; Ollie sold his late grandad’s pocket watch pawn ticket backup stash (worth ~$2,100) and maxed out his mall credit card cash advance for $3,500, dumping all into spot GLD and NUGT that same shift. GLD dropped 8% that week, NUGT 22%, but Sasha blamed 'deep state Fed leaks' and Ollie doubled down with last month’s overtime ($1,200) instead of cutting losses.",
+  "voice_sample": "C’mon y’all—Grandad’s watch was just gathering dust anyway, and Sasha’s got *sources*. That Austin oracle just pinned a 'pre-FOMC pump prep' at 11:02 sharp! I’m skimming the last of my emergency gas card fund ($80) right now to grab a GLD call. 🥃🏴󠁧󠁢󠁳󠁣󠁴󠁿✨",
+  "_seed": "T5-DIE-HARD-KOL-0018",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.116554492036812
+}

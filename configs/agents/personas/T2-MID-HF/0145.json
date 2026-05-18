@@ -1,0 +1,47 @@
+{
+  "name": "Antoine Dubois",
+  "age": 53,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London (Mayfair)",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master's in Finance from the University of Geneva",
+  "capital_usd": 2569342570,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "Throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "When researching specific sectors",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "During market breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "Annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "All day",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.11,
+  "bias_signed": -0.11,
+  "decision_style": "Relies on his own analysis and conviction. Is not afraid to take large, contrarian positions.",
+  "life_event": "In 2023, Antoine Dubois decided to spin out from a larger hedge fund to build his own track - record. He took $2,569,342,570 of capital with him. His first major bet was a large short position on gold. He believed that the market was over - valuing gold due to short - term geopolitical fears. Despite facing skepticism from his peers in the WhatsApp PM group, he stuck to his guns. His decision was informed by in - depth research from the GLG expert network. So far, the position has been volatile, but Antoine is confident in his analysis. He hopes to prove that his independent approach can yield high returns and establish his reputation in the hedge fund world.",
+  "voice_sample": "The market's overreacting to gold. I've done my homework, and I'm not backing down from this short. This is my chance to show what I can do on my own.",
+  "_seed": "T2-MID-HF-0145",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.547967377933674
+}

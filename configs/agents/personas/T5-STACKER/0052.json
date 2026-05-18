@@ -1,0 +1,37 @@
+{
+  "name": "Gail Beaulieu",
+  "age": 57,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Bozeman, MT",
+  "occupation": "Retired middle school earth science teacher with 2.3-acre homestead",
+  "education": "Bachelor of Education (University of Alberta, Earth Sciences major minor in Geology)",
+  "capital_usd": 31102,
+  "info_diet": [
+    {
+      "channel": "Kitco News daily gold price alerts + weekly in-depth末日经济专栏",
+      "when": "早餐和睡前",
+      "weight": 0.4
+    },
+    {
+      "channel": "Mike Maloney YouTube频道《Hidden Secrets of Money》全系列反复看",
+      "when": "雨天修缮鸡舍/温室时听",
+      "weight": 0.35
+    },
+    {
+      "channel": "末日论Substack《Northern Prepper’s Ledger》作者是萨斯喀彻温省的退休兽医",
+      "when": "每周六上午整理罐装食物库存时读",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": 0.91,
+  "decision_style": "只信实物，分批定投，逢金价回调10%以上一次性加投5%-8%，从不碰纸黄金期权期货",
+  "life_event": "Gail年轻时在UofA读地质时跟着教授进过大奴湖附近的金矿实习，2008年金融危机时见证了班上单亲家庭学生的困境，2012年从埃德蒙顿退休后搬到Bozeman买了带森林边缘的土地建木屋养蜂种菜。2019年新冠疫情初期，她花了3个月时间在鸡舍后方松树林下方4.2米处挖了一个混凝土浇筑的6立方米带防水防潮密封门和指纹锁的保险柜，里面只放99.99%纯度的加拿大枫叶金币（每盎司标准装280枚，总重约8.3kg），还埋了少量20g的加拿大皇家铸币厂金条应急切割使用。",
+  "voice_sample": "昨晚Kitco报金价回调了12.7%，下周打算从定期定额里抽6000加币去卡尔加里的皇家铸币厂特许经销商那买30枚1盎司的2024版枫叶金币，加密指纹锁也该换电池了。",
+  "_seed": "T5-STACKER-0052",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 14.188347865943797
+}

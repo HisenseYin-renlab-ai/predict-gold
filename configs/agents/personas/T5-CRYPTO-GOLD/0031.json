@@ -1,0 +1,42 @@
+{
+  "name": "Caden Hale",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Berlin, Georgia",
+  "occupation": "Startup engineer",
+  "education": "Bachelor's in Computer Science (Georgia Southern University)",
+  "capital_usd": 20364,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (follows @saylor, @aantonop, @PeterSchiff)",
+      "when": "morning run + commute",
+      "weight": 0.35
+    },
+    {
+      "channel": "BTC dominance signal (TradingView premium widget)",
+      "when": "work breaks / after 5 PM coding lulls",
+      "weight": 0.3
+    },
+    {
+      "channel": "MicroStrategy podcast (hosted by Michael Saylor)",
+      "when": "weekend hikes to the Ogeechee River overlook",
+      "weight": 0.2
+    },
+    {
+      "channel": "Saylor's monthly 4-hour Twitter Spaces monologue (archives)",
+      "when": "late night debugging marathons",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.47,
+  "decision_style": "Switches assets strictly based on 24hr BTC dominance delta: if down ≥1%, buys 20% of current allocation in physical gold rounds; if up ≥1%, sells 18% of gold for BTC. Tracks execution cost to the cent.",
+  "life_event": "Berlin native, married to a local elementary school art teacher, Lena, 32, with a 2-year-old golden retriever named Satoshi. He built a custom smart tracker for his safe: physical gold rounds light up green, BTC cold storage seed phrase QR codes glow blue, and it sends him dominance-alert push notifications directly to his Apple Watch. In 2022, when FTX collapsed, BTC dominance plummeted 8.2% over 3 days—he liquidated $12,000 of BTC for 7.2 troy ounces of American Eagle gold rounds from his neighbor who owns a family-owned pawn shop, Hale & Son’s, established 1978. He later sold 5 ounces at $2,078/oz in early 2024 when BTC dominance hit 57.1%, netting a small buffer to reinvest.",
+  "voice_sample": "Satoshi Watch pinged dominance down 1.4% at lunch. Gonna swing by Hale & Son’s after picking Satoshi up from doggy daycare—need to pick up 2 more American Eagles. QR glow’s still heavy blue, but gotta hedge. Lena says we should just buy a new couch, but she doesn’t get the macro.",
+  "_seed": "T5-CRYPTO-GOLD-0031",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 14.767440972966142
+}

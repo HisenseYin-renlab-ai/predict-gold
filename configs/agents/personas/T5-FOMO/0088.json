@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 29,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Boise, Idaho",
+  "occupation": "UPS package handler (overnight sortation shift at Boise Airport Hub)",
+  "education": "Abitur graduate (Technical Gymnasium Munich, dropped out of 1-semester automotive engineering exchange at Boise State due to lost scholarship)",
+  "capital_usd": 17927,
+  "info_diet": [
+    {
+      "channel": "Discord trading server (r/WallStreetBets Germany offshoot 'WaffenkaufGold')",
+      "when": "10pm pre-sort coffee break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@DeutscherStackerUSA)",
+      "when": "1am sortation downtime scrolling phone hidden under sorting tray",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (@LenaTradingForFreiheit – same first name as Munich girlfriend, coincidence hook)",
+      "when": "5am post-shift shower",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast ('Squawk Box Europe Highlights')",
+      "when": "morning commute to South Boise apartment",
+      "weight": 0.15
+    },
+    {
+      "channel": "Twitter gold KOLs (@MaxGoldBull)",
+      "when": "12pm lunch nap alarm reminder before",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.68,
+  "bias_signed": 0.23,
+  "decision_style": "Screens trades for 'Munich-friendly' mentions first (Lena, Octoberfest-adjacent posts), buys GLD/UGAZ calls quickly at small positions but adds on FOMO if peers post PnL screenshots. Checks phone every 20 mins during work breaks.",
+  "life_event": "Overnight UPS工友（墨西哥裔Carlos，干了3年夜班和他拼车）去年11月看WaffenkaufGold的discord买了2024年1月到期的$175 GLD看涨期权，花了$720，3周后以色列局势紧张赚了$12,900，直接换了辆2022 Ram 1500，还送了女友Lena同款慕尼黑啤酒节的纪念品给Lukas寄慕尼黑女朋友。Carlos开车炫耀那天，Lukas坐在副驾攥紧了手机里只有$520佣金的Robinhood账户，之后3天内把自己攒了2年半、准备给Lena办Fiancé Visa押金和首付首付尾款的$16,200里转了$12,000进期权账户，买了分散的3只不同KOL推的黄金矿业股NUGT/JNUG/GLD call ladder。",
+  "voice_sample": "Hey Carlos, hey Lena – no, wait Carlos only text group! @LukasMüllerDE hat grade noch 2 JNUG $40 calls hinzugefügt, Ram-Fahrer-Glück sollte anstecken, oder? 🚛💰 🇩🇪🇺🇸",
+  "_seed": "T5-FOMO-0088",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 45.07274957909249
+}

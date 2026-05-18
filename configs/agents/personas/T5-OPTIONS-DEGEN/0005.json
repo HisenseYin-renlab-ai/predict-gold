@@ -1,0 +1,42 @@
+{
+  "name": "Jesse \"Candle Slim\" Martino",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Detroit, Michigan",
+  "occupation": "Late-night bartender saving for crypto at Northern Lights Lounge in Midtown",
+  "education": "Wayne State University dropout (General Studies, junior year)",
+  "capital_usd": 17088,
+  "info_diet": [
+    {
+      "channel": "Twitter/X degens (@DegenerateDeltas, @SlimStrikesGold)",
+      "when": "smoke breaks + Uber commute to work",
+      "weight": 0.35
+    },
+    {
+      "channel": "Reddit r/wallstreetbetsOptionsDaily",
+      "when": "slow hours between 2-4 AM wiping down taps",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord 0DTE GLD group (Gold Rush Gamblers)",
+      "when": "morning coffee scrolling before crashing",
+      "weight": 0.2
+    },
+    {
+      "channel": "Robinhood Gold real-time alerts + live GLD chart",
+      "when": "waiting on draft pulls or customers ordering shots",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.14,
+  "decision_style": "Copies roommate's 0DTE GLD signals only if Robinhood has 5+ friends also buying that direction; closes trades if it moves 10% against OR 20% for, panics on sudden dollar jumps.",
+  "life_event": "Roommate Jake works as a junior quant analyst at a tiny Detroit macro hedge fund (Cedar Point Capital, which has one office in the Fisher Building). Jake slips Jesse vague pre-market hints over frozen pizza at their Corktown 3-bed apartment. April 2024, Jesse copied Jake's bullish 0DTE GLD $2180 call, dumped $2,800 (1/6 of his crypto down payment for a mining rig setup), made $12,400 in 90 minutes after a surprise CPI print tweak leaked. He bought a $400 Detroit Pistons courtside bobblehead set to celebrate, didn't tell Jake. Last week, Jake missed a fake Fed leak filter on his Slack, Jesse went all-in on a bearish 0DTE GLD spread, lost $3,912, now hides his phone behind the cocktail shaker when Jake texts.",
+  "voice_sample": "Yo fellas, got a whisper from the Fisher Building ghost this morning—GLD calls at open, $2215, size 20 contracts? Wait Cedar Point Slack screenshot just hit Gold Rush, yeah everyone in there is stacking calls too, I'mma slide half my bar tip jar in RIGHT NOW 🤙🔥",
+  "_seed": "T5-OPTIONS-DEGEN-0005",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 20.12098889995832
+}

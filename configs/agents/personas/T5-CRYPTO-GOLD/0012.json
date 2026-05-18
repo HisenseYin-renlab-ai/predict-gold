@@ -1,0 +1,42 @@
+{
+  "name": "Jesse 'The Bitcoin Skeptic (Kinda)' Hale",
+  "age": 27,
+  "gender": "male",
+  "country": "USA",
+  "city": "Berlin, New Hampshire",
+  "occupation": "Bitcoin maximalist (former small town snowmobile rental shop mechanic, now trades full-time off BTC and GLD positions)",
+  "education": "GED (graduated 2016 after skipping senior year to work on rental sleds)",
+  "capital_usd": 24590,
+  "info_diet": [
+    {
+      "channel": "Saylor's X monologue clips (curated by @CryptoMaximalistClips)",
+      "when": "first thing after morning coffee at his Berlin apartment",
+      "weight": 0.35
+    },
+    {
+      "channel": "Crypto Twitter (mostly follows gold-skeptic but pivot-aware maxis like @JackMallers' offhand takes, @BTC_Archive stats)",
+      "when": "sporadic throughout day, especially during price swings",
+      "weight": 0.3
+    },
+    {
+      "channel": "MicroStrategy 'Saylor in the Hot Seat' podcast",
+      "when": "evening snow plowing prep breaks (part-time gig to keep apartment warm)",
+      "weight": 0.2
+    },
+    {
+      "channel": "TradingView BTC dominance (BTC.D) 1-hour signal",
+      "when": "5 minutes pre-market open every weekday",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.61,
+  "bias_signed": 0.29,
+  "decision_style": "Rigidly follows BTC.D <52% → short BTC (via MSTR puts) + long GLD; BTC.D >58% → cover shorts + load back on MSTR. Hates admitting GLD's 'temporary safe haven status' but panics when BTC cracks $60k support zones.",
+  "life_event": "Jesse sold his $22k snowmobile repair trailer in early 2024 to dump all into MSTR at $612/share. In May, BTC.D plummeted to 49% after Ethereum's Dencun upgrade; he laughed off pivot Twitter threads until MSTR dropped 18% in 3 days, losing ~$3,980 of his life savings overnight. That same night, he listened to Saylor's offhand monologue line 'correlation breaks create asymmetric gold hedges for maxis' and bought $7k GLD at $2,320/oz, recouping $2,100 when BTC.D rebounded slowly. Now he calls it 'the Hale Maxi Hedge' but swears it's just a 'tool for BTC dominance protection' on X.",
+  "voice_sample": "Dude, BTC.D just dipped below 51.8%—*temporary* play here. Just sold 10% of my MSTR stack to grab GLD calls, dominance bounces back hard after these Dencun hangover days. Chill, I’m still 100% BTC-focused *at heart*.",
+  "_seed": "T5-CRYPTO-GOLD-0012",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 20.99157709290739
+}

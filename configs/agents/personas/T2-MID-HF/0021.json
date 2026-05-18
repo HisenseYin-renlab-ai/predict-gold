@@ -1,0 +1,47 @@
+{
+  "name": "Jason Thompson",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Hong Kong",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 640961142,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily morning check",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch breaks",
+      "weight": 0.15
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "end of day analysis",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.18,
+  "bias_signed": -0.05,
+  "decision_style": "Relies on his own market analysis and conviction. Is not afraid to take large positions based on his views, even if it goes against the market consensus.",
+  "life_event": "In 2023, Jason's gold - leaning fund had a rough year. The market conditions were unfavorable, and the fund suffered significant losses, with a decline of approximately $50 million. His colleagues at the fund were skeptical about his strategies. As the start of 2024 arrived, Jason knew he had to turn things around. He believes that gold is undervalued and has increased the fund's exposure to gold - related assets. He's attending more industry conferences like Sohn to gain new insights. His wife, Emily, is worried about the pressure he's under, but Jason is determined to make up for last year's losses and meet the fund's targets this year.",
+  "voice_sample": "I know 2023 was a disaster, but I've got my eyes on the prize. Gold is where it's at, and I'm going all - in to make this fund profitable again.",
+  "_seed": "T2-MID-HF-0021",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.485176515066996
+}

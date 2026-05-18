@@ -1,0 +1,42 @@
+{
+  "name": "Mavis Hargreaves",
+  "age": 66,
+  "gender": "female",
+  "country": "UK",
+  "city": "Wyoming",
+  "occupation": "Survivalist YouTube channel owner (now moved to Rumble/Odysee) + small off-grid allotment produce seller",
+  "education": "GCSEs (Maths, English, Home Economics, Woodwork) + 1980s local Women's Institute foraging certification",
+  "capital_usd": 85432,
+  "info_diet": [
+    {
+      "channel": "Fellow Rumble/Odysee conspiracy accounts (@GoldBugGarethUK, @TheRealOffGridWitch)",
+      "when": "evening wind-down by allotment shed log burner",
+      "weight": 0.4
+    },
+    {
+      "channel": "Alternative media (UK Column Live, PressTV Finance segment on Fridays)",
+      "when": "breakfast listening on portable shortwave",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram channels (British Preppers United, Fiat Death Watch UK)",
+      "when": "allotment watering breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Fellow allotment prepper neighbours (Barry, retired RAF meteorologist, shares monthly WhatsApp gold price snippets he scrapes)",
+      "when": "shed swap meets",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.82,
+  "decision_style": "Only buys physical gold sovereigns from a local bullion dealer in Herefordshire (refuses online purchases, believes debit/credit cards are tracked to seize assets). Views each price dip as 'the last chance before fiat collapses completely' and sells nothing, adding to a hidden safe in her allotment shed's root cellar.",
+  "life_event": "Mavis ran a 127k-subscriber YouTube channel 'Mavis’ Allotment & Armageddon Prep' from 2018 to 2023, when YouTube banned her after she posted a video titled '£50 Sovereigns: Your Only Ticket Through the 2024 NATO Food Shortage Riots' in November 2023. Two weeks later, she moved all content to Rumble (now 41k subs) and Odysee (22k subs). In January 2024, she spent £12,000 GBP (~$15,200 USD) of her late husband Arthur’s RAF pension lump sum remainder buying sovereigns after British Preppers United Telegram leaked a 'confidential DEFRA draft' predicting 30% grain shortages. That same week, she taught her 17-year-old granddaughter Lila how to check sovereigns for counterfeits with a magnifying glass and a digital scale.",
+  "voice_sample": "Alright my lovelies, Rumble/Odysee only now, no more Big Tech censorship. DEFRA draft’s still floating about, Barry says his RAF mates heard the same whispers. Just picked up 8 sovereigns from Harry’s in Hereford, root cellar’s getting tight but we don’t stop — fiat’s on borrowed time, mark my words.",
+  "_seed": "T4-CONSPIRACY-0017",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 32.06453309801873
+}

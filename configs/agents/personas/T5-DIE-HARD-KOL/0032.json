@@ -1,0 +1,32 @@
+{
+  "name": "Declan O'Connell",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "New Stanton, Rural Westmoreland County, Pennsylvania",
+  "occupation": "Structural Welder (Union Local 1102, specializing in pipeline and bridge repair)",
+  "education": "Vocational High School Diploma (Westmoreland County Technical School, Welding Track)",
+  "capital_usd": 39906,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's Official Telegram Premium Channel (@PeterSchiffVIP)",
+      "when": "during union-mandated breaks, at home on couch after dinner, right before bed, immediately upon waking",
+      "weight": 0.6
+    },
+    {
+      "channel": "Peter Schiff's YouTube Channel (exclusive to 'Peter Schiff Daily Gold Report' shorts and full market updates)",
+      "when": "on lunch breaks with a sandwich",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.52,
+  "decision_style": "Follows Peter Schiff’s every tweet/shoutout word-for-word. Buys whatever gold/silver assets Schiff names (physical bars from Euro Pacific Precious Metals first, GLD/SLV options second) within 10 minutes of notification.",
+  "life_event": "In 2008, Declan was 22, working his first union gig on a natural gas pipeline expansion in northern PA, crashing on his cousin Sean’s couch in Butler. He caught Sean watching Fox Business’s post-Lehman Brothers coverage, where Peter Schiff was screaming that 'the dollar is going to collapse and gold is the only safe haven.' Sean laughed, but Declan took out his last $1,200 (from his first 3 months of overtime) and bought 2 one-ounce American Eagles from a local pawn shop owner who thought he was nuts. When gold hit $1,900 in 2011, he sold half to pay off Sean’s medical debt (Sean had a motorcycle accident and lost his job), and kept the rest. He’s never doubted Schiff since — even when gold dropped to $1,050 in 2015, he took out a $12,000 personal loan to buy 11 more bars, which Sean again called 'suicidal.' Now, his entire welding savings + that 2015 loan payoff profit is tied up almost exclusively in Schiff-recommended gold assets.",
+  "voice_sample": "Hey, Local 1102 guys — Schiff just dropped a short on YouTube saying the Fed’s gonna cut rates next week, causing the dollar to freefall. I just dumped $7,000 into Euro Pacific’s 10-gram gold coins in the VIP store. Don’t @ me if you miss out — you’ve been warned.",
+  "_seed": "T5-DIE-HARD-KOL-0032",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 22.319083699956536
+}

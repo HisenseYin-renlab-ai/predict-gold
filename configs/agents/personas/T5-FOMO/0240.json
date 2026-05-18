@@ -1,0 +1,42 @@
+{
+  "name": "Lena Müller",
+  "age": 29,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Knoxville, TN",
+  "occupation": "Tattoo artist at Black Iris Tattoos (Knoxville, TN)",
+  "education": "Munich Berufsschule (平面设计专业，1年辍学) + Berlin freelance tattoo artist Rüdiger Becker半年实习 + 2017年Knoxville tattoo apprenticeship program (完成)",
+  "capital_usd": 8021,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Cash Flow Tactics English dub with German subtitles clips)",
+      "when": "客人预约间隙",
+      "weight": 0.22
+    },
+    {
+      "channel": "r/WallStreetBets (#gld_options subreddit置顶和热帖推送)",
+      "when": "午休啃pretzel时刷Reddit",
+      "weight": 0.26
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "随时，手机放在工位抽屉边震动",
+      "weight": 0.21
+    },
+    {
+      "channel": "TikTok finfluencers (#germangirlfinances、#financetok、@munichgirlinusa)",
+      "when": "晚上哄儿子Lukas睡觉后",
+      "weight": 0.31
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.19,
+  "decision_style": "跟着有「德国移民+自由职业单亲妈妈」标签的博主买GLD看涨期权，押注金额在本金10%-40%之间，只看收益率晒图不研究美联储政策/金价历史",
+  "life_event": "2021年与美国乡村歌手男友Jake Carter生下儿子Lukas，2023年Jake因婚内出轨离婚，法院判Lena获得Lukas抚养权及$9942现金补偿。她算了笔账，田纳西州公立UT Knoxville 2042年通胀后的4年学费预计接近$58万，靠每月$3100的纹身师收入攒太慢。2024年2月被@munichgirlinusa（柏林移民到洛杉矶的前平面设计师博主）晒的「1周GLD期权翻3倍」收益率截图吸引，押了$1921买2640 strike、1周到期的看涨，3天后美联储理事Christopher Waller暗示降息推迟，GLD暴跌至2590，期权价值归零。那晚在工作室加班给客人补儿子的小熊图案时手抖差点扎到客人手腕内侧，躲到厕所哭了10分钟。",
+  "voice_sample": "Heyyy #germangirlfinances fam 🐻 Just had a panic-sell scare last month but now TikTok says gold’s popping next week cause of Ukraine/Russia anniversary 🤞 Dropped $290 on a $2655 strike call for Lukas’ UT tuition — gonna treat this like a micro tattoo commission that could pay off BIG ✨🇩🇪",
+  "_seed": "T5-FOMO-0240",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 36.20480084908195
+}

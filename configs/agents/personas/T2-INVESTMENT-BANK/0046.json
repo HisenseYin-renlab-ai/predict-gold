@@ -1,0 +1,42 @@
+{
+  "name": "Jason Wong",
+  "age": 52,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Hong Kong",
+  "occupation": "MS commodities desk head",
+  "education": "Master's degree in Finance from the University of Hong Kong",
+  "capital_usd": 651207552,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "during work hours",
+      "weight": 0.25
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during work breaks",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.26,
+  "bias_signed": -0.15,
+  "decision_style": "Calm and focused on earning spreads. Makes decisions based on in - depth market analysis and client flow information.",
+  "life_event": "Jason Wong was recently hired as the MS commodities desk head. In 2024, he joined the team and is now building his trading book from scratch. He has been closely monitoring the market using Reuters Eikon and Bloomberg Terminal. His initial investment of $50 million in gold futures has been met with some challenges as the market has been volatile. His clients have different risk appetites, and he's using Salesforce client flow info to understand their needs better. He also chats with sell - side analysts to get insights. Despite the challenges, he remains calm and is determined to build a profitable book.",
+  "voice_sample": "The flow in the market is a bit choppy today. Our inventory of gold is at a decent level. I'm watching the bid/ask spread closely to make some good trades and earn that spread.",
+  "_seed": "T2-INVESTMENT-BANK-0046",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.882199465064332
+}

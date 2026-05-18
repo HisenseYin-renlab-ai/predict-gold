@@ -1,0 +1,32 @@
+{
+  "name": "Gordon MacLeod",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Point Roberts, Washington (U.S. border enclave, grocery/beer runs to Tsawwassen daily)",
+  "occupation": "Auto repair shop owner (Gord’s Rust Bucket Revival, sole employee, works on mostly pickup trucks for local commuters and commercial fishermen’s tenders)",
+  "education": "High school grad (Delta Secondary, BC, Canada)",
+  "capital_usd": 25872,
+  "info_diet": [
+    {
+      "channel": "YouTube channel \"The Gold Oracle by Jax Harlow\"",
+      "when": "first 45 mins of every morning opening the shop (no phone otherwise)",
+      "weight": 0.72
+    },
+    {
+      "channel": "The Gold Oracle Telegram inner circle (paid $500/yr, auto-renewal locked in)",
+      "when": "every notification ping (wearable Galaxy Watch 4 set to loud vibration + chime)",
+      "weight": 0.28
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.81,
+  "decision_style": "偶像一发Telegram \"CODE RED BULL\" 或 YouTube thumb带\"MUST BUY NOW BEFORE MIDNIGHT\" 标签就立刻转钱买实物迷你金条或期货合约（微型GC），从不看图表或其他新闻，偶像说止损就是\"怂\"",
+  "life_event": "2023年11月，Jax Harlow在inner circle喊2024年1月前黄金破$2400，CODE RED BULL，他立刻拿出攒了两年准备换Ford F-250 6.7L柴油皮卡的首付$18,000买了GC迷你合约，2024年1月回调到$2020爆仓亏了$17,200，差点连房租都交不起，最后从Tsawwassen的老母亲玛格丽特（Margaret）借了$8,000救急，但第二天就又续费了$500/年的Telegram，还把车库墙上F-250海报换成了Jax的打印头像",
+  "voice_sample": "Eh, hold on—watcha saying ‘bout gold dip? That’s just fake news shakeout! Jax just pinged CODE BLUE CALF, dip’s a discount! Transferring $1,200 right now to buy that little maple leaf mint bar from BullionMax Vancouver. Margaret’s loan’s fine, she knows Jax don’t miss big moves!",
+  "_seed": "T5-DIE-HARD-KOL-0054",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.045608337037265
+}

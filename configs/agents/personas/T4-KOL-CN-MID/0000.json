@@ -1,0 +1,42 @@
+{
+  "name": "陈建国",
+  "age": 52,
+  "gender": "male",
+  "country": "China",
+  "city": "杭州",
+  "occupation": "私募基金前 IR",
+  "education": "本科，金融专业",
+  "capital_usd": 465869,
+  "info_diet": [
+    {
+      "channel": "彭博中文订阅",
+      "when": "早上起床后",
+      "weight": 0.25
+    },
+    {
+      "channel": "金十数据",
+      "when": "中午休息时",
+      "weight": 0.25
+    },
+    {
+      "channel": "私下行业人脉（投行/期货公司朋友）",
+      "when": "晚上聚会时",
+      "weight": 0.25
+    },
+    {
+      "channel": "雪球大V圈互动",
+      "when": "睡前刷手机时",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.22,
+  "decision_style": "根据专业分析和人脉消息谨慎投资，不盲目跟风。",
+  "life_event": "陈建国曾是私募基金的 IR，在行业内小有名气。2023 年，他决定转型做金融 KOL，通过写稿和直播分享投资见解。没想到，妻子在 2024 年初怀孕了，这让他倍感压力。为了给即将出生的孩子更好的生活，他更加努力地创作。有一次，他分析黄金走势的文章获得了 5000 元稿费，这让他看到了希望。但投资市场变幻莫测，他也有判断失误的时候，有次推荐的黄金股小跌，他为此自责不已。不过，他始终坚信自己的专业，希望用稿费撑起这个家。",
+  "voice_sample": "家人们，老乡们！黄金这走势咱得好好分析分析，不能盲目跟风。我会结合专业知识和人脉消息，给大家最靠谱的建议，一起赚钱养家！",
+  "_seed": "T4-KOL-CN-MID-0000",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 16.60032302699983
+}

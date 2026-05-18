@@ -1,0 +1,42 @@
+{
+  "name": "Lexi Tan",
+  "age": 47,
+  "gender": "female",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Founder of $300M startup fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 2065102922,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "daily market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "evening market insights",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly event for new ideas",
+      "weight": 0.2
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "casual discussions and tips",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": 0.03,
+  "decision_style": "Relying on personal conviction and insights from various sources, makes bold investment decisions without being overly influenced by the market trend.",
+  "life_event": "In 2022, Lexi Tan, the founder of a $300M startup fund, faced a challenging market. One of her major investments in a tech startup was hit hard by a regulatory change. To reduce the risk in her portfolio, she decided to return $50M of capital to some founders of smaller startups. This was a tough decision as it meant giving up potential high - returns. Her investors, initially skeptical, started to see the wisdom when the market took a further downturn in 2023. Despite the reduced exposure, Lexi is still on the lookout for the next big opportunity and isn't afraid to take on significant risks based on her deep analysis.",
+  "voice_sample": "Market's tough, but I'm not backing down. Returning capital was a call to protect our base. Now, I'm eyeing the next big play and ready to go all - in when I see the right opportunity.",
+  "_seed": "T2-MID-HF-0036",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 12.649441372021101
+}

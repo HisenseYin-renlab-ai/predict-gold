@@ -1,0 +1,32 @@
+{
+  "name": "陈鸿图",
+  "age": 36,
+  "gender": "male",
+  "country": "China",
+  "city": "Singapore, Bedok Reservoir 587座",
+  "occupation": "巴刹鱼档（Bedok Central Market #12-23）夜间巴淡岛发货盘存员（day job）+ COMEX/ICE夜盘期货兼职日内赌徒",
+  "education": "福建泉州石狮市华侨职业中专水产养殖专业（辍学半年）",
+  "capital_usd": 99878,
+  "info_diet": [
+    {
+      "channel": "Telegram 闽南敢死队狮城分舵期货夜班车",
+      "when": "巴淡岛货柜发船间隙（新加坡22:00-次日4:00）",
+      "weight": 0.5
+    },
+    {
+      "channel": "TradingView 自定义ICE原棉/COMEX黄金跌破MA20+RSI超买75的组合空单警报",
+      "when": "设置震动后必看",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.21,
+  "bias_signed": -0.23,
+  "decision_style": "只做空，10-15倍杠杆，触发自定义警报秒进，浮盈超过3个点必先平半仓锁利，剩下的硬扛到止损或反向触发再割；近两个月已经三次小爆半仓后补满99k左右的整数边缘",
+  "life_event": "2021年，34岁的鸿图跟着楼下卖蚵仔煎的泉州表哥阿彪，在同一个敢死队群，看到群里‘美棉顶破1.2美元历史新高就崩’的截图，不听表哥劝反手12倍杠杆开了3.86万美元的ICE原棉空单（含自己攒的结婚聘礼剩余+向晋江岳父借的2万新元≈当时1.48万美元），3天后美棉冲到1.29美元爆仓只剩700多美元，老婆林小惠带5岁女儿回晋江娘家住了3个月。之后鸿图白天晚上连轴在巴刹干发货盘存攒了两年零四个月，刚好差122美元凑10万整数。",
+  "voice_sample": "（叼着软白沙蹲在巴刹垃圾桶边看手机TradingView震动，用闽南腔普通话快速打字）MA20破了破了！14倍空COMEX黄金2手！表哥上次劝我锁半仓，这次我锁一手！上次亏怕归怕，但做空才踏实，大不了再补巴刹三个月加班费！",
+  "_seed": "T5-FUTURES-GAMBLE-0006",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 31.68424520199187
+}

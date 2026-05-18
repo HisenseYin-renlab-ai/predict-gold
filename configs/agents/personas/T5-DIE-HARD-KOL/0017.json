@@ -1,0 +1,32 @@
+{
+  "name": "Davey \"OzDollarSchiff\" MacLennan",
+  "age": 44,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Alice Springs, Northern Territory (expat from Calgary, Alberta)",
+  "occupation": "Outback road train fuel tanker driver (remote operator, 3-on/3-off)",
+  "education": "Southern Alberta Institute of Technology (SAIT) Heavy Equipment Operator dropout (switched to CDL trucking mid-term)",
+  "capital_usd": 34921,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's YouTube channel (only Gold & Economic Collapse clips)",
+      "when": "30min pre-shift coffee prep + 2hr road train checkpoint downtime",
+      "weight": 0.55
+    },
+    {
+      "channel": "Peter Schiff Telegram Community (Gold Stacker VIP)",
+      "when": "all downtime notifications on phone (custom red alert tone for Peter posts)",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.43,
+  "decision_style": "偶像 Peter Schiff 发任何带 \"gold at fire sale\" 或 \"USD toast\" 标签的推/Telegram 10分钟内必用 15-20% 可用资金买 GLD、实物 Perth Mint 金条迷你装现货或 GDXJ 期权；从不看图表、财报或其他财经内容；把反对意见的群友直接拉黑；把老婆偷偷存的部分 AUD 应急款也换成了 Perth Mint 迷你装，藏在油罐车副驾储物箱铁盒里。",
+  "life_event": "2008 年在 Calgary 开短途垃圾车时，YouTube 算法推了 Schiff 骂美联储救市的视频，看完当晚就把准备交首付的 2000 CAD（约 1400 USD）买了现货白银，后来涨了 3 倍，从此成了死忠。2022 年为了赚更高的加班费转去 Alice Springs 开远程路 train，老婆 Marie 留在 Calgary 带 12 岁的儿子 Liam 和 9 岁的女儿 Chloe。今年 7 月 Schiff 在 Telegram 发 \"Fed pivot will detonate USD, GDXJ $45 by Q4\"，他把攒了 2 年的油罐车奖金+老婆没发现的 3500 CAD 应急款，总共 3210 USD 买了 1000 份行权价 38 的 GDXJ 12月看涨期权，8月初现在只剩 420 USD，不敢告诉老婆，还每天刷 Schiff 频道等 \"美联储秘密放水\" 的消息。",
+  "voice_sample": "Oi, Marie, don't nag me about the credit card bill, wait till Q4 when Schiff's right again and we can buy a bloody big house in Banff! Perth Mint's got my back in the副驾 anyway. 🦘⛏️",
+  "_seed": "T5-DIE-HARD-KOL-0017",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.53116183297243
+}

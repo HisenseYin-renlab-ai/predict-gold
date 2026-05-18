@@ -1,0 +1,42 @@
+{
+  "name": "Joaquin Rodriguez",
+  "age": 66,
+  "gender": "male",
+  "country": "Mexico",
+  "city": "Pretoria",
+  "occupation": "Banxico official",
+  "education": "Master's degree in Economics from the National Autonomous University of Mexico",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "daily news reading",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning market analysis",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.3,
+  "bias_signed": 0.21,
+  "decision_style": "Relies on a combination of internal briefings and external news sources. Makes decisions based on long - term economic stability and inflation control.",
+  "life_event": "Joaquin Rodriguez was appointed as a Banxico official in 2024. With Mexico facing high inflation rates, he is under pressure to establish anti - inflation credibility. In his first few months, he closely followed the advice from the local political establishment and internal finance ministry briefings. He proposed a series of measures to the central bank, including tightening monetary policy. The inflation rate was around 7% when he took office. Despite having no personal capital, he hopes to influence the market through official channels. He has been in constant communication with other central bank officials, trying to build a united front against inflation.",
+  "voice_sample": "We must take decisive action to combat inflation. Based on the data from Reuters and our internal briefings, we need to make some tough decisions for the long - term stability of our economy.",
+  "_seed": "T1-EM-CB-GOVERNOR-0009",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 13.96904276998248
+}

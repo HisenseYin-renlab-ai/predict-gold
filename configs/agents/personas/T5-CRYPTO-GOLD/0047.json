@@ -1,0 +1,32 @@
+{
+  "name": "Lena Anna Müller",
+  "age": 32,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Berlin, Kreuzberg",
+  "occupation": "Freelance DeFi yield optimizer (Kreuzberg Techhub WeWork常驻)",
+  "education": "TU Berlin Computer Science Blockchain Track 本硕（2019年毕业）",
+  "capital_usd": 44881,
+  "info_diet": [
+    {
+      "channel": "TradingView自定义BTC dominance实时预警脚本",
+      "when": "Kreuzberg WeWork早上9点浓缩咖啡时段",
+      "weight": 0.6
+    },
+    {
+      "channel": "Substack订阅「MicroStrategy Daily」每日语音摘要（机翻德语字幕辅助）",
+      "when": "晚上Neukölln改造集装箱工作室写LP套利脚本间歇",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.04,
+  "decision_style": "严格遵循TradingView设定的BTC dominance阈值（>52%全转BTC LP/现货，<49%全转Vaultoro实物金/PGLD），偶尔会因Saylor的「金恐龙论」反调微调小部分仓位做对冲观察",
+  "life_event": "Lena 2017年大三时，从TU Berlin食堂兼职洗碗攒了€3,200（当时≈$3,800），均价$7,600购入BTC。2021年11月6日，正调试Uniswap V3 ETH-USDT流动性挖矿脚本的她，偶然刷到Saylor接受CNBC采访称「黄金是数字时代的活化石」，突然触发跨界反焦虑直觉，在$64,200精准清仓，净赚≈$192,000。她将70%利润存入Vaultoro购买存放在瑞士Zug保险库的Au999.9实物金，30%投资链上PGLD（Polygon链锚定实物金的DeFi代币）和Xetra-GOLD的GLD-EUR ETN做日内波动对冲，目前总资金精准控制在$44,881。",
+  "voice_sample": "Guten Morgen Kreuzberg squad 👋 Just checked my dominance alert—BTC touched 51.7% this AM, super close to my sell PGLD trigger. Let’s wait for Saylor’s spicy dinosaur take tonight to confirm 🦕💸",
+  "_seed": "T5-CRYPTO-GOLD-0047",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 27.437492424971424
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Dimitrios Konstantopoulos",
+  "age": 57,
+  "gender": "male",
+  "country": "Greece",
+  "city": "Madrid",
+  "occupation": "ECB Executive Board member",
+  "education": "PhD in Economics from Athens University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "evening review",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.18,
+  "decision_style": "Makes decisions based on in - depth economic analysis and historical inflation data. Resistant to market trends without solid evidence.",
+  "life_event": "Dimitrios belongs to the Bundesbank faction and is extremely vigilant about inflation, haunted by the shadow of the Weimar Republic. In 2010, during the European debt crisis, he witnessed Greece's economic collapse due to inflation - related issues. He firmly believes that keeping inflation in check is crucial for economic stability. In 2015, when the ECB proposed a large - scale quantitative easing program, he was one of the dissenters, arguing that it could lead to long - term inflationary pressures. His colleagues often find him overly cautious, but he stands by his beliefs, even if it means going against the majority.",
+  "voice_sample": "We cannot afford to ignore the lessons of history. Inflation is like a wildfire; once it spreads, it's very hard to control. We need to take a firm stance now to prevent another Weimar - like situation.",
+  "_seed": "T1-ECB-MEMBER-0000",
+  "_tier": 1,
+  "_subtype": "European Central Bank Governing Council",
+  "_elapsed_s": 14.32460454700049
+}

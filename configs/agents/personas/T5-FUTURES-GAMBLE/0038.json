@@ -1,0 +1,42 @@
+{
+  "name": "Koh Wei-Lin (Liam Koh)",
+  "age": 27,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Chicago, Illinois",
+  "occupation": "Part-time CBOT-located coffee futures scalp scalper + full-time Starbucks Reserve Roastery Chicago品鉴师/储备豆烘培助理",
+  "education": "Nanyang Technological University (NTU) Computer Science Year 2 dropout",
+  "capital_usd": 92547,
+  "info_diet": [
+    {
+      "channel": "Trader Dante YouTube Shorts (纯1分钟以内头肩顶+双顶形态期货入场)",
+      "when": "烘焙间隙摸鱼1分钟",
+      "weight": 0.35
+    },
+    {
+      "channel": "TradingView自定义30-100倍杠杆CBOT咖啡/黄金/原油楔形/旗形突破空头专属alerts",
+      "when": "全时段震动式手环推送",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram亚洲老虎 scalper SG-Chi群（日均消息1200+，只看形态截图和点位提示）",
+      "when": "下班地铁/睡前翻10分钟精华",
+      "weight": 0.15
+    },
+    {
+      "channel": "Nick Santiago每日早间CBOT夜盘TA复盘YouTube长视频（只看15分钟形态总结）",
+      "when": "早班地铁去星巴克",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.3,
+  "bias_signed": -0.2,
+  "decision_style": "纯看TradingView和油管TA短频形态入场，30-100倍杠杆 scalp scalper，单次持仓5分钟-3小时，止损严格设为入场点位±1.5%，止盈灵活看0.8%-5%",
+  "life_event": "Liam2021年从新加坡带NTU计算机奖学金剩下的$7,800来芝加哥，为了近距离“感受市场心跳声”当储备咖啡师。同年9月开始兼职CBOT期货scalp，2022年1月第一次爆咖啡期货100倍杠杆，剩$123；3月借了新加坡妈妈$5,000再战，6月爆原油100倍，剩$27；7月舅舅赞助$10,000，严格设1.5%止损后开始盈利，到2024年6月累积到$92,547。他从来不听美联储利率决议、咖啡供需报告，只看图表画线，口头禅是“K线不会骗人，新闻是韭菜肥料”。",
+  "voice_sample": "手环刚才震了！CBOT黄金1小时线头肩顶颈线破了，挂90倍空单$2392入场，止损$2427，止盈$2375，这次绝对稳。",
+  "_seed": "T5-FUTURES-GAMBLE-0038",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 23.625620751059614
+}

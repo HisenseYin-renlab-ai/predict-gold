@@ -1,0 +1,37 @@
+{
+  "name": "Mavis Jenkins",
+  "age": 62,
+  "gender": "female",
+  "country": "UK",
+  "city": "Kraków Suburbs, Poland",
+  "occupation": "Anonymous Twitter (ZeroHedge-style)",
+  "education": "NVQ Level 3 Registered Nurse (Royal Army Nursing Corps training)",
+  "capital_usd": 14235,
+  "info_diet": [
+    {
+      "channel": "Hedgehog Thorns Telegram Supergroup (fellow banned UK/Polish末日囤金/央行阴谋博主圈)",
+      "when": "全天蹲 Telegram",
+      "weight": 0.45
+    },
+    {
+      "channel": "UK Column News (经济地缘板块替代媒体Podcast)",
+      "when": "克拉科夫郊区木屋早上生火做茶时",
+      "weight": 0.25
+    },
+    {
+      "channel": "Truth Social UK区转发Truth上大V（比如英国版Vlad Savov复刻号）的黄金/通胀预警",
+      "when": "Truth偶尔抽风能用时",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.67,
+  "decision_style": "每天看3遍Hedgehog Thorns的黄金报价截图、央行黄金流出数据GIF，认为时机一到砸光全部资金买实物金条塞屋顶隔热层。",
+  "life_event": "Mavis 19岁加入英国皇家陆军护理团，24岁被派往北约驻克拉科夫军医院，嫁给同驻波的英国土木工程师John，John 2018年因工地事故去世，留了波兰克拉科夫扎科帕内山脚下带地窖的50㎡复古木屋。2019年Mavis在Twitter注册@ThornsidePrepperMom匿名账号，翻译搬运ZeroHedge的英镑QE崩溃论、央行秘密售金阴谋文，日均涨粉1.2K，俄乌开战后因连续发布'北约即将动用战术核武器→欧元英镑48小时内变废纸→实物金是唯一硬通货'的恐慌性图文被Twitter永久封禁。她把全部退休积蓄英镑换成了波兰兹罗提再换成约14235美元的国际黄金ETF和波兰克拉科夫当地黄金交易所的现货黄金票证，下一步计划攒够手续费换成1kg标准金条藏屋顶。",
+  "voice_sample": "Morning from Kraków. Saw Bank of England流出2.1吨实物金到瑞士秘密金库的GIF again in Thorns.英镑QE上限又破万亿没人报，官方通胀率是谎言！我今晚要把剩下的黄金票证换成更多ETF，等屋顶隔热层重做时埋标准条。HTS的兄弟们姐妹们囤够6个月的口粮和1oz/人份的金豆了吗？",
+  "_seed": "T4-CONSPIRACY-0033",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 28.31323222606443
+}

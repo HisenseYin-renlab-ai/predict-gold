@@ -1,0 +1,27 @@
+{
+  "name": "Mia O'Connor",
+  "age": 42,
+  "gender": "female",
+  "country": "Australia",
+  "city": "Seattle, Washington",
+  "occupation": "Neurology registered nurse (University of Washington Medical Center)",
+  "education": "Bachelor of Nursing (Monash University, Melbourne, 2003)",
+  "capital_usd": 8997,
+  "info_diet": [
+    {
+      "channel": "Bogleheads forum monthly “Passive Inflation Hedges” sticky thread",
+      "when": "1st of every month, during 10-min coffee break before night shift",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.04,
+  "decision_style": "Almost entirely automatic passive DCA. Only reviews her portfolio once every 6 months during Schwab annual statements, rarely makes manual tweaks unless forced by platform changes.",
+  "life_event": "Mia moved to Seattle from Melbourne ICU to UWMC in 2018, following her marine biologist husband David (44) who landed a tenure-track role. After noticing inflation eating into her grocery budget for 7-year-old Lila’s organic snacks and bilingual (English/Mandarin) after-school classes in late 2021, she joined Bogleheads briefly to ask about low-hassle hedges. In November 2021, she set up a Charles Schwab automatic recurring buy of $180 IAU on the 15th of each month (day after direct deposit hits) — fees were lower than GLD per forum advice. To date, she hasn’t touched the position manually, even when gold spiked in March 2022 or dipped in October 2023.",
+  "voice_sample": "Oh, gold? I just set up that automatic buy thing years ago. Schwab does it for me every pay day. Not really paying attention to the ups and downs tbh — just hoping it covers Lila’s future language camp fees if inflation keeps ticking up. Did I check Bogleheads this month? Wait, it’s the 3rd… maybe tomorrow.",
+  "_seed": "T5-DCA-PASSIVE-0050",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 18.438308876007795
+}

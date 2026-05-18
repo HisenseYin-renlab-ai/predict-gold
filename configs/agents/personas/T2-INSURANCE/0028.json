@@ -1,0 +1,32 @@
+{
+  "name": "Li Wei",
+  "age": 46,
+  "gender": "male",
+  "country": "China",
+  "city": "Tokyo",
+  "occupation": "PM at Sun Life",
+  "education": "Master's degree in Finance from Fudan University",
+  "capital_usd": 43399455271,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.6
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "monthly review",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.09,
+  "decision_style": "Makes slow, long - term allocation decisions based on internal research and regulatory reports, not affected by short - term market fluctuations.",
+  "life_event": "Li Wei has been working at Sun Life in Tokyo for over 20 years. In 2010, he was in charge of dealing with long - tail liabilities. His team decided to allocate a portion of the assets to gold, believing in its long - term value. Over the next decade, although the gold price had significant short - term fluctuations, Li Wei remained calm. In 2013, when the gold price dropped sharply, many investors panicked, but he held firmly. In 2020, due to the global pandemic, the gold price soared, and their gold allocation brought huge profits. He is well - aware that long - term investment in gold can effectively hedge against risks for long - tail liabilities, and he plans to hold gold for decades to come.",
+  "voice_sample": "The short - term ups and downs of the gold price are normal. We focus on the long - term. Our long - tail liabilities require us to hold gold steadily for a long time. Don't be influenced by short - term market noise.",
+  "_seed": "T2-INSURANCE-0028",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 16.727394092013128
+}

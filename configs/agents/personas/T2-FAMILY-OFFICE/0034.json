@@ -1,0 +1,42 @@
+{
+  "name": "Tan Wei Liang",
+  "age": 42,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Bentonville",
+  "occupation": "Buffett personal account",
+  "education": "Bachelor's in Finance from the National University of Singapore",
+  "capital_usd": 5584105619,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly",
+      "weight": 0.25
+    },
+    {
+      "channel": "private peer network",
+      "when": "weekly catch - ups",
+      "weight": 0.25
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.08,
+  "decision_style": "Makes decisions based on long - term wealth preservation, often influenced by the principal's personal values and preferences. Conducts in - depth research before any investment move.",
+  "life_event": "Tan Wei Liang manages a substantial generational wealth portfolio. In 2020, during the height of the pandemic, the principal expressed a strong desire to preserve the family's wealth rather than chase high returns. Tan followed this directive and shifted $500 million from high - risk equities to more stable government bonds. In 2022, when the gold market showed signs of an upswing, the principal, with a long - standing affinity for gold as a store of value, instructed Tan to allocate $300 million into gold. Tan had to balance market trends with the principal's preferences. Despite market fluctuations, Tan's strategies have helped maintain the family's wealth, with only a 2% decrease in portfolio value in the past year, a performance that the principal is satisfied with.",
+  "voice_sample": "We've always prioritized the long - term preservation of the family's wealth. The principal's guidance is clear, and we'll continue to make decisions that align with that goal. Even in these volatile markets, we're staying the course.",
+  "_seed": "T2-FAMILY-OFFICE-0034",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 19.195358453900553
+}

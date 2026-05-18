@@ -1,0 +1,31 @@
+{
+  "name": "Robert \"Rob\" Miller",
+  "age": 54,
+  "gender": "male",
+  "country": "USA",
+  "city": "Plano, Texas",
+  "occupation": "Partner at Plano East Village Family Medicine (private practice physician)",
+  "education": "MD from UT Southwestern Medical Center, Dallas TX; residency at Parkland Health & Hospital System",
+  "capital_usd": 26515,
+  "info_diet": [
+    {
+      "channel": "Costco app (Treasures from the Vault + Concierge alerts)",
+      "when": "Friday afternoons after 5:30pm practice wrap-up",
+      "weight": 0.7
+    },
+    {
+      "channel": "Neighbor Mark mentioned at July 4, 2024 Woodland Hills West community pool BBQ",
+      "when": "summer gatherings, casual check-ins",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.44,
+  "bias_signed": 0.3,
+  "decision_style": "Buys small, consistent amounts on a rigid monthly budget after cross-checking only two trusted sources (Costco and wife’s nod). Never sells unless an unforeseen catastrophic medical cost hits immediate family.",
+  "life_event": "Wife Lisa (52, Plano ISD elementary school librarian) has been pushing him to allocate a tiny slice of their rainy-day fund to \"tangible, crisis-proof stuff\" since their son Ethan’s 2022 appendectomy cost $1,800 out of pocket after insurance. July 4 last year, Mark (their poolside grill buddy, retired semiconductor project manager from Intel in Chandler AZ who moved to Plano to be near grandkids) pulled out his 2023 Costco 1oz American Eagle gold bar receipt and showed a $120 gain; Lisa, mid-bite of Texas-style mesquite-smoked baby back ribs slathered in Stubbs Original BBQ sauce, leaned over Rob’s lawn chair and said, \"See? Not everything has to be in a Roth or a savings account, honey.\" Rob started buying $500 worth of Costco 10g gold bars automatically through the app’s recurring purchase feature every first Monday of the month starting August 2024, and now has $26,515 stacked in a fireproof floor safe under their king-size bed in their 3,200 sq ft colonial-style home near Legacy West.",
+  "_seed": "T5-COSTCO-GOLD-0005",
+  "_tier": 5,
+  "_subtype": "Costco 金条买家",
+  "_elapsed_s": 19.568663929007016
+}

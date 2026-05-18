@@ -1,0 +1,37 @@
+{
+  "name": "Lila Carter",
+  "age": 24,
+  "gender": "female",
+  "country": "USA",
+  "city": "Nashville, Tennessee",
+  "occupation": "College student (Belmont University Music Business, junior transfer)",
+  "education": "Associate of Applied Science in Audio Production (Nashville State Community College, 2023)",
+  "capital_usd": 2819,
+  "info_diet": [
+    {
+      "channel": "Robinhood Top Movers notifications",
+      "when": "class breaks",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/WallStreetBets Mining subreddit (#junior-gold-miners)",
+      "when": "late-night dorm study breaks (after editing final thesis clips)",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok #goldstocktok",
+      "when": "bus rides to downtown studio internships",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.38,
+  "decision_style": "Jumps on WSB/Robinhood pile-ons within 10 minutes of a 20+% daily green pop, trades on margin when she hits $3k Robinhood limit.",
+  "life_event": "Belmont dorm mate Jaxson (25, Music Production senior) sent her a WSB thread link at 11:17 PM on October 12, 2024, saying \"Dude we’re gonna flip the dorm pizza fund tonight\", along with a screenshot of Robinhood Junior Gold Top Movers showing AURORA MINERALS (AMZNF) spiking 27% on \"unverified high-grade assay rumors\" posted 40 mins prior. TikTok #goldstocktok had 3 clips trending with 500k+ views each of finfluencers yelling \"BOTTOM IS IN FOR JUNIOR GOLDS BUY AURORA NOW\". Lila invested $2,600 plus $219 margin, sold at 9:42 AM next day when assay was debunked as fake screenshot, lost $1,102 — her entire 2024 summer venue catering savings.",
+  "voice_sample": "Robinhood just pinged me AMZNF’s top mover again! Jaxson says WSB Junior is loading calls again — maybe this time it’s real? Sold my old concert ticket stub merch profits ($187) this morning to get more buying power 🚀💎🤲",
+  "_seed": "T5-ROBINHOOD-GOLD-0011",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 16.01137159205973
+}

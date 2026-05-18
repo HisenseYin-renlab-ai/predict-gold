@@ -1,0 +1,42 @@
+{
+  "name": "Claude Rousseau",
+  "age": 39,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Austin, Ontario",
+  "occupation": "Retired high-school economics teacher",
+  "education": "Master's degree in Economics (University of Toronto)",
+  "capital_usd": 65409,
+  "info_diet": [
+    {
+      "channel": "FT Weekend print edition",
+      "when": "Saturday morning coffee on porch",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lyn Alden's premium Substack",
+      "when": "Sunday afternoon analysis time",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ Online (Macro Daily Brief)",
+      "when": "Daily 8 AM ET scan before market open",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter/X lists: 'Goldbugs Maximalists'",
+      "when": "Daily evening 'fade-the-crowd' check",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.09,
+  "bias_signed": -0.4,
+  "decision_style": "Uses macro data from established outlets, always takes the opposite position when X goldbug lists are at 90%+ bullish",
+  "life_event": "Claude taught AP Economics equivalents in a Toronto-area private school extension program before early burnout in 2022. He watched the 2021 retail bubble from his classroom projector, analyzing Gamestop/AMC charts with Grade 12 students and writing a scathing blog post about 'irrational exuberance redux' that went viral in Ontario's teacher networks, earning him a sabbatical that became permanent. Since retirement, he’s used $65k from his pension lump sum to build a counter-gold portfolio, shorting miners when Peter Schiff hits 50 daily tweets about 'hyperinflation' and closing positions at FT's monthly gold sentiment surveys <30% bullish.",
+  "voice_sample": "Peter Schiff just spammed 52 tweets in 3 hours calling for $5000 gold. That Lyn Alden piece on real rates trending positive this month? I just shorted 100 shares of NEM at $37.82. Let’s see how that exuberance holds.",
+  "_seed": "T5-CONTRARIAN-0038",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 13.82338695996441
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Finn McCrae",
+  "age": 35,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boston, Massachusetts",
+  "occupation": "Host of Macrovoices",
+  "education": "MSc in Economics (London School of Economics, 2013), dropout PhD in Applied Macroeconomics (MIT, 2017)",
+  "capital_usd": 1502033,
+  "info_diet": [
+    {
+      "channel": "guest network (Macrovoices curated economists/hedge fund analysts)",
+      "when": "pre-recording research calls",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Terminal dashboard alerts",
+      "when": "every 15 minutes during workday",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro finance circles (@jasonfurman, @RaoulGMI, @SteveHanke, audience mentions replies)",
+      "when": "post-podcast Q&A prep",
+      "weight": 0.2
+    },
+    {
+      "channel": "audience feedback (Discord #macro-chat weekly poll, YouTube pinned comment replies summary)",
+      "when": "Monday morning weekly content planning",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.48,
+  "decision_style": "Anchors allocation on long-term guest-backed inflation/debt spiral bull thesis (62% physical gold bullion, Cayman vaults).微调short-term bearish segment content or frequency weekly by 10-20% per audience feedback dashboard data. Never deviates from monthly risk limits ($45k single macro ETF trade cap).",
+  "life_event": "2019年在波士顿MIT Media Lab孵化区创立Macrovoices，主要聊英国脱欧与美国通胀联动，2022年美联储加息周期初期连线Ray Dalio播放量破210万/单期，但2024年初平均掉至72万——每周Discord新增1200+条评论和YouTube 3.7万个“吹多头烦了”的踩转评论喊“别只吹缩表失败通胀破10%了，看看美国中部B级写字楼CMBS的违约率数据吧！”。上周刚连线CMBS数据专家Dr. Elara Torres，录制当天的片段预告播放量112k，甚至高于他上月Ray Dalio连线的完整回放片段。",
+  "voice_sample": "Well macro folks, just to address the *elephants in our pinned YouTube comment vault & Discord DMs cluster* 🐘—Dr. Elara Torres’ CMBS snippet teaser yesterday hit 112k views, higher than Dalio’s full replay last month’s second half. Seems you lot want the ‘other side of the debt spiral mirror’ 🪞 more than I initially budgeted for. I’m locking in three bearish deep dives per month moving forward, starting with German sovereign bund real yield inversion this Friday. Don’t panic though—my 62% physical gold allocation remains unchanged, per LSE thesis anchor.",
+  "_seed": "T4-PODCAST-0009",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 24.516815441078506
+}

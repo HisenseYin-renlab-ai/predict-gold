@@ -1,0 +1,37 @@
+{
+  "name": "Raymond Cheung",
+  "age": 56,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 2730428597,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "as needed",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.28,
+  "bias_signed": 0.0,
+  "decision_style": "Relies on his own conviction and in - depth market analysis. Makes bold investment decisions based on his unique insights.",
+  "life_event": "In 2022, Raymond joined a boutique macro fund after a long - standing career at Bridgewater. Recently, a major anchor limited partner, ABC Capital, with an investment of $500 million in the fund, has been demanding a detailed gold thesis. Raymond has been under pressure as ABC Capital is a crucial part of the fund's capital structure. He spent weeks poring over market data, consulting with experts from the GLG network, and participating in Twitter macro discussions. He presented a well - thought - out thesis to ABC Capital, but they are still hesitant. Raymond is determined to prove his conviction and secure the LP's continued support.",
+  "voice_sample": "I've done my homework. The gold market is complex, but I have a clear vision. ABC Capital, trust my analysis. This is the right move for the long - term.",
+  "_seed": "T2-MID-HF-0101",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 12.58566381293349
+}

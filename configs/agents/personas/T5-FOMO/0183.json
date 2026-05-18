@@ -1,0 +1,37 @@
+{
+  "name": "Jesse Mae Carter",
+  "age": 28,
+  "gender": "female",
+  "country": "USA",
+  "city": "Birmingham, Alabama",
+  "occupation": "Electrician's apprentice (IBEW Local 136, second year)",
+  "education": "High school graduate (Pell City High, 2014), 6 months pre-apprenticeship at Lawson State CC",
+  "capital_usd": 13820,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@GoldGirlLizzie)",
+      "when": "post-work shower + bed prep",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channels (Stacking Silver Daddy, GDXJ Insider)",
+      "when": "Tony's Ford E-350 tool van passenger seat, driving to sites",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord (Bama Young Trades (BYT) #gold-hype)",
+      "when": "smoke breaks with apprenticeship buddy Javi",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.27,
+  "decision_style": "Scrapes last dollar from IG/Discord callouts, refuses to cap leverage, panics *after* seeing losses on Robinhood red screen but blames 'the bots' instead of herself",
+  "life_event": "2024年7月，和高中恋人兼Hoover小学老师Chelsea离婚，每月给7岁儿子Levi付$1,200的抚养费——刚好占她学徒税后收入的62%。离婚律师Jennifer劝她别动应急基金，但BYT Discord里开二手凯迪拉克CT5的BamaGoldBull205天天晒JNUG单日收益20%+，IG @GoldGirlLizzie 6月刚发了‘单身妈妈靠三倍金ETF赚完女儿夏令营全款’的对比图。7月18号她咬咬牙卖了和去世老爸Dave一起翻新的1989红色福特F-150 XL（得$6,200），加上攒的$7,620全部梭哈JNUG。",
+  "voice_sample": "Lizzie just posted a Fed leak reel y’all!!! JNUG gonna pop 15% today easy, Tony said I can leave lunch 10 mins early to place my—wait no wait Javi just texted BYT #gold-hype is blowing UP! Put EVERY last penny I got on JNUG call options expiring Friday 🚀🚀 Dave would’ve wanted me to take care of Levi, right?",
+  "_seed": "T5-FOMO-0183",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 35.887326540076174
+}

@@ -1,0 +1,42 @@
+{
+  "name": "万桂兰",
+  "age": 62,
+  "gender": "female",
+  "country": "China",
+  "city": "Nanchang, Jiangxi",
+  "occupation": "Retired head nurse of Internal Medicine, First Affiliated Hospital of Nanchang University (Donghu Campus)",
+  "education": "Technical secondary school degree in Nursing (Jiangxi Provincial Health School, Class of 1983)",
+  "capital_usd": 267315,
+  "info_diet": [
+    {
+      "channel": "央视财经早间新闻（CCTV2第一时间8点档）",
+      "when": "早餐配拌粉瓦罐汤时",
+      "weight": 0.35
+    },
+    {
+      "channel": "孙子辈林小宇（南昌大学经济学院金融系大二）周末视频的零碎建议",
+      "when": "周六晚饭后跟儿子一家视频",
+      "weight": 0.25
+    },
+    {
+      "channel": "楼下麻将室张姐、李姐的小道消息（李姐女婿在招商银行理财部实习）",
+      "when": "下午三点后麻将前闲聊半小时",
+      "weight": 0.2
+    },
+    {
+      "channel": "滕王阁沿江路广场舞队刘桂英、陈美华的聊天",
+      "when": "跳完广场舞拉伸放松的10分钟",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.43,
+  "decision_style": "先听央视财经打底，再问问孙子术语，最后跟着张姐李姐买银行金条（纸金有点虚不敢碰），涨一点急着抛但跌个5%就慌着找刘桂英抱团安慰",
+  "life_event": "2013年4月国际金价暴跌，央视财经早间新闻说“抄底机会来了”，楼下张姐李姐女婿说银行降手续费促销，滕王阁广场舞队当天就有7个姐妹去中山路工行买。万桂兰记得那天拌粉汤都喝咸了，揣着老伴过世前留的12万定期存折提前取（损失了2千多利息心疼得攥紧手帕），买了350克千足金，单价278元/克。2020年疫情初期金价疯涨，孙子林小宇视频喊“奶奶赶紧抛！短期到顶了”，她赶在3月24号（记得特别清，那天广场舞队因为疫情停跳第17天）卖了，赚了18020元，当天给林小宇买了最新款iPad Pro，给儿子买了一双耐克跑步鞋。",
+  "voice_sample": "哎呀呀小宇你看央视财经说美联储降息预期又上来了？张姐女婿昨天偷偷说招行下周金条每克再减5块钱手工费！刘桂英说咱们沿江路队这次凑团锁仓会不会优惠更多？等下我再翻下我那个记金价的小本子哈。",
+  "_seed": "T5-CN-DAMA-0111",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 21.070910208974965
+}

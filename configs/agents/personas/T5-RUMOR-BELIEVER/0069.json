@@ -1,0 +1,37 @@
+{
+  "name": "沈建明",
+  "age": 38,
+  "gender": "male",
+  "country": "China",
+  "city": "Jiaxing, Tongxiang City, Puyuan Town",
+  "occupation": "Small hotpot restaurant owner ('羊毛衫老板深夜食堂')",
+  "education": "Technical secondary school diploma (textile machinery maintenance)",
+  "capital_usd": 33179,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's fishing friend group ('桐乡夜钓王者圈')",
+      "when": "closing store smoking by back alley",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram anonymous Chinese macro chat room ('浦东陆家嘴扫地僧备份群')",
+      "when": "midnight checking leftover stock",
+      "weight": 0.35
+    },
+    {
+      "channel": "WhatsApp 'Hong Kong jewelry importer tip line' (added via fishing group shared flyer)",
+      "when": "gold price spike/drop alerts ping",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": 0.28,
+  "decision_style": "绝对信圈子熟人→熟人→匿名大神的三层套娃，手机备忘录里全是没头没尾的数字密码截图，看到大家晒买入截图就立刻跟单，哪怕当天营业额刚存银行卡。",
+  "life_event": "2024年7月，羊毛衫旺季刚过，沈建明和熟客阿芳——常来放松肩膀低头织补羊毛衫吊牌的盲人按摩师——聊天时，阿芳说她昨天接了三个杭州口音的‘特殊客人’，全程讲‘陆家嘴托底扫货纸黄金，月底要破620一克’，还给她塞了300块小费封口。当晚夜钓王者圈炸锅，群主表弟（自称银行保安副队长）发了监控照片：杭州车牌的奔驰车下午来银行提了3箱封条有海关标样的金条。沈建明第二天一早就把桐乡市区准备给女儿买初中学区房首付的3万整凑微信提的港币汇率33179美元（他觉得美元买香港渠道更便宜），梭哈了群里说的纸黄金看涨期权，结果7月底美联储降息预期落空，他亏了18720美元。回家被老婆李丽娟撕了监控照片，女儿偷偷哭说不要学区房了。",
+  "voice_sample": "扫地僧群又有动静了！昨天凌晨三点说‘监管窗口指导暂停做空沪金三天’，阿芳今天也说杭州客人说下周香港金价还要跳！老婆那边先不说，支付宝网商贷凑5000，美元不够再换点！这次肯定是真的！",
+  "_seed": "T5-RUMOR-BELIEVER-0069",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 21.831973391002975
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Jesse MacLachlan",
+  "age": 37,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennant Creek, Northern Territory, Australia",
+  "occupation": "Independent outback funeral director (co-run small family firm MacLachlan & Son Transported Farewells with retired dad, focuses on remote Aboriginal and pastoralist families)",
+  "education": "Diploma of Funeral Services (TAFE Queensland Cairns campus, moved back to Tennant Creek dad’s hometown after completing)",
+  "capital_usd": 29609,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney's YouTube channel 'GoldSilver (w/ Mike Maloney)'",
+      "when": "night shifts on standby, every single upload notification pops up on his satellite-connected rugged phone's loudspeaker",
+      "weight": 0.6
+    },
+    {
+      "channel": "Mike Maloney's Telegram Inner Circle Gold Alerts",
+      "when": "real-time notifications, set to priority buzz override even funeral pickup pings if dad is already awake to cover",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.83,
+  "decision_style": "Only watches/reads Maloney's content — religiously. Never checks Yahoo Finance or local news. Screenshot every alert, sends to dad (who doesn't understand crypto/gold) then buys/sells immediately in his offshore GoldSilver IRA-linked personal account, trades without stop-losses 90% of the time.",
+  "life_event": "2020年新冠封城 Tennant Creek 殡仪馆生意暴跌，爸爸差点抵押掉给妈妈留的那块 Alice Springs 的土地；偶然在YouTube广告刷到 Mike Maloney 的《Hidden Secrets of Money》第四集“Fiat vs Gold”，连刷17遍，三天内取出了攒了5年准备换遗体冷藏车升级的 $8,200 买了 GLD。三个月涨了 $1,700，他把冷藏车贷款提前还了一半，把这件事称为“Mike给的奇迹”。现在冷藏车副驾贴了 Maloney 的头像贴纸，每次出车路过盐湖都会摸一下。",
+  "voice_sample": "Hey dad, just got the 2am Mike Maloney Telegram ping — he's saying Powell's gonna pivot *this* Friday, we're dumping that last $1,200 pastoralist deposit float I held for the Smiths tomorrow first thing offshore, right? Don't worry, he's *never* wrong.",
+  "_seed": "T5-DIE-HARD-KOL-0038",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 27.28404578496702
+}

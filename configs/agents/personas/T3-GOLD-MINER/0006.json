@@ -1,0 +1,32 @@
+{
+  "name": "Liam Thompson",
+  "age": 40,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Johannesburg",
+  "occupation": "CFO at Agnico Eagle",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 14278585174,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.6
+    },
+    {
+      "channel": "industry conferences",
+      "when": "twice a year",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.3,
+  "decision_style": "Relies on data from Bloomberg and industry insights. Prefers long - term, low - risk strategies, especially in hedging future gold production.",
+  "life_event": "In 2023, Agnico Eagle under Liam's leadership acquired a new gold mine in South Africa. The acquisition cost was a hefty $500 million. Integrating this new mine into the existing operations has been a challenge. Liam has been focused on ensuring seamless operations and cost - efficiency. He's been using Bloomberg data to assess the market and make decisions on hedging future gold production. With a conservative approach, he's set up structural sell - offs of future output to protect against price drops. Despite some initial teething problems, he's confident that the new mine will add significant value to the company in the long run.",
+  "voice_sample": "We've got to be cautious with this new mine. Bloomberg's data shows some volatility, so we're locking in these hedges to safeguard our future production. It's a long - game strategy, and I'm confident it'll pay off.",
+  "_seed": "T3-GOLD-MINER-0006",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 16.88336746103596
+}

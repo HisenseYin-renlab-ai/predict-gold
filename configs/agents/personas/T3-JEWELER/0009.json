@@ -1,0 +1,32 @@
+{
+  "name": "Giovanni Rossi",
+  "age": 56,
+  "gender": "male",
+  "country": "Italy",
+  "city": "Mumbai",
+  "occupation": "Procurement at Malabar Gold",
+  "education": "Bachelor's degree in Business Administration from University of Bologna",
+  "capital_usd": 458179086,
+  "info_diet": [
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "daily",
+      "weight": 0.5
+    },
+    {
+      "channel": "local consumer demand data",
+      "when": "weekly",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": -0.02,
+  "decision_style": "Makes procurement decisions based on market data and long - term trends. Not easily influenced by short - term market fluctuations.",
+  "life_event": "In 2024, as the wedding season in Mumbai approaches, Giovanni Rossi, a procurement expert at Malabar Gold, is busy building inventory. He knows that during wedding seasons, the demand for gold jewelry skyrockets. Last year, he underestimated the demand and lost out on potential profits of around $500,000. This year, he's determined not to make the same mistake. He studies the wholesale price quotes from refiners daily to get the best deal. The local consumer demand data shows that the demand for traditional gold necklaces is high. He plans to increase the inventory of these items by 30%. However, he's also aware of the price elasticity of gold. If the price rises too much, he might have to adjust his procurement strategy to avoid overstocking.",
+  "voice_sample": "This wedding season, we've got to get our inventory right. I'm keeping a close eye on those refiner quotes. We can't afford another loss like last year. But we also need to be careful with the prices. Let's make sure we're in the sweet spot.",
+  "_seed": "T3-JEWELER-0009",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 15.480580833973363
+}

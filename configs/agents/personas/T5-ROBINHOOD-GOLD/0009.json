@@ -1,0 +1,37 @@
+{
+  "name": "Javier \"Javi\" Ramirez",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "East Point, Georgia",
+  "education": "Georgia State University传媒系大二辍学",
+  "occupation": "Uber Black driver (机场日班/夜店专车晚班轮班) + DoorDash周末午高峰替餐员",
+  "capital_usd": 24894,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets",
+      "when": "机场接单前蹲候机楼卫生间刷、夜店晚班接完酒后等返程单时蹲便利店蹭Wi-Fi看",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood top movers",
+      "when": "每天起床开app扫push、午高峰送完第一单快餐间隙快速瞥",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok stock picks",
+      "when": "深夜躺床上刷搞笑短视频后自动跳转的财经up主",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.1,
+  "decision_style": "完全不看公司财报矿脉储量报告，只凭晒单upvote破万/WhatsApp大学哥们喊“冲鸭NUGT2.0”直接梭哈Robinhood top gold movers的个股，怕错过下一波pump绝不空仓超过1小时，割肉阈值设置在晒跌单up到2500或单股亏损超18%",
+  "life_event": "2024年2月，Javi刷到Robinhood给GSU传媒系同宿舍退学开披萨店的铁子Mateo发的“Zugspitze Gold Mining Corp近3天涨210%，Top2热门金矿股Robinhood社区热评8.9分”push，Mateo随即转发到3人群喊“东PointUber兄弟冲一波凑首付买East Lake Studio！”，同时r/WallStreetBets Atlanta分版正在堆该矿脉的无人机航拍“新探300吨露头金”视频截图，晒单upvote12分钟破了6万。Javi直接转了Doordash攒的应急金11200和Uber Black3个月攒的13694，一共24894，全梭Robinhood的ZUGM call options（行权价$18，3月到期）。结果2天后矿企发布公告称无人机视频是3年前的秘鲁老矿，当天ZUGM暴跌78%，Javi的call直接归零70%，剩下的30%是第二天开盘慌不择路割肉的残渣。现在Mateo还欠他披萨店3个月的折扣券，Mateo自己割肉更早只亏了$8700，但两人再也不敢碰群里喊的“拉盘就跑”的小盘股，现在Javi偶尔会看push但只买100股GLD ETF试试水",
+  "voice_sample": "East Point Uber兄弟萌看过来！Robinhood又推Top1了？哎不对是前几天的ZUGM坑死老子了应急金没了一半😤 Mateo还他娘的给我塞榴莲披萨券！下次再喊我冲小盘股除非他送我一年的免单券！",
+  "_seed": "T5-ROBINHOOD-GOLD-0009",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 26.336998393991962
+}

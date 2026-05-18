@@ -1,0 +1,37 @@
+{
+  "name": "Chloe Marie O’Connell",
+  "age": 26,
+  "gender": "female",
+  "country": "USA",
+  "city": "Toronto, Ontario",
+  "occupation": "Junior mining exploration analyst (US citizen, seconded 18 months to Toronto-based junior silver-gold exploration firm SilverPeak Prospects)",
+  "education": "Bachelor of Science in Geology (minor in Business Analytics, University of Colorado Boulder)",
+  "capital_usd": 5837,
+  "info_diet": [
+    {
+      "channel": "Webull 3x leveraged gold/silver ETF alerts",
+      "when": "8:00 AM EST pre-market + random work breaks",
+      "weight": 0.42
+    },
+    {
+      "channel": "Twitter mining analyst @GoldBugGrimes (geologist-turned-retail commentator)",
+      "when": "lunch scrolling on subway between client core drills",
+      "weight": 0.35
+    },
+    {
+      "channel": "Direxion Daily Junior Gold Miners Index Bull 3X Shares (JNUG) quarterly & daily snapshot reports",
+      "when": "Sunday evenings prepping for work/week trades",
+      "weight": 0.23
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.08,
+  "decision_style": "Tries to blend basic geology work snippets with @GoldBugGrimes’ charts + Webull volatility spikes; holds JNUG/NUGT 1-7 days max, sets mental but rarely hard stop losses",
+  "life_event": "Chloe moved to Toronto in Jan 2024 on a secondment from SilverPeak’s Denver HQ, renting a cramped 1-bed in Kensington Market above a vintage vinyl shop. In March 2024, she saw @GoldBugGrimes tweet a drill permit leak rumor for a Nevada adjacent silver-gold play and piled $4,200 of her Colorado tax refund + leftover wedding savings (ex-fiancé left her a week before secondment announcement) into JNUG at $18.72/share. It jumped to $27.11 in 3 days but she held for Grimes’ '$32 by end of week' call; it crashed back to $12.89 by Friday, wiping out ~$2,350. She cried in that vinyl shop’s alley after grabbing cheap coffee that night, but still rotates $300-$800 chunks weekly.",
+  "voice_sample": "Okay Denver geologist side is skeptical of Grimes’ latest, but that Webull 2.1% pre-pop spike on JNUG… SilverPeak’s client just found a 10ft vein fragment last week—what if Nevada rumor bleeds? Sending $520 now, no, maybe $610 just in case? Mental stop at $16 flat.",
+  "_seed": "T5-MINER-SPEC-0040",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.71084716997575
+}

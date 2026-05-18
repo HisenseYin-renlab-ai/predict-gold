@@ -1,0 +1,32 @@
+{
+  "name": "Jesse Marlow",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cleveland, Ohio",
+  "occupation": "Junior civil engineer (Cuyahoga County Department of Public Works, bridge inspection division)",
+  "education": "Bachelor of Science in Civil Engineering (Cleveland State University, 2019)",
+  "capital_usd": 19501,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (@0xGamestonkKid, @Jakey0DTE)",
+      "when": "after pulling 12hr inspection shifts on Memorial Shoreway bridges",
+      "weight": 0.55
+    },
+    {
+      "channel": "Reddit options community (r/wallstreetbetsOG specifically r/0DTEGLD)",
+      "when": "Sunday night NFL pregame prep breaks",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": -0.08,
+  "decision_style": "Chases 0DTE GLD straddles/strangles based on r/wallstreetbetsOG callouts, buys 3 contracts max to avoid blowing remaining capital. Hates closing winners early but can’t stop cutting losses at 30% due to past trauma.",
+  "life_event": "Jesse made exactly $31,272 on GME January 2021 squeeze as a CSU undergrad senior, bought a lifted 2018 Ford F-150 XL with snow plow attachment for winter side gigs and blew the rest on r/wallstreetbets meme options through 2023 (lost $19k on AMC, Bed Bath & Beyond, and failed SPACs). Now he’s stuck paying off $7k remaining on the F-150, lives with his older sister Lila in Parma Heights, and uses 0DTE GLD as a 'smaller, steadier meme play' after Jakey0DTE posted a viral tweet about it being the 'only real asset meme left.'",
+  "voice_sample": "OG crew anyone stackin’ 3 GLD ATM straddles for tomorrow’s CPI? Memorial Shoreway pothole repair drained my hands today but I need to clip that truck payment ASAP 🚜⛏️",
+  "_seed": "T5-OPTIONS-DEGEN-0007",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 16.073335358058102
+}

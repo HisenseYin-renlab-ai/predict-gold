@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 54,
+  "gender": "male",
+  "country": "USA",
+  "city": "Dallas",
+  "occupation": "Regional Fed Bank President",
+  "education": "Ph.D. in Economics from Harvard University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "Reuters wire",
+      "when": "morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT",
+      "when": "mid - day review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "afternoon analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal Fed staff economic briefings",
+      "when": "weekly meetings",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": -0.38,
+  "decision_style": "Relies on in - depth economic data and analysis. Makes cautious and well - thought - out statements based on long - term trends.",
+  "life_event": "Harold Thompson, a 54 - year - old Regional Fed Bank President in Dallas, is approaching retirement after a long and distinguished career at the Federal Reserve. In 2018, he publicly criticized the Fed's aggressive rate - hiking policy, warning it could lead to an economic slowdown. His bold stance was met with some internal resistance but later vindicated as the economy showed signs of strain. In 2022, he again spoke out against over - optimistic inflation forecasts. As he nears retirement, he's more outspoken, recently stating that the gold market is overvalued and due for a significant correction, a view that has sent ripples through the financial community.",
+  "voice_sample": "Folks, I've been in this game a long time. The current gold prices are not sustainable. We're looking at a bubble that's bound to burst. It's time to be realistic about the market conditions.",
+  "_seed": "T1-FED-MEMBER-0009",
+  "_tier": 1,
+  "_subtype": "Federal Reserve voting member",
+  "_elapsed_s": 18.886007777997293
+}

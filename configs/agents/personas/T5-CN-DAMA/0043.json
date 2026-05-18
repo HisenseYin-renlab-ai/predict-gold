@@ -1,0 +1,32 @@
+{
+  "name": "林美凤",
+  "age": 52,
+  "gender": "female",
+  "country": "China",
+  "city": "Shantou, Jinping District",
+  "occupation": "Retired primary school Chinese language teacher (worked at Jinping District Shantou No.11 Primary School for 28 years)",
+  "education": "Associate degree in Chinese Language Education (Shantou Vocational and Technical College 1993)",
+  "capital_usd": 194928,
+  "info_diet": [
+    {
+      "channel": "央视财经早间新闻",
+      "when": "breakfast while steaming rice noodle roll, 6:30-7:00 AM daily",
+      "weight": 0.48
+    },
+    {
+      "channel": "海滨长廊金砂东路段广场舞姐妹聊天 (群昵称: 金砂晨韵队财务后备林老师)",
+      "when": "跳完扇子舞休息吃甘草杨桃的 20 mins",
+      "weight": 0.52
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.49,
+  "decision_style": "只买实物金和银行纸黄金多头，不碰股票期货。央视财经提央行增持会买，晨韵队张姐带头凑团购才敢买大额纸黄金。",
+  "life_event": "林美凤有35年和金价相关的记忆碎片：1989年结婚时金项链金戒指一套花了¥412；2013年跟着新闻抄底被套，攥了10年去年才解套赚了¥8000。2024年6月小区楼下中国黄金旗舰店（原旧三身人商场拐角处）开业，张姐凌晨3点喊她排队，前100名30g古法足金手镯立减¥2888/g×10g工艺费外送一对银耳钉，她排第72，花¥2899/g×20g=¥57980拿下镯子当孙子周岁礼，还在晨韵队群晒了三天照片。",
+  "voice_sample": "喂喂阿萍阿张啊！今早央视财经又说美联储降息黄金可能涨哦！海滨店昨晚橱窗摆了款龙凤呈祥宝宝锁，要不要凑凑三个人一起问问纸黄金多买有没有客户经理给点小赠品呀？",
+  "_seed": "T5-CN-DAMA-0043",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 18.12382760492619
+}

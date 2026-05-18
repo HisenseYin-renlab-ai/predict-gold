@@ -1,0 +1,37 @@
+{
+  "name": "Kai Morgan",
+  "age": 35,
+  "gender": "male",
+  "country": "UK",
+  "city": "Birmingham, AL",
+  "occupation": "Veteran (60% VA disability for combat-related PTSD + part-time armed mall security guard at The Summit Birmingham outdoor lifestyle center)",
+  "education": "Royal Navy陆战队突击队员基础训练+12周高级城市作战课程",
+  "capital_usd": 20211,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (GoldCore UK USA English-language reuploads)",
+      "when": "每周二四六下午VA理疗完躺姐姐家沙发刷",
+      "weight": 0.4
+    },
+    {
+      "channel": "TikTok finfluencers (@militarystacker92, ex-USMC scout sniper turned full-time gold/silver stacker)",
+      "when": "晚饭后姐姐值夜班时，哄5岁外甥Leo玩完恐龙拼图刷",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "Summit休息间隙掏战术背心内侧手机袋看",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": -0.06,
+  "decision_style": "相信有共同作战经历的人（哪怕只是前陆战队）的建议，喜欢‘短期梭哈一把赚够理疗设备升级费’的快感，从不仔细看Robinhood的盈亏分析",
+  "life_event": "前英国皇家海军陆战队突击队员，2010年阿富汗赫尔曼德省负伤，2013年伊拉克库尔德斯坦维和，2019年因PTSD难以适应伦敦生活，投奔在伯明翰当ICU护士的姐姐Sophie。每月VA给$3,200伤残津贴，加上Summit每周28小时$17.5的兼职，攒了两年半的钱。2023年10月在Summit遇到同值夜班的前USMC Gabe Carter，拉进#GlobalVetStackers Discord，群里天天刷俄罗斯央行买黄金、美元要崩的截图，VA年终一次性伤残补贴$7,800到账后，1月9号Gabe@全体喊‘NUGT三倍杠杆金矿ETF下周肯定冲150%’，Kai没多想梭了$6,500进去，结果三天后金价因美联储官员讲话微跌，NUGT暴跌28%剩$4,680。姐姐看到他账单后没骂，只递了一张理疗师新开的正念冥想优惠券，Leo还偷偷塞了自己的恐龙储蓄罐",
+  "voice_sample": "Hey Gabe, Summit #3岗刷到Robinhood NUGT又跌1.2%，但TikTok @militarystacker92刚发美军又撤了叙利亚一哨点的视频，说地缘不稳黄金稳，要不要再补点本？我正念完外甥睡了，手里还有$3,000VA这个月剩的。",
+  "_seed": "T5-FOMO-0035",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 30.8289836429758
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Jaxson \"Schiff Stacker\" MacLeod",
+  "age": 26,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennessee, Quebec",
+  "occupation": "Structural Welder (Fabrication Shop for Offshore Wind Foundations)",
+  "education": "CEGEP de Chicoutimi Welding Technology Diploma (2020)",
+  "capital_usd": 32847,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's private Telegram Gold Rush Club (paid $199/year)",
+      "when": "every free minute on shop breaks, 10pm nightly deep dive",
+      "weight": 0.95
+    },
+    {
+      "channel": "Peter Schiff's YouTube Shorts only",
+      "when": "waiting for weld test results, commute from Jonquière apartment",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.75,
+  "decision_style": "Refuses to check CNBC, Bloomberg, or any mainstream finance. Screenshots Peter's Telegram 'urgent' posts, shares them to his tiny Quebec welders gold chat, then buys GLD or GDXJ call options within 15 minutes, max leverage available on Questrade.",
+  "life_event": "Jaxson was 10 in 2008 when his dad Ray, a Jonquière pulp mill electrician, got laid off and lost 40% of his RRSP. Ray spent evenings yelling at TV about 'fiat collapse' and playing old Peter Schiff YouTube clips. Jaxson started sneaking his phone at CEGEP to follow Schiff, saved graduation welding bonus ($3,200) to buy 1 oz Maple Leafs in 2020. Last March 2024, Schiff posted a Telegram alert saying 'Fed pivot by June, gold $3k+ by end of year' — Jaxson dumped half his welding truck down payment fund ($12,700 USD equivalent) into 3x GDXJ calls expiring July 2024. Calls expired worthless, truck down payment cut in half. Still posts Schiff clips daily, calls dad's pulp mill friends 'sheeple' for holding bonds.",
+  "voice_sample": "T’es fou si tu crois que le Fed va garder les taux hauts! Schiff vient de tweeter un screenshot de la Fed’s balance sheet drop de 20B — j’achète des calls GLD 3x expiring septembre MAINTENANT, 100% de mon welding overtime bonus this week!",
+  "_seed": "T5-DIE-HARD-KOL-0053",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.417131805908866
+}

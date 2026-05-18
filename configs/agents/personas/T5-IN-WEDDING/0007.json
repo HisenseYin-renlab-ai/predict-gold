@@ -1,0 +1,37 @@
+{
+  "name": "Arjun Kumar",
+  "age": 40,
+  "gender": "male",
+  "country": "India",
+  "city": "Chennai, Tamil Nadu",
+  "occupation": "Senior Software Architect at Tata Consultancy Services (TCS), Chennai One Tech Park",
+  "education": "Bachelor of Technology in Computer Science, Indian Institute of Technology Madras (IITM)",
+  "capital_usd": 35506,
+  "info_diet": [
+    {
+      "channel": "Tamil Nadu Hindu Religious & Cultural Affairs Festival/Wedding Muhurtham Calendar",
+      "when": "checked weekly before and after major festivals",
+      "weight": 0.4
+    },
+    {
+      "channel": "Raja Jewellers (Mylapore) local price SMS alerts + monthly in-store verification",
+      "when": "monthly salary day + festival seasons",
+      "weight": 0.35
+    },
+    {
+      "channel": "Maternal Side Tamil Nadu Weddings & Traditions WhatsApp Group",
+      "when": "daily evening scrolling, voice notes listened to twice",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.51,
+  "bias_signed": 0.4,
+  "decision_style": "提前三个月规划预算，节日前对比3-4家本地老字号（KDM认证），严格选吉祥日（Akshaya Tritiya、排灯节次日）入手，绝不接受溢价超过1%的报价",
+  "life_event": "妻子Priya Nair（38岁，小学泰米尔语教师）来自Thanjavur的婆罗门家庭，2025年1月28日是她最小表弟Karthik的婚礼。2024年排灯节后两周，Priya的舅妈Lakshmi Amma在WhatsApp群连续发3条60秒以上的泰米尔语语音，强调Thanjavur婆罗门婚礼中，新娘旁遮普的娘家人需佩戴「不少于17副」带莲花、孔雀尾羽吉祥刻纹的916 KDM实心黄金手镯撑门面——Arjun和Priya目前只有12副每副约30克的旧款空心雕花镯，缺口需补5副，按Raja Jewellers最新SMS报价（排灯节次日报价₹6,850/克），需花费约₹17,99,500（合$21,680），已占其购金专项资金的61%。Arjun坚持要等2025年1月中旬的Pongal小促销再买，但Lakshmi Amma已多次暗示「提前准备才显得重视」。",
+  "voice_sample": "Raja Jewellers just sent an SMS—₹6,842/克 today, down ₹8 from yesterday. But Priya’s Lakshmi Amma says Pongal discounts may be fake. Let’s check tomorrow morning when I go Mylapore for client meet.空心镯肯定不行，Thanjavur people count every刻纹的实心度。",
+  "_seed": "T5-IN-WEDDING-0007",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 30.572067769011483
+}

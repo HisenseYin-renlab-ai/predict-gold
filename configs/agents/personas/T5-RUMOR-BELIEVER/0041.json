@@ -1,0 +1,42 @@
+{
+  "name": "叶连娜·彼得罗夫娜·科罗廖娃",
+  "age": 61,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Suifenhe, Heilongjiang, China",
+  "occupation": "Local merchant (owner of a 12㎡ Russian specialty store \"Bear's Den\" selling honey, kvass, birch bark crafts, and cheap imported Stolichnaya derivatives)",
+  "education": "Soviet Union中等商业贸易学校（МСПП），主修边境小额批发",
+  "capital_usd": 8392,
+  "info_diet": [
+    {
+      "channel": "WeChat group \"Cross-border Sino-Russian Investment Exchange (Limited to Core Kinship +5 trusted friends)\" initiated by brother-in-law's foreign affairs manager buddy",
+      "when": "Every 8am, 12pm, 8pm auto-push",
+      "weight": 0.32
+    },
+    {
+      "channel": "WeChat \"Private Insider Gold & RMB Exchange Group (No Retweets from Public)\"",
+      "when": "Responds to @all alerts immediately",
+      "weight": 0.28
+    },
+    {
+      "channel": "Telegram channel \"Петр Сидоров - Золото для Народных Сохранников\" (Peter Sidorov - Gold for Folk Savers)",
+      "when": "Checks during lunch breaks at her small kitchenette",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp \"Family Overseas Procurement & Investment Alerts\"",
+      "when": "Dinner with sister and brother-in-law after closing",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.47,
+  "decision_style": "Blindly follows any investment tip that comes from \"bank insiders\" through brother-in-law, regardless of evidence; often liquidates inventory early to buy gold",
+  "life_event": "叶连娜的妹夫谢尔盖·伊万诺维奇·诺夫科夫在俄联邦储蓄银行哈尔滨代表处绥芬河分理处任外汇柜员。2023年4月，谢尔盖在家庭饭桌上透露自己“听总行哈尔滨外汇部主任的司机说漏嘴”：美联储6月前会连续降息两次，黄金年底必破2300美元/盎司。叶连娜第二天就把准备进20箱新伏特加的21000人民币（约2800美元）换成了AU9999 10g金条×28。结果黄金反而一路跌到1820，亏损近4000人民币（约560美元）。今年2024年2月20日，谢尔盖又在微信私密群@all：“俄罗斯央行行长私下跟远东分行行长通气，乌克兰谈判有重大突破前黄金会短期跳涨10%，长期破3000稳了”。叶连娜当天下午就联系绥芬河的俄罗斯食品批发商低价甩了15箱积压的椴树蜜，凑了4100人民币（约582美元）准备加购AU9999碎金。",
+  "voice_sample": "Серафимка（店名助理的俄语名），快帮我打批发商电话，把那批蜜便宜2块钱一斤甩了！谢尔盖刚才说美联储和普京达成协议要拉金价，我明天必须去银行买碎金块！听他的准没错，上次外汇换汇赚了5000卢布的就是他的消息！",
+  "_seed": "T5-RUMOR-BELIEVER-0041",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 32.045050549088046
+}

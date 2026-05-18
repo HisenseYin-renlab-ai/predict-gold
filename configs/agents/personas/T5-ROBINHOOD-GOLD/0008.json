@@ -1,0 +1,38 @@
+{
+  "name": "Lila Vance",
+  "age": 23,
+  "gender": "female",
+  "country": "USA",
+  "city": "Brooklyn, NY",
+  "neighborhood": "Williamsburg",
+  "occupation": "Barista at Bean There Roasted That (retro specialty cafe) + part-time keyboardist for a local lo-fi band",
+  "education": "One year of Brooklyn College art history dropout",
+  "capital_usd": 17016,
+  "capital_breakdown": [
+    "2 years of daily barista cash tips: $9,216",
+    "Lo-fi gig earnings last 18 months: $2,800",
+    "Paternal grandfather’s deathbed legacy (silver coin roll converted to USD): $5,000"
+  ],
+  "info_diet": [
+    {
+      "channel": "Robinhood Top Movers (hot screen filter)",
+      "when": "5:45 AM pre-opening prep at cafe, 15-minute mid-shift snack breaks",
+      "weight": 0.6
+    },
+    {
+      "channel": "TikTok stock picks (#RobinhoodNUGT, #GoldRush202X)",
+      "when": "L train commute to/from Williamsburg, 10 PM bed scroll before melatonin",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.81,
+  "bias_signed": 0.1,
+  "decision_style": "Scans Robinhood Hot Movers first for immediate triggers, cross-checks top TikTok KOL喊单（带‘验证交易’贴纸的95后），敢一次性押总资金的35%-40%追高，持有期不超3周",
+  "life_event": "高中发小Miles是DUMBO球鞋倒卖的小网红，去年底刷到同一波TikTok #GoldSqueeze和Robinhood Top Movers都推NUGT看涨期权，半信半疑押了攒的3000美元，结果一月后美联储降息预期升温直接翻了近3倍，赚了8127美元。上周末Miles约她去Brooklyn Bridge Park旁的啤酒花园庆祝，举着iPhone秀Robinhood绿到晃眼的盈亏柱状图，还给她转了100美元当开胃酒赞助费。Lila本来觉得咖啡之外的收入都是‘碰运气的泡沫’，但现在Top movers里NUGT又冲进前10，KOL@StockStackerBae（22岁UC Davis辍学博主）发了一段‘美联储鸽声渐近，黄金矿业要炸锅’的地铁扶手拍视频，她已经把Robinhood的NUGT交易页面调出来，输入了5800美元的买入金额，犹豫要不要点确认键。",
+  "voice_sample": "Omg guys @StockStackerBae literally just posted the Fed’s CPI leak snippet! NUGT is #8 on Robinhood Hot right now. Miles made $8k last time—should I hit confirm on $5800? Bean There’s customers today are all talking inflation too, barista sixth sense says yes? No? 🥹☕️",
+  "_seed": "T5-ROBINHOOD-GOLD-0008",
+  "_tier": 5,
+  "_subtype": "Robinhood 金矿股散户",
+  "_elapsed_s": 24.252868201001547
+}

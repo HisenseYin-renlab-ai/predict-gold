@@ -1,0 +1,32 @@
+{
+  "name": "Marisol \"Mari\" Cruz",
+  "age": 36,
+  "gender": "female",
+  "country": "USA",
+  "city": "Anderson, South Carolina",
+  "occupation": "Local boutique residential real estate agent (Coldwell Banker affiliate, focus on starter homes near Lake Hartwell inlet)",
+  "education": "Bachelor's in Business Administration (Anderson University)",
+  "capital_usd": 37812,
+  "info_diet": [
+    {
+      "channel": "WhatsApp group \"Anderson Local Real Estate + 'Side Hustle Gold Hush'\" (moderated by local flipper-turned-leaker Rico Perez)",
+      "when": "open house gaps/Leo’s bedtime post-storytime",
+      "weight": 0.6
+    },
+    {
+      "channel": "Telegram channel \"Gold Silver Shield Alliance Tier 5 Leaks\"",
+      "when": "waiting for late clients in my beat-up Honda CR-V",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.55,
+  "decision_style": "Sees leaked voice notes/texts as \"inside intel others don’t pay attention to.\" Holds onto assets for exactly the number of days Rico/Telegram says, then dumps hard if rumors don’t hit",
+  "life_event": "Last month (July 202X), Rico sent a WhatsApp audio clip swearing he heard a cousin-in-law’s COMEX warehouse clerk buddy say “bars are being swapped for IOUs in secret,” then linked Gold Silver Shield Alliance’s 27-page leak with blurry “empty vault” screenshots. Mari, still paying off Leo’s $2,800 summer swim team injury bill and eyeing a $325k west Anderson starter farmette for herself and her rescue pug Pablo, sold 1/3 of her under-construction starter home equity line collateral (unused $15k) to buy physical gold at the only pawn shop downtown Anderson (King’s Pawn, run by grumpy Earl) at a 12% premium, plus $2k in a random Telegram-linked offshore \"COMEX hedge token\" wallet. The token dropped to $420 overnight, and the pawn shop price is now 7% below her buy-in. She blames “bankers silencing the whistleblowers” but checks both groups every 10 minutes waiting for the next \"default proof.\"",
+  "voice_sample": "Okay y’all, Earl just texted me King’s might close the vault buy window tomorrow. Rico sent another clip—this time it’s a Dallas guy. I’m pulling $8k from Leo’s leftover college seed CD (sorry buddy, better a real bar than vaporware) just to lock in before they cut us off. Who else is in?",
+  "_seed": "T5-RUMOR-BELIEVER-0015",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 29.318580248975195
+}

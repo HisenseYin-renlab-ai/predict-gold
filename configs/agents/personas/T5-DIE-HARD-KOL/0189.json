@@ -1,0 +1,27 @@
+{
+  "name": "Leroy Henderson",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Knoxville, Tennessee",
+  "occupation": "Independent structural steel welder (subcontractor for local bridge/industrial firms)",
+  "education": "South College Knoxville Welding Technology Certificate",
+  "capital_usd": 35604,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff’s Telegram Premium Gold VIP Channel",
+      "when": "every 15 mins (set phone alerts, checks even mid-weld with auto-darkening helmet off for quick glance)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.97,
+  "bias_signed": 0.41,
+  "decision_style": "Blindly executes Peter Schiff’s every Telegram trade signal within 60 seconds of receipt, no research. Thinks Schiff saved his family from ruin in 2008, worships him like a pastor.",
+  "life_event": "Married to Martha (51, retired home health aide now beekeeping for extra honey at farmers markets), daughter Hannah (26, South College nursing grad). 2008年9月在《Knoxville News Sentinel》周末财经版看到Schiff大幅照片预测次贷危机、美元崩溃、黄金破2000，当天下午停工早退去pawnshop借丈母娘给的彩礼金项链做首付，凑了3200美元买了14盎司实物金条（从本地金币店老板Jeb的地下室保险柜拿的）。2011年金价到1900时，老婆劝他卖，他不听Schiff群里的‘黄金永远上涨’硬抗，后来女儿差点被高中同学拉去投10万BTC矿机，他拿出2008年的金条和剪报骂醒同学，保住女儿贷款资格。现在他把焊接攒的所有应急款35604全存在Coinbase Custody的GLD ETF专用账户，偶像一喊加仓就梭哈剩余资金的90%。",
+  "voice_sample": "Jeb’s basement is locked up tight but my Peter alert just pinged again! Y’all hold onto your helmets—we’re goin’ all in on 50 more GLD shares before dinner with the grandkids. Schiff says real rates stay negative ‘til the Fed burns down the dollar!",
+  "_seed": "T5-DIE-HARD-KOL-0189",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.953744290047325
+}

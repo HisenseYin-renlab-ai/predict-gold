@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 39,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boston",
+  "occupation": "PM at Sprott Physical Gold PHYS",
+  "education": "Master's in Finance from the University of Cambridge",
+  "capital_usd": 27135942194,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal trading desk",
+      "when": "daily meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": -0.09,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets.",
+  "life_event": "In 2023, Oliver Thompson, as a PM at Sprott Physical Gold PHYS, faced a significant redemption wave. The large - scale redemptions were triggered by a sudden market downturn and a change in investor sentiment. Over a period of just two weeks, his fund had to handle redemptions worth approximately $500 million. This event left him scarred as he had to scramble to liquidate assets to meet the redemption requests. The experience made him more cautious, and he now focuses on maintaining a balanced portfolio to better handle such situations in the future. He also increased communication with the internal trading desk to stay informed about potential redemption risks.",
+  "voice_sample": "We've got to be prepared for any redemption requests. After what happened last year, we can't afford to be caught off - guard again. Let's keep a close eye on the market and our asset liquidity.",
+  "_seed": "T2-ETF-ISSUER-0018",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 17.232974065002054
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Rajiv Singh",
+  "age": 53,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Zurich",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 1794911763,
+  "info_diet": [
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "research phase",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.04,
+  "decision_style": "Relies on personal conviction and in - depth research. Makes bold investment decisions based on his analysis rather than following the crowd.",
+  "life_event": "In 2023, Rajiv Singh, a well - respected Multi - strat PM at a $1B fund, faced a significant challenge. One of the big anchor LPs, named Blackstone Capital, demanded a detailed gold thesis. Rajiv had been bullish on gold for some time, but this request put his conviction to the test. He spent weeks poring over data from Reuters Eikon, consulting experts through the GLG network, and engaging in Twitter macro circles. His team estimated that a 20% allocation to gold could potentially yield a $150 million profit within a year. However, the LP was skeptical. Rajiv had to present his case at the Sohn conference, where he defended his position with confidence, highlighting historical trends and current macroeconomic factors.",
+  "voice_sample": "Look, I've done my homework. Gold is not just a shiny metal. Given the current global economic situation, it's a solid investment. I stand by my thesis, and I'm confident we'll see great returns.",
+  "_seed": "T2-MID-HF-0002",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 16.51604530296754
+}

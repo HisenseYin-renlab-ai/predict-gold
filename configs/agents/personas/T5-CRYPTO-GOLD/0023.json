@@ -1,0 +1,32 @@
+{
+  "name": "Lukas Müller-Bloom",
+  "age": 32,
+  "gender": "male",
+  "country": "Germany",
+  "city": "San Francisco",
+  "occupation": "Bitcoin maximalist (self-employed Bitcoin ATM maintenance for small Bay Area businesses)",
+  "education": "Associate of Applied Science in Electrical Engineering (City College of San Francisco, dropped out of UC Berkeley Electrical Engineering & Computer Science junior year after ETH/BTC split)",
+  "capital_usd": 29467,
+  "info_diet": [
+    {
+      "channel": "Crypto Twitter (mostly @saylor, @maxkeiser, blockstream core dev replies)",
+      "when": "breakfast & coffee in his Mission District garage apartment",
+      "weight": 0.6
+    },
+    {
+      "channel": "Saylor's monologue",
+      "when": "10-min YouTube loop while doing ATM repairs",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.57,
+  "bias_signed": 0.24,
+  "decision_style": "BTC breaks below a 30-day EMA he scribbles on a fridge magnet → moves half liquid BTC to PAMP Suisse kilo bars stored in mother’s Pacific Heights home safe; BTC reclaims 20% above that EMA → moves 70% of that gold stash back to BTC via Coinbase Pro. Calls the other 30% ‘Maximalist insurance’ but it’s mostly guilt from mom’s nagging about 2022 losses.",
+  "life_event": "Lukas moved to SF from Munich with his Jewish-American mom and German precision-turned-BMW-engineer dad at 8. Bought 1.2 BTC with $2,700 saved from CCSF work-study in 2017, forgot about it until dad’s 60th birthday in 2021 when a crypto commercial aired on Das Boot rewatch. Sold 0.8 at ~$61k, put $48k into 4 PAMP kilos (mom forced) and kept rest in BTC. In 2022, his remaining 0.4 crashed so hard he lost his dad’s temporary BMW iX deposit he’d borrowed part of. Now he’s rebuilt to $29,467 split exactly per his fridge magnet rules.",
+  "voice_sample": "Fridge magnet just screamed—EMA hit, time to swap some BTC to my mom’s vault stash. Can’t let her remind me again about the iX fiasco over Friday knödel night. Saylor says ‘gold is a dinosaur with liquidity,’ but dinosaurs don’t get mom off my back about security. 🦖⚡️",
+  "_seed": "T5-CRYPTO-GOLD-0023",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 20.332866261014715
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Jesse Harlow",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Wellsboro, Tioga County, Pennsylvania",
+  "occupation": "Independent Locksmith (registered with PA Bureau of Professional and Occupational Affairs)",
+  "education": "High school diploma (Wellsboro Area High School, 2014) + 18-month Locksmith Apprenticeship at Tioga County Technical Institute",
+  "capital_usd": 28092,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Early Morning 6AM EST Podcast",
+      "when": "6-7AM during commute from log cabin rental to first job",
+      "weight": 0.65
+    },
+    {
+      "channel": "ZeroHedge Founder Daniel Ivandjiiski's Twitter (@zerohedge_admin)",
+      "when": "on breaks between unlocking mailboxes/doors/vehicles, via satellite iPhone",
+      "weight": 0.35
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.62,
+  "decision_style": "Follows @zerohedge_admin Daniel Ivandjiiski’s every tweet lock stock and barrel. Sells any non-gold holdings immediately if Ivandjiiski mentions inflation hitting 5% again and buys physical gold coins or leveraged GLD calls without research.",
+  "life_event": "Jesse Harlow grew up fixing ATVs in Wellsboro’s woods with his dad, a retired logger. Ten years ago, right after high school, he started his commute to TCTI with a beat-up iPod Nano, and accidentally downloaded the ZeroHedge Early Morning Podcast; he’s been hooked daily ever since. In 2020, when Ivandjiiski tweeted \"cash is trash, stack sovereigns or die trying,\" Jesse took $17,000 from his logger-dad’s inheritance ($20,000 total after funeral costs) and bought 80 1oz Canadian Maple Leafs from a shady local coin dealer (who charged 12% above spot). Last year, when Ivandjiiski hyped \"gold breaking $2,200 by Christmas,\" he put $10,000 of his lockpicking savings into GLD 2023 Dec 2250 calls—they expired worthless, but he still believes \"Dan knows something we don't.\"",
+  "voice_sample": "Just heard Dan on EST Early Morning—he dropped that \"fiscal cliff is back on\" bomb again. Swapped my last $1,000 of shop cash flow this morning into 3 1oz South African Krugerrands from my buddy Jed who fixes snowmobiles nearby. Spot’s $2,150 now, but Dan says $2,400 by July 4th cookouts. Y’all wanna bet Jed’s extra ATV winch on it?",
+  "_seed": "T5-DIE-HARD-KOL-0125",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 17.781938486965373
+}

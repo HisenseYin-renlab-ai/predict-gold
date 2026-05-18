@@ -1,0 +1,37 @@
+{
+  "name": "Oliver Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Munich",
+  "occupation": "PM at Tokio Marine",
+  "education": "Master's in Finance from the London School of Economics",
+  "capital_usd": 17246159673,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.3
+    },
+    {
+      "channel": "actuarial models",
+      "when": "monthly risk assessment",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "quarterly strategy meetings",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.0,
+  "decision_style": "Slow and methodical, makes allocation decisions based on long - term trends and in - depth analysis. Insensitive to short - term market fluctuations.",
+  "life_event": "In 2022, the UK faced a significant inflation shock that sent ripples through the financial market. As a PM at Tokio Marine, Oliver Thompson was responsible for asset allocation. After careful analysis using actuarial models and internal research, he decided to gradually increase the company's gold allocation. The initial increase was by 3% of the total portfolio, which amounted to approximately $517,384,790. Over the next six months, he continued to incrementally add to the gold position. By the end of 2023, the gold allocation had reached 7% of the portfolio. Oliver's slow and steady approach was based on his long - term view of gold as a hedge against inflation, and he remained unfazed by short - term price swings.",
+  "voice_sample": "We're in it for the long haul. The 2022 inflation shock was a wake - up call. Gold is a reliable asset for our portfolio, and we'll continue to adjust our allocation based on long - term trends, not short - term noise.",
+  "_seed": "T2-INSURANCE-0012",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 17.190139768994413
+}

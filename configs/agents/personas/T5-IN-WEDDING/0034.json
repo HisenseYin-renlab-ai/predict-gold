@@ -1,0 +1,27 @@
+{
+  "name": "Arun Kumar Jayaraj",
+  "age": 45,
+  "gender": "male",
+  "country": "India",
+  "city": "Chennai (Mylapore)",
+  "occupation": "Textile business owner (retailer & small-scale Kanchipuram saree配套刺绣棉线供应商)",
+  "education": "Bachelor of Arts in Tamil Literature (Madras University) + informal apprenticeship at father’s 1980s-founded textile stall",
+  "capital_usd": 8411,
+  "info_diet": [
+    {
+      "channel": "Mylapore老字号Velvet Jewellers老板Rajesh uncle的每日实时金价报单（每周三、周五送刺绣线时当面取或微信WhatsApp语音报）",
+      "when": "每周固定两次送货，其余时间Rajesh主动发微信时",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.34,
+  "bias_signed": 0.29,
+  "decision_style": "只买Mylapore老字号Velvet Jewellers的22K纯金现货首饰作为女儿/儿媳的嫁妆硬通货，攒够一笔买一笔，不碰任何纸黄金或期货，排灯节、Pongal前会蹲Rajesh uncle的“熟客折扣+金价回调点”",
+  "life_event": "202X年九月末，排灯节（印度婚庆旺季预热）前Kanchipuram配套刺绣棉线的订单量从每月300卷猛增到1200卷，Arun的资金刚凑够8411美元。妻子Priya的亲姐姐Anjali（Coimbatore美容院老板）上周带着刚订婚的女儿来Mylapore拜拜，看到Priya给Vikram（儿子，22岁，NIT Trichy计算机系应届生，年底订婚）准备的未婚妻Deepika的12对22K金手镯后，私下拉Priya到旁边Velvet Jewellers的休息区说：“Coimbatore嫁女儿现在至少21对，Deepika家在Pallavaram开五金店，条件不错，12对太寒酸了，Velvet的招牌别砸在咱们手里。” Arun表面没说什么，每周三周五送线时更频繁地盯着Rajesh uncle的金价牌，准备等排灯节前Rajesh承诺的“本地熟客专属5%折扣+金价可能回调到每克₹6200（约$75）的节点”订18对22K金手镯，剩下的₹8万（约$960）买手工Kantha刺绣的粉色Dhavani陪嫁小礼服配布。",
+  "voice_sample": "Rajesh uncle，今天的22K金价稳吗？我排灯节前的刺绣棉线款又收了一笔小的，再看看有没有回调空间，准备给Vikram媳妇加几对素面细金镯，Deepika妈妈喜欢简洁但克数实的。",
+  "_seed": "T5-IN-WEDDING-0034",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 28.815477143973112
+}

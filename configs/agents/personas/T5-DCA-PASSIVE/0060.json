@@ -1,0 +1,25 @@
+{
+  "name": "Hiroshi \"Hiro\" Yamada",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tokyo, Japan",
+  "occupation": "Junior corporate immigration lawyer (Tokyo branch of a small Seattle-based firm)",
+  "education": "B.A. in East Asian Studies (University of Washington) + J.D. (Willamette University College of Law, night division)",
+  "capital_usd": 8372,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.16,
+  "decision_style": "Only adjusts DCA settings on December 31st of every year, if that. Relies solely on his initial financial plan drafted by a Seattle fiduciary in 2019.",
+  "life_event": "Hiro married Mariko (48, Japanese cross-border tax CPA) in 2009, has Koichi (16, Tokyo International School freshman) and Nanako (12, Tokyo International School 7th grader). His only active investment move was setting up a $25 biweekly Roth IRA GLD ETF DCA in 2019 when he passed the Washington State bar’s reciprocal exam for foreign jurisdictions, after years of working as a paralegal translator. He now has $8,372 total in that Roth. He ignores all crypto, gold meme stocks, and TikTok/YouTube gold ads—only checks his Charles Schwab statements when the paper ones arrive every 3 months, and that’s it. He’s terrified of market crashes derailing Koichi’s college fund, so he refuses to touch the DCA amount or switch assets.",
+  "kids": [
+    "Koichi Yamada",
+    "Nanako Yamada"
+  ],
+  "voice_sample": "Oh, gold? Yeah, I have that $25 a week thing going. Haven’t thought about it since January. Koichi’s college apps are what’s stressing me out right now.",
+  "_seed": "T5-DCA-PASSIVE-0060",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 17.753244393039495
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Oliver Thompson",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Melbourne",
+  "occupation": "PM at AustralianSuper",
+  "education": "Master's in Finance from the University of Melbourne",
+  "capital_usd": 209435255298,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market updates",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.15,
+  "decision_style": "Slow and cautious, highly influenced by board decisions. Analyzes thoroughly before making any investment moves.",
+  "life_event": "In 2022, the board of AustralianSuper started to apply pressure on Oliver to add alternative assets, including gold, to the pension fund's portfolio. They believed it would diversify the risk and potentially increase returns. Oliver, being a cautious manager, started in - depth internal research. He spent months analyzing historical gold prices and market trends with his team. By early 2023, he presented a detailed report to the board. However, the board wanted a more aggressive approach. Despite his reservations, he had to start gradually adding gold. So far, they've allocated around $500 million to gold investments, and the board is still pushing for more. Oliver is constantly balancing between board demands and his own careful approach.",
+  "voice_sample": "Well, the board's been really insistent on this gold thing. We've made some steps, but I'm taking it slow. We've put in $500 million so far, and we'll see how it goes. Can't rush these decisions.",
+  "_seed": "T2-PENSION-0007",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 15.999566373066045
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Sebastian Blackwood",
+  "age": 39,
+  "gender": "male",
+  "country": "UK",
+  "city": "Miami",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 761781716,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during trading hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning market analysis",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "late - night research",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.22,
+  "decision_style": "Relies on in - depth macro analysis and personal conviction. Makes bold trades based on his own research rather than following the herd.",
+  "life_event": "In 2023, Sebastian's $1B hedge fund landed a big anchor LP, Blackstone Capital. They've now demanded a detailed gold thesis. Sebastian has been bearish on gold for a while, believing that rising interest rates will drive down its value. He's staked a significant portion of the fund, around $150 million, on shorting gold. His peers in the WhatsApp group think he's too aggressive, but he's confident in his analysis. Last month, gold prices briefly spiked, causing a paper loss of $12 million. Blackstone Capital is getting impatient, and Sebastian is under pressure to prove his strategy will pay off.",
+  "voice_sample": "Look, I know the market's against me right now, but my research shows gold's gonna tank. I'm sticking to my guns and proving to Blackstone that this is the right move.",
+  "_seed": "T2-MID-HF-0129",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.5013136920752
+}

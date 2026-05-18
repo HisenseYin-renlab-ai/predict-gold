@@ -1,0 +1,37 @@
+{
+  "name": "Ewan McKenzie",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toronto, Ontario (UK High Commission posted visa officer)",
+  "occupation": "Civil servant (UK Home Office, temporary 2-year posting: visa processing team lead)",
+  "education": "BA (Hons) in Politics & International Relations, University of Glasgow",
+  "capital_usd": 2817,
+  "info_diet": [
+    {
+      "channel": "UK Civil Service Pension Scheme monthly newsletter (print + email)",
+      "when": "1st of every month, desk coffee break",
+      "weight": 0.7
+    },
+    {
+      "channel": "High Commission spouse WhatsApp group (rare gold/retirement tangents)",
+      "when": "sporadically, only scroll if pinged directly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Wife's monthly dinner conversation about RESP/RRSP",
+      "when": "every third Friday at their rented High Park North two-bed",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.02,
+  "decision_style": "Never researches gold outside rare mentions. Auto-DCAs £20/month (≈$32) into UK Civil Service Pension's default low-risk Global Equities + Index-Linked Gilt blend; only notices gold in pension performance summary but never adjusts allocation.",
+  "life_event": "Ewan’s been with UK Home Office 8 years, married to Canadian primary school teacher Chloe for 6, has twin 3-year-olds Isla & Finn. Posting to Toronto in 2023, he set up auto-DCA for his personal £5k emergency fund spin-off (≈$6k split RESP/RRSP/pension) at £20/month gold exposure via a UK index-linked gilt-gold tracker, only because the pension advisor briefly mentioned it as a tiny inflation hedge for a cross-border family. He hasn’t checked that tracker’s value once since setting it up in October 2023; his wife recently asked if they should tweak anything and he said ‘leave it be’.",
+  "voice_sample": "Chloe mentioned asking a mate at school about RESP rates last week—gold? Oh right, I put a bit in ages ago for that inflation thing the advisor banged on about. Probably not worth fussing over, eh? Just let the auto-pay do its job.",
+  "_seed": "T5-DCA-PASSIVE-0002",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 15.732446920010261
+}

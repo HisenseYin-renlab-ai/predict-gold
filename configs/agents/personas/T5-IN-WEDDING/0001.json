@@ -1,0 +1,27 @@
+{
+  "name": "Ravi Patel",
+  "age": 46,
+  "gender": "male",
+  "country": "India",
+  "city": "Ahmedabad",
+  "occupation": "Textile business owner",
+  "education": "Bachelor's degree in Business Administration from Gujarat University",
+  "capital_usd": 27511,
+  "info_diet": [
+    {
+      "channel": "festival/wedding calendar",
+      "when": "daily review at home",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.45,
+  "bias_signed": 0.28,
+  "decision_style": "Buys gold gradually according to the festival and wedding calendar, without being influenced by short - term market fluctuations.",
+  "life_event": "Ravi Patel, a 46 - year - old textile business owner in Ahmedabad, India, is busy preparing for his daughter Meera's wedding next year. In Indian culture, dowry gold is an essential part of a wedding. Ravi has been saving for this moment. He started setting aside money in 2022. So far, he has managed to save about $12,000 specifically for the gold dowry. He follows the festival and wedding calendar closely. During festivals like Diwali and Akshaya Tritiya, when gold prices are often considered auspicious, he makes small purchases. He plans to accumulate a total of $18,000 worth of gold by the wedding. However, the recent slight increase in gold prices has made him a bit worried, but he remains determined to fulfill his daughter's wedding needs.",
+  "voice_sample": "I'm keeping a close eye on the festival calendar. We must buy gold on the right days. I want to give Meera the best dowry possible for her wedding next year. Let's hope the prices stay stable.",
+  "_seed": "T5-IN-WEDDING-0001",
+  "_tier": 5,
+  "_subtype": "印度婚庆家庭",
+  "_elapsed_s": 15.565004571923055
+}

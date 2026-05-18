@@ -1,0 +1,37 @@
+{
+  "name": "Lila Carter",
+  "age": 37,
+  "gender": "female",
+  "country": "USA",
+  "city": "Tampa, Florida",
+  "occupation": "Hairdresser at Vintage Cuts复古理发店 (Ybor City核心区，主打游客烫染和本地银发客修剪)",
+  "education": "Pasco-Hernando State College Cosmetology副学士学位",
+  "capital_usd": 10376,
+  "info_diet": [
+    {
+      "channel": "TikTok #girlystacking #goldbugs💎 (@girlystacker)",
+      "when": "剪头发等软化、午休啃火鸡肉三明治时",
+      "weight": 0.45
+    },
+    {
+      "channel": "YouTube gold channel (@StackHerGold，女性视角黄金投资)",
+      "when": "晚上睡前，同居男友Jake玩《APEX Legends》时",
+      "weight": 0.3
+    },
+    {
+      "channel": "Instagram finance reels (@herfinancenest)",
+      "when": "早上6点半做冰美式配松饼时",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.28,
+  "decision_style": "相信'女性专属理财博主不会坑姐妹'的话术，小笔高频跟着买抖音投过的AUY、NUGT，亏了不承认但偷偷攒更多零花钱补仓",
+  "life_event": "2023年10月刷TikTok @girlystacker说'$500起买AUY金矿股，年底美联储一降息LV Speedy 25闭眼入'，当天晚上在男友Jake（Clearwater水族馆潜水员）面前用Robinhood转了4700进去，结果年底AUY仅涨1.2%、分红0.03/股，相当于白丢手续费+时间成本，Jake笑她'盯着包炒股早晚变韭菜'。2024年2月17日傍晚在Ybor City接了个St. Petersburg回Clearwater的UberX客人，是BlackRock实习生肖恩·威尔逊，聊了20分钟地缘冲突升级和黄金ETF持仓创新高，第二天她就把准备给Jake买潜水镜升级配件的2100加到了GLD期权上。",
+  "voice_sample": "OMG姐妹们💇‍♀️✨刚才剪完最后一个银发奶奶的摩根烫，突然想起昨天Uber接的那个Shawn Wilson，BlackRock实习生说ETF黄金要冲历史新高！我准备明天再补$2100到GLD，这次LV肯定稳了😤（Jake：你昨天还说要给我买备用脚蹼…）",
+  "_seed": "T5-FOMO-0248",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 31.89760493603535
+}

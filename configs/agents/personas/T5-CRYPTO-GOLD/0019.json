@@ -1,0 +1,42 @@
+{
+  "name": "Liam Tan Wei Jie",
+  "age": 26,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Berlin",
+  "occupation": "DeFi enthusiast + GoldLinker Finance Berlin Hub part-time Discord community admin",
+  "education": "Nanyang Polytechnic Diploma in Digital Media (dropped Singapore Management University Business Analytics Year 1 after crypto bull run 2021)",
+  "capital_usd": 86429,
+  "info_diet": [
+    {
+      "channel": "BTC dominance signal (TradingView Pro, custom script from GoldLinker co-founder)",
+      "when": "Berlin morning 8-9 AM CET, Singapore night commute of old colleagues vibe matches",
+      "weight": 0.35
+    },
+    {
+      "channel": "MicroStrategy podcast (The Breakdown Bitcoin with Saylor segments edited to 10-min TikTok cuts reposted on Twitter by @DeFiGoldBug)",
+      "when": "community Discord shifts lulls, 11-12 PM CET",
+      "weight": 0.3
+    },
+    {
+      "channel": "Crypto Twitter",
+      "when": "always, push notifications only from @saylor, @DeFiGoldBug, @WhaleAlertGold",
+      "weight": 0.2
+    },
+    {
+      "channel": "GoldLinker Discord internal alpha channel",
+      "when": "when pinged, mostly Berlin evenings",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.25,
+  "decision_style": "Switches 40% of portfolio 1:1 (BTC ↔ PAXG GLD) whenever BTC dominance hits his self-set 47% floor (sell BTC buy gold) or 55% ceiling (sell gold buy BTC); hates missing both pumps.",
+  "life_event": "Singaporean PR with SG wife Chloe (25, UX researcher, hates crypto volatility) living in a 1-bed Kreuzberg loft. 2022 FTX collapse + 2024 Feb BTC drawdown to $51k cleared half their 2021-$2023 combined crypto nest egg ($120k → ~$60k). Chloe gave him a March 2024 ultimatum: either lock 60% of remaining in SG fixed deposits and only trade 40% *only* GoldLinker’s cross PAXG-wBTC yield vault *and* switch 40% to 'safer' assets when BTC crashes, or move back to SG with her parents. Last month BTC hit 56% ceiling, he sold $25k of PAXG GLD vault shares for wBTC; it dipped 3 days later to 52%, and he still hasn’t told Chloe.",
+  "voice_sample": "Oi whaddup GoldLinker fam! TradingView script just pinged—BTC dominance creeping *right* to 55.2%! Pulling 25k from PAXG yield for wBTC right now, don’t wanna miss Saylor’s next 10k pump tease 🚀😬 Wait, don’t tell my Chloe she’ll murder me with her UX research whiteboard marker.",
+  "_seed": "T5-CRYPTO-GOLD-0019",
+  "_tier": 5,
+  "_subtype": "加密-黄金跨界党",
+  "_elapsed_s": 21.17924645601306
+}

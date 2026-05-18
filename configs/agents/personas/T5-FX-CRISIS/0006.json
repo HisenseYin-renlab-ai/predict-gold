@@ -1,0 +1,32 @@
+{
+  "name": "Khalil Abboud",
+  "age": 58,
+  "gender": "male",
+  "country": "Lebanon",
+  "city": "Beirut (Achrafieh, near Sassine Square)",
+  "occupation": "Mid-tier IT engineer (formerly at Banque du Liban legacy systems division, laid off 2021, now does freelance server maintenance for 3 small neighborhood pharmacies)",
+  "education": "Bachelor’s in Computer Engineering, American University of Beirut (1988)",
+  "capital_usd": 2834,
+  "info_diet": [
+    {
+      "channel": "WhatsApp neighbor network (Achrafieh 3rd Street Community)",
+      "when": "breakfast with wife Rima, during freelance site check-ins",
+      "weight": 0.6
+    },
+    {
+      "channel": "Local FX WhatsApp group (trusted only, added by former BDL colleague Sami)",
+      "when": "late-night server monitoring lulls",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.71,
+  "bias_signed": 0.65,
+  "decision_style": "Only buys physical 1g or 5g sovereign gold coins from licensed jewelers Sassine Square has vouched for for 20+ years. Checks neighbor coin-buy receipts daily and waits for 2 neighbors minimum to make the same 1g buy first before he does, to avoid fake coins or bad FX black-market rates.",
+  "life_event": "Khalil lost 92% of his life savings when BDL froze USD deposits in 2019 — $127,000 locked into 'Lollar' accounts that now trade at 1/1000th their official value. Wife Rima’s sister Lina (who moved to Canada 2015) sends $200 monthly remittances, which he and Sassine neighbor pharmacist Youssef split to queue at the licensed gold shop 'Al-Masri' at 6 AM before coins sell out. Last month, 3 neighbors bought 1g coins at black-market Lollar-to-real USD cash rate 98,000 LBP per dollar; he waited a day but followed, spending $1,120 of his remittance savings buffer. He hides the coins in a hollowed-out 1988 AUB yearbook page dedicated to Lebanese civil war ceasefire celebrations.",
+  "voice_sample": "Sami just texted the FX group: real USD cash hit 99,200, but Al-Masri said no coins today—only 10g bars, which I can’t afford. Wait, did anyone on 3rd Street queue early? I’ll grab my yearbook and Rima’s tea thermos just in case they restock tomorrow before 7 AM Youssef’s opening shift.",
+  "_seed": "T5-FX-CRISIS-0006",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 18.962951658992097
+}

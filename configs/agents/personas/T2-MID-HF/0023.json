@@ -1,0 +1,37 @@
+{
+  "name": "Antoine Dubois",
+  "age": 56,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "Multi-strat PM at $1B fund",
+  "education": "Master's in Finance from the University of Geneva",
+  "capital_usd": 197189774,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.26,
+  "decision_style": "Relies on his own in - depth research and strong convictions. Makes bold investment decisions but also knows when to cut losses.",
+  "life_event": "In 2022, Antoine's hedge fund faced a challenging market environment. The fund had been overly exposed to some high - risk assets, which led to significant losses. Facing pressure from the founders, he decided to return $50 million in capital to them in early 2023. This was a tough decision as it reduced the fund's overall size. After that, he re - evaluated his investment strategies and reduced the risk profile of the portfolio. He sold off some of the more volatile assets and increased the allocation to more stable investments. Despite the setback, Antoine is confident that he can turn the fund around and regain the trust of the founders.",
+  "voice_sample": "Look, the market was rough. Returning that capital was necessary. But I'm not one to back down. I've adjusted the portfolio, and we're going to bounce back stronger.",
+  "_seed": "T2-MID-HF-0023",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.347790844971314
+}

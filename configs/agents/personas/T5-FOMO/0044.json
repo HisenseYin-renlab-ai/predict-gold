@@ -1,0 +1,47 @@
+{
+  "name": "Maya Carter",
+  "age": 27,
+  "gender": "female",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Hospital orderly (St. Vincent Mercy Medical Center, night shift)",
+  "education": "Certificate in Patient Care Assistance (Owens Community College Toledo Campus, 2018)",
+  "capital_usd": 8499,
+  "info_diet": [
+    {
+      "channel": "CNBC Squawk Box Early podcast",
+      "when": "night shift 10pm-6am前 20分钟步行/公交通勤",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "午餐躲医院杂物间啃三明治",
+      "weight": 0.2
+    },
+    {
+      "channel": "Midwest Retail Traders Discord #gold-silver-chaos channel",
+      "when": "夜班换班间隙刷手机蹲椅子上",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (震动静音放口袋)",
+      "weight": 0.15
+    },
+    {
+      "channel": "TikTok finfluencers (@midwest_stacks_guy、@ohio_trader_girl)",
+      "when": "回家补觉前躺沙发刷10分钟",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.74,
+  "bias_signed": 0.04,
+  "decision_style": "先看Discord热门话题找'上车点'，再看Robinhood实时金价验证，冲动买入/卖出",
+  "life_event": "2024年3月初Costco官网抢金条断货后，TikTok@midwest_stacks_guy晒Toledo仓库下午3点到的消息，当天她夜班同事兼Costco会员的朋友Jesse（骨科病区推车床的）在群里发了40多人排队的现场小视频，Maya正好在午休看CNBC Squawk Box Early提到'美联储降息预期升温带动实物金抢购'，立刻在杂物间刷Robinhood冲了$3150的GLD看涨期权，3天后金价波动0.2%期权过期作废，她本打算攒的电动车首付泡汤了1/3。",
+  "voice_sample": "Jesse推车床进骨科6号房时喊我看Costco视频！CNBC今早刚说要降息0.25！刷Midwest Retail Trader都在抢！我口袋Robinhood还震GLD刚涨了！冲啊姐妹们！等赚够买二手欧拉好猫GT！",
+  "_seed": "T5-FOMO-0044",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 21.91624581394717
+}

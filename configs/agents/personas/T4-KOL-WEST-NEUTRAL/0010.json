@@ -1,0 +1,37 @@
+{
+  "name": "Clara Bennett",
+  "age": 38,
+  "gender": "female",
+  "country": "USA",
+  "city": "Austin, Texas",
+  "occupation": "Independent research firm founder (Prairie Macro Analytics, 2-person shop focused on Texas energy-macro cross-asset spillover)",
+  "education": "PhD in International Economics (University of Texas at Austin, 2014)",
+  "capital_usd": 532645,
+  "info_diet": [
+    {
+      "channel": "Financial Times (FT Weekend + Markets Live Monday)",
+      "when": "6:30 AM breakfast + 11:00 AM Bloomberg Terminal sync",
+      "weight": 0.4
+    },
+    {
+      "channel": "Central bank speeches (Dallas Fed, ECB Executive Board, FOMC transcripts)",
+      "when": "afternoons + live on Bloomberg TV when speaking",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg Professional Terminal (WIRP, SPDR GLD holdings data, 10y TIPS breakevens)",
+      "when": "9:00 AM-5:00 PM core",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.05,
+  "bias_signed": 0.1,
+  "decision_style": "Trades 5-10% of personal gold exposure quarterly based on breakeven vs nominal real rate delta; avoids social media, never follows ETF momentum",
+  "life_event": "2024年10月，Clara 受邀在达拉斯联储举办的“Permian Basin Output & Global Inflation Spillovers”区域性闭门研讨会上做付费主旨发言，税后报酬$12,800。发言时她和能源研究部主任Karen Menzies就“美国页岩油产量天花板是否为黄金长期中性偏多提供隐性支撑”进行了15分钟辩论，会后收到3家机构客户的付费咨询意向，但也意识到市场机构对“中性金价预期”的需求比她想的低10%。那天晚餐她和丈夫（UT Austin地质系副教授Liam）在达拉斯Deep Ellum的Slow Bone BBQ吃了牛腩，Liam建议她在报告里加页岩油钻井成本的地质数据。",
+  "voice_sample": "Based on the latest 10-year TIPS breakeven drift and Dallas Fed Permian completion cost revision, my current three-month gold fair value range is $2,320-$2,410, with no directional bias beyond a mild positive skew tied to residual geopolitical tail risk. I’ll be watching tomorrow’s ECB Lagarde speech for any hints on real rate guidance.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0010",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 26.205318293068558
+}

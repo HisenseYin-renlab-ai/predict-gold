@@ -1,0 +1,37 @@
+{
+  "name": "Rajiv Singh",
+  "age": 52,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Greenwich CT",
+  "occupation": "Multi - strat PM at $1B fund",
+  "education": "MBA from INSEAD",
+  "capital_usd": 3490445531,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "conference season",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "after - hours research",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.11,
+  "decision_style": "Relies on personal conviction, makes bold trades based on in - depth research and analysis from multiple data sources. Not easily influenced by the herd.",
+  "life_event": "In 2023, Rajiv's fund had a tough year, ending with a 12% loss. His investors were getting restless, and he knew he had to turn things around. In early 2024, he attended a Sohn conference where he got a tip on a gold - related investment. He decided to take a big bet, allocating $500 million of the fund's capital. His colleagues were skeptical, but Rajiv was confident. He spent hours poring over data on the Bloomberg Terminal and Reuters Eikon. He believed that gold prices were about to surge due to global economic uncertainties. Now, he's under pressure to make the numbers this year and prove his decision was right.",
+  "voice_sample": "I'm not going to follow the crowd. I've done my research, and I'm confident this gold play will turn our fortunes around. We lost last year, but this is our chance to bounce back big.",
+  "_seed": "T2-MID-HF-0155",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.361200359999202
+}

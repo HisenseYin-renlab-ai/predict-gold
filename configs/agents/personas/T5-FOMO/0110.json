@@ -1,0 +1,41 @@
+{
+  "name": "Kai Martinez",
+  "age": 29,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tampa, Florida",
+  "occupation": "Full-time barista at La Carreta Cuban Café (Ybor City location)",
+  "education": "High school diploma + 1 semester UCF Finance 101 dropout",
+  "capital_usd": 25763,
+  "capital_breakdown": [
+    "3年La Carreta全职薪资（平均$16/hr带小费）+$2年Clearwater周末救生员兼职=$23513",
+    "爷爷2019年去世留的1枚1980年古巴革命胜利纪念金币，偷偷卖了换现金交易=$2250"
+  ],
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (上班摸鱼偷瞟Apple Watch, 下班全时段盯)",
+      "weight": 0.4
+    },
+    {
+      "channel": "Instagram finance reels (@goldrushforgenz)",
+      "when": "早高峰前/午餐没人时刷10分钟",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group (Tampa Crypto/Gold Young Hustlers)",
+      "when": "下班躺Ybor City公寓的沙发上泡1小时",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.22,
+  "decision_style": "完全相信熟悉的“暴富榜样”+群内大V喊单，5分钟内就能下单，从不看K线以外的基本面",
+  "life_event": "Kai高中毕业后在Port Tampa Bay旁边的造船钢材厂当过半年搬运工，和切割工Rico Fuentes住同一个Ybor小公寓的上下铺；Rico去年10月跟着Telegram群推的巴以冲突预期单，花$8k买了11月到期GLD $2050的看涨期权（打错小数点是205美元看涨，但Rico以为是盎司金价看涨），结果巴以冲突升级金价10天内跳涨$27，期权翻了4.7倍赚了$37.6k，立刻辞了厂工，在Clearwater Beach和朋友合伙开了移动冲浪装备租赁摊，还花$12k买了辆2018款丰田坦途改装成荧光冲浪主题。上个月Kai生日Rico带他去South Beach玩私人冲浪板，全程在炫金块项链和刚攒钱付的坦帕湾海盗季票，回来后Kai就偷偷卖了爷爷的古巴金币，准备本周跟着群内推的美联储降息预期单，梭哈$5k买下周到期GLD $2120的看涨期权。",
+  "voice_sample": "Wassup Tampa crew 🌴 La Carreta closing early today! Just dumped Abuelo’s old Cuban coin for $2250 extra stake. Following Rico’s Telegram tip, $5k on GLD $2120 CALLs expiring Friday 🚀 Fed’s gonna pause tomorrow, pirates gonna win, and I’m gonna quit making cortaditos by next month! 🔥",
+  "_seed": "T5-FOMO-0110",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 33.116435482981615
+}

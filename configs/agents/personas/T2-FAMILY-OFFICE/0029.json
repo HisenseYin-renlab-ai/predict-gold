@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 46,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Austin",
+  "occupation": "Bezos family office CIO",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 3838027285,
+  "info_diet": [
+    {
+      "channel": "private peer network",
+      "when": "weekly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.2
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly calls",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market monitoring",
+      "weight": 0.3
+    },
+    {
+      "channel": "Internal family office reports",
+      "when": "bi - weekly reviews",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.28,
+  "decision_style": "Considers principal's preferences and market trends. Makes decisions after in - depth analysis and discussions with the team.",
+  "life_event": "In 2025, the next - generation of the Bezos family started taking over the family office. They were eager to modernize the portfolio. Lukas, as the CIO, was tasked with implementing these changes. The new generation wanted to increase exposure to emerging technologies and sustainable investments. Lukas had to balance their vision with the long - standing investment strategies. He allocated $500 million to a new tech startup fund recommended by the next - gen. However, the principal, Jeff Bezos, still had strong preferences for traditional industries. This led to some internal discussions, but Lukas managed to find a middle ground, ensuring the portfolio was both modernized and in line with the principal's wishes.",
+  "voice_sample": "We're at an exciting crossroads. The next - gen has great ideas, but we can't forget Mr. Bezos' long - term vision. We'll make this work.",
+  "_seed": "T2-FAMILY-OFFICE-0029",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 18.994258243008517
+}

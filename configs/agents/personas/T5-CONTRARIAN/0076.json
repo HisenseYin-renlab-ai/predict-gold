@@ -1,0 +1,37 @@
+{
+  "name": "Simon Thorne",
+  "age": 45,
+  "gender": "male",
+  "country": "UK",
+  "city": "Boulder",
+  "occupation": "Self-employed sustainability policy consultant",
+  "education": "Master of Environmental Policy (University College London), Bachelor of Science in Geography (University of Oxford)",
+  "capital_usd": 78723,
+  "info_diet": [
+    {
+      "channel": "Financial Times Premium (macro daily digest & Lex column)",
+      "when": "Morning commute on bike path to home office",
+      "weight": 0.45
+    },
+    {
+      "channel": "Wall Street Journal Europe (digital, weekend in-depth global rates pieces)",
+      "when": "Saturday morning coffee with oat milk latte at Boulder's Dry Goods Coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "macro Substacks (Lyn Alden Research,付费版，季度订阅)",
+      "when": "Evening after dinner, scrolling on iPad Pro",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.11,
+  "bias_signed": -0.17,
+  "decision_style": "Tracks Lyn Alden’s 10-year real yield model, FT’s contrarian sentiment gauge, and监视极端死多大V（比如GoldTelegraph的死多头分析师Peter Schiff在YouTube的每日直播片段）作为反向操作的辅助信号。只做ETF和短期期货对冲，持仓时间3-12个月。",
+  "life_event": "2007年底刚毕业在伦敦一家NGO做气候游说，攒了第一笔大额英镑£21,000（当时约合$35,000 USD），听同事David（黄金死忠，戴200g实心劳力士金表）说'通胀失控下黄金是唯一硬通货'，2008年3月金价$1033时全仓买了GLD UK ETF。 Lehman倒闭后金价暴跌至$681，损失近£11,000，David也因NGO裁员离开，手表后来听说抵押给了当铺。这件事彻底改变了他对黄金信仰的态度，2012年金价二次见顶$1920时开始做空GLD，赚回了部分本金，从此养成了反向交易黄金死多头情绪的习惯。",
+  "voice_sample": "David’s Rolex pawn slip is still taped in my old Oxford notebook. This morning FT’s sentiment poll shows 92% of retail gold buyers are bullish for Q4—watch out. Lyn’s latest model says real yields will rise another 0.12% next month; I’m adding a small SLV short and GLD put spread.",
+  "_seed": "T5-CONTRARIAN-0076",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 14.695985733065754
+}

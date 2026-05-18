@@ -1,0 +1,42 @@
+{
+  "name": "Ravi Singh",
+  "age": 56,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "New York",
+  "occupation": "PM at UBS Wealth Management",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1176461547,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "office hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ",
+      "when": "lunch break",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "after - work review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.01,
+  "decision_style": "Relies on comprehensive research and data to make cautious allocation decisions for clients. Considers long - term stability over short - term gains.",
+  "life_event": "In 2025, Ravi's ultra - HNW clients, including Mr. Chen with a portfolio worth $80M and Ms. Tan with $65M, started demanding gold exposure. Ravi initially hesitated due to his conservative approach. However, as more clients made similar requests, he couldn't ignore the trend. He spent weeks analyzing internal research and market data from FT, WSJ, and Bloomberg. After careful consideration, he decided to allocate 15% of his clients' portfolios to gold. This move involved rebalancing a significant portion of approximately $176M. Although it was a departure from his usual conservative strategy, he believed it was necessary to meet clients' needs and maintain their trust.",
+  "voice_sample": "Well, the clients' demand for gold is clear. After thorough research, I've decided to make this strategic allocation. It's a calculated step to ensure our clients' portfolios remain stable in these uncertain times.",
+  "_seed": "T2-PRIVATE-BANK-0003",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 15.842903680051677
+}

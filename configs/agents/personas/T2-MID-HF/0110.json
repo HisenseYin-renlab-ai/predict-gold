@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 150480282,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly consultations",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "early morning and late evening",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.24,
+  "decision_style": "Makes bold investment decisions based on his own in - depth research and conviction, not easily swayed by market trends.",
+  "life_event": "In 2022, Harold Thompson decided to spin out from a larger fund where he had worked for over 20 years. He aimed to build his own track - record at this gold - leaning fund. He started with a capital of $100 million. In the first year, he made a significant investment in gold mining stocks, against the advice of some market analysts. By the end of 2023, his fund had a return of 25%, outperforming many of his peers. However, in early 2024, the gold market faced a short - term slump. Despite the pressure, Harold held onto his positions, believing in the long - term potential of gold. His colleagues at the old fund thought he was taking too much risk, but he was determined to prove himself.",
+  "voice_sample": "I've done my research. Gold is the future. I'm not gonna be shaken by a little market dip. We're in this for the long haul.",
+  "_seed": "T2-MID-HF-0110",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 15.610064449952915
+}

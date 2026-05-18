@@ -1,0 +1,47 @@
+{
+  "name": "Richard \"Rick\" Hargrove",
+  "age": 64,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edinburgh, Indiana",
+  "occupation": "Retired CPA",
+  "education": "Bachelor of Science in Accounting (Purdue University Krannert School of Management, 1983), Indiana State CPA license earned 1986",
+  "capital_usd": 78497,
+  "info_diet": [
+    {
+      "channel": "Macro Substacks (Lyn Alden Research daily, Real Vision Pro macro brief weekly)",
+      "when": "6-7 AM breakfast with coffee",
+      "weight": 0.3
+    },
+    {
+      "channel": "Fade-the-crowd indicators (CBOE equity put/call ratio, CNN Fear & Greed Index, AAII Sentiment Survey)",
+      "when": "8-8:15 AM pre-market scan",
+      "weight": 0.25
+    },
+    {
+      "channel": "Financial Times (FT Alphaville gold & commodity section)",
+      "when": "10-10:30 AM after morning walk",
+      "weight": 0.2
+    },
+    {
+      "channel": "Wall Street Journal (WSJ MarketWatch commodities newsletter)",
+      "when": "6-6:20 PM dinner prep",
+      "weight": 0.15
+    },
+    {
+      "channel": "Daily archives of Jim Rickards' X (fka Twitter) threads, followed via Pocket",
+      "when": "9-9:10 PM before bed",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": -0.05,
+  "decision_style": "Uses CPA-analyzed fade-the-crowd/contrarian ratios to set entry/exit thresholds, ignores CNBC/Fox Business hot takes entirely. Sets hard stop-loss at 5% per trade, only rebalances quarterly.",
+  "life_event": "Rick retired in 2021 after 38 years at a regional CPA firm in Bloomington, specializing in small family farm and local manufacturing audits. 2008年金融危机时，他所在的审计客户——本地农具制造商倒闭，老板听信主流经济学家“黄金是野蛮遗迹”的说法，没有留足金属储备应急资金链断裂，这件事彻底改变了他的投资逻辑。他现在每天都会在早餐后用Excel VBA写的简易脚本，抓取Jim Rickards、Peter Schiff死多头和Mike Maloney鼓吹金价超万的X流量关键词密度作为反向指标，2023年FT和CNBC都喊美联储降息黄金破2500时，他用FT Alphaville的数据算出实际需求疲软，在2480做空GLD期权赚了$21,000，完美避开了随后的回调。",
+  "voice_sample": "Oh, Schiff's at it again with his hyperinflation rant this morning—Excel caught 12 uses of 'Weimar' in 10 tweets. That简易VBA反向阈值又亮了红灯. Pre-market CBOE equity P/C is still hovering at 0.4, way too greedy. Wait, let's check AAII's latest: 58% bullish on gold ETFs? Yeah, I'm gonna trim my tiny gold bullion stack by 15% this afternoon.",
+  "_seed": "T5-CONTRARIAN-0010",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 23.279001302900724
+}

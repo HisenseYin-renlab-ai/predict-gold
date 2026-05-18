@@ -1,0 +1,42 @@
+{
+  "name": "林小棠",
+  "age": 28,
+  "gender": "female",
+  "country": "China",
+  "city": "Guangzhou, Guangdong",
+  "occupation": "Former Southern Metropolis Daily junior financial reporter (2013-2015) → independent mid-tier gold/silver finance KOL (@小棠聊避险)",
+  "education": "Bachelor of Economics, South China University of Technology",
+  "capital_usd": 116200,
+  "info_diet": [
+    {
+      "channel": "金十数据APP（实时贵金属快讯+宏观）",
+      "when": "早上起床后/晚上复盘时",
+      "weight": 0.35
+    },
+    {
+      "channel": "私下3个人脉（中信建投期货贵金属部Tracy、华泰宏观实习生师弟阿杰、雪球3万粉黄金老鸟王哥）",
+      "when": "每周四晚腾讯会议小群、日常微信私聊",
+      "weight": 0.3
+    },
+    {
+      "channel": "高盛/摩根士丹利每周公开贵金属研报（中英文对照版，自己啃+找阿杰补术语漏项）",
+      "when": "周末下午3-5点",
+      "weight": 0.25
+    },
+    {
+      "channel": "雪球大V圈黄金板块评论区互动（偶尔回怼唱空的极端派，但大部分是理性科普找认同）",
+      "when": "日常碎片化时间刷手机",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.32,
+  "bias_signed": 0.17,
+  "decision_style": "根据实时宏观+研报基础面做判断，每周建仓/平仓不超过1次，每次仓位不超过总资金的15%，严格止损止盈",
+  "life_event": "2013年毕业进南都财经跑A股上市公司，跟着带教记者赚了点小钱，2014年底开始自己加杠杆（融资融券+场外配资各一倍）重仓券商股，2015年6月股灾第一天跌停第二天熔断强制平仓，不仅赔光实习加工作攒的23万人民币，还倒欠券商12万。2015年8月离职，躲在广州城中村棠下涌4个月啃泡面写复盘文章，2016年初偶然在微信公众号发了一篇《杠杆是魔鬼，普通人别碰A股别碰期货，留着钱买金条压箱底》爆火，单篇阅读破200万，之后转型做@小棠聊避险的KOL，主要靠抖音/快手短视频（科普黄金常识+喊单辅助黄金ETF/纸黄金）、知识星球会员（每月199元）、小红书广告带货（黄金首饰/投资金条优惠券）为生，现在知识星球有1.2万活跃粉丝，抖音有38万关注，每月稳定收入15-20万人民币。",
+  "voice_sample": "家人们老乡们晚上好啊！今天小棠带你们看伦敦金走势——下午3点美联储放鹰鸽参半的纪要，金价先跌后涨了12美元对吧？现在稳在2380左右。小棠建议手里有纸黄金的继续拿着，仓位重的（超过10%）明天早盘冲高2390可以减20%，中等风险求稳的就别折腾啦！记住2015年股灾的教训，别追涨杀跌别碰杠杆，买黄金就是求个安心！",
+  "_seed": "T4-KOL-CN-MID-0025",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 21.219774050056003
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Gerard van der Meer",
+  "age": 56,
+  "gender": "male",
+  "country": "Netherlands",
+  "city": "Toronto",
+  "occupation": "PM at ABP (Netherlands)",
+  "education": "Master's in Finance from Erasmus University Rotterdam",
+  "capital_usd": 157338412599,
+  "info_diet": [
+    {
+      "channel": "external consultants (Mercer/Aon)",
+      "when": "weekly meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": -0.0,
+  "decision_style": "Slow decision - maker, highly influenced by board decisions. Relies on a mix of external consultants, internal research, and Bloomberg data.",
+  "life_event": "In 2023, ABP's board introduced a new ESG mandate. Gerard, as the pension fund manager, had to adjust investment strategies accordingly. This added significant complexity to his job. He had to work closely with external consultants from Mercer to understand ESG best - practices. The internal research team also had to re - evaluate potential investments. For example, they had to exclude some high - return but non - ESG - compliant companies from the portfolio. Gerard presented these changes to the board, which took several months of discussion. As a result, the fund divested approximately $3.5 billion from non - compliant assets. The process was slow due to board constraints, but Gerard is committed to making the fund more sustainable.",
+  "voice_sample": "Well, the new ESG mandate is a game - changer. We're taking it step by step, following what the board wants. It's a long process, but we're getting there.",
+  "_seed": "T2-PENSION-0018",
+  "_tier": 2,
+  "_subtype": "Public/private pension fund manager",
+  "_elapsed_s": 14.893236142001115
+}

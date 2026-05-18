@@ -1,0 +1,42 @@
+{
+  "name": "Zane Miller",
+  "age": 36,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Sheffield, UK",
+  "occupation": "Solar panel installer (contractor at BrightFuture Renewables Sheffield)",
+  "education": "TAFE NSW Certificate III in Renewable Energy Technologies (dropped out of Bachelor of Civil Engineering at UTS after 18 months)",
+  "capital_usd": 19702,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels",
+      "when": "breakfast at greasy spoon on Ecclesall Road",
+      "weight": 0.35
+    },
+    {
+      "channel": "TikTok finfluencers",
+      "when": "between roof installs (on scaffold with earbuds)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter gold KOLs",
+      "when": "waiting for clients at Homebase car park",
+      "weight": 0.2
+    },
+    {
+      "channel": "Discord trading server (#AussiesAbroadGoldTrades)",
+      "when": "evening in shared Airbnb room with two Polish labourers",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.69,
+  "bias_signed": 0.0,
+  "decision_style": "Checks all four channels within 10 mins if gold moves ±0.5%. Holds Discord trades for max 48 hours if server mods hype it. Follows Instagram/TikTok's '3x 24h plays' religiously but bails early if Discord quiets.",
+  "life_event": "Zane moved from Brisbane to Sheffield in 2021 for a contract gig after splitting up with his partner Chloe, who got full custody of their 8yo daughter Lila in the Brisbane Family Court. The court ordered £850/month child support plus half Lila's private school fees (about £1,100 extra quarterly). He used his last Brisbane savings (£12k) as a deposit on a van but just scrapes by on install work. Last month (Oct 2024), TikTok's @AussieGritGold posted a '2x in 12h' GLD call play, and the #AussiesAbroadGoldTrades server (modded by his old Brisbane tradie mate Jase) flooded with screenshots. Zane dumped £6,200 (≈$7,900 USD) — almost half his emergency/life back-up cash — and lost £4,100 (≈$5,220 USD) overnight when Powell spoke about a surprise rate hike. He now sleeps on the van floor two nights a week to skip Airbnb costs.",
+  "voice_sample": "Oi, Jase just pinged the server mate — Powell's 'maybe pause' leak? Wait TikTok's @AussieGrit also just dropped a call reel. Hold my flat white, I'm throwing £1,500 at this before I start the next roof, can't let Lila miss her netball tour fees.",
+  "_seed": "T5-FOMO-0059",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.964513538987376
+}

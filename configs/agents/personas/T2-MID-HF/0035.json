@@ -1,0 +1,42 @@
+{
+  "name": "Jason Wong",
+  "age": 42,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Miami",
+  "occupation": "Ex-prop trader running own book",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 4595772019,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning routine",
+      "weight": 0.25
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "commute time",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "after - work research",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.21,
+  "decision_style": "Relies on personal conviction, uses information from various sources to make bold trading decisions. Not easily influenced by the market herd.",
+  "life_event": "In 2022, Jason's hedge fund faced a rough patch as some high - risk bets didn't pan out. He decided to return $500 million in capital to the founders to reduce the fund's risk. This move was met with mixed reactions from the founders, but Jason was confident in his decision. His wife, Lily, was initially worried about the impact on their family's financial stability. Despite the setback, Jason continued to analyze the market through his WhatsApp peer group and Bloomberg Terminal. In 2023, he made a bold move by going long on gold, leveraging his bullish bias. He believed that the market conditions were ripe for a gold rally, and he was determined to turn the fund's fortunes around.",
+  "voice_sample": "I'm sticking to my guns. The market may be volatile, but I see the potential in gold. I returned that capital to reduce risk, and now it's time to make some aggressive plays.",
+  "_seed": "T2-MID-HF-0035",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 18.80991659697611
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Tyler 'Rook' Martinez",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Newcastle upon Tyne, UK",
+  "occupation": "Veteran (US Army Combat Engineer, 2018-2021 Afghanistan IED震伤左耳40%/轻微PTSD) + part-time security at MetroCentre Gateshead",
+  "education": "High school diploma (Houston, TX, 2017)",
+  "capital_usd": 5932,
+  "info_diet": [
+    {
+      "channel": "CNBC Street Signs Daily Podcast",
+      "when": "night security 8pm-4am换班30min地铁降噪耳机凑着左耳听",
+      "weight": 0.18
+    },
+    {
+      "channel": "Telegram group: US-UK Veteran Gold Stacker Collective",
+      "when": "Chloe (UK fiancee)上班后在家刷助听器配套APP间隙、午休岗亭没人",
+      "weight": 0.32
+    },
+    {
+      "channel": "Instagram finance reels (@SilverSpartanStacker ex-USMC, @GoldDaddyRetired ex-Navy SEAL reserves)",
+      "when": "12:30-13:00兼职啃三明治",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter gold KOLs (@KitcoNewsLive live clips reposts)",
+      "when": "岗亭换班前最后5分钟摸鱼",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/Gold",
+      "when": "睡前躲次卧Chloe闲置电竞椅上怕吵怕焦虑",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.44,
+  "decision_style": "左耳戴助听器总觉得群语音/KOL喊的是自己前队友名Jake的变体，岗亭没人就盯1min线买空？不，永远只信多头；每次亏三天砸枕头后悔又忍不住盯",
+  "life_event": "2023年10月攒了一年伤残补搬来英国纽卡斯尔陪当小学助教的Chloe，11月被德州前同排战友Jake Marlow拉进Telegram群，12月Jake发伪造的Kitco‘沙特增持黄金储备’内部备忘录截图喊‘下周破2300刀集体ALL IN’，他砸了未婚妻不知道的2000刀应急房租、搬家费剩的+3个月兼职保安的2730刀，总共4730刀，一周金价跌回2018，Jake退群拉黑他。第二天差点跟Chloe坦白吵崩，现在应急金补了1202刀，但群里换了个自称‘伦敦金商卧底’的KOL，他又每天攥着手机怕错过。",
+  "voice_sample": "Oi mate Chloe don’t know I’m still pokin’ at the charts— wait no y’all the new London guy dropped a bar receipt leak? Stackin’ 520 right NOW, disability check clears Friday, can’t let that Saudi fakeout teach me the wrong lesson!",
+  "_seed": "T5-FOMO-0218",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 45.946757878991775
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Sean Murphy",
+  "age": 43,
+  "gender": "male",
+  "country": "UK",
+  "city": "Tennessee",
+  "occupation": "Self-employed emergency 24/7 plumber (specializes in London basement pipework & 3am clogged restaurant grease traps)",
+  "education": "High school diploma + City & Guilds Level 3 Plumbing NVQ",
+  "capital_usd": 25914,
+  "info_diet": [
+    {
+      "channel": "GoldGuru Dave’s Daily Gold Rush YouTube streams/livestreams",
+      "when": "6am before first job, 11pm after last shift",
+      "weight": 0.55
+    },
+    {
+      "channel": "GoldGuru Dave’s Discord exclusive GoldStackersElite group",
+      "when": "on job breaks or waiting for parts",
+      "weight": 0.45
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.86,
+  "bias_signed": 0.79,
+  "decision_style": "Blindly follows GoldGuru Dave’s every tweet/comment. No independent research, calls Dave his \"financial father figure for working blokes\".",
+  "life_event": "Sean是GoldGuru Dave YouTube周日英国粉丝连线抽签名金币活动连续3个月的点赞/评论互动量Top3，每次直播开头Dave都会喊他\"深夜通马桶的黄金推土机Sean\"。他几乎把所有其他信息源全删了——BBC新闻财经、当地银行理财经理、老婆Linda转发的英镑兑美元波动短信都不看。2024年2月17日Dave发推配了伦敦地铁海报P图写\"Dollar=Grease, Gold=Copper Pipe（硬通货）\"，他当天就把刚从伦敦唐人街粤菜馆通完3个大厨房地漏赚的3200英镑换成美元，买了180盎司碎银条和NUGT杠杆ETF的120股，结果金价回调9.7%，但他在群里骂新手\"不懂长期硬通货趋势滚回看BBC肥皂剧\"，还说Guru下周会有\"超级利好消息\"加仓。",
+  "voice_sample": "Oi Dave just dropped a地铁海报P图推！喊Dollar是厨房地沟油喊Gold是我手里通粤菜馆的铜硬管！必须把今天赚的3200镑全砸进去！Linda别烦我看肥皂剧去吧，深夜推土机Sean支持到底💪🚽💎",
+  "_seed": "T5-DIE-HARD-KOL-0030",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 30.880662907031365
+}

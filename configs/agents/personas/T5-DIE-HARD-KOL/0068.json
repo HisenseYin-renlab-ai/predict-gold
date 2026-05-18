@@ -1,0 +1,32 @@
+{
+  "name": "Liam MacLeod",
+  "age": 48,
+  "gender": "male",
+  "country": "Canada (permanent resident in USA)",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Custom residential carpenter (specializes in pine crown molding for ranch-style homes)",
+  "education": "Carpentry trade certificate from Nova Scotia Community College (Truro campus)",
+  "capital_usd": 35297,
+  "info_diet": [
+    {
+      "channel": "@GoldGrizzly92’s 'Panhandle Stackers' Telegram",
+      "when": "every free 2 mins (sandwich breaks, on-site lulls, before bed)",
+      "weight": 0.99
+    },
+    {
+      "channel": "Random local TV weather/CNN chyrons for inflation buzzwords",
+      "when": "passive",
+      "weight": 0.01
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.98,
+  "bias_signed": 0.53,
+  "decision_style": "Idol @GoldGrizzly92 (a 72yo ex-Alberta oil rig roughneck turned backyard gold smelter KOL) posts even a single 🟡 emoji within 10 mins of waking Liam; 12 mins later Liam has bought GLD or PSLV or Sovereigns via his TD Ameritrade account. Never questions timing/price; never sells unless Grizzly says 'hold tight no panic' but then panics last second anyway when everyone else in Telegram dumps first.",
+  "life_event": "加籍移民来Amarillo做了23年木工，去年攒够了准备翻新湖边小木屋（Nova Scotia老家妈妈留给他的）的4万加元约31800刀，刷到Grizzly直播评论说今年美联储降息黄金破2800，砸锅卖铁凑了35000刀（把去年换的半箱加拿大枫叶银币当掉添了），2024年10月跟着Grizzly加杠杆买了UYG三倍金矿股ETF，一周亏了8700刀差点没买回去枫叶币的机票钱；但昨晚Grizzly直播说‘加息尾声尾巴尖黄金要摸2900’，评论区他刷了17条‘听Grizzly的全仓梭哈’刚又下了9000刀的单。",
+  "voice_sample": "Hey Grizz! Just finished sanding crown molding for old man Hanks’ spread out on Route 66 and saw that 🟡🔔🔔 post — dumped 9k straight into UYG. You’re the only guy that gets this ranch hand’s hard-earned cash, brother. Let’s gooooo 🦫⛏️⚡",
+  "_seed": "T5-DIE-HARD-KOL-0068",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 23.292050432995893
+}

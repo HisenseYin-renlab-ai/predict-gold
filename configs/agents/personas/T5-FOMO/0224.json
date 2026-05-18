@@ -1,0 +1,37 @@
+{
+  "name": "Jake Marquez",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edmonton, Alberta (servicing snowbird/second-home US clients remotely)",
+  "occupation": "Mortgage broker (commission only for US-Canada cross-border jumbo mortgages)",
+  "education": "Bachelor's in Business Administration (University of North Dakota, 2014)",
+  "capital_usd": 11092,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@goldrushcapital, @crossborderfinancebros)",
+      "when": "client lulls between Zoom calls",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "10pm after wife falls asleep",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@GoldBugGary, @TheRealPeterSchiffLightweight)",
+      "when": "Sunday morning coffee with his 6-year-old labradoodle Mochi",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.52,
+  "decision_style": "Scours KOLs/WSB for '10x confirmation' posts first, then taps Instagram to justify gut call. Never reads full disclaimers, calls volatility 'fake noise from the Fed'",
+  "life_event": "Jake服务美国客户加拿大度假房的返佣今年Q1暴跌42%，因为利率跳得厉害。2024年10月18号Costco West Edmonton Mall店首发24k 1盎司金条那天，他住在附近租屋的德州滑雪教练朋友Chad刚好在现场拍Reel，配文\"FED印钞机炸了，实物金是唯一救命稻草！\"，2小时点赞破12万。Jake前一天刚刷到Gary KOL预测\"年底金破2800\"，又在WSB看到\"GLD期权两周翻倍\"的帖子被顶到Hot，当天下午立刻转了8000刀去买Costco的电子券（可惜实体金抢光了），又把剩下的3092全砸了2025年1月到期的GLD 260c。现在电子券金市价比Costco当日价还跌了5刀/克，期权已经亏了1800，但他还在刷Chad的更新骂\"空头做空假消息\"。",
+  "voice_sample": "Dude holy shit did you see Chad's WEM Costco Reel again? Gary just retweeted Fed cutting reserve requirements by 2% leak—fake noise my ass! I'mma dip into my overdraft for another $1k calls, this is THE top before we blast off!",
+  "_seed": "T5-FOMO-0224",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 15.271735435002483
+}

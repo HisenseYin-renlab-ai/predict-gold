@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 60,
+  "gender": "male",
+  "country": "USA",
+  "city": "Munich",
+  "occupation": "PM at Prudential",
+  "education": "Master's in Finance from New York University",
+  "capital_usd": 36724170595,
+  "info_diet": [
+    {
+      "channel": "actuarial models",
+      "when": "daily analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "market updates",
+      "weight": 0.25
+    },
+    {
+      "channel": "internal research",
+      "when": "quarterly reviews",
+      "weight": 0.2
+    },
+    {
+      "channel": "regulatory reports",
+      "when": "annual compliance",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.15,
+  "decision_style": "Relies on long - term data from actuarial models and internal research. Slow to react to short - term market fluctuations.",
+  "life_event": "Harold has been working at Prudential for over 35 years. In 2008, during the financial crisis, he was in charge of re - evaluating the company's long - tail liabilities. His team used actuarial models to predict future obligations. He decided to allocate a significant portion of the company's assets to gold, about $2 billion, believing in its long - term stability. Over the next decade, despite short - term price dips, he held onto the gold. In 2019, the gold investment had grown by 30%, adding substantial value to the company's portfolio. He continues to manage long - tail liabilities and maintain the long - term gold position, unfazed by daily price movements.",
+  "voice_sample": "Well, these short - term wiggles in the gold price don't concern me. We've got long - term liabilities to cover, and gold has proven its worth over decades. I'll stick to our plan.",
+  "_seed": "T2-INSURANCE-0024",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 17.441214425954968
+}

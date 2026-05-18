@@ -1,0 +1,42 @@
+{
+  "name": "Guillaume Leclerc",
+  "age": 56,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "New York",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "Master's in Finance from the University of Geneva",
+  "capital_usd": 4405945819,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning and late evening",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "anytime",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.31,
+  "decision_style": "Relies on his own convictions and in - depth research from GLG. Makes bold moves based on his analysis.",
+  "life_event": "In 2022, Guillaume's hedge fund faced a tough market environment. The gold market was volatile, and some of their positions were underperforming. He decided to return $500 million in capital to the founders, a significant move that reduced the fund's risk exposure. This decision was met with mixed reactions from the founders. One of the main founders, Mr. Schneider, was initially skeptical but later understood Guillaume's long - term strategy. Guillaume's conviction in the gold market remained strong. He continued to analyze data from the GLG expert network and his other information sources, believing that the gold market would rebound. Since then, he has been carefully re - building the fund's positions, aiming for high returns in the long run.",
+  "voice_sample": "I made the call to return capital to reduce risk. I'm confident in our long - term gold strategy. The market will come around, and we'll see the fruits of our analysis.",
+  "_seed": "T2-MID-HF-0065",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.513122901087627
+}

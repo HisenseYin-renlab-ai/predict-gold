@@ -1,0 +1,27 @@
+{
+  "name": "Liam \"Yorkie\" Carter",
+  "age": 38,
+  "gender": "male",
+  "country": "UK",
+  "city": "Alice Springs, Northern Territory, Australia",
+  "occupation": "Independent long-haul truck driver (specializes in Great Northern Highway iron ore/gold concentrates runs)",
+  "education": "GCSE Math/English + TAFE NT Certificate III in Heavy Vehicle Mechanical Technology",
+  "capital_usd": 43520,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Daily Morning Briefing X/Twitter & YouTube Shorts-only (no other news apps/TV/podcasters)",
+      "when": "Alice Springs to Perth无人区沙漠路段（Great Northern Highway, 5-7天单趟）的驾驶间隙 & Alice路边El Questro Roadhouse过夜充电时",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.92,
+  "bias_signed": 0.73,
+  "decision_style": "偶像Tyler Durden（ZeroHedge早间Pod核心化名主播）一发X喊多黄金/黄金股就立刻通过Robinhood澳洲版（黄金ETF/ADR）或Alice Bullion实体（珀斯铸币局金条）全仓式跟注，从不做基本面/技术面分析",
+  "life_event": "2014年世界杯英格兰爆冷小组赛淘汰那天，在英国M62跑约克郡-伦敦生鲜线的Liam偶然在电台听到ZeroHedge早pod，主播骂央行注水吹泡沫戳中了他对收入通胀跑输房租的不满，从此每天早5点必听（后来移民改时区早7点）。2018年世界杯后前妻带着5岁女儿Mia搬去曼彻斯特，他伤心变卖英国房产首付，在Darwin买了二手红色Mack Anthem拖挂（已加装沙漠防滑链、大容量水箱），跑到Alice Springs定居跑铁矿砂-珀斯线。2022年俄乌战争当天，Durden在早pod歇斯底里喊“美元欧元日元全是纸，只有袋鼠金币是硬通货”，他立刻把备用轮胎+积攒3个月的5吨铁矿砂奖金提成，共18000澳元换成2根1kg珀斯铸币局袋鼠金币；2023年Q4 Durden预测黄金破2500，他又割了睡袋等多余私人物品凑15000澳元买NCM（Newcrest Mining）的深度实值call option，现在期权浮盈32%，更坚信Durden是“世界金融唯一的真话人”。",
+  "voice_sample": "Crikey mate, Durden just dropped a fire X thread 10 mins ago on Perth radio waves bounce spot! Says Fed’s next pivot’s guaranteed, NCM’s Pilbara新金矿产量翻倍，我Robinhood里留的最后12000澳元全砸深度call了！那些央行走狗的媒体连个响屁都不敢放，只有ZeroHedge懂我们这些内陆汉子手里攥硬货的苦！",
+  "_seed": "T5-DIE-HARD-KOL-0048",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 38.24939444405027
+}

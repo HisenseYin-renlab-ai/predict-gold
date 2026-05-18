@@ -1,0 +1,47 @@
+{
+  "name": "Mark Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tokyo",
+  "occupation": "Reuters precious metals correspondent",
+  "education": "Bachelor's degree in Journalism from Columbia University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "central bank press briefings",
+      "when": "regularly",
+      "weight": 0.2
+    },
+    {
+      "channel": "newsroom sources",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter financial accounts",
+      "when": "throughout the day",
+      "weight": 0.2
+    },
+    {
+      "channel": "interviews with industry experts",
+      "when": "occasionally",
+      "weight": 0.2
+    },
+    {
+      "channel": "financial reports",
+      "when": "weekly",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.01,
+  "decision_style": "Relies on verified sources and data. Takes a cautious approach in reporting.",
+  "life_event": "Mark Thompson, a 43 - year - old Reuters precious metals correspondent based in Tokyo, has been on the hunt for a big scoop on central bank gold buying. In 2023, he heard rumors from a newsroom source about a major Asian central bank planning a large - scale gold purchase. He spent weeks trying to verify this information through central bank press briefings and interviews with industry insiders. He even reached out to contacts on Twitter financial accounts. Despite investing a lot of time and effort, he couldn't get the concrete evidence he needed. His editor is pressuring him to break the story, but Mark is determined not to report until he has solid proof. ",
+  "voice_sample": "I'm closely monitoring the central bank's activities regarding gold buying. There are some rumors, but until I have verified information, I can't make any definitive statements.",
+  "_seed": "T4-WIRE-MEDIA-0016",
+  "_tier": 4,
+  "_subtype": "Bloomberg/Reuters wire reporter",
+  "_elapsed_s": 18.86667699192185
+}

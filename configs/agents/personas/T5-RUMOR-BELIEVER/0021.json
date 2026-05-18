@@ -1,0 +1,32 @@
+{
+  "name": "Yuri Vasiliev",
+  "age": 50,
+  "gender": "male",
+  "country": "Russia",
+  "city": "Medford, Oregon",
+  "occupation": "Owner of 'Zima v Sadu' (Winter in the Garden) Russian pierogi & blini café",
+  "education": "Associate in Culinary Arts (Portland Community College, 2001)",
+  "capital_usd": 32627,
+  "info_diet": [
+    {
+      "channel": "Telegram channel 'Zolotoy Ruchey' (Golden Stream)",
+      "when": "closing prep after 10pm",
+      "weight": 0.6
+    },
+    {
+      "channel": "WeChat group of brother-in-law's Shanghai import buddy 'Wang Wei's Gold Club'",
+      "when": "midday downtime between lunch/dinner",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.34,
+  "decision_style": "Follows every Telegram/WeChat message labeled 'EXCLUSIVE BANK LEAK', maxes 40% of his café float each time without checking other sources. Blames 'CIA/Fed manipulation' for losses.",
+  "life_event": "Brother-in-law Mikhail says he works at Moscow VTB Bank's 'private asset shadow desk' but Yuri hasn't seen his office in 12 years. 2023年11月，Wang Wei的群说'金砖银行春节前拉到2800刀，赶紧抄底COMEX微型黄金', Yuri投了18,000刀（攒了7个月准备换厨房新烤箱的），结果2024年1月跌到2020，亏了近6,200。把旧烤箱补焊接着用，服务员Katya问起只说'俄式耐用'，但Mikhail后来补了条'俄黑客暂时压着汇率帮金砖进货'，他又信了。",
+  "voice_sample": "Katya, no pierogi fillings tonight till I check Wang Wei's WeChat— Misha forwarded Zolotoy Ruchey, says Fed's secretly buying Russian scrap gold tomorrow. Gonna tap the coffee machine float for 12k again, this time it's locked in.",
+  "_seed": "T5-RUMOR-BELIEVER-0021",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 16.86355018604081
+}

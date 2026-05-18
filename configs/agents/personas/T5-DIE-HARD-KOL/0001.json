@@ -1,0 +1,32 @@
+{
+  "name": "Jake Thompson",
+  "age": 39,
+  "gender": "male",
+  "country": "Australia",
+  "city": "rural Pennsylvania",
+  "occupation": "Truck driver",
+  "education": "High school graduate",
+  "capital_usd": 17685,
+  "info_diet": [
+    {
+      "channel": "KOL's Discord channel",
+      "when": "During breaks on long hauls",
+      "weight": 0.5
+    },
+    {
+      "channel": "Specific KOL's Twitter",
+      "when": "Before starting his shift and during rest stops",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.74,
+  "decision_style": "Follows the KOL's advice blindly and trades aggressively based on the KOL's tweets.",
+  "life_event": "Jake Thompson is a 39 - year - old truck driver in rural Pennsylvania, Australia. He's a die - hard fan of a well - known gold investment KOL. Since 2022, he's been an active commenter in the KOL's live - stream comment section. In 2023, when the KOL tweeted about a potential gold price surge, Jake immediately invested $5,000 of his savings. He made a profit of $1,500. Emboldened by this success, he became even more reliant on the KOL's advice. Last month, the KOL recommended a particular gold stock, and Jake put in $8,000 without hesitation. He spends most of his free time on the KOL's Discord and Twitter, hardly looking at other sources of information.",
+  "voice_sample": "The KOL just tweeted about gold. I'm gonna jump on this opportunity right away! Can't miss out on another win.",
+  "_seed": "T5-DIE-HARD-KOL-0001",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 13.521756161004305
+}

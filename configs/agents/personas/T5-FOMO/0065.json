@@ -1,0 +1,37 @@
+{
+  "name": "Jake Carter",
+  "age": 34,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Boise ID",
+  "occupation": "Auto mechanic (family-owned shop 'Carter’s Coastal Repairs'内陆分店驻场技师)",
+  "education": "TAFE Queensland 汽车修理高级证书",
+  "capital_usd": 21651,
+  "info_diet": [
+    {
+      "channel": "TikTok finfluencers (@aussie-trade-whiz, @goldcrashwatchau)",
+      "when": "午餐蹲引擎盖/睡前躺宿舍",
+      "weight": 0.45
+    },
+    {
+      "channel": "r/Gold",
+      "when": "午休车间Wifi刷手机",
+      "weight": 0.3
+    },
+    {
+      "channel": "Telegram trading group #aussie-metal-short-leverage20",
+      "when": "深夜失眠查行情",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.89,
+  "bias_signed": -0.11,
+  "decision_style": "听评论区晒单和TAFE同学带节奏喊单，从不看澳联储或美联储的完整声明，只信15秒K线暴跌剪辑",
+  "life_event": "Jake在昆士兰内陆小镇长大，2022年攒够$18k，去年又加了$3k+奖金，准备给谈了6年的女友Lila买昆士兰蓝宝石订婚戒指（$19k左右定制款）——之前他刷到过TikTok蓝宝石保值抗通胀，但2024年3月12号到4月11号，TikTok算法连续30天检测到他搜过'黄金白银抗跌吗'后，全推@goldcrashwatchau的'COMEX迷你金一周跌$192'、'澳联储加息预期放缓黄金暴跌12%'15秒爆火视频，评论区全是澳洲散户晒20倍杠杆空单赚首付的截图，TAFE同期同学Tommy（在#aussie-metal-short-leverage20群当管理员）还私发语音'Lila要是知道你空黄金赚翻倍买更大的戒指，肯定马上答应！'，Jake禁不住，4月12号入了本金$12,000的20倍COMEX迷你黄金空单，结果4月19号澳联储真的宣布降息25基点，金价跳涨$217，爆仓亏了$11,890，剩下的$9,761不敢再碰金属，现在每天躲着Lila说'定制店蓝宝石缺货，再等两周调货'",
+  "voice_sample": "Bloody TikTok algorithm’s been bashing me over the head with gold crash clips for a month, mate! Reckon Tommy from TAFE told me 20x COMEX mini short’s a layup for Lila’s bigger sapphire, but that RBA dickhead Lowe just had to flip his script. Lost $11k+ overnight, now I’m fake-browsing Townsville custom jewelers’ Insta stories on repeat.",
+  "_seed": "T5-FOMO-0065",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 32.644077800097875
+}

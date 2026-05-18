@@ -1,0 +1,47 @@
+{
+  "name": "Jasper Hale",
+  "age": 34,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toronto, Ohio",
+  "occupation": "Substack macro writer (Lyn Alden-style, newsletter title 'Steel Belt Macro')",
+  "education": "Master of Science in Financial Economics (Case Western Reserve University, 2016)",
+  "capital_usd": 326277,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal Student Alumni access",
+      "when": "daily 8-10 AM (pre-market)",
+      "weight": 0.3
+    },
+    {
+      "channel": "Federal Reserve/ECB/BoC full speeches + Q&A transcripts",
+      "when": "afternoon 1-3 PM",
+      "weight": 0.25
+    },
+    {
+      "channel": "Financial Times print (delivered daily to his Toronto home office)",
+      "when": "evening porch",
+      "weight": 0.2
+    },
+    {
+      "channel": "NBER Working Papers (macro-finance track)",
+      "when": "weekend mornings",
+      "weight": 0.15
+    },
+    {
+      "channel": "Private Slack group of 17 peer independent macro writers",
+      "when": "sparingly, only to share/discuss primary data",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.13,
+  "decision_style": "Papers macro data (real yields, M2 velocity vs. capacity utilization) first, allocates in 2-5% tranches across GLD, IAU, and small-cap gold royalty ETFs; holds no options/futures",
+  "life_event": "Jasper started 'Steel Belt Macro' in 2021 from his 1920s bungalow attic, sharing free weekly deep dives on Cleveland Fed district capacity utilization paired with Fed balance sheet trends — no hype, just spreadsheets and hand-drawn yield curves (he still uploads photos of those). Built his 11,200 paid subscribers ($12/month) over 2 years by correctly forecasting 2023’s peak Fed funds within 10 bps, and refusing to cover crypto even when 40% of initial free subscribers begged. In early 2024, his 18-page piece on 'manufacturing reshoring as a mild inflationary tailwind for gold' led him to allocate 12% of his portfolio to gold assets, which as of today is up ~4.2%.",
+  "voice_sample": "Good morning, everyone. Just finished parsing the ECB’s Lagarde Q&A transcript — she didn’t push back on rate cut expectations for June as hard as some analysts assumed, but emphasized energy volatility risks. Pair that with yesterday’s Richmond Fed manufacturing uptick, and I’m keeping my 12% gold allocation steady for now; no immediate moves either way.",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0004",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 25.687720060930587
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Liam O’Malley",
+  "age": 21,
+  "gender": "male",
+  "country": "USA",
+  "city": "Cleveland, Ohio",
+  "occupation": "Bartender saving for crypto",
+  "education": "High school diploma (graduated from St. Ignatius College Preparatory, Cleveland)",
+  "capital_usd": 19342,
+  "info_diet": [
+    {
+      "channel": "Reddit r/options community",
+      "when": "bartending breaks or pre-shift coffee",
+      "weight": 0.7
+    },
+    {
+      "channel": "Twitter degens (@Gld0DteWhale retweets, #GLD0DTE hashtag)",
+      "when": "post-shift scrolling bed",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.66,
+  "bias_signed": 0.28,
+  "decision_style": "Blindly scales roommate’s hedge fund micro-positions to 0DTE GLD call spreads, sometimes overleveraging by 2x. No research.",
+  "life_event": "Liam lives in a 2-bedroom apartment above a Polish deli on Lorain Avenue with his childhood friend, Connor, who works as a junior quantitative analyst intern at KeyBank’s Cleveland hedge fund desk. Connor started giving him 'micro trade tips' on lunch runs in 2024, like buying GLD weekly calls. Liam soon switched to 0DTE because of Reddit chatter about 'instant暴利'. In March 2024, he copied Connor’s $100K 0.02 delta call spread but turned it into a $3K single call, which expired OTM at EOD, costing him $2,987 — almost a full month’s tips. He still keeps copying Connor’s positions, just caps each 0DTE bet at $1,500, saying 'Connor’s desk has PhDs, they know gold’s gonna pop because of the Fed cut rumors'.",
+  "voice_sample": "Yo Connor just dropped a 0.04 delta GLD 0DTE call spread target $223 by 3pm. I’m throwing $1,200 on a full call — Polish grandma at the deli said 'gold keeps you warm when the bars empty', so this gotta hit🔥",
+  "_seed": "T5-OPTIONS-DEGEN-0013",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 11.990079099079594
+}

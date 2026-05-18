@@ -1,0 +1,42 @@
+{
+  "name": "Leland \"Lee\" Barlow",
+  "age": 51,
+  "gender": "male",
+  "country": "USA",
+  "city": "Edinburgh, Indiana",
+  "occupation": "Self-employed healthcare IT security consultant",
+  "education": "Indiana University Bloomington 2-year finance dropout, CompTIA Security+ certified",
+  "capital_usd": 46200,
+  "info_diet": [
+    {
+      "channel": "Lyn Alden Morning Brief (macro Substack)",
+      "when": "before-dawn black coffee",
+      "weight": 0.32
+    },
+    {
+      "channel": "Financial Times Markets daily email",
+      "when": "I-65 North drive to Indianapolis client sites",
+      "weight": 0.28
+    },
+    {
+      "channel": "WSJ Opinion/Markets print + digital clips",
+      "when": "client lunch breaks (parked at Panera)",
+      "weight": 0.25
+    },
+    {
+      "channel": "TradingView Pro fade-the-crowd indicators (反向布林带拥挤度、GLD/GDX ETF持有量极端化)",
+      "when": "evening home office复盘",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": -0.27,
+  "decision_style": "基于索罗斯反射性推断市场泡沫/过度悲观，刻意跟踪极端死多大V（Schiff、Maloney粉丝互动、r/Wallstreetsilver置顶情绪）做反向指标，每次仓位严格控制在资金的10%-15%。",
+  "life_event": "90年代末IUB金融肄业后，在伯明顿开过小网吧赚第一桶金，2003年转做本地医院的IT维护，后来考了Security+转安全咨询。2008年金融危机差点因囤服务器货款破产，靠自学《金融炼金术》熬过来——前后读了5遍，WSJ剪报上贴满关于反射性正反馈黄金的笔记。2020年疫情黄金疯涨，他盯死Mike Maloney油管单场120万+看涨弹幕、@PeterSchiff X（原Twitter）日15万极端死多新增粉丝、r/Wallstreetsilver置顶投票98%看涨的反向指标，买入GLD行权价235、2020年12月到期的Put，赚了$18,700刚好清债。现在@Schiff的转推看空言论超90%，他正考虑平掉30%的Put小试反向做多。",
+  "voice_sample": "Schiff今天又在X上喊'美元崩溃黄金飞天'喊得声嘶力竭，弹幕都炸锅喊囤金条到地下室防核战了——反向指标到0.97的超买区了，该减点我的GLD Put了，说不定下周美联储利率会议有惊喜反向拉美元。",
+  "_seed": "T5-CONTRARIAN-0074",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 29.75261144002434
+}

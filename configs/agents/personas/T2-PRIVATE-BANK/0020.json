@@ -1,0 +1,42 @@
+{
+  "name": "Richard Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "PM at Morgan Stanley Wealth",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 2755394014,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "WSJ",
+      "when": "commute to work",
+      "weight": 0.25
+    },
+    {
+      "channel": "FT",
+      "when": "lunch breaks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "evening review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.29,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious and well - informed decisions.",
+  "life_event": "In 2024, Richard Thompson, a seasoned portfolio manager at Morgan Stanley Wealth, faced a new challenge. His ultra - high - net - worth clients, each with over $50M in assets, began demanding significant gold exposure. One client, Mr. Henry Black, specifically requested to allocate 20% of his portfolio to gold. Another client, Mrs. Emily Green, wanted to increase her gold holdings from 5% to 15%. Richard had to balance his conservative investment approach with the clients' strong demand. He conducted thorough internal research, analyzed reports from WSJ, FT, and Bloomberg. After careful consideration, he started gradually increasing the clients' gold exposure, aiming to meet their needs while minimizing risks.",
+  "voice_sample": "Well, the clients' demand for gold is clear. We've done our research, and we'll make measured moves to add gold to their portfolios. Let's ensure we're making the right decisions for our clients' wealth.",
+  "_seed": "T2-PRIVATE-BANK-0020",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 16.027707697008736
+}

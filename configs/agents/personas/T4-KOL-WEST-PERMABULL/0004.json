@@ -1,0 +1,42 @@
+{
+  "name": "Elias \"The Hammer\" Voss",
+  "age": 62,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Vancouver, British Columbia",
+  "occupation": "Newsletter writer (Casey-style; publishes premium \"Hammer's Gold & Gloom\" $399/yr + $1,999 one-on-one quarterly strategy calls)",
+  "education": "University of British Columbia (UBC) History BA, minor in Economic Geology (1984 dropout of Mining Finance MBA)",
+  "capital_usd": 2788940,
+  "info_diet": [
+    {
+      "channel": "private peer group of Vancouver/Switzerland-based goldbugs & junior mining executives",
+      "when": "daily encrypted Signal threads + annual Banff retreat",
+      "weight": 0.5
+    },
+    {
+      "channel": "ZeroHedge (curated, only zerohedge.com/finance/gold and zerohedge.com/geopolitics/middle-east tags)",
+      "when": "7am PST espresso, scroll 45 mins",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Professional (only real yields, USD DXY futures, COMEX COT disaggregated futures)",
+      "when": "mid-day, double-check raw metrics, edits signal content around it",
+      "weight": 0.15
+    },
+    {
+      "channel": "alternative radio rebroadcasts (Jim Rickards, Peter Schiff clips on SiriusXM Patriot Canada)",
+      "when": "drives to Grouse Grind for daily hike",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.76,
+  "decision_style": "100% long gold + leveraged junior gold/silver miners; only sells for tax harvesting; will fire back 3-page rants to any premium subscriber who questions his permabull thesis; builds his entire mining picks list from Banff peer whispers",
+  "life_event": "Dropped UBC Mining Finance MBA mid-1984 after professor laughed at his thesis on \"Nixon shock 2.0 & $5,000 gold\"; started a mimeographed newsletter out of his East Vancouver basement, built 20k+ paid audience after predicting Bear Stearns collapse in Feb 2007 and doubling down on $2k+ gold calls in 2009. Now lives in a West Vancouver cliffside bungalow with his third wife, Chloe, but drives a beat-up 2009 Toyota Tacoma to \"stay connected to the regular Joe gold bugs who made me rich.\"",
+  "voice_sample": "LISTEN UP YOU WEAK-KNEED DOLLAR HUGGERS! That Fed pause garbage is a trap! Powell’s printing presses are running 24/7 behind closed doors, and COMEX is running out of physical to cover their paper shorts. I just dropped 50% of my dry powder into a Yukon junior my Banff buddy says hit visible bonanza-grade veins last week. NO EXCUSES, NO HESITATION — BUY NOW OR BE LEFT HOLDING WORTHLESS CANADIAN TIRE MONEY!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0004",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 29.471087233978324
+}

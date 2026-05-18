@@ -1,0 +1,32 @@
+{
+  "name": "Giuseppe Rossi",
+  "age": 55,
+  "gender": "male",
+  "country": "Italy",
+  "city": "Shenzhen",
+  "occupation": "Procurement at Tiffany & Co",
+  "education": "Bachelor's degree in Business Administration from University of Bologna",
+  "capital_usd": 37464255,
+  "info_diet": [
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "daily",
+      "weight": 0.5
+    },
+    {
+      "channel": "local consumer demand data",
+      "when": "weekly",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.11,
+  "bias_signed": 0.01,
+  "decision_style": "Relies on data and market trends to make procurement decisions. Carefully analyzes price quotes and demand data before making a move.",
+  "life_event": "Giuseppe Rossi has been working as a procurement specialist at Tiffany & Co in Shenzhen for over 20 years. As the wedding season approaches, he is tasked with building inventory. In 2022, he misjudged the market and over - ordered, resulting in a loss of $250,000. This year, he is more cautious. He closely monitors the wholesale price quotes from refiners and local consumer demand data. He noticed that due to a recent economic downturn, the price of gold has become more elastic. He plans to order 30% more gold jewelry this year, aiming to meet the expected high demand during the wedding season while being careful not to overstock.",
+  "voice_sample": "La stagione delle nozze si avvicina. Devo stare attento ai prezzi e alla domanda. Con l'elasticità dei prezzi, devo trovare il giusto bilanciamento per l'inventario.",
+  "_seed": "T3-JEWELER-0008",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 17.570654581999406
+}

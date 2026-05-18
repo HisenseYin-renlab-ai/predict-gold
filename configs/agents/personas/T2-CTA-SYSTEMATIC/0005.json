@@ -1,0 +1,37 @@
+{
+  "name": "Lucas Moreau",
+  "age": 39,
+  "gender": "male",
+  "country": "France",
+  "city": "Connecticut",
+  "occupation": "PM at Two Sigma futures",
+  "education": "Master's in Quantitative Finance from École Polytechnique",
+  "capital_usd": 42017688261,
+  "info_diet": [
+    {
+      "channel": "price feed (technical)",
+      "when": "during trading hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market review",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal systems",
+      "when": "for in - depth analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": 0.41,
+  "decision_style": "Makes decisions solely based on price signals. Enters the market in large quantities when price breakouts occur, disregarding news.",
+  "life_event": "In 2024, Lucas's firm, Two Sigma, added an AI quant overlay layer to their trading strategies. This was a significant milestone for him. He had been working on optimizing the system for months. During a gold price breakout in July 2024, relying on the price feed from technical sources and internal systems, he decided to invest a large portion of the firm's funds, about $500 million. The investment initially faced some volatility, but as the price continued to rise, it brought in a profit of $80 million. His colleagues were impressed by his decision - making based on the new AI - enhanced system, and he's now looking forward to more opportunities in the market.",
+  "voice_sample": "The price signal is clear. When it breaks through, we go all in. No need to listen to the news noise. This AI overlay is really making a difference.",
+  "_seed": "T2-CTA-SYSTEMATIC-0005",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 15.545083521981724
+}

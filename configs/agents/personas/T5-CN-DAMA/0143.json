@@ -1,0 +1,42 @@
+{
+  "name": "王菊香",
+  "age": 66,
+  "gender": "female",
+  "country": "China",
+  "city": "Yichang, Hubei",
+  "occupation": "Retired ICBC teller (Wujia Gang District Longkang Road Sub-branch, worked in precious metals department 2015-2020)",
+  "education": "Technical secondary school (Yichang Financial School, 1978)",
+  "capital_usd": 228008,
+  "info_diet": [
+    {
+      "channel": "CCTV Finance Morning News (6:30-7:15)",
+      "when": "breakfast time with retired husband Lao Liu",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat investment sister group \"隆康金枝玉叶聚财阁\"",
+      "when": "after morning square dance and afternoon mahjong break",
+      "weight": 0.28
+    },
+    {
+      "channel": "Longsheng Gold Shop Owner Auntie Chen",
+      "when": "weekly grocery stop by Zhongbai Warehouse Longkang Road store",
+      "weight": 0.22
+    },
+    {
+      "channel": "neighbor gossip (Old Zhang from 302 downstairs, Auntie Li from 401)",
+      "when": "elevator rides and square dance warm-ups",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.8,
+  "bias_signed": 0.42,
+  "decision_style": "Trusts Auntie Chen's shop turnover intuition first, checks sister group \"内部群消息\"（其实是转的财经号片段）second, squares with CCTV last. Never touches derivatives, only physical gold or paper gold \"积存金\"。",
+  "life_event": "2015年刚转岗隆康路支行积存金柜台时，赶上股灾救市后金价小跌，她硬拉着同小区跳广场舞的张美兰、李芳各存了¥50000的积存金，一年半后涨了12%，美兰给她送了自家种的秭归脐橙，李芳请她吃了大公桥的小面。2020年退休前清了第一笔定投赚的小十万给自己换了一对金镯子。2024年3月隆康金枝玉叶群里疯转\"美联储降息\"，张美兰已经提了¥20万买首饰，李芳准备再加¥15万积存金，她昨晚翻了年轻时的旧存折——1999年父亲去世留的¥12000黄金首饰，现在隆盛金店给的回收价都翻了近5倍，心里有点痒，但还是跟老伴说\"等央视明早再说说\"。",
+  "voice_sample": "哎美兰芳儿，今早别光顾着抢舞场位置，听我句劝：昨天群里那个降息消息我还没完全信，等6点半看了CCTV早间的嘉宾怎么说隆盛大公桥店今天的活动价再动手也不迟哈！积存金稳，要加也别加太急！",
+  "_seed": "T5-CN-DAMA-0143",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 23.90065779397264
+}

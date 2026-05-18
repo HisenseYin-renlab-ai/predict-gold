@@ -1,0 +1,47 @@
+{
+  "name": "Malcolm \"Mac\" McAllister",
+  "age": 62,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Cody, WY",
+  "occupation": "Retired plumber",
+  "education": "Red Seal Plumber Certification (Toronto, Ontario, 1983)",
+  "capital_usd": 221640,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch",
+      "when": "5:30 AM coffee with instant grits",
+      "weight": 0.3
+    },
+    {
+      "channel": "Peter Schiff Twitter/X",
+      "when": "mid-morning porch sit with binoculars",
+      "weight": 0.2
+    },
+    {
+      "channel": "末日论 Substack (@BunkerPrepNow)",
+      "when": "afternoon nap recovery tea",
+      "weight": 0.18
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "evening CNN Newsmax split-screen contrast check",
+      "weight": 0.17
+    },
+    {
+      "channel": "Kitco News",
+      "when": "before bed metal price glance",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.94,
+  "decision_style": "Buys 10 American Eagles quarterly on fixed dates; avoids any paper gold except physical custody certificates from Brinks Canada Toronto vault backup storage.",
+  "life_event": "Mac出生在多伦多北约克，1981年刚拿到学徒证就经历了加拿大央行21.2%的历史最高通胀——学徒期1200加元月薪连多伦多唐人街的猪肉饺子都从0.1加元涨到0.22加元，攒钱买辆二手Ford F-150皮卡攒了两年才凑够首付尾款还刷了3张高息卡。1999年为了逃离安大略的高税和拥挤搬到美国怀俄明州Cody开了自己的水管店，靠给黄石国家公园游客中心和附近牧场修管道攒钱。2021年退休后把多伦多的老house卖了，拿出一半换成实物金（只买American Eagle 1盎司金币，认为枫叶币太脆、克鲁格rand太亮显眼），另一半存在Toronto Brinks；Cody的200平方米牧场小别墅里还埋了3个金属防水箱，每个箱装150盎司Eagles，分别在柴房混凝土柱下、鸡舍鸡粪池旁边的暗槽、山脚下备用发电机房的通风管夹层。",
+  "voice_sample": "Casey just sent dispatch saying Fed's printing another trillion. Those kids watching TikTok don't remember 1981, when my rent doubled in 6 months and pipe fittings cost more than a week's grocery. American Eagles only, Maple Leafs dent too easy in my chicken coop stash. Brinks Toronto has my rainy day backup, but if SHTF? Vent pipe's my first stop.",
+  "_seed": "T5-STACKER-0043",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 18.356741836993024
+}

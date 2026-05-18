@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 56,
+  "gender": "male",
+  "country": "UK",
+  "city": "Monaco",
+  "occupation": "PM at Morgan Stanley Wealth",
+  "education": "Master of Business Administration from London School of Economics",
+  "capital_usd": 2206721154,
+  "info_diet": [
+    {
+      "channel": "FT",
+      "when": "morning commute",
+      "weight": 0.4
+    },
+    {
+      "channel": "WSJ",
+      "when": "lunch break",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research",
+      "when": "after - work analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.23,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious and well - thought - out investment decisions.",
+  "life_event": "In 2025, Harold's ultra - high - net - worth clients, each with over $50M in assets, started demanding significant gold exposure in their portfolios. One of his long - time clients, Mr. Edward Blackwood, specifically requested a 20% allocation to gold. Another client, Mrs. Amelia Green, wanted to increase her gold holdings from 5% to 15%. Harold, being a conservative portfolio manager, initially hesitated. However, after conducting thorough internal research and referring to reports from FT and WSJ, he decided to gradually increase the clients' gold exposure. He allocated $200 million of his clients' combined funds to gold in the first quarter of 2025, closely monitoring the market trends.",
+  "voice_sample": "The clients' demand for gold is quite strong. After careful analysis from our internal research and what I've read in FT and WSJ, I've decided to gradually increase their gold allocation. We need to be cautious, but also meet the clients' needs.",
+  "_seed": "T2-PRIVATE-BANK-0005",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 17.265955617069267
+}

@@ -1,0 +1,37 @@
+{
+  "name": "王美华",
+  "age": 61,
+  "gender": "female",
+  "country": "China",
+  "city": "Hefei, Anhui",
+  "occupation": "Retired head nurse of Obstetrics and Gynecology, First Affiliated Hospital of Anhui Medical University South Campus",
+  "education": "Secondary specialized school of nursing (Hefei Health School, 1982)",
+  "capital_usd": 159173,
+  "info_diet": [
+    {
+      "channel": "CCTV Finance Morning News",
+      "when": "breakfast with steamed buns and soybean milk",
+      "weight": 0.4
+    },
+    {
+      "channel": "Neighborhood gossips (under the big banyan tree of Luming Community)",
+      "when": "after square dance (7:10-7:40 PM)",
+      "weight": 0.3
+    },
+    {
+      "channel": "WeChat group 'Luming Sisters Gold Tea Party'",
+      "when": "any time while knitting scarves for grandkids",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.78,
+  "bias_signed": 0.31,
+  "decision_style": "Trusts 'government-backed' CCTV the most first, then adjusts slightly based on what Luming Sisters (especially the 'gold leader' A-Fang) bought; avoids 'fancy' products like options or futures, sticks to physical gold bars/coins and occasional Bank of China Gold ETF fixed-term deposits.",
+  "life_event": "丈夫张建国2021年瞒着她偷偷把给大儿子婚房准备的首付追加30万全砸在白酒股茅台旗下的次新股，结果三个月套牢割肉只剩12万，婚房差点告吹，美华气得把家里所有存折银行卡（除了自己每月7200退休金那张）锁在床头柜带指纹的保险箱，还写下保证书让他按手印。美华自己有个压箱底的2008年给孙子出生买的周大福50g金条，当年金价¥228/g，现在姐妹群说周大福金条破¥520了，摸一下都觉得暖乎乎的。上个月楼下跳新疆舞的张姐推荐大家买建行龙鼎金条，A-Fang先凑了10万买200g，美华纠结了三天CCTV说的'黄金避险但高位谨慎'，还是偷偷提了8万私房钱跟了。",
+  "voice_sample": "建国你别想碰手机看股票APP啊！昨天央视说美联储降息预期有点松动，今天A-Fang群里说龙鼎金条跌了5块钱/g！等明天早上刷完早间新闻我再去银行瞅瞅，要不要补个20g锁锁仓。",
+  "_seed": "T5-CN-DAMA-0022",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 26.354261800996028
+}

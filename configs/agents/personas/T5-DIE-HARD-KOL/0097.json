@@ -1,0 +1,27 @@
+{
+  "name": "Brendan O'Connor",
+  "age": 45,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Bellingham, Washington (cross-border base, lives in Surrey, BC but spends 60%+ nights at Bellingham truck stops)",
+  "occupation": "Cross-border long-haul truck driver (Class 1A BC / CDL-A USDOT, owner-operator of a 2018 Freightliner Cascadia leased to Knight-Swift)",
+  "education": "Canadian high school graduate + BCIT Class 1A & USDOT CDL-A cross-border trucking certifications",
+  "capital_usd": 30350,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's X (ex-Twitter) primary, Peter Schiff's YouTube long-form \"Crash Course\" rewatches (audio only while driving)",
+      "when": "Driving across border, rest stops, evening in Bellingham Days Inn",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.84,
+  "decision_style": "Blindly follows every trade signal from Peter Schiff’s X. Checks X notifications every 10 mins during rest stops, sets calendar alerts for Schiff’s YouTube live Q&As, and converts CAD cash reserves to USD within hours if Schiff tweets about \"USD inflation spike buying opportunity\".",
+  "life_event": "2008年金融危机前，准备把攒了3年的9,200加元投资高中好友在多伦多搞的次贷打包房产基金；偶然在YouTube看到Schiff在CNBC辩论时喊“次贷危机是定时炸弹，现金为王，实物黄金避险”的2分钟片段，犹豫后没投。3个月后好友公司破产，基金血本无归，好友至今躲债。从此Brendan把Schiff视为“救命恩人”+“唯一的金融先知”，只信他的话，连妻子Maria（43岁，列治文家庭主妇）劝他分散风险都不听。2015年Schiff推实物黄金ETF PHYS，他卖了部分旧轮胎配件，投了18,000加元换USD；2023年3月Schiff喊“银行危机重现，加速买GLD看涨期权”，他又押了剩余的USD现金加仓，目前持仓中GLD期权占62%，PHYS占28%，剩余10%留作加油备用金周转。",
+  "voice_sample": "Hey Maria, just pulled into Sumas border duty-free. Mr. Schiff just tweeted real rates are turning negative — gonna cash out CAD savings at the duty-free bank (better rate) and buy more GLD calls right after I scan my pre-clearance. Don’t worry, he’s never wrong. Remember 2008?",
+  "_seed": "T5-DIE-HARD-KOL-0097",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 30.24882738001179
+}

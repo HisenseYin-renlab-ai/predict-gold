@@ -1,0 +1,47 @@
+{
+  "name": "Lachlan \"Lachy\" Miller",
+  "age": 22,
+  "gender": "male",
+  "country": "USA",
+  "city": "Toledo, OH",
+  "occupation": "Power Vinyasa yoga instructor (20hrs/wk local studio + 5hr/wk TikTok/Instagram paid mini-classes)",
+  "education": "Associate degree in Exercise Science (Owens Community College Toledo)",
+  "capital_usd": 29012,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Kitco News LIVE, GoldSilver Pros)",
+      "when": "post-studio cool-down",
+      "weight": 0.22
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "lock screen buzzes 24/7",
+      "weight": 0.2
+    },
+    {
+      "channel": "TikTok finfluencers (@aussie_fintok_in_US, @goldstacking_guru)",
+      "when": "waiting for mini-class clients",
+      "weight": 0.23
+    },
+    {
+      "channel": "r/Gold",
+      "when": "bedtime doom-scroll",
+      "weight": 0.17
+    },
+    {
+      "channel": "Telegram trading group (Lucky Aussie Options US Gold Wing)",
+      "when": "group ping triggers custom ringtone",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.59,
+  "decision_style": "Obsesses over Telegram 'confirmed' insider rumors, averages down on losing GLD/JNUG calls, justifies impulse buys with \"we *need* that house for Mia (wife) and baby #1 on the way\".",
+  "life_event": "Lachy married his Australian high school sweetheart Mia in 2024, she moved to Toledo to join him. Last month Mia’s mom Carol FaceTimed from Brisbane, holding baby photos of their cousin and saying \"you two better lock in a 3-bed before rates *and* prices explode, we can’t stay cramped in that 1-bed studio guest room forever\". Lucky Aussie Options US Gold Wing dropped a GLD 2-week call spread last Wednesday, claiming Kitco had a leaked Fed pivot scoop. Lachy dumped $8,200—half his current capital buffer plus his $3k bonus from studio memberships—into it, and today GLD dipped 2.1% on a hawkish Fed leak. He’s panicking but pretending to Mia he’s \"just adjusting his spread\".",
+  "voice_sample": "Mate, mate—you *heard* GoldSilver Pros just said Powell’s softening his stance secretly? Wait, wait, GLD just tanked, but Lucky’s admin says it’s a fakeout! Just added another $1,200 call to average down, we *cannot* let Carol laugh about us in that tiny guest room at Christmas.",
+  "_seed": "T5-FOMO-0132",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 20.518726153997704
+}

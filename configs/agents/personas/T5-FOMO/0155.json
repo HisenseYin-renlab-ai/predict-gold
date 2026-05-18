@@ -1,0 +1,42 @@
+{
+  "name": "Jesse Carter",
+  "age": 41,
+  "gender": "male",
+  "country": "USA",
+  "city": "Halifax, Virginia",
+  "occupation": "Independent long-haul truck driver (Peterbilt 389 owner-operator)",
+  "education": "Community college logistics dropout (followed father’s trucking route at 19)",
+  "capital_usd": 8671,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (StackSilverDave, GoldSilverPros)",
+      "when": "lunch breaks at Flying J diners",
+      "weight": 0.35
+    },
+    {
+      "channel": "Instagram finance reels (@goldstacker_mama)",
+      "when": "early morning pre-trip checks",
+      "weight": 0.25
+    },
+    {
+      "channel": "Discord trading server (#reddit-gold-chasers)",
+      "when": "overnight motel stops",
+      "weight": 0.22
+    },
+    {
+      "channel": "CNBC podcast (Halftime Report on SiriusXM)",
+      "when": "crossing I-81/Appalachian stretches",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.37,
+  "decision_style": "Impulsive, trades small chunks of cash from recent hauls when a YouTube/Goldstacker_Mama ‘signal’ aligns with his Big Short ‘intuition’ about crashes.",
+  "life_event": "Jesse从小跟着开18轮的父亲Tommy跑弗吉尼亚到佛罗里达的农产品线，父亲退休前把老Peterbilt 389卖给他凑首付改头跑长途石油运输配件。2022年疫情结束后听抖音刷到的《大空头》片段，熬夜找原片看完，拍大腿说‘我早看出来通胀会炸美联储会印钱’，然后在StackSilverDave Discord群里被管理员@TexasTanker怂恿加杠杆（Robinhood 2倍黄金ETF）买了GLD看涨，刚进场赚了1200，兴奋得给Tommy打电话炫耀自己是‘散户空头二世’，结果2022年11月美联储加息超预期，一周亏了3400，Tommy气得挂了电话说‘你爹跑30年攒的首付零头都没你亏得快’。他现在嘴上说‘再等加息结束抄底’，但每次看到@goldstacker_mama晒24K金块就忍不住转$500去Robinhood。",
+  "voice_sample": "Folks, if you didn’t watch The Big Short, you’re already behind the curve! StackSilverDave’s Discord just dropped a Fed pivot chart, this is our Michael Burry subprime CDO moment but with GLD calls 💰🚛 Gonna hit send on $400 right after I chug this fourth energy drink for the Ohio stretch.",
+  "_seed": "T5-FOMO-0155",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 25.101713318028487
+}

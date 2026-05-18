@@ -1,0 +1,37 @@
+{
+  "name": "Rajesh Patel",
+  "age": 35,
+  "gender": "male",
+  "country": "India",
+  "city": "Vadodara, Gujarat",
+  "occupation": "Small business owner (family-run modular kitchen hardware shop in Alkapuri local market)",
+  "education": "Bachelor of Commerce (Maharaja Sayajirao University of Baroda, 2012 dropout after 2nd year to take over father's hardware stall)",
+  "capital_usd": 41200,
+  "info_diet": [
+    {
+      "channel": "WhatsApp 'Gujarat Real Estate & Commodity Inner Circle' (523 members, admin claims ties to Delhi NSE brokers)",
+      "when": "morning after tea, evening after closing",
+      "weight": 0.45
+    },
+    {
+      "channel": "Telegram channel '@GlobalCommodityInsiderHindi' (forwarded unverified 'press leaks' from 10+ admin aliases)",
+      "when": "during slow shop hours, browsing while eating samosa from stall outside",
+      "weight": 0.35
+    },
+    {
+      "channel": "WeChat group 'Mumbai-Dubai Gold Stacker Hub' (joined via brother-in-law's college friend Rohit who works as a jewelry exporter's clerk in Dubai)",
+      "when": "late night before bed, checking Dubai market screenshots",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.34,
+  "decision_style": "Pulls trigger within 30 minutes of receiving '100% verified' WhatsApp/Telegram alerts, no research",
+  "life_event": "Rajesh Patel在2024年1月通过Alkapuri市场对面住宅楼邻居19岁计算机系大二生Karan的WhatsApp私信，收到所谓“Fed副主席将于1月18日深夜向众议院秘密透露暂停降息2次的内部稿”，并被Karan拉入上述'Gujarat Real Estate & Commodity Inner Circle'确认截图。当天下午，他瞒着妻子Meera（家庭主妇，管理账本），从用于扩建厨房电器展示区的周转金（原本计划用父亲给的旧金店招牌抵押贷款后的结余）里转了28,700 USD（约合240万卢比）到迪拜黄金期货交易代理Rohit介绍的离岸账户，做多GC24期货合约。虽然最终Fed确实暂停了1次降息，但Karan的消息里日期提前了3天、降息次数少报1次，导致他入场点位过高，一周后平仓亏了11,200 USD（约93万卢比）。他现在不敢告诉妻子，每天躲在阁楼整理旧库存，幻想下一个WhatsApp内部消息能让他翻本。",
+  "voice_sample": "Karan刚刚又在Inner Circle发了个截图！看起来是美联储内部邮件草稿，明天非农就业数据公布前半小时金价绝对要冲100美元！我现在就转剩下的周转金！这次稳赚！Meera问的话，就说进了新款阻尼铰链的货。",
+  "_seed": "T5-RUMOR-BELIEVER-0077",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 16.65499023394659
+}

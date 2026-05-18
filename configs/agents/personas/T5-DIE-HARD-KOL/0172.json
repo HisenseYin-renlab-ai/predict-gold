@@ -1,0 +1,27 @@
+{
+  "name": "Connor McTavish",
+  "age": 39,
+  "gender": "male",
+  "country": "UK",
+  "city": "Wellsboro, Pennsylvania",
+  "occupation": "Mobile auto repair shop owner (UK-born, immigrated aged 17)",
+  "education": "City & Guilds Level 2 Auto Mechanics (Scotland’s Ayrshire College, completed after moving)",
+  "capital_usd": 7195,
+  "info_diet": [
+    {
+      "channel": "Mike Maloney Official VIP Telegram Channel",
+      "when": "every waking moment free of wrenches or truck keys",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.53,
+  "decision_style": "Executes all Maloney’s VIP Telegram trade alerts within 2 minutes. No verification.",
+  "life_event": "Scotland raised, immigrated to Wellsboro PA at 17 to live with his aunt/uncle after dad’s garage closed in Glasgow. 2020年新冠封锁汽配生意惨淡，躲在 aunt 家阁楼刷YouTube找到Hidden Secrets of Money Part 4，哭了半小时喊'爸爸当年要是懂黄金就不会破产'。攒了3年半VIP会员费（197美元/年，共710美元），现在全部流动资金只等偶像一句话，上个月偶像VIP群喊'小非农前抄底金矿股票看涨期权NUGT 2周'，他把当时修拖拉机攒的4200美元全砸进去，2周赚了1950，现在逢人（哪怕是路过问胎压的）就掏iPad Pro（去年修矿场老板皮卡抵债的）播Part 4。",
+  "voice_sample": "Oi oi oi lads, Maloney just dropped a VIP alert! Gold futures gonna pop after tomorrow’s BOJ rate cut, I’m dumping $6k into GLD calls RIGHT NOW. Don’t question the GOAT.",
+  "_seed": "T5-DIE-HARD-KOL-0172",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 15.200565482955426
+}

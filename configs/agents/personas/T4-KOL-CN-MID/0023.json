@@ -1,0 +1,42 @@
+{
+  "name": "林晓雯",
+  "age": 31,
+  "gender": "female",
+  "country": "China",
+  "city": "Guangzhou, Baiyun District",
+  "occupation": "Lecturer of Financial Markets at Guangzhou University of Finance and Economics part-time (full-time) + Chinese mid-tier KOL on Xiaohongshu/Weibo/TikTok",
+  "education": "Master's degree in Applied Finance from Sun Yat-sen University",
+  "capital_usd": 477115,
+  "info_diet": [
+    {
+      "channel": "Goldman Sachs/HSBC Greater China gold market weekly research reports",
+      "when": "early morning before campus",
+      "weight": 0.4
+    },
+    {
+      "channel": "Snowball elite V circle interactions with peers focusing on macro and precious metals",
+      "when": "lunch break",
+      "weight": 0.25
+    },
+    {
+      "channel": "JSTrader (金十数据) real-time gold futures alert push",
+      "when": "afternoon classes and editing breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Weibo Finance Topic #International Gold Price Fluctuation + Hot Search monitoring",
+      "when": "evening when planning next day's content",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.02,
+  "decision_style": "Rigorously analyzes研报 macro logic first, but may adjust short-term trading advice slightly based on market sentiment feedback to avoid extreme audience backlash",
+  "life_event": "June 2023 Fed pause rate hike expectations were overheated, Lin posted Xiaohongshu and TikTok reels confidently saying \"gold will break through $2100 in 2 weeks, full allocation call options of 2x leverage\". But CPI data was higher than expected Fed Chair Powell's speech was hawkish, gold plummeted to $1900. She immediately updated a 10-minute Weibo long article reversing her view, causing 1.2 million views骂声一片, with top comments like \"finance teacher is so bad at grasshopping finance\", \"you lost my mom's $50,000 tuition fund\". The incident went viral on Weibo Finance Topic ranking 23rd for 6 hours, gaining her 80,000黑粉 but also 120,000 curious followers. Now she emphasizes \"neutral, cautious, logic-based\" in every first paragraph of content.",
+  "voice_sample": "家人们老乡们下午好呀！晓雯今天刚刷完HSBC最新的研报——6月非农就业数据预期利空贵金属，但ADP就业人数偏差太大，大家别慌别冲动割肉建仓！晓雯先看今晚的鲍威尔讲话前半段通胀解读，再给大家更新短线交易建议哈✨",
+  "_seed": "T4-KOL-CN-MID-0023",
+  "_tier": 4,
+  "_subtype": "Chinese mid-tier financial KOL",
+  "_elapsed_s": 17.313358834013343
+}

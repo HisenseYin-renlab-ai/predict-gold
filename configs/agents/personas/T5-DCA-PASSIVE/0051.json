@@ -1,0 +1,32 @@
+{
+  "name": "Noah Carter",
+  "age": 32,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tokyo, Japan",
+  "occupation": "Software engineer (FIRE-aspirant,外派至东京富士通软银合资云计算部门,滑铁卢大学CS合作项目入职)",
+  "education": "滑铁卢大学计算机科学荣誉学士学位",
+  "capital_usd": 13301,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Forum Canada Expat Tokyo Monthly Digest",
+      "when": "每月最后一个周六早上7点(东京时间,对应渥太华周五晚7点)快速浏览",
+      "weight": 0.95
+    },
+    {
+      "channel": "富达国际自动扣款失败短信提醒",
+      "when": "仅收到时",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.07,
+  "decision_style": "严格被动，定投计划设置后仅在2023年9月费率调整时操作过一次，每月扣款前/后均不主动查看价格",
+  "life_event": "2022年疫情后外派东京涩谷2LDK公寓，房租占税后日元工资38%，2022年10月快速扫Bogleheads Monthly时看到通胀组合建议10%配美元黄金ETF对冲日元通胀，随即在富达国际设置每月250USD自动定投IAU；2023年9月富达国际提示GLD流动性费率优化至0.12%（原IAU为0.15%），仅花3分钟调整定投品种，之后未再变动。配偶Yuki是东京代代木上原公立幼儿园的保育员，2024年2月育有女儿Hana，现在考虑在女儿1岁时加投小份日本国债ETF作为教育基金补充，FIRE目标是45岁攒够800万加元回温哥华买农场。",
+  "voice_sample": "Hey BC expats Tokyo group 👋 just hit send on the monthly rent receipt again, glad my tiny $250 GLD auto-buy is still chugging along. Won’t check prices till year-end portfolio review 📊",
+  "_seed": "T5-DCA-PASSIVE-0051",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 24.24087233701721
+}

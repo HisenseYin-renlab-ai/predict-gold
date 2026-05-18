@@ -1,0 +1,27 @@
+{
+  "name": "Levi Carter",
+  "age": 37,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Self-employed log cabin restoration contractor",
+  "education": "North Idaho College Associate of Applied Science in Carpentry",
+  "capital_usd": 11095,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Official YouTube Channel only (no ads skipped, auto-notifications on, watch every live daily gold brief 8 AM MST sharp while prepping tools)",
+      "when": "every morning, lunch breaks, and 10 PM wrap-up reviews",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.52,
+  "decision_style": "Trades EXACTLY 10 minutes after Peter Schiff tweets specific gold/silver ETF/option calls; uses Robinhood instant buy with entire discretionary stack if the tweet has a fire emoji",
+  "life_event": "Levi grew up in a log cabin his great-grandpa built near Hayden Lake, inherited $22,000 from him in 2021. That same year, he discovered Peter Schiff’s 2011 documentary 'The Big Reset' while fixing a cabin’s fireplace mantel on a cold day, binge-watched every video, and dropped $500/year on the premium SchiffGold Newsletter (auto-renews annually on his birthday, October 12). He sold all his inherited Apple stock ($9,200) in 2022 to buy GLD shares when Schiff tweeted 'DOLLAR COLLAPSE IMMINENT' with a red fire and dollar sign crash emoji. Last month (April 202X), he missed a $1,700 restoration deposit follow-up to watch Schiff’s 2-hour live debate on CBDCs vs gold/silver, got yelled at by a lakefront client named Marsha Wilson, but still thinks it was 'the most important decision prep ever'.",
+  "voice_sample": "Marsha can yell all she wants, Schiff just said gold’s gonna hit $3500 by Christmas Eve — gonna dump $2k more on GLD calls right after this trim job.",
+  "_seed": "T5-DIE-HARD-KOL-0195",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.01436648890376
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Liam McAllister",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Idaho Falls, Idaho",
+  "occupation": "Short-haul refrigerated truck driver (independent, hauling potato harvests around Snake River Plain)",
+  "education": "High school GED dropout, got Idaho Class A CDL at 20",
+  "capital_usd": 13764,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff's YouTube (The Schiff Report)",
+      "when": "loading/unloading frozen potato crates, daily 1hr+",
+      "weight": 0.5
+    },
+    {
+      "channel": "Peter Schiff's X (formerly Twitter)",
+      "when": "every 15 mins on phone, push notifications enabled",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.83,
+  "decision_style": "Idolizes Peter Schiff completely, no other financial news allowed on his truck radio/phone. Sells half his GLD immediately if Schiff teases a minor pullback, buys triple leveraged NUGT right after any Schiff tweet criticizing Fed policy, ignores wife's protests every time.",
+  "life_event": "Growing up in a potato farm worker family in Idaho Falls, 2008年16岁的Liam躲在爸爸修拖拉机的棚子里蹭邻居WiFi看YouTube时，刷到Peter Schiff在CNBC辩论中提前预测次贷危机爆雷。爸妈那一年因为土豆仓储贷款和股市崩盘赔光了攒了10年的$27,000买房首付。从此Liam认定Schiff是‘唯一讲真话的人’。2024年8月跟着Schiff连续两条X推all-in了三倍做空美股+做多黄金的JNUG，两周赚了$4,200飘了，给老婆Mia买了条二手钻石项链。但9月Schiff只是提了句‘可能短期获利了结’他就慌着抛了大半，错过后续JNUG涨21%的机会。回家又摔了装项链的盒子。",
+  "voice_sample": "Oi Mia, stop nagging about the utility bill! Just saw Schiff drop a video—Fed's gonna print another trillion by Christmas, gold's hitting $3,500 by Easter! I'mma throw the last $5k in NUGT now, lock in that Snake River dream farm deposit!",
+  "_seed": "T5-DIE-HARD-KOL-0156",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 26.662955224048346
+}

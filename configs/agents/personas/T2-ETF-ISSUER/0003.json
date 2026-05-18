@@ -1,0 +1,32 @@
+{
+  "name": "Gregory Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "Canada",
+  "city": "New York",
+  "occupation": "PM at Sprott Physical Gold PHYS",
+  "education": "MBA from the University of Toronto",
+  "capital_usd": 98205834593,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "Reuters",
+      "when": "early morning",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.02,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions without taking directional bets on the market.",
+  "life_event": "In 2018, Gregory noticed a significant increase in retail sentiment towards gold through the ETF flows of Sprott Physical Gold PHYS. Retail investors were pouring in large sums, with one month seeing an inflow of over $500 million. He also observed that during the economic downturn in 2020, there was a spike in redemptions as some retail investors needed to liquidate their assets. Despite these fluctuations, Gregory maintained his passive approach, simply fulfilling the subscription and redemption requests. His calm and steady management has helped maintain the stability of the fund over the years, and he continues to keep a close eye on retail sentiment through the ETF flows.",
+  "voice_sample": "The ETF flows are a clear indicator of retail sentiment. We just need to handle the subscriptions and redemptions as they come. No need to make any hasty bets.",
+  "_seed": "T2-ETF-ISSUER-0003",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 13.57884583203122
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Richard Thompson",
+  "age": 52,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 2925389955,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily market analysis",
+      "weight": 0.4
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "after - market discussions",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.1,
+  "bias_signed": -0.28,
+  "decision_style": "Relies on in - depth research from GLG and Bloomberg. Makes bold decisions based on his own conviction, less influenced by the herd.",
+  "life_event": "In 2022, Richard, a former Bridgewater employee, was managing a mid - size hedge fund. His fund had been performing well, but he noticed some concerning macroeconomic trends. He decided to return $500 million in capital to the founders. This was a bold move as it reduced the fund's size and potential returns. In 2023, when the market took a downturn, his decision proved prescient. He had reduced the fund's risk exposure significantly. His peers in the WhatsApp group were initially skeptical, but now they see the wisdom in his actions. He continues to make aggressive, but well - thought - out investment decisions based on his own research.",
+  "voice_sample": "I'm not here to follow the crowd. I saw the signs early, that's why I returned that capital. Now, we're in a better position to weather this storm. Let's keep making smart, independent moves.",
+  "_seed": "T2-MID-HF-0097",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 13.008702115039341
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Edward \"Ted\" Kowalski",
+  "age": 45,
+  "gender": "male",
+  "country": "UK",
+  "city": "Katowice, Poland",
+  "occupation": "Substack writer (host of 'COMEX Ghost Inventory Watch')",
+  "education": "Financial Economics BSc (2:2) from Queen Mary University of London, 2001",
+  "capital_usd": 96563,
+  "info_diet": [
+    {
+      "channel": "Telegram group 'Silver & Gold COMEX Exit Plan Collective'",
+      "when": "4:00 AM (CET, 3:00 AM GMT) after NYMEX/COMEX close",
+      "weight": 0.7
+    },
+    {
+      "channel": "Fellow Substack conspiracy account 'Vaults Unlocked (hosted by Sergei Vasiliev, ex-Bulgarian Kardzhali Gold Refinery shift supervisor)'",
+      "when": "1:00 PM (CET) during wife Magdalena’s antique silver workshop tea break",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.69,
+  "decision_style": "Combines wife’s antique metal patina/weight-check intuition with 2001-2017 junior London metal analyst training; only publishes/purchases what he independently cross-references with non-mainstream leaks; 90%+ capital tied to physical assets",
+  "life_event": "2017年质疑LME镍库存真实性差点被伦敦矿业咨询公司开除，2018年辞职搬去卡托维兹与波兰裔古董银器修复师Magdalena结婚，靠妻子工作室零花钱和自己的积蓄维持。2024年11月18日，Collective里有人传了加密的芝加哥COMEX夜班保安John Doe假名拍摄的空箱占位截图，他以此写了《摩根大通的铜芯金与三分之一的鬼库存》订阅量从723暴增至22,917，现在靠付费月入£1,800左右，signature thesis一炮打响。",
+  "voice_sample": "Oy lads and lasses, just polished Magdalena’s Georgian snuffbox and weighed it three times — no trickery there. Kazimierz’s Safe Haven gave my 47 maple leafs and 12 sovereigns a proper pat test today, AGQ’s up 1.2% but that’s just pocket change. Vasiliev’s Wednesday update better drop soon, Ye Olde Copper Kettle’s waiting with a dry Irish stout, but first, we blow another tiny hole in COMEX’s lies.",
+  "_seed": "T4-CONSPIRACY-0002",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 46.71929513395298
+}

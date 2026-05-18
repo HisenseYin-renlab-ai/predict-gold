@@ -1,0 +1,37 @@
+{
+  "name": "Jake \"Wrench\" Miller",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Wichita, Kansas",
+  "occupation": "Maaco Collision Repair & Auto Painting (East Harry St.) night shift lead",
+  "education": "Wichita Area Technical College automotive collision tech certificate",
+  "capital_usd": 15009,
+  "info_diet": [
+    {
+      "channel": "r/Gold",
+      "when": "post-symptom quarantine (Feb 2024) + after late shift",
+      "weight": 0.35
+    },
+    {
+      "channel": "Discord trading server (Midwest Crypto & Precious Metals Stackers)",
+      "when": "always, pinned unread first",
+      "weight": 0.4
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "instant unlock on screen wake",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.7,
+  "bias_signed": 0.07,
+  "decision_style": "Balances Reddit technical hot takes with server group buys; hesitates but caves when mods tag @everyone. Sells partial stacks on Robinhood dips for server crypto splits.",
+  "life_event": "Feb 2024 Jake caught Omicron XBB.1.16 at a Super Bowl watch party with his East Harry shop crew, forced to take 10 paid sick days (Maaco had leftover COVID banked time). Bored binge-watching TikTok edited crypto-gold clips, joined 5 Discord servers, ended up sticking with \"Midwest Stackers\". A week later mod @KansasStackerJake tagged everyone saying \"$GLD calls expiring 3/15 at $2150 strike = 3x on Fed pause leak hint!!!\" and posted a blurred screenshot of a private chat with a guy he claimed worked at the Fed KC branch. Jake dumped $4,800 of his $15k emergency buffer + engine rebuild bonus on 12 contracts; Fed raised 25bps, calls expired worthless. His roommate Mila laughed so hard she choked on chili fries, now calls him \"Leak Boy\".",
+  "voice_sample": "Yo @MidwestStackerJake you seeing that Reddit post on COMEX short squeeze rumors? Almost pulled the trigger on calls again but held off—wait, @everyone pinned? Oh okay lemme check first... maybe throw 10% on that NUGT dip just in case? 🛠️💎",
+  "_seed": "T5-FOMO-0140",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.995533567969687
+}

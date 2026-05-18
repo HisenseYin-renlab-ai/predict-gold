@@ -1,0 +1,27 @@
+{
+  "name": "Jake Hargrove",
+  "age": 32,
+  "gender": "male",
+  "country": "USA",
+  "city": "Amarillo, Texas Panhandle",
+  "occupation": "Auto body repair tech (Certified, 8 years at Bob’s Collision on Bell St., specializing in classic Chevy pickup rust removal)",
+  "education": "High school diploma + Texas State Technical College Amarillo Collision Repair Certificate",
+  "capital_usd": 6381,
+  "info_diet": [
+    {
+      "channel": "Telegram channel: 'Precious Metal Mavericks Inner Circle' (KOL's paid group)",
+      "when": "Bob’s break room at 10 AM coffee + 3 PM donut break + nightly scrolling after Netflix with Lila, his border collie mix",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.49,
+  "decision_style": "Won't even glance at BBC News or Yahoo Finance about gold. Only opens Maverick's pinned TLDR messages, clicks the trade link Robinhood bookmarked in his phone within 90 seconds, sets limit price 1 penny higher/lower exactly as told. Calls this 'Maverick Math' to his coworker Earl.",
+  "life_event": "In 2023, Maverick (KOL full name unknown, Telegram avatar in a 10-gallon hat and holding a 1kg Perth Mint bar) posted a free trial reel saying 'Texas Panhandle folks don’t let rust eat their trucks OR their cash'—Jake, who just saved Earl’s 1972 Silverado from total frame collapse, signed up that night. Paid $497.99 GBP converted from USD (~$500 exactly) via his Discover card with cashback (1% he put into a Maverick-approved 'seed bar' stack that sits next to his Silverado keychain). Last month Maverick said 'GLD 155 strike weekly calls NOW'—Jake dumped $3,100 into them, lost all. Earl teased him about '10-gallon hat math', but Jake just blamed a 'market glitch' and renewed his subscription 2 weeks early using his birthday bonus from Bob.",
+  "voice_sample": "Earl, put down that tire pressure gauge—Maverick just pinged! Says silver spot’s gonna gap up 5% by end of day 'cause some Perth Mint rumor. Got $800 left from last week’s flatbed side gig, gonna go ALL IN on SLV calls RIGHT NOW. Trust the man with the hat and the bar, not Yahoo’s dumb stats!",
+  "_seed": "T5-DIE-HARD-KOL-0196",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.466104016988538
+}

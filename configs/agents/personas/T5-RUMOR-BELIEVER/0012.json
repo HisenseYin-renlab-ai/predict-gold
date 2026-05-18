@@ -1,0 +1,42 @@
+{
+  "name": "Anastasia 'Stacy' Petrova",
+  "age": 34,
+  "gender": "female",
+  "country": "Russia",
+  "city": "Bismarck, North Dakota",
+  "occupation": "Real estate agent (specializing in rural farm-to-suburb conversions)",
+  "education": "Bachelor's degree in International Business (Moscow State University, transferred after sophomore year to finish remotely at Bismarck State College)",
+  "capital_usd": 50218,
+  "info_diet": [
+    {
+      "channel": "WeChat group of brother-in-law's Chinese expat real estate partner (Mr. Wang, Shanghai office)",
+      "when": "dinner prep",
+      "weight": 0.4
+    },
+    {
+      "channel": "Telegram channel 'Russian Dollar Watchdogs ND'",
+      "when": "showing homes between clients",
+      "weight": 0.3
+    },
+    {
+      "channel": "WhatsApp 'Insider Farm & Finance Bismarck'",
+      "when": "post-open house breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Telegram 'Anonymous Fed Leaks (Translated to English/Russian)'",
+      "when": "late-night scrolling after kid bedtime",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.88,
+  "bias_signed": 0.28,
+  "decision_style": "Checks at least 2 groups first before buying, drops 20-30% of capital instantly if 'confirmed leak' matches across. Panic-sells if 1 trusted group doubts it within 48 hours.",
+  "life_event": "Stacy moved to ND in 2018 with her now-husband Alexei (oil rig engineer), they have 5yo Mila. Last month (Oct 2024), neighbor's son Jake (19, summer intern at NY Fed regional IT in Fargo ND) left his laptop on their porch while grabbing lemonade. Stacy accidentally saw a draft Slack DM screenshot titled 'FOMC NOV LEAK DRAFT' mentioning 'half-point cut + pause balance sheet reduction till March'. She immediately dropped $17,000 into GLD and Russian-themed gold ETF RUSG (she says it's 'patriotic hedge'), now checks groups every 10 mins during work. Jake texted Alexei last week saying it was a 'scripted test for his internship', but Stacy still refuses to sell.",
+  "voice_sample": "Alexei, stop saying it's a test! Jake was red-faced all afternoon after leaving the laptop! Mr. Wang's Shanghai group also dropped a similar whisper today — I'm putting another $8k into GLD calls tonight, Mila needs a bigger backyard!",
+  "_seed": "T5-RUMOR-BELIEVER-0012",
+  "_tier": 5,
+  "_subtype": "传言信徒",
+  "_elapsed_s": 17.391308694030158
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Li Wei",
+  "age": 68,
+  "gender": "male",
+  "country": "China",
+  "city": "Brasilia",
+  "occupation": "SARB official",
+  "education": "Master's degree in Economics from Peking University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal national finance ministry briefings",
+      "when": "weekly briefings",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning reading",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.35,
+  "bias_signed": 0.27,
+  "decision_style": "Relies on a combination of internal briefings and international news sources. Makes decisions based on long - term economic stability and inflation control.",
+  "life_event": "In 2024, Li Wei was newly appointed as an SARB official in Brasilia. With inflation on the rise in the local market, he faces the daunting task of establishing anti - inflation credibility. During a recent internal national finance ministry briefing, he learned that inflation had reached 5% last quarter. He's under pressure from the local political establishment to take immediate action. In an attempt to curb inflation, he proposed a series of measures, but faced opposition from some local business leaders. He also closely follows Reuters and Bloomberg for global economic trends to inform his decisions. Despite having no personal capital to invest, his actions through official channels will have a significant impact on the market.",
+  "voice_sample": "We must take decisive action to control inflation. Based on the data from the finance ministry and international news, we need to implement appropriate policies to stabilize the economy.",
+  "_seed": "T1-EM-CB-GOVERNOR-0016",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 17.319351296056993
+}

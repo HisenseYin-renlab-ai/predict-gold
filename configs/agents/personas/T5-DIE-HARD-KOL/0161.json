@@ -1,0 +1,34 @@
+{
+  "name": "Travis McLeod",
+  "age": 45,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Calgary, Alberta",
+  "cross_border_work": true,
+  "work_region": "Texas Panhandle (Odessa-Midland Basin weekly fly-in/fly-out short-term plumbing gigs)",
+  "occupation": "Licensed master plumber (self-employed, specialized in oilfield rig site waste water systems)",
+  "education": "Apprenticeship through Southern Alberta Institute of Technology (SAIT) Pipefitting & Plumbing Program",
+  "capital_usd": 28590,
+  "info_diet": [
+    {
+      "channel": "\"Hedgehog Gold Insider\" Telegram channel (private paid tier, $500/yr)",
+      "when": "morning coffee at Calgary home, rig site break rooms, fly delays",
+      "weight": 0.92
+    },
+    {
+      "channel": "Hedgehog Gold's Twitter/X account (@hedgehog_gold)",
+      "when": "always notifications turned on",
+      "weight": 0.08
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.77,
+  "decision_style": "Follows @hedgehog_gold's every tweet/channel signal blindly. Buys GLD shares/COMEX mini futures contracts within 10 minutes of a posted alert.",
+  "life_event": "Travis’s mom died of cancer in 2019, leaving him $62,000 CAD (~$46,000 USD at the time) in life insurance. 2021 Odessa rig boom gave him steady overtime, but he listened to a Reddit ad for Hedgehog Gold’s podcast snippet, signed up for the paid Telegram immediately, and has since poured $18,400 USD into whatever his idol (Canadian-born former junior gold miner exec turned KOL, known as \"Spike\" internally) recommended. Last month, Spike said to double down on GLD June calls before the Fed rate pause, which cost him $3,200 when the dip lasted longer than expected. He didn’t even blink—sent a $100 superchat to the YouTube reupload of Spike’s post-Fed apology livestream, calling Spike \"a visionary who just needed more time.\"",
+  "voice_sample": "Spike just dropped a red alert 🚨🚨 Telegram tier boys, you know what to do. Paused my waste water pipe unclogging gig outside Odessa to log into TD Ameritrade Canada, bought $3k of GLD June 2024 245 calls. This is gonna be the one that covers my daughter’s SAIT veterinary tech tuition 🐶🐱",
+  "_seed": "T5-DIE-HARD-KOL-0161",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 16.011306356987916
+}

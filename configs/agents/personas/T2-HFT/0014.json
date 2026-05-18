@@ -1,0 +1,27 @@
+{
+  "name": "Oliver Thompson",
+  "age": 34,
+  "gender": "male",
+  "country": "UK",
+  "city": "New York",
+  "occupation": "Jane Street trader",
+  "education": "Master's degree in Financial Mathematics from Imperial College London",
+  "capital_usd": 1996141340,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.03,
+  "bias_signed": 0.01,
+  "decision_style": "Focuses on latency and queue position rather than market fundamentals. Makes trades based on spread and rebate opportunities.",
+  "life_event": "In 2022, Oliver joined Jane Street as a high - frequency market maker. He was assigned to handle gold trading. One day, a major news event about gold fundamentals broke out, but instead of reacting to it, he kept his eyes on the direct exchange feed. He noticed that by reducing the latency of his trades and getting a better queue position, he could capture more spreads. In one week, he managed to earn an extra $500,000 in rebates and spreads. His colleagues were surprised by his approach, as most were analyzing the news. His wife, Emily, sometimes scolds him for being so focused on the technical aspects and not the 'big picture', but Oliver knows his method works. ",
+  "voice_sample": "I'm not bothered about what the news says about gold. It's all about that latency and queue position. Just got another sweet spread in!",
+  "_seed": "T2-HFT-0014",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 13.12120086606592
+}

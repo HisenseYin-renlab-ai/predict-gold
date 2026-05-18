@@ -1,0 +1,37 @@
+{
+  "name": "Noah Carter",
+  "age": 28,
+  "gender": "male",
+  "country": "USA",
+  "city": "Halifax, California",
+  "occupation": "Bartender at The Salty Anchor Taproom & Grill (full-time, night shift)",
+  "education": "High school diploma (Montgomery G.I. Bill applied but deferred bartending certification)",
+  "capital_usd": 28998,
+  "info_diet": [
+    {
+      "channel": "Telegram (GIs Only Gold/Silver Crash Alerts)",
+      "when": "pre-shift prep, taproom quiet lulls",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications (Target Price Alerts)",
+      "when": "always (even mid-pour Bud Light)",
+      "weight": 0.3
+    },
+    {
+      "channel": "TikTok finfluencers (@CryptoCrashThenGoldToo)",
+      "when": "post-shift Uber ride home",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": -0.19,
+  "decision_style": "Pre-shift抄GIs Only群作业，吧台空了当看客盯Robinhood和TikTok风向，一旦群里'非农炸锅做空GLD PUT满仓'刷屏，从不查数据就下单，酒后易冲动加倍",
+  "life_event": "Noah 2022年11月从美国海军陆战队第三远征队后勤班退伍，拿了2年共$22,150的Post-9/11 Basic Allowance for Housing (BHA)余额+部分海外执勤补贴，攒到Bartending第一个季度工资后刚好$28,998。2023年3月，同批退伍的下士Jarrod Miller拉他进Discord更名的GIs Only Telegram黄金群，喊着'美元加息天花板前黄金必破1700！'带节奏做空NUGT三倍做多金矿股的反向ETF，第一次投$5k赚了$1,237，第二次半仓$14,499做空GLD看涨期权的对手PUT，非农前三天涨势喜人，Jarrod怂恿他all-in剩余的$9k+浮盈，结果2023年7月非农数据爆冷，金价当天跳涨$35，他直接亏掉$21,000，剩下的Taproom同事凑小费垫了房租他才没睡公园长椅。现在他嘴上说'再也不信加息神话了'，但Taproom没人点单时还是会偷偷摸出手机刷群聊。",
+  "voice_sample": "Hey Jarrod,群里CryptoCrashThenGoldToo联动的那个预测GLD今晚破1850转空的PUT咋样？Robinhood刚推了看跌提醒。我Taproom刚结了周末小费，准备再加个$3k赌一把非农前通胀反弹！",
+  "_seed": "T5-FOMO-0208",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.687290681060404
+}

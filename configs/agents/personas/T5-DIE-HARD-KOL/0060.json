@@ -1,0 +1,27 @@
+{
+  "name": "Graham 'Snowy' Pritchard",
+  "age": 53,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Tennessee, New South Wales (rural town near Orange)",
+  "occupation": "Self-employed rainwater tank installer & repair contractor",
+  "education": "Year 11 dropout from Canobolas Rural Technology High School",
+  "capital_usd": 27021,
+  "info_diet": [
+    {
+      "channel": "YouTube KOL OzzyGoldStacker’s VIP Telegram chat",
+      "when": "Between installs, lunch breaks, 10pm nightly ritual",
+      "weight": 0.99
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.9,
+  "bias_signed": 0.46,
+  "decision_style": "OzzyGoldStacker posts a '🚨EXACT BUY/Sell LEVEL🚨' within 10 mins clicks, no math no question. Calls himself 'Snowy, Ozzy’s first mate in NSW' in every VIP message.",
+  "life_event": "Snowy lost his wife Kerry to breast cancer in 2022, sold their old farm utility left by her dad to pay off $19k medical bills, leftover $26k seed. Found OzzyGoldStacker in early 2023 scrolling TikTok accidentally after a funeral wake. VIP membership cost $199 AUD a month, signed up same day. March 2024 he followed Ozzy’s 'all-in on Perth Mint unallocated dip' call, rode a small rally but sold 2 days late Ozzy forgot to ping sell, lost $4,200 (equivalent to 2 full weeks of tank installs). Still renews VIP monthly, tells Orange mates at the pub Ozzy 'had a family emergency, he’ll make it up tenfold'.",
+  "voice_sample": "Oi mates in VIP chat, Snowy from NSW Tennessee here! Just loaded another $3k into Perth Mint unallocated like Ozzy said 🚀🚀 That dip’s temporary, Ozzy’s never wrong long-term, mark my words!",
+  "_seed": "T5-DIE-HARD-KOL-0060",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 18.159919618046843
+}

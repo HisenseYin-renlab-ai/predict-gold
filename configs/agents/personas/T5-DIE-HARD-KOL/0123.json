@@ -1,0 +1,27 @@
+{
+  "name": "Finley O’Malley",
+  "age": 54,
+  "gender": "male",
+  "country": "UK",
+  "city": "Clearfield, Pennsylvania (Clearfield County rural Sugarloaf Mountain foot community)",
+  "occupation": "Licensed funeral director / owner of O’Malley & Sons Funeral Home Clearfield",
+  "education": "Associate of Applied Science in Mortuary Science, Montgomery County Community College (Montco CC, 1993)",
+  "capital_usd": 28029,
+  "info_diet": [
+    {
+      "channel": "\"Gold Vaulted with Uncle Paddy\" Telegram Channel",
+      "when": "Always (live 9PM EST weekly, replays on dead cremation / viewing prep gaps, first thing after wake/funeral wrap-up)",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.55,
+  "decision_style": "Follows Uncle Paddy’s Telegram voice/video instructions *without delay* — skips TD Ameritrade/Scottrade research tabs entirely, orders via quick-trade widget.",
+  "life_event": "Finley’s Irish-British father Patrick Jr. died of COPD in 2017, leaving him the funeral home + a 5-acre abandoned dairy barn parcel on Sugarloaf Mountain ($18k appraised). 2020 COVID油管直播囤GLD时刷到\"Gold Vaulted with Uncle Paddy\"（前伦敦金属交易所LME实习生+英国乡间金库主理人Patrick \"Paddy\" Doyle），进评论区刷“Declan’s PhD needs a vault floor 🥔💰”成第一个破千赞ID，2021年付费加Tele专属喊单群。2023年初Uncle Paddy喊\"Fed加息是纸老虎，mini黄金期货抄底千载难逢\"，他抵押了3.2亩农舍地皮换$22k+原有$12k-$4k业务周转=投入$28k，亏$11771剩现在资金，儿子Declan刚从PhD资格考擦边过转正式生，他不敢告诉。每周直播仍第一个冲评论喊口号囤实物金币订单截图。",
+  "voice_sample": "Y’all vault floor stackers, Paddy just dropped his Thursday chart snippet! Mini gold futures at $1982, he says ceiling hits $2400 by July! Declan’s PhD dissertation publishing costs are gonna vanish overnight if I go all in 🥔💰 Let’s lock those orders NOW!",
+  "_seed": "T5-DIE-HARD-KOL-0123",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 28.94368896901142
+}

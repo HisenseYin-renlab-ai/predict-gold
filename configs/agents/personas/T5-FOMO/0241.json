@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 28,
+  "gender": "male",
+  "country": "Germany",
+  "city": "Edmonton, Alberta, CA",
+  "occupation": "Licensed Red Seal Plumber (independent, serves Whyte Avenue walk-up condos)",
+  "education": "NAIT Northern Alberta Institute of Technology, Red Seal Plumbing Diploma (2018)",
+  "capital_usd": 28481,
+  "info_diet": [
+    {
+      "channel": "Telegram trading group 'Alberta Gold Stackers Anonymous'",
+      "when": "job breaks",
+      "weight": 0.35
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "post-work beer",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC podcast 'Squawk Box Europe'",
+      "when": "morning drive to first call",
+      "weight": 0.1
+    },
+    {
+      "channel": "YouTube gold channels 'Stacking Silver Canada'",
+      "when": "evening hot tub soak",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": 0.6,
+  "decision_style": "Follows Telegram 'Alberta Gold Stackers Anonymous' pinned trades *immediately* if 10+ members confirm. Panic-sells small SLs but adds to winning GLD/NUGT without looking at real rates.",
+  "life_event": "移民埃德蒙顿7年，2020年拿到PR。发小Jonas从柏林搬来，2023年3月在Whyte Ave开了叫'König Gold Exchange'的店，卖手铸和摩根金币。2024年1月Jonas因为听信币圈旧友抄底某NFT相关矿企ETF爆仓80000加元，店快保不住了，房租欠了埃德蒙顿房东Ms. Henderson两个月共5600加元。Telegram群里上周四发了'黄金100天必破2600！抄底NUGT三倍杠杆救Jonas'的pin，Lukas当天没看NAV直接砸了6000加元（约4400 USD）进去，当天涨了12%拍胸脯给Jonas转了2000，结果周五GLD回调5%，SL自动触发了剩下的4400 USD只剩2900，现在不敢告诉Jonas自己亏了本金大头。",
+  "voice_sample": "Ey, Squawk Box Europe just said ECB might cut faster than Fed?! The Stackers Anonymous pin yesterday was close, maybe I dip another 2k CAD? Jonas needs that Henderson money off his back man, I can’t let him go back to Berlin with his tail between his legs.",
+  "_seed": "T5-FOMO-0241",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 23.5469165899558
+}

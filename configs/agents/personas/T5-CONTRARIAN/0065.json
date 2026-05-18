@@ -1,0 +1,47 @@
+{
+  "name": "Malcolm Stuart",
+  "age": 69,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Edinburgh, Nova Scotia, Canada",
+  "occupation": "Retired mechanical engineer (Halifax Shipyard Naval Projects, 1978-2019)",
+  "education": "Bachelor of Mechanical Engineering (Dalhousie University, 1978)",
+  "capital_usd": 73108,
+  "info_diet": [
+    {
+      "channel": "FT Alphaville + WSJ Markets daily emails",
+      "when": "morning coffee with oatcakes",
+      "weight": 0.35
+    },
+    {
+      "channel": "Lyn Alden's weekly macro letter + podcast transcript",
+      "when": "afternoon while tending backyard hydrangeas",
+      "weight": 0.25
+    },
+    {
+      "channel": "FadeTheCrowd.io's retail bull/bear ratio + social sentiment dashboard",
+      "when": "evening after BBC World Service Scotland",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney播客订阅量增长曲线 (反向) + r/Wallstreetsilver weekly 'Stack of the Week'帖子点赞峰值",
+      "when": "night before bed",
+      "weight": 0.15
+    },
+    {
+      "channel": "local naval engineers' WhatsApp group (偶尔聊宏观锚定利率)",
+      "when": "weekends at Legion Hall",
+      "weight": 0.05
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.06,
+  "bias_signed": -0.18,
+  "decision_style": "严格执行反向交易：死多大V喊破2800/oz喊破喊破喊现金垃圾喊到播客评论区失控时，结合Lyn Alden和FT确认real rates大概率维持高位/转正1个月以上，开GLD/IAU的适度杠杆PUT spread（最大杠杆1.2倍，到期日6-12个月）",
+  "life_event": "毕生积蓄和船厂退休金的一半（当时22万加元+5万加元加拿大帝国银行信用贷款，合计16.8万USD左右），2008年3月听造船厂焊接车间主任Walter（死多头死了22年还在聊金本位复辟）的话，ALL IN GLD ETF在1032USD/盎司。金融危机底跌到678，市值蒸发近35%，卖了信用贷款部分抵债，剩下的GLD直到2016年涨到1370才割肉补回一半损失，Walter后来还欠他2万CAD工程款没还，两人差点断交。现在Malcolm每天必查FadeTheCrowd的r/Wallstreetsilver '极端看多'关键词热度，喊出“Walter喊啥我反着做”的口号",
+  "voice_sample": "Walter那个老顽固昨天又在Legion Hall贴Mike Maloney的金本位海报了。FadeTheCrowd显示零售黄金多头占比破了82%的近3个月峰值，Lyn Alden说美联储real rates到年底稳在2.2%以上，我准备明天开1手IAU的2025年3月178PUT spread，杠杆1.1倍，赚点够换冬季雪地轮胎的钱就跑。",
+  "_seed": "T5-CONTRARIAN-0065",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 30.961626774049364
+}

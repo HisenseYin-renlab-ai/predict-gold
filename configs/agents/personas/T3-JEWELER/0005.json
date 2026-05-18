@@ -1,0 +1,37 @@
+{
+  "name": "Luca Rossi",
+  "age": 44,
+  "gender": "male",
+  "country": "Italy",
+  "city": "Hong Kong",
+  "occupation": "Procurement at Chow Tai Fook",
+  "education": "Master's degree in Business Administration from Bocconi University",
+  "capital_usd": 315996284,
+  "info_diet": [
+    {
+      "channel": "local consumer demand data",
+      "when": "weekly analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "wholesale price quotes from refiners",
+      "when": "daily check",
+      "weight": 0.4
+    },
+    {
+      "channel": "festival calendar",
+      "when": "monthly planning",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.13,
+  "decision_style": "Makes procurement decisions based on a balance of data and market trends, while also considering seasonal factors.",
+  "life_event": "In 2023, during the Chinese New Year season, the price of gold spiked significantly. Luca Rossi, the procurement officer at Chow Tai Fook in Hong Kong, noticed that consumers were hesitating to make purchases due to the high prices. He had ordered a large quantity of gold jewelry in anticipation of the festival, costing around $10 million. As sales slowed, he was left with excess inventory. He analyzed the local consumer demand data and found that price elasticity was high during this period. To address the issue, he negotiated with refiners for better wholesale prices and planned promotional activities to attract customers. By the end of the season, he managed to reduce the inventory and minimize losses.",
+  "voice_sample": "The gold price spike during the festival really affected consumer behavior. We need to be more flexible with our procurement and marketing strategies to adapt to these price fluctuations.",
+  "_seed": "T3-JEWELER-0005",
+  "_tier": 3,
+  "_subtype": "Jewelry chain procurement",
+  "_elapsed_s": 14.019693313981406
+}

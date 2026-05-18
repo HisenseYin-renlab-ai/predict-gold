@@ -1,0 +1,37 @@
+{
+  "name": "Gavin Thompson",
+  "age": 58,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Johannesburg",
+  "occupation": "CFO at Barrick Gold",
+  "education": "Master of Business Administration from the University of Melbourne",
+  "capital_usd": 21736272961,
+  "info_diet": [
+    {
+      "channel": "industry conferences",
+      "when": "quarterly",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal cost data",
+      "when": "daily",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT mining coverage",
+      "when": "weekly",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.2,
+  "decision_style": "Relies on in - depth data analysis and long - term market trends. Makes decisions based on the company's overall financial health and strategic goals.",
+  "life_event": "In 2023, Barrick Gold under Gavin's leadership acquired a small but promising gold mine in Western Australia. The acquisition cost was $500 million. Integrating this new mine into the existing operations has been a complex task. Gavin has been working closely with the operations team to align the new mine's cost structure with the company's standards. He's also been using internal cost data to identify areas for efficiency improvements. The initial assessment showed that the new mine's production costs were 15% higher than the company average. Gavin is determined to bring these costs down and ensure that the acquisition is profitable in the long run. He's also overseeing the hedging of the new mine's future production, setting up a structured selling plan to manage price risks.",
+  "voice_sample": "We've got a great opportunity with this new mine, but we need to get the costs in line. I'm relying on our internal data and industry knowledge to make this acquisition a success. The hedging strategy is crucial to protect our future revenues.",
+  "_seed": "T3-GOLD-MINER-0026",
+  "_tier": 3,
+  "_subtype": "Gold mining company CFO/treasurer",
+  "_elapsed_s": 21.09447488002479
+}

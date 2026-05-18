@@ -1,0 +1,37 @@
+{
+  "name": "Lila Mae Carter",
+  "age": 26,
+  "gender": "female",
+  "country": "USA",
+  "city": "Bremen, Germany",
+  "occupation": "UPS package handler (Bremen Airport Hub night shift)",
+  "education": "GED (dropped out of Florida State College at Jacksonville during sophomore year)",
+  "capital_usd": 17393,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "every time it pings, unlocks work locker to check",
+      "weight": 0.45
+    },
+    {
+      "channel": "Instagram finance reels (@bearmarketbabeofficial)",
+      "when": "morning coffee before bed after night shift",
+      "weight": 0.35
+    },
+    {
+      "channel": "Telegram trading group (Bremen-based ex-pat US 'Gold Bears Den')",
+      "when": "30-minute hub break",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.71,
+  "bias_signed": -0.14,
+  "decision_style": "Buys GLD/GCZ24 puts 2-3x/week on @bearmarketbabe's charts + Telegram 'coordinated drops'. Panic-sells partial positions if puts dip 10% but adds more if @bearmarketbabe reposts Fed articles. Refuses to call it gambling.",
+  "life_event": "Lila lost her Jacksonville retail shift lead gig in March 2024, spent 6 months couch-surfing at cousin Mia’s, trading GC puts every day with Mia’s old laptop, telling herself 'I’m learning technicals, not playing slots.' In August, she joined 'Gold Bears Den' on Telegram and @bearmarketbabeofficial hyped a 'Powell speech collapse' — she dumped her $12k emergency unemployment check + tax refund scraps into deep OTM September puts, losing $8,127 total. She took the Bremen night shift UPS job to rebuild, sneaking phone checks every push alert.",
+  "voice_sample": "Ughhhh, Robinhood just pinged GLD up 0.2%? No way, @bearmarketbabe posted the PCE leak draft 2 mins ago, Bears Den mod Jake said 'load Dec 2250s NOW' — hold my airport hub thermal coffee, I’m transferring $900 from rent buffer. This is NOT gambling!",
+  "_seed": "T5-FOMO-0004",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 50.50588361802511
+}

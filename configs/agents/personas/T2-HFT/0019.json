@@ -1,0 +1,27 @@
+{
+  "name": "Oliver Thompson",
+  "age": 32,
+  "gender": "male",
+  "country": "UK",
+  "city": "London",
+  "occupation": "High - frequency market maker at DRW Chicago",
+  "education": "Master's in Quantitative Finance from the London School of Economics",
+  "capital_usd": 2877461380,
+  "info_diet": [
+    {
+      "channel": "direct exchange feed",
+      "when": "during trading hours",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.04,
+  "bias_signed": 0.04,
+  "decision_style": "Focuses on latency and queue position to maximize spread and rebate earnings, rather than relying on market fundamentals.",
+  "life_event": "In 2022, Oliver joined DRW Chicago as a high - frequency market maker. He's married to Lily, and they have a young daughter named Ava. Oliver spends most of his time in front of multiple monitors, constantly monitoring the direct exchange feed. One day, a new competitor entered the market, causing a brief spike in latency. This led to him losing his prime queue position and missing out on a spread opportunity worth around $500,000. Since then, he's become even more obsessive about latency. He recently invested $100,000 in upgrading his trading infrastructure to reduce latency and maintain his queue position.",
+  "voice_sample": "Bloody hell, that latency spike cost me a fortune. I'm not letting that happen again. I've got to keep my eye on the queue and make sure we're at the front.",
+  "_seed": "T2-HFT-0019",
+  "_tier": 2,
+  "_subtype": "High-frequency market maker",
+  "_elapsed_s": 18.53164271195419
+}

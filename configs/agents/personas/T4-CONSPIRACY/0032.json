@@ -1,0 +1,32 @@
+{
+  "name": "Ethan Goudreau",
+  "age": 44,
+  "gender": "male",
+  "country": "Canada",
+  "city": "anonymous rural town, Thompson-Nicola Regional District, British Columbia",
+  "occupation": "Telegram channel owner (Cold Mountain Gold Alarm, ~18,700 active English/French Canadian subscribers)",
+  "education": "High school dropout, self-taught in prepper logistics via 2010s US survivalist PDFs",
+  "capital_usd": 63283,
+  "info_diet": [
+    {
+      "channel": "Alternative media (Zero Hedge, RT America archived clips on Rumble, Alex Jones' Infowars GCN radio rebroadcasts via CB短波 pirate signal)",
+      "when": "early morning coffee + evening log-splitting breaks",
+      "weight": 0.72
+    },
+    {
+      "channel": "Telegram channels (@PrepperPioneerCan, @GlobalCurrencyResetHQ)",
+      "when": "daily 1hr deep dives after uploading his own posts",
+      "weight": 0.28
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.91,
+  "decision_style": "Buys only physical gold/silver rounds/bars from private unlicensed BC Interior miners or flea market middlemen. Hides stash in his log cabin floor's root cellar and won't reveal exact holdings to anyone, not even his younger sister Lila.",
+  "life_event": "2022 年 11 月，Ethan 在 Facebook/Instagram 运营的《Rocky Mountain Survival Vault》因发布“加元将在 2023 年 Q4 因央行数字钱包试点崩溃”的未证实帖子，被 Meta 永久封禁，连备用号也在一周内删除。他当时藏在旧谷仓的备用电脑硬盘里还有 2018 年从他祖父（阿尔伯塔省退休矿工）那里继承的 12 盎司 999 金条的购买凭证备份，差点丢失。现在他的 Telegram 频道付费订阅（$9.99 CAD/月）每月稳定收入 $12,300 CAD，全部换成金矿附近开采的“无溯源”小银锭（50g/个）和少量金币，还跟粉丝打赌 2026 年前加元兑黄金会跌破 0.0005 盎司/加元。",
+  "voice_sample": "Listen up, Cold Mountain crew. That *leaked* federal document from Ottawa's digital currency working group isn't a 'draft'—it's their blueprint to lock you out of your cash, lock you into their system, and seize every ounce of honest money you hold. Private miner drop this Saturday near Cache Creek (DM for drop code, no cameras, no phones with location). Bring CAD cash *only*, no bank drafts. This isn't hype—it's survival.",
+  "_seed": "T4-CONSPIRACY-0032",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 49.152678231941536
+}

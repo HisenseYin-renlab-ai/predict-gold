@@ -1,0 +1,37 @@
+{
+  "name": "Callum O’Malley",
+  "age": 37,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Alice Springs, AU",
+  "occupation": "Independent farmer (organic quinoa + bush honey specialist, 120 acres near East MacDonnell Ranges)",
+  "education": "Certificate III in Agriculture (Alice Springs Desert College)",
+  "capital_usd": 47589,
+  "info_diet": [
+    {
+      "channel": "Kitco News daily gold price SMS alerts",
+      "when": "morning while checking quinoa irrigation levels",
+      "weight": 0.4
+    },
+    {
+      "channel": "Local coin shop owner (Desert Coin Exchange, run by 62yo Ian who’s survived 3 droughts)",
+      "when": "monthly Alice Springs markets or biweekly drive to get farm supplies",
+      "weight": 0.35
+    },
+    {
+      "channel": "ZeroHedge (mobile site, text-only mode to save Outback data)",
+      "when": "evening around campfire with satellite Wi-Fi",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.2,
+  "bias_signed": 0.78,
+  "decision_style": "Buys only physical gold in small, steady batches. Never trusts paper gold or brokers.",
+  "life_event": "37岁的Callum在2019年被镇上刚搬到乌鲁鲁旅游度假村附近的“金融顾问”Sarah骗入股票传销，投入他当时所有的$21,200澳元（约合当时$14,150 USD）农场启动备用金的一半，结果钱血本无归，Sarah在警方介入前逃到了东南亚。这件事让他对任何中心化金融机构和陌生人推荐的高回报投资彻底死心，从2020年开始，他每月从蜂蜜和有机认证政府补贴里拿出固定的$500澳元（约合$335 USD）买Krugerrand金币——因为Ian说这种南非金币纯度够高，全球任何战乱饥荒地区的黑市都认。他把金币藏在自己亲手在农场主屋下挖的1.8米深、用袋鼠皮和沙漠红土双层密封的铁皮保险箱里，密码只有他和独居在达尔文的妹妹Lila知道，但妹妹甚至不知道保险箱的具体内容。",
+  "voice_sample": "Ian said Sarah’s sort of scam’s just the first sign of fiat going to dust. I don’t touch stocks anymore, just red dirt and yellow coins. Next drought, when diesel runs out and shops only take hard stuff, I’ll have my quinoa, honey, and Krugerrands. That’s real security.",
+  "_seed": "T5-STACKER-0017",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 17.809439842007123
+}

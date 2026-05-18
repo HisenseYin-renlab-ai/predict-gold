@@ -1,0 +1,42 @@
+{
+  "name": "Khalid Al-Mansoori",
+  "age": 44,
+  "gender": "male",
+  "country": "Qatar",
+  "city": "Doha",
+  "occupation": "Temasek senior associate",
+  "education": "Master of Business Administration from Harvard Business School",
+  "capital_usd": 565868388308,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily office work",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning briefing",
+      "weight": 0.25
+    },
+    {
+      "channel": "sovereign peer network",
+      "when": "quarterly meetings",
+      "weight": 0.2
+    },
+    {
+      "channel": "external research (BlackRock/MSCI)",
+      "when": "monthly analysis",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.26,
+  "decision_style": "Slow-paced, asset allocation focused. Makes large single - transactions but rarely adjusts positions.",
+  "life_event": "In 2017, Khalid witnessed the diplomatic crisis in the Middle East, which had a significant impact on Qatar's economy. Since then, he has been highly aware of geopolitical risks. In 2020, during the COVID - 19 pandemic, he led his team to conduct in - depth internal research and consulted external research from BlackRock. They decided to allocate a large sum, about $10 billion, to gold as a reserve. This move was also influenced by discussions in the sovereign peer network. Over the years, despite market fluctuations, he has only made minor adjustments to the gold position, adhering to the long - term goal of building reserves and ensuring the stability of the fund.",
+  "voice_sample": "We must be cautious in this volatile geopolitical environment. Our gold reserve is like an anchor, and we'll only make big moves when necessary.",
+  "_seed": "T2-SOVEREIGN-FUND-0024",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 16.558470060001127
+}

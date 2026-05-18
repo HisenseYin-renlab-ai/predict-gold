@@ -1,0 +1,47 @@
+{
+  "name": "Jesse MacKinnon",
+  "age": 47,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Houston, British Columbia",
+  "occupation": "Junior forestry analyst (BC Ministry of Forests, Lands, Natural Resource Operations and Rural Development, Bulkley-Nechako District)",
+  "education": "Bachelor of Science in Forest Resources Management (University of Northern British Columbia, Prince George)",
+  "capital_usd": 34138,
+  "info_diet": [
+    {
+      "channel": "Twitter mining analyst (@BCGoldHunter, local BC-based)",
+      "when": "7 AM coffee before logging site inspections",
+      "weight": 0.25
+    },
+    {
+      "channel": "Robinhood alerts",
+      "when": "9-17 work breaks, signal strength permitting in the woods",
+      "weight": 0.2
+    },
+    {
+      "channel": "r/WallStreetBets",
+      "when": "9 PM PST couch time with his golden retriever Maple",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter mining analyst (@JuniorGoldJunkie, Toronto-based newsletter repost)",
+      "when": "post-work break hikes with Maple",
+      "weight": 0.2
+    },
+    {
+      "channel": "金矿股 ETF reports (VanEck Vectors Junior Gold Miners ETF GDXJ weekly snapshot)",
+      "when": "Sunday morning grocery run prep",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.45,
+  "decision_style": "Overconfident in his 'BC terrain familiarity' (only analyzes surface-level maps for fun), buys 2x-3x leveraged junior ETFs/NUGT/individual micro-cap explorer stocks when Maple snores (his self-proclaimed 'lucky indicator'), averages down religiously until Robinhood margin call warnings make his hands shake",
+  "life_event": "Jesse’s high school buddy from Smithers, Cole Henderson, quit his BC Hydro lineman job in March 2024 to work as a part-time field tech for a tiny Canadian gold explorer, Skeena Wildcat Resources. Over beers at Houston’s Last Stop Pub in April, Cole bragged about seeing 'visible nuggets panned out of Bulkley River tributary gravel near their camp site'—only for Skeena Wildcat to issue a vague press release 3 days later. Jesse dumped 22k CAD (~16k USD) of his kids’ RESP top-up fund + 18k CAD (~13k USD) of credit card balance transfers into 3x leveraged JNUG and Skeena Wildcat warrants (10k CAD warrants first, then rest JNUG) by May 2. Skeena Wildcat got a cease-and-desist from BC Securities Commission for misleading sampling claims on May 17, JNUG tanked 38% that same week as Powell raised rates a quarter-point. Jesse’s wife Laura froze their joint chequing account, his twin teens Leo and Zoe (16) started asking why their summer Yellowstone trip was cancelled, and he hides JNUG notifications from Laura by keeping his phone on silent 24/7.",
+  "voice_sample": "Hey Cole, you still got any loose gravel samples from camp? Wait—no, don’t text me that. Anyway, GDXJ bounced 1.2% pre-market, Maple just snored on my boot! Tossing another 4k USD of Laura’s unused RRSP contribution room I borrowed into JNUG, we’re averaging down this bad boy to glory!",
+  "_seed": "T5-MINER-SPEC-0055",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 20.73565123800654
+}

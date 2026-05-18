@@ -1,0 +1,37 @@
+{
+  "name": "Harrison Thompson",
+  "age": 53,
+  "gender": "male",
+  "country": "UK",
+  "city": "Toronto",
+  "occupation": "PM at SPDR Gold Shares (GLD)",
+  "education": "Master of Business Administration from the University of Toronto",
+  "capital_usd": 63312993827,
+  "info_diet": [
+    {
+      "channel": "internal trading desk",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning routine",
+      "weight": 0.3
+    },
+    {
+      "channel": "Reuters",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.04,
+  "decision_style": "Mainly responds passively to subscriptions and redemptions, without taking directional bets.",
+  "life_event": "In 2022, Harrison faced a challenging situation. A large institutional investor decided to redeem a significant portion of their shares in GLD. Every 0.1% outflow meant he had to sell $50M worth of physical gold. This led to a total sale of $250M in physical gold as the investor redeemed 0.5% of their holdings. Harrison had to coordinate closely with the internal trading desk to ensure a smooth process. The situation was stressful, but he managed to handle it well. Since then, he has been more vigilant about large - scale inflows and outflows, always ready to respond to the market's demands.",
+  "voice_sample": "We've got to stay on top of these inflows and outflows. That last big redemption was a real headache, but we got through it. Just need to keep an eye on the numbers and respond as needed.",
+  "_seed": "T2-ETF-ISSUER-0020",
+  "_tier": 2,
+  "_subtype": "Gold ETF issuer / authorized participant",
+  "_elapsed_s": 12.555695651099086
+}

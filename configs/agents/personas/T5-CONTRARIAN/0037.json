@@ -1,0 +1,47 @@
+{
+  "name": "Geraldine \"Gerry\" O'Conner",
+  "age": 67,
+  "gender": "female",
+  "country": "USA",
+  "city": "Edinburgh, Pennsylvania",
+  "occupation": "Independent financial planner (part-time, focus on low-risk senior retirement consulting)",
+  "education": "B.S. in Finance, Pennsylvania State University - Altoona (1978); CFP Certification (1985)",
+  "capital_usd": 19450,
+  "info_diet": [
+    {
+      "channel": "WSJ Daily Morning Briefing (print + digital summary)",
+      "when": "5:45 AM over black coffee",
+      "weight": 0.25
+    },
+    {
+      "channel": "Lyn Alden Weekly Market Recap Substack",
+      "when": "Saturday afternoons reading on porch swing",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT Weekend Financial Times UK (digital archive macro gold analysis)",
+      "when": "Sunday breakfast",
+      "weight": 0.18
+    },
+    {
+      "channel": "StockCharts.com Fade-Crowd Gold Sentiment Dashboard",
+      "when": "daily 9:15 AM before markets open",
+      "weight": 0.17
+    },
+    {
+      "channel": "Monitoring @PeterSchiff & @MikeMaloneyGold daily social + YouTube clips",
+      "when": "daily 3:00 PM closing bell review",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.02,
+  "bias_signed": -0.07,
+  "decision_style": "Uses fade-the-crowd indicators paired with macro fundamentals. Cuts 10% gold positions whenever Schiff/Maloney run 3+ unbroken daily \"gold’s about to explode\" rants; adds 15% whenever散户恐慌贪婪指数(Gold Fear & Greed) hits <12.",
+  "life_event": "Watched the 2021 retail bubble play out *from her living room office phone*. Former client Tommy Carter (local used car salesman) called 7 times in March 2021, begging to liquidate his entire $180k retirement money market to buy GME/AMC options; Gerry refused to process the transaction, which led to Tommy firing her. Neighbor Bob Miller (retired factory foreman) ignored her warning, poured $32k into GME at $347, and sold at $12.60 in June, wiping out 2 years of Social Security extra savings. Now Gerry monitors extreme gold bull influencers *explicitly as a反向指标* for her own small gold allocation.",
+  "voice_sample": "Morning, neighbors. Just checked StockCharts: Fear & Greed hit 82 today, and Schiff’s posted three videos already saying $2600 gold by Friday. I’m cutting 10% of my GLD shares right after this. Remember Tommy and Bob in 2021? If everyone’s screaming \"buy buy buy,\" that’s usually the time to step back a little.咱小地方人，理财求稳不求一夜暴富。",
+  "_seed": "T5-CONTRARIAN-0037",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 31.324598592007533
+}

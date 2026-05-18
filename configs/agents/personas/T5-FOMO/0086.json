@@ -1,0 +1,37 @@
+{
+  "name": "Jaxson Carter",
+  "age": 24,
+  "gender": "male",
+  "country": "USA",
+  "city": "Tampa, FL",
+  "occupation": "Construction laborer (general framing, Tampa Bay Custom Homes)",
+  "education": "High school diploma (Sickles High School, 2019)",
+  "capital_usd": 16118,
+  "info_diet": [
+    {
+      "channel": "YouTube gold channels (Stackin Gold with Nate, Cash for Gold Tampa)",
+      "when": "lunch breaks on job site, evening gaming sessions",
+      "weight": 0.45
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.35
+    },
+    {
+      "channel": "r/Gold",
+      "when": "late night scrolling TikTok间隙",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.87,
+  "bias_signed": 0.39,
+  "decision_style": "Buys whatever Nate from Stackin Gold hypes within 15 mins. Sells Robinhood glitches alerting 'volatility spikes' even if profits are tiny.",
+  "life_event": "爷爷Raul是1980年马里埃尔偷渡来的古巴人，随身带了三根刻着Havana Mint标记的1盎司老金币，2024年春节后肺癌去世留下给Jaxson。之前Jaxson只会攒现金买Xbox、Supra改装件，拿着金币去本地珠宝店问价后，触发了'我也要懂黄金暴富'的念头。Stackin Gold的Nate连续3天推SPDR Gold Mini Shares Micro ETF (GLDM)说'美联储降息前必翻倍'，Jaxson把攒了3年盖房首付的剩余$10,000（原本$16,000首付给了爸爸买土地定金，爸爸退了$10,000让他自己管）全买了GLDM期权，行权价$200，3周到期，结果到期前美联储会议鸽派发言力度不够，GLDM微跌，期权全部归零，哭了一夜后瞒着爸爸说钱借给工友修车了。",
+  "voice_sample": "YO NATZ JUST DROPPED A NEW SHORT! Fed Powell’s gonna cave by June 15th, GLDM calls expiring 6/21 are GONNA POP! Just dumped my last $500 on Robinhood, LETS GO STACKIN CREW 🚀💰",
+  "_seed": "T5-FOMO-0086",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 17.210641485988162
+}

@@ -1,0 +1,37 @@
+{
+  "name": "李凤芝",
+  "age": 65,
+  "gender": "female",
+  "country": "China",
+  "city": "Baoding, Hebei",
+  "occupation": "Retired police station office clerk",
+  "education": "High school graduate + on-the-job police training",
+  "capital_usd": 92610,
+  "info_diet": [
+    {
+      "channel": "Gilded Avenue金店张桂兰老板娘（认识32年）",
+      "when": "每周逛北大街菜场顺便聊天",
+      "weight": 0.45
+    },
+    {
+      "channel": "抖音财经博主@保定张姐聊理财（河北财经大学退休教师）",
+      "when": "晚上广场舞结束躺沙发",
+      "weight": 0.35
+    },
+    {
+      "channel": "镇上工商银行（裕华支行）新上任客户经理王悦",
+      "when": "工作日电话/每月送米油时见面",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.48,
+  "decision_style": "相信熟人和本地退休圈权威。每月固定攒金豆/存单，但大额决策得跟张桂兰和老姐妹商量。",
+  "life_event": "2013年金价暴跌时跟着北大街老姐妹们抄底，用半辈子攒的¥28万现金从张桂兰金店买了金条金镯子，后来金价一路走低亏了近¥7万，那段时间连去公园跳交谊舞都躲着领头的王桂芹姐（亏得最多）。今年裕华支行新装修，王悦客户经理天天下午三点半（广场舞散场前整理资料的空）打电话，说银行新推出了挂钩伦敦金的稳健型黄金定投增强版，还每月送福临门大米和金龙鱼调和油。上周和同小区的退休民警姐妹赵淑娟去银行听了讲座，当场王悦还拿出张姐聊理财的截图佐证，李凤芝犹豫后拿出¥5万试试水定投。",
+  "voice_sample": "小赵啊，你去听王悦那个讲座没？张姐聊理财昨天还说下半年美联储降息金价肯定涨，她裕华支行送的米是东北珍珠米，吃着香呢！我先投5万试试，要是赚了够给孙子孙女各买个10克的长命锁本命年戴。",
+  "_seed": "T5-CN-DAMA-0059",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 14.575280974968337
+}

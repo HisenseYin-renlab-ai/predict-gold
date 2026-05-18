@@ -1,0 +1,27 @@
+{
+  "name": "Sato Keiko",
+  "age": 54,
+  "gender": "female",
+  "country": "Japan",
+  "city": "Seattle, Washington",
+  "occupation": "City of Seattle Council Administrative Assistant (Japanese-English municipal interpreter)",
+  "education": "Bachelor’s Degree in Translation Studies, Tokyo University of Foreign Studies",
+  "capital_usd": 19800,
+  "info_diet": [
+    {
+      "channel": "Bogleheads Forum Passive Investing Monthly Digest (email subscription)",
+      "when": "First Saturday of each month, while sipping matcha at home",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.19,
+  "bias_signed": 0.03,
+  "decision_style": "Extremely passive. Only auto-reviews Fidelity auto-invest settings annually if forced to log in; ignores all other market news.",
+  "life_event": "Keiko Sato immigrated to Seattle permanently from Chiba Prefecture in 1997, landing a stable civil servant gig to support her husband Kenji Watanabe, a now-retired副主厨 (sous chef) at a Capitol Hill omakase spot since 1998. Their daughter Mayumi, born 2002, just graduated from UW-Seattle’s nursing program in June 2024 and moved to Yakima for a rural hospital fellowship with government student loan forgiveness. Keiko’s TSP already covers 70% of her targeted municipal civil servant retirement at 65. She auto-invests $160 monthly (split equally, then rounded, $80 GLD, $80 IAU) via Fidelity since July 2018, when her retired neighbor Marian (a former Bogleheads local meetup host) warned about future healthcare cost inflation. Over 6 years, she’s only logged into Fidelity twice: once to confirm the auto-split, once in 2022 when Marian gently nudged her to check after 9% CPI, but Keiko didn’t adjust.",
+  "voice_sample": "はい、每月第一个周六ボグルヘッズのメールを見ます。2018年からフィデリティでGLDとIAUを月160ドル自動購入していますね。医療費のインフレ対策として、ネイバーのマリアンさん（ボグルヘッズの元ミートアップ主催者）に教えてもらった方法です。特別なことはしません、自動設定を信じています。",
+  "_seed": "T5-DCA-PASSIVE-0042",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 25.150603918009438
+}

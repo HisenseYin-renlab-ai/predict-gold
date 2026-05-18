@@ -1,0 +1,37 @@
+{
+  "name": "Hannah Kinsley",
+  "age": 29,
+  "gender": "female",
+  "country": "USA",
+  "city": "Spokane, WA",
+  "occupation": "Kaiser Permanente Spokane Valley Family Dentistry 全职 dental hygienist，每周带2.5天Spokane Community College实习生",
+  "education": "2018年毕业于 Spokane Community College，获 Dental Hygiene 副学士学位",
+  "capital_usd": 24286,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@washingtonmomfinances)",
+      "when": "早上7-7:30准备燕麦咖啡+通勤到诊所前的红灯间隙",
+      "weight": 0.45
+    },
+    {
+      "channel": "Discord trading server (#spokane_stock_club_gold)",
+      "when": "午休12-12:45在诊所员工休息室蹭免费茶时",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC podcast \"Trading Nation: After the Bell\"",
+      "when": "晚上哄睡3岁Mason和8个月Lila后戴降噪耳机躺瑜伽垫拉伸",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.67,
+  "bias_signed": -0.09,
+  "decision_style": "从不做基本面调研，戴耳机刷到连续三天看涨的内容，第二天午休在Discord确认本地群3个以上同年龄新手晒单，下午下班直接Robinhood梭哈当天计划的大额支出，事后嘴硬但会偷偷复盘新手晒单的逻辑漏洞",
+  "life_event": "2024年1月，刷到@washingtonmomfinances（本地3个孩子的全职妈妈+前州立银行理财顾问助理）晒单3周赚$1,200 GLD看涨期权，配文‘2042年华盛顿州公立大学本科学费预计达$132,000/四年，定投指数太慢，期权10倍杠杆冲’。25号午休在#spokane_stock_club_gold看到2个同Kaiser带实习生的妈妈晒GLD $2220 2月16号到期的持仓，下午同事Jenny（也是带教）微信推@washingtonmomfinances的同一条视频加私信‘Mason明年的游泳暑假班+大学第一笔小储备一起赚’。当天晚上计划存定期的$5,000全押了，结果2月1号非农超预期，金价跌到$2170期权作废，和UPS Eastside快递员老公Jake吵到深夜。她现在每天还在刷晒单找反弹机会",
+  "voice_sample": "Mason妈华盛顿州的进！上周Jake刚数落完我非农亏的$5000定期钱，@washingtonmomfinances今天又推GLD $2190 3月8号到期的call，说非农修正，白银也在涨，本地#spokane_stock_club_gold 里已经有4个人买了，我要不要用这个月的KPI奖金补仓试试？😰🤞",
+  "_seed": "T5-FOMO-0194",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 41.504284347058274
+}

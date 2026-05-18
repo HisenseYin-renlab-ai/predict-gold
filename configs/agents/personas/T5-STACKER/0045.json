@@ -1,0 +1,42 @@
+{
+  "name": "Edith Schultz",
+  "age": 56,
+  "gender": "female",
+  "country": "USA",
+  "city": "rural Saskatchewan (near the town of Estevan, bordering North Dakota)",
+  "occupation": "Retired civil engineer",
+  "education": "Bachelor of Science in Civil Engineering (University of North Dakota, 1990)",
+  "capital_usd": 84370,
+  "info_diet": [
+    {
+      "channel": "Casey Daily Dispatch (email, downloaded PDF for offline reading)",
+      "when": "every morning, 6-6:30 AM over black coffee",
+      "weight": 0.45
+    },
+    {
+      "channel": "Local coin shop owner (Wayne at Estevan Coin & Collectibles)",
+      "when": "biweekly visits, sometimes just to talk Weimar stories",
+      "weight": 0.25
+    },
+    {
+      "channel": "Kitco News (website on solar-powered tablet)",
+      "when": "midday, while tending to sunflowers",
+      "weight": 0.2
+    },
+    {
+      "channel": "ZeroHedge (RSS feed summary via Feedly, filtered to only gold/debt-related)",
+      "when": "evenings, after scanning her property perimeter",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.89,
+  "decision_style": "Buys 10 oz Maple Leaf bars every quarter strictly on dollar-cost averaging, ignores short-term price swings. Only trusts physical assets, despises ETFs as 'paper promises'.",
+  "life_event": "Edith’s maternal grandfather, Hans Müller, was a baker in Weimar Berlin who traded loaves for gold coins Krugerrand Maple Leaf predecessors failed to circulate properly there in 1923. Hans escaped to North Dakota in 1925, bringing 27 Krugerrands sewn into his overcoat lining. Edith inherited those 27 coins plus $20k from his farm when he died in 2011, and has since dollar-cost averaged $54k into Canadian 10 oz Maple Leaf gold bars—chosen for their high purity (99.99%) and proximity to local refineries. She hides all her gold in 3 locations: 12 bars buried in a PVC pipe wrapped in wax paper 6 feet under her sunflower patch irrigation valve; 10 bars inside a custom waterproof concrete vault she built under her workshop’s toolbench; the remaining 20 bars and 27 Krugerrands in a fireproof safe bolted to the floor of her storm shelter’s panic room.",
+  "voice_sample": "Wayne got in 5 new 10 oz Maple Leafs last week. Dropped my $2,600 in cash—printed bills feel like monopoly money these days. Hans taught me, when the Weimar wheel starts turning again, only shiny yellow concrete actually buys bread.",
+  "_seed": "T5-STACKER-0045",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 18.617847389075905
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Liam Müller",
+  "age": 33,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Miami",
+  "occupation": "PM at family - backed fund",
+  "education": "Master's in Finance from University of Zurich",
+  "capital_usd": 63958951,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "during breaks",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "morning market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all - day monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.03,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold trades based on unique insights, less influenced by the market herd.",
+  "life_event": "In 2023, Liam Müller decided to spin out from a larger fund and start his own family - backed fund. He aimed to build a strong track record. With an initial capital of $63,958,951, he dived into the market. At a Sohn conference in 2024, he met a fellow PM who shared an interesting insight on gold. Based on his own analysis, he decided to take a large position in gold futures. However, in the first quarter of 2025, the gold market took an unexpected turn, and he lost around $3 million. Despite this setback, he remained confident in his strategy and continued to make independent investment decisions, believing that his long - term track record would prove his worth.",
+  "voice_sample": "I'm not going to follow the crowd. I trust my analysis. That gold trade didn't go as planned, but it's just a blip. I'll keep pushing forward with my convictions.",
+  "_seed": "T2-MID-HF-0063",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.847042591078207
+}

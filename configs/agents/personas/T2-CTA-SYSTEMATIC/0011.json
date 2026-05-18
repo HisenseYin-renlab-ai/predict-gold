@@ -1,0 +1,32 @@
+{
+  "name": "Felix Müller",
+  "age": 38,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "London",
+  "occupation": "PM at Aspect Capital",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 29917483723,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "during work hours",
+      "weight": 0.5
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "all the time",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.08,
+  "bias_signed": 0.37,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market in large quantities when there is a price breakout.",
+  "life_event": "In 2024, Aspect Capital underwent a significant system upgrade. Felix Müller, as the PM, was at the forefront of this transition. The upgrade aimed to better adapt to changing market regimes. During the process, Felix closely monitored the price feed. One day, the price of gold showed a clear breakout signal. Based on his decision - making style, he immediately directed the fund to enter the gold market with a large investment of $500 million. However, the transition was not smooth. There were some glitches in the new system, causing some delays in trade execution. This cost the fund approximately $2 million in potential profits. Despite this setback, Felix remained confident in the new system's long - term benefits.",
+  "voice_sample": "The price just broke through. No need to look at the news. Let's get in big. The system upgrade will pay off in the long run.",
+  "_seed": "T2-CTA-SYSTEMATIC-0011",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 12.589409743086435
+}

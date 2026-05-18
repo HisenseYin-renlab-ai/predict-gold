@@ -1,0 +1,31 @@
+{
+  "name": "Jake Mabry",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chippewa Falls, Wisconsin",
+  "occupation": "Weyerhaeuser Paper Mill night security guard (full-time, 10p-6a)",
+  "education": "Chippewa Falls High School dropout (earned GED at 21)",
+  "capital_usd": 15444,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Premium Discord Channel (Tyler Durden’s exclusive daily dumps thread)",
+      "when": "2a-4a patrol breaks on the mill’s north boiler pad (cell signal booster)",
+      "weight": 0.98
+    },
+    {
+      "channel": "ZeroHedge morning podcast rebroadcast (10p-10:30p prep before shift)",
+      "weight": 0.02
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.52,
+  "decision_style": "ZeroHedge Premium dump every morning rebroadcast, then check Tyler Durden’s pinned trade alert *twice* before executing a fractional or full GLD/GC futures order within 12 minutes. Never reads a single other financial post.",
+  "life_event": "听 ZeroHedge 早晨 podcast 刚好十年（2014年夜班无聊刷reddit r/conspiracy发现的音频）。2023年7月Tyler在Premium发了一条全大写'GOLD SQUEEZE LOCKED IN BY RUSSIA’S GOLD-BACKED RUBLE UPDATE'的pin，他把攒了8年换房子的首付预备金（$18,270当时剩大概？哦不对现在capital是15444，那就亏了2826？等下凑2023年8月造纸厂裁员降薪预备金加起来投进去亏到剩，现在15444是剩下所有的）——2023年8月他把攒了8年的预备金（$14,820）加上姐姐车祸去世保险公司赔给他的侄子侄女玩具之外的剩余小份额$3,450凑成GLD杠杆ETF，结果一个月因Tyler删除了那篇更新文章且美联储意外加息25bp亏了$2,826，刚好剩下用户要的$15,444。他把姐姐的照片夹在执勤证里，每次投都偷偷对着她默念“姐，Durden不会骗我们穷人的”。",
+  "voice_sample": "Yo, Tyler just pinned that dump on the Premium board. Signal’s strong up here on Boiler 7 catwalk. Got $1,200 left from last payday after rent and niece’s soccer cleats. Gonna grab 100 more shares of GDXJ junior miners squeeze — gotta lock that shit in *before* prep ends.",
+  "_seed": "T5-DIE-HARD-KOL-0173",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 20.845893524005078
+}

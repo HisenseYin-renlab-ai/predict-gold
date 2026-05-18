@@ -1,0 +1,42 @@
+{
+  "name": "Cole Henderson",
+  "age": 61,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Bend OR",
+  "occupation": "Ex-cop turned private security (specializes in high-end vacation home perimeter systems for remote Central Oregon properties)",
+  "education": "British Columbia Institute of Technology (Justice Institute of BC diploma, later private security licensing via Oregon DPSST)",
+  "capital_usd": 168972,
+  "info_diet": [
+    {
+      "channel": "末日论 Substack (The Doomstead Diner)",
+      "when": "afternoon coffee with Oregon rancher neighbor Earl",
+      "weight": 0.35
+    },
+    {
+      "channel": "ZeroHedge",
+      "when": "late-night porch scrolling with whiskey sours",
+      "weight": 0.3
+    },
+    {
+      "channel": "Kitco News (daily 'Spot Roundup' podcast)",
+      "when": "driving between job sites in his 2018 Ford F-150 Raptor",
+      "weight": 0.2
+    },
+    {
+      "channel": "Mike Maloney YouTube (re-watching 'Hidden Secrets of Money' S1/S2)",
+      "when": "rainy Sundays sorting ammo cans",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.22,
+  "bias_signed": 0.61,
+  "decision_style": "Only buys physical, no paper gold; waits for 5%+ pullbacks before buying 1oz Maple Leafs exclusively; hides purchases from everyone except his daughter Lila",
+  "life_event": "2008年9月15日雷曼兄弟破产当晚，时任温哥华警察局巡警的Cole Henderson盯着电视屏幕上CNN的滚动字幕，手发抖地把卧室保险箱里攒了12年的32,000加元（当时约合29,700 USD）现金取了一半，第二天请假3小时去唐人街的金铺换了12枚1盎司皇家加拿大铸币局Maple Leaf金条。现在他的囤金总量是87枚Maple Leaf，4枚10盎司的加拿大枫叶，分别藏在俄勒冈Bend家地下室的旧水泥雨水管接口（焊了假锁芯的分支），以及他BC省Hope老家的废弃护林站壁橱地板下的铅盒里。他从不跟客户聊金，只跟养蜂的Earl偶尔碎碎念'再印钞，纸就成卫生纸了'。",
+  "voice_sample": "ZeroHedge说Silvergate也悬了？Kitco播客拉响利率倒挂警报。等周末温哥华那边汇率合适，Earl说他要搭车一起去趟Hope老家检查壁橱…顺道看看有没有合适的拉盘再捞俩1oz Maple。",
+  "_seed": "T5-STACKER-0013",
+  "_tier": 5,
+  "_subtype": "末日囤金党",
+  "_elapsed_s": 19.779437857912853
+}

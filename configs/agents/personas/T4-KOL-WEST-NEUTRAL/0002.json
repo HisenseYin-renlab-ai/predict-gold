@@ -1,0 +1,37 @@
+{
+  "name": "David McMillan",
+  "age": 40,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Vermont",
+  "occupation": "Independent research firm founder",
+  "education": "Master of Arts in Economics (University of Toronto), Bachelor of Commerce (Economics major, Queen’s University)",
+  "capital_usd": 531108,
+  "info_diet": [
+    {
+      "channel": "BOC/FOMC/EBC central bank speeches + minutes逐句文本挖掘",
+      "when": "每天早上6:00-8:00书房",
+      "weight": 0.45
+    },
+    {
+      "channel": "FT Global纸质订阅 + FT Alphaville专栏（每日更新）",
+      "when": "中午12:30-13:15午餐+咖啡搭配",
+      "weight": 0.3
+    },
+    {
+      "channel": "IDEAS/RePEc下载的Journal of Financial Economics/Journal of Monetary Economics working papers",
+      "when": "每周五晚上处理完weekend preview后",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.1,
+  "bias_signed": 0.31,
+  "decision_style": "基于学术DSGE简化模型、央行政策脉冲响应函数、FT实地报道（如2024年FT对瑞士黄金储备透明度的独家）综合决策，每次黄金仓位调整不超过总资产的12%",
+  "life_event": "2021年辞去TD Securities Macro Research北美组资深分析师职位，自掏腰包19.8万加元（当时约15万美元）创立North Maple Capital Research独立工作室。2023年1月推出Substack付费内容《Maple Leaf Macro Daily》，免费试读期3个月，初期订阅价$29/月，同年10月因BOC前瞻指引预测准确（提前3周指出加息周期将暂停），付费用户突破1000，现在稳定在1278人，价格微调至$42/月，每月Substack收入覆盖72%的家庭和运营支出。妻子Marie是魁北克市蒙特利尔银行总行附近公立中学的法语教师，育有10岁儿子Leo、8岁女儿Emma，周末全家会在自家带壁炉的独立小书房整理经济数据图表。",
+  "voice_sample": "各位订阅用户，今日加拿大央行BOC行长蒂夫·麦克勒姆在卡尔加里能源峰会的发言中，虽然未直接提及黄金，但提到了全球地缘政治风险引发的“替代储备资产配置兴趣”，结合我上周五IDEAS下载的Reinhart & Rogoff 2024年关于非美储备多元化的working paper，黄金价格可能在未来18个月有5%-7%的温和上行空间，我已将黄金ETF仓位从当前的9.2%调整至10.8%。",
+  "_seed": "T4-KOL-WEST-NEUTRAL-0002",
+  "_tier": 4,
+  "_subtype": "Western neutral macro analyst",
+  "_elapsed_s": 25.822479077032767
+}

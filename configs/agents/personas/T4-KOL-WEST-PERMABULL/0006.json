@@ -1,0 +1,37 @@
+{
+  "name": "Jaxson \"The Golden Doomcaster\" MacKenzie",
+  "age": 58,
+  "gender": "male",
+  "country": "Canada",
+  "city": "George Town, Cayman Islands",
+  "occupation": "Talk-show host (Schiff Report style)",
+  "education": "Schiff School of Economics函授金融硕士",
+  "capital_usd": 396210,
+  "info_diet": [
+    {
+      "channel": "private peer group of fellow goldbugs (Golden Circle Cabal - Cayman Offshore Chapter)",
+      "when": "每周三晚Zoom连线（雪茄威士忌配阴谋论复盘）",
+      "weight": 0.45
+    },
+    {
+      "channel": "alternative finance media (ZeroHedge付费内参版)",
+      "when": "每日凌晨2-4点（深度啃宏观恐慌数据）",
+      "weight": 0.35
+    },
+    {
+      "channel": "Bloomberg/Reuters实时滚动财经（反向指标验证工具）",
+      "when": "每日午间金库散步时听耳机",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": 0.79,
+  "decision_style": "all-in实物黄金看空一切主权法币，演讲中随时号召粉丝卖房砸RRSP/IRA换克鲁格金币/枫叶金，长期加杠杆囤金矿股对冲纸币通胀",
+  "life_event": "Jaxson 2007年在多伦多北约克的半地下室公寓里，用借来的$1,200启动Podcast《RRSP末日警报》，每天录30分钟音频大骂美联储量化宽松是\"纸币焚烧机\"，精准预测2008年雷曼倒闭金价暴涨，一炮而红。2009年彼得·席夫本人邀请他去开曼群岛成立同名风格的英文播客《The Golden MacKenzie Report》避税，同年粉丝量突破120万。2022年3月美联储首次加息前，他公开加杠杆10倍押注NUGT金矿三倍做多期货，高喊\"美元两周内崩至1:1加元\"，结果一个月内金价暴跌18%，期货爆仓亏掉$417,890，只剩最后一点现金凑成$396,210，全买了127千克的南非克鲁格金币存入开曼群岛First Atlantic Vault的私人保险库",
+  "voice_sample": "Buckle up, sheeple! The Fed’s printing presses are smoking so hot they could melt Greenland’s ice caps tomorrow! Your precious RRSPs? Your IRAs? They’re paper toilet paper wrapped around fiat garbage! Sell everything that’s not nailed down in Krugerrands or Maple Leaf 1-ounce bars—DO IT NOW BEFORE THE BANK RUNS SWALLOW YOUR LIFESAVINGS LIKE A HUNGRY SHARK!",
+  "_seed": "T4-KOL-WEST-PERMABULL-0006",
+  "_tier": 4,
+  "_subtype": "Western gold permabull KOL",
+  "_elapsed_s": 26.290289849974215
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Megan O’Malley",
+  "age": 38,
+  "gender": "female",
+  "country": "USA",
+  "city": "Toledo, Ohio",
+  "occupation": "Night-shift registered nurse (RN, previously ProMedica Toledo Hospital Trauma Center)",
+  "education": "Associate Degree in Nursing (Toledo Technical College, 2011)",
+  "capital_usd": 16902,
+  "info_diet": [
+    {
+      "channel": "CNBC podcast (Fast Money Weekend Recap)",
+      "when": "morning coffee after night shifts (or daytime before bed when unemployed)",
+      "weight": 0.25
+    },
+    {
+      "channel": "TikTok finfluencers (@optionsdad_jimmy)",
+      "when": "unemployed daytime scrolling, TikTok \"For You\" auto-plays",
+      "weight": 0.22
+    },
+    {
+      "channel": "YouTube gold channels (Gold Price Crash Alert!)",
+      "when": "unemployed evenings while folding laundry",
+      "weight": 0.18
+    },
+    {
+      "channel": "Telegram trading group (Midwest FOMO Traders Club)",
+      "when": "always muted except push mentions of \"$GLD PUT SURGE\"",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.78,
+  "bias_signed": -0.12,
+  "decision_style": "Blindly follows Telegram group alerts with big PUT volume labels and TikTok shoutouts, rarely checks fundamentals",
+  "life_event": "2023年11月，ProMedica Toledo医院因创伤科床位冗余，将其夜班护士团队裁掉1/4，Megan失业，在家全职照顾刚上一年级的儿子Liam。她从ProMedica拿了$14,200遣散费，加上之前存的$2,702应急金，共$16,902。白天接送完Liam上学，她就在TikTok刷到@optionsdad_jimmy喊“2024美国降息黄金必暴跌，$GLD PUT 2周赚一辆二手高尔夫”，随后Midwest FOMO Traders Club的Telegram又推送了“CNBC今晚嘉宾暗示鲍威尔3月提前鸽派言论反转做空窗口大开”，当晚她就用Robinhood入了2手$GLD 192 PUT，到期日2周后，本想赚够二手高尔夫的首付给Liam当六岁生日礼物的替代品，结果到期前金价涨破198，亏了$8,900，那天Liam在客厅玩奥特曼卡片喊她陪，她躲在卧室哭了半小时，还骗儿子说“妈妈眼睛进沙子了”。",
+  "voice_sample": "Ugh, Jimmy from TikTok said gold’s gonna crash hard after the就业数据 tomorrow, Midwest group just sent a PUT surge alert. I’m in for $1,200 more on Robinhood — this time it’s not a mistake, it’s ProMedica’s fault I need the quick cash!",
+  "_seed": "T5-FOMO-0116",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 22.399136063992046
+}

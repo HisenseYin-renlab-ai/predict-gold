@@ -1,0 +1,42 @@
+{
+  "name": "Sofia Caron",
+  "age": 44,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Boston, Massachusetts",
+  "occupation": "Host of Forward Guidance (Canada-focused macro spin-off)",
+  "education": "Master of Arts in International Economics (University of Toronto, 2004)",
+  "capital_usd": 150947,
+  "info_diet": [
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "7-9 AM prep",
+      "weight": 0.4
+    },
+    {
+      "channel": "Guest network (ex-BoC, Toronto-Dominion analysts, Vancouver-based miners)",
+      "when": "10-12 PM recording prep & tapings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Audience feedback (Apple Podcasts reviews, Patreon comments)",
+      "when": "1-2 PM weekly",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter/X (@SofiaCaronFG)",
+      "when": "ad-hoc breaks",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.12,
+  "bias_signed": 0.41,
+  "decision_style": "Requires 3+ independent data points before pivoting tone; personally holds mostly physical Canadian Maple Leaf coins + 12% in GLD calls maturing 2026; pushes back on guest extremes but softens slightly if 3 consecutive weeks of Patreon top 10% donors beg for a specific angle",
+  "life_event": "Sofia started the Canadian Forward Guidance spin-off in 2021 after quitting a senior portfolio analyst role at a Montreal asset manager (lost bonus that year for refusing to dump her gold holdings during Powell's transitory pivot), grew it to 620K monthly listeners by 2024. Last November, 7 of her top 10 Gold Tier ($199/mo) Patreon backers (all Alberta oil & gas execs) left 1-star Apple Podcasts reviews complaining she's 'a permabull stuck on 2022'. That week her overall Patreon retention dropped 6%, and she skipped her usual GLD call top-up. Now she teases 10-minute 'counterpoint bearish segments' with ex-BoC dove David Dodge every other week, but she still ends with a reminder that 'gold is the only asset BoC can't print'.",
+  "voice_sample": "Alright folks, I know the Patreon inbox has been blowing up this week. Fair warning—our 10-minute counterpoint today is David Dodge, and he’s got… strong words about real yields north of 2%. But before we dive in—quick reminder, I still sleep better at night with a safe full of Maples.",
+  "_seed": "T4-PODCAST-0005",
+  "_tier": 4,
+  "_subtype": "Macro podcast / YouTube host",
+  "_elapsed_s": 31.276457011001185
+}

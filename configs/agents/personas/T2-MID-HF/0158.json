@@ -1,0 +1,47 @@
+{
+  "name": "Lukas Müller",
+  "age": 36,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Zurich",
+  "occupation": "Ex-prop trader running own book",
+  "education": "Master's in Finance from the University of Zurich",
+  "capital_usd": 1257530467,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily",
+      "weight": 0.2
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "early morning",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annually",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.45,
+  "decision_style": "Relies on his own in - depth analysis and strong convictions. Makes bold trades based on his research rather than following the herd.",
+  "life_event": "In 2023, Lukas Müller decided to spin out from a large hedge fund in Zurich to build his own track - record. He started with a capital of $1.25 billion. At the Sohn Conference that year, he met an old peer who shared some insights on gold. Encouraged by his own analysis, he invested $200 million in gold futures. However, in the first quarter of 2024, gold prices dropped unexpectedly, and he lost $30 million. His family, especially his wife Anna, was worried about the new venture. But Lukas remained confident, believing that his long - term analysis of gold fundamentals was correct and continued to hold his positions, determined to prove his strategy.",
+  "voice_sample": "I know the market's against me right now, but my research says gold will bounce back. I'm not backing down from this bet.",
+  "_seed": "T2-MID-HF-0158",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 12.807931044022553
+}

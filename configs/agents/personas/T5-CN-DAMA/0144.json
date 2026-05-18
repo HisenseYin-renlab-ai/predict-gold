@@ -1,0 +1,42 @@
+{
+  "name": "李桂兰",
+  "age": 56,
+  "gender": "female",
+  "country": "China",
+  "city": "Hefei, Anhui",
+  "occupation": "Retired internal affairs clerk at Luyang District Silihe Police Station",
+  "education": "Graduated from Hefei No.17 High School (1986)",
+  "capital_usd": 79203,
+  "info_diet": [
+    {
+      "channel": "Square dance sisters chat (after morning class at Silihe Forest Park pavilion)",
+      "when": "8:30-9:10 AM daily",
+      "weight": 0.35
+    },
+    {
+      "channel": "Alipay Wealth Page (daily gold trend widget & news feed)",
+      "when": "10:00 AM/18:00 PM tea time",
+      "weight": 0.3
+    },
+    {
+      "channel": "College grandson's casual finance talks (video call on Sunday afternoons)",
+      "when": "Weekends",
+      "weight": 0.2
+    },
+    {
+      "channel": "CCTV2 Morning Finance News (7:00-7:20 AM with breakfast porridge)",
+      "when": "Daily",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.69,
+  "bias_signed": 0.27,
+  "decision_style": "Only buys physical gold jewelry or paper gold with 10% of spare money at most. Follows square dance circle but checks CCTV and grandson before pulling trigger.",
+  "life_event": "李桂兰和2013年抢过金店断链项链赔给王姐家上大学女儿当嫁妆这件事过不去。去年9月王姐喊她一起抢央行降准后的纸黄金，李桂兰盯着庐阳老城隍庙金价还没摸透迟疑了两天，王姐一上午砸了¥12万，年底抛掉赚了¥28700，转头给孙子买了钢琴。今年7月孙子在安财读金工的打电话说'美元弱预期下黄金有支撑'，李桂兰每天早上挤在森林公园石桌旁听张姐刘姐分析，把手机里Alipay的纸黄金持仓线设成壁纸，就等央视财经提'央行政策'就动手。",
+  "voice_sample": "姐妹们张姐刘姐等等！今早粥都凉了听央视说什么'全球央行还在增储'，我家浩浩安财的上周也提过！这次不能再像去年错过王姐的钢琴钱了，等下午三点半孙子下课确认下，就先买¥6万纸黄金试试水！",
+  "_seed": "T5-CN-DAMA-0144",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.13883477996569
+}

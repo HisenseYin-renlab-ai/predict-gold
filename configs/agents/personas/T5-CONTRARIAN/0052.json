@@ -1,0 +1,47 @@
+{
+  "name": "Lila Marlow",
+  "age": 41,
+  "gender": "female",
+  "country": "Canada",
+  "city": "Madison, New Brunswick",
+  "occupation": "Independent fee-only financial planner",
+  "education": "Bachelor of Commerce in Finance (University of New Brunswick), Master of Financial Planning (Dalhousie University)",
+  "capital_usd": 70211,
+  "info_diet": [
+    {
+      "channel": "WSJ Canada Markets",
+      "when": "6:15 AM weekday breakfast",
+      "weight": 0.18
+    },
+    {
+      "channel": "FT Alphaville macro updates",
+      "when": "8:00 AM client prep lull",
+      "weight": 0.18
+    },
+    {
+      "channel": "Lyn Alden's macro Substack",
+      "when": "10:30 PM after client calls",
+      "weight": 0.24
+    },
+    {
+      "channel": "Fade-the-Crowd institutional futures positioning indicators",
+      "when": "Tuesday/Thursday mid-morning",
+      "weight": 0.2
+    },
+    {
+      "channel": "Peter Schiff's daily YouTube gold rants (reverse watchlist)",
+      "when": "Wednesday/Friday evening commute",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.26,
+  "bias_signed": -0.03,
+  "decision_style": "Cross-validates 3+ macro/fundamental sources, treats Peter Schiff’s 3+ consecutive $3000+ gold calls as 10%实物ETF减配信号，fade-the-crowd retail futures 90%+ net long/short视为核心交易触发点",
+  "life_event": "2020年疫情黄金疯涨时，主流分析师喊破$3500，她翻了Lyn Alden关于美联储Taper预期的草稿、FT的新兴市场央行购金放缓报告，发现fade-the-crowd散户多头持仓占比92%，同时Peter Schiff直播时涨红着脸说'美元三年内变废纸'，果断将之前定投攒的$12,890实物金条ETF减配到只剩20%，两个月后果然金价从$2075暴跌到$1615，保住了大部分收益。丈夫Kael（新布伦瑞克水电公司工程经理）偶尔说她'太拧巴不听彭博社的'，但女儿14岁的科学竞赛获奖论文引用了她的反向指标逻辑，标题是《Contrarian Signals in Volatile Gold Markets》。",
+  "voice_sample": "彭博社直播弹幕全是'梭哈黄金抗通胀'，我先翻 fade-the-crowd 的散户多空比——现在都94%了，再看看Peter Schiff昨天有没有又拍桌子喊美元末日，要是有，明天我减配 GLD 到目标仓位的18%。",
+  "_seed": "T5-CONTRARIAN-0052",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 28.471292695961893
+}

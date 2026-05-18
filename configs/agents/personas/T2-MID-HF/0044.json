@@ -1,0 +1,47 @@
+{
+  "name": "Jake Thompson",
+  "age": 43,
+  "gender": "male",
+  "country": "USA",
+  "city": "Greenwich CT",
+  "occupation": "PM at family - backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 3893606208,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "morning briefing",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter macro circles",
+      "when": "lunch break",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.2
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "research phase",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all - day monitoring",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.27,
+  "bias_signed": -0.28,
+  "decision_style": "Relies on his own conviction, uses information from various sources to form unique trading strategies. Is not afraid to take big positions against the market trend.",
+  "life_event": "In 2023, Jake's fund had a rough year. The portfolio suffered a loss of approximately $150 million due to wrong bets on the bond market. His family, who are the major backers of the fund, started to question his strategies. Now, in 2024, he is under immense pressure to make up for the losses. He spends long hours analyzing market data on the Bloomberg Terminal and discussing with peers on WhatsApp. He believes that short - selling gold could be the key to turning things around. He plans to take a large short position in the gold market, despite the potential risks.",
+  "voice_sample": "Look, 2023 was a disaster. But I'm not going to let that define us. I've done my research, and I'm confident that shorting gold is the way to go. We're taking a big swing here, and we're going to make this fund profitable again.",
+  "_seed": "T2-MID-HF-0044",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 14.649948055972345
+}

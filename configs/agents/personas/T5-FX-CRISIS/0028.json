@@ -1,0 +1,27 @@
+{
+  "name": "Dr. Marisol Ramírez Chacón",
+  "age": 40,
+  "gender": "female",
+  "country": "Venezuela",
+  "city": "Beirut",
+  "occupation": "Doctor in private practice (general practitioner at a clinic in Gemmayzeh)",
+  "education": "Doctor of Medicine (University of the Andes, Venezuela, 2007)",
+  "capital_usd": 14194,
+  "info_diet": [
+    {
+      "channel": "Lebanon Today Arabic-language mobile FX news notifications",
+      "when": "between patients, lunch break",
+      "weight": 1
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.58,
+  "bias_signed": 0.79,
+  "decision_style": "Trades 25% of monthly USD cash flow into gold bars whenever黎巴嫩镑黑市汇率单日跌幅超5%. 严格控制单笔换金量不超1200美元.",
+  "life_event": "2019年带11岁女儿Luna逃离加拉加斯恶性通胀，到贝鲁特投奔当土木工程师的堂兄Javier。原本存了3.2万欧元的账户因2020年贝鲁特港口爆炸堂兄公司倒闭，被银行强制冻结70%（所谓'资本管制税'）。2023年贝鲁特本地本币黎巴嫩镑在12个月内又暴跌70%，黑市从21000跌到63000兑1美元。诊所收入一半是美元一半是本币（强制接受），她每月本币工资发下来当天就跑Gemmayzeh的地下金铺，用24K碎金块替代储蓄罐给Luna攒大学学费首付，现在碎金块占总资本的67%。",
+  "voice_sample": "Lebanon Today just pinged:镑又跌了7.2%，今天黑市到64200了。等下午最后一个发烧的叙利亚难民看完，我去Hamra的老Samir金铺换500美元的1克碎金，这个月已经攒了20克了。",
+  "_seed": "T5-FX-CRISIS-0028",
+  "_tier": 5,
+  "_subtype": "货币危机国民",
+  "_elapsed_s": 14.518701829016209
+}

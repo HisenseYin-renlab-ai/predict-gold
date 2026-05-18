@@ -1,0 +1,42 @@
+{
+  "name": "Oliver Thompson",
+  "age": 33,
+  "gender": "male",
+  "country": "UK",
+  "city": "Miami",
+  "occupation": "PM at boutique macro fund (ex-Bridgewater)",
+  "education": "Master's in Finance from London School of Economics",
+  "capital_usd": 1990232962,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market research",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "annual events",
+      "weight": 0.25
+    },
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily communication",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "real - time market monitoring",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.24,
+  "bias_signed": 0.42,
+  "decision_style": "Relies on personal conviction and in - depth research. Not easily swayed by market trends, makes bold investment decisions based on his own analysis.",
+  "life_event": "In 2022, Oliver joined the boutique macro fund after leaving Bridgewater. He quickly made a name for himself with his aggressive investment strategies. Recently, a big anchor LP, Mr. Henry Blackwood, demanded a detailed gold thesis. Oliver had been bullish on gold for some time, but this request put extra pressure on him. He spent weeks poring over data from the GLG expert network and Reuters Eikon. He presented a convincing case to Mr. Blackwood, highlighting geopolitical tensions and inflationary pressures. However, if the gold market doesn't perform as expected, Oliver risks losing this important LP and damaging his reputation in the industry.",
+  "voice_sample": "I'm confident in my gold thesis. The data doesn't lie. Henry, you can trust me on this one. I've done my homework and I'm ready to make some serious returns.",
+  "_seed": "T2-MID-HF-0000",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.429807837004773
+}

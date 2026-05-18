@@ -1,0 +1,32 @@
+{
+  "name": "Nigel 'Ozzy' Higgins",
+  "age": 47,
+  "gender": "male",
+  "country": "UK",
+  "city": "Oodnadatta, South Australia",
+  "occupation": "Oodnadatta’s only 24hr diesel & 4WD petrol mechanic (owner-operator)",
+  "education": "Sheffield College NVQ Level 3 in Light/Heavy Vehicle Maintenance",
+  "capital_usd": 12617,
+  "info_diet": [
+    {
+      "channel": "ZeroHedge Morning Briefing podcast (re-recorded + audio from the free YouTube cut)",
+      "when": "4am opening prep + 12hr on-call lulls",
+      "weight": 0.52
+    },
+    {
+      "channel": "@TylerDurden ZeroHedge Twitter (now X)",
+      "when": "phone chime pings *every time* he posts",
+      "weight": 0.48
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.96,
+  "bias_signed": 0.78,
+  "decision_style": "偶像一发X喊'gold to $2500+ before EOY'或者'GLD triple-leaps here'，立刻从ANZ Commonwealth savings账户转钱进澳洲TradingView绑定的IG Markets，从不设置止损。把自己的店标和手机壁纸都换成了ZeroHedge的骷髅旗帜截图。",
+  "life_event": "2014年移民来澳，接手了Oodnadatta前老板破产的24h店。听ZeroHedge早晨播客整整10年零2个月，2022年9月@TylerDurden发了'USD hyperinflation imminent'的17条推特风暴，他立刻把准备换店冷库的$8,900 AUD（约$5,700当时USD）全砸了UGAZ triple-leaps天然气ETF，3天归零，冷库拖到今年夏天差点把客人的冻肉搞坏。老婆Mandy（英国考文垂移民）闹了3个月离婚，他把播客从喇叭换成耳机，偷偷继续听偷偷投，每次只敢凑$200 AUD转，但一看到大标题就忍不住加钱。",
+  "voice_sample": "Oi, c'mon mate, the bloke's been right about every single collapse since GFC. Just dropped another $400 on JNUG triple-leaps gold miners. Wait till Mandy sees the shop's new tyre rack... maybe later.",
+  "_seed": "T5-DIE-HARD-KOL-0153",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 25.574092968949117
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Harrison Thompson",
+  "age": 49,
+  "gender": "male",
+  "country": "USA",
+  "city": "Geneva",
+  "occupation": "PM at Morgan Stanley Wealth",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 1950533573,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily morning review",
+      "weight": 0.25
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "during market hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "weekly client discussions",
+      "weight": 0.2
+    },
+    {
+      "channel": "FT",
+      "when": "evening reading",
+      "weight": 0.15
+    },
+    {
+      "channel": "WSJ",
+      "when": "morning commute",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on in - depth research and client needs. Makes cautious, well - thought - out investment decisions.",
+  "life_event": "In 2024, after a series of global economic uncertainties, Harrison's ultra - HNW clients, each with over $50M in assets, started demanding more gold exposure in their portfolios. One client, Mr. Richard Blackwood, specifically requested a 15% allocation to gold. Harrison initially hesitated due to his conservative approach. However, after analyzing internal research and Bloomberg reports, he decided to gradually increase the gold allocation in his clients' portfolios. By the end of 2025, he had allocated approximately $200M to gold investments, responding to the clients' strong demand.",
+  "voice_sample": "Well, the clients are clear about their gold needs. We've done our research, and I believe a measured increase in gold allocation is the right move for now.",
+  "_seed": "T2-PRIVATE-BANK-0000",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 15.325113427941687
+}

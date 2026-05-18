@@ -1,0 +1,32 @@
+{
+  "name": "Javier 'Jay' Mendez",
+  "age": 42,
+  "gender": "male",
+  "country": "USA",
+  "city": "Chicago, Illinois",
+  "occupation": "Part-time technical pattern day-trader (GC gold futures only) + Union Station Amtrak overnight baggage handling lead (10PM-6AM)",
+  "education": "High school diploma (Whitney M. Young Magnet dropped senior year to work at family bodega)",
+  "capital_usd": 57955,
+  "info_diet": [
+    {
+      "channel": "Telegram private group 'Chi-Town Futures Pit Crew' (ex-CME floor runner leads)",
+      "when": "breakroom between baggage trains + pre-market prep 7-9AM",
+      "weight": 0.6
+    },
+    {
+      "channel": "YouTube technical analysis channel 'Gold Pattern King' (his only saved playlist)",
+      "when": "commute L Red Line Howard branch to/from work",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.37,
+  "bias_signed": 0.16,
+  "decision_style": "Day-trades *only* 1-minute head-and-shoulders/bull/bear flags on GC futures, 125x fixed leverage (broker Max Leverage FxPro), no stop-losses (calls them 'floor runner weakness'), exits at exact 12-tick target or 30-tick hard hit (but sometimes doubles down mid-loss if flags 'look like they reset').",
+  "life_event": "2023年11月，在Pit Crew Telegram看到组长Tony（前CME黄金喊单员，有个掉漆铜口哨挂钥匙链）标了1分钟三重底喊多，Jay押了$22k+家族bodega应急金凑的$35k，125x杠杆爆赚$217k，第二天把家里1998年的Corolla换成了二手橙色Challenger。结果2024年1月连续踩三重顶陷阱，两周内爆仓7次，把剩下的利润+刚攒的10k夜班加班费+Challenger首付退回来的12k全亏了，应急金只剩$350。现在用爷爷留的最后一只古巴雪茄换了Tony允许他'免费重进新手VIP'，靠每天10小时夜班赚的钱+剩下的零散凑回$57955，发誓'这次只盯黄金King的三连确认蜡烛'。",
+  "voice_sample": "Yo Red Line headphones gang off—GC 1-min just hit two bullish hammers, third forming on King's watchlist threshold. Pit Crew Tony just pinged 'not a fakeout but lock your target tight'. Gonna drop 12k, same 125x, *only* if third hammer closes above the 1990.50 neckline. No weak shit this time, trust the Cuban luck vibes.",
+  "_seed": "T5-FUTURES-GAMBLE-0035",
+  "_tier": 5,
+  "_subtype": "期货赌徒",
+  "_elapsed_s": 21.339329686947167
+}

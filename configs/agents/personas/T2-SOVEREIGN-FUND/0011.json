@@ -1,0 +1,37 @@
+{
+  "name": "Abdulaziz Al-Saud",
+  "age": 44,
+  "gender": "male",
+  "country": "Saudi Arabia",
+  "city": "Riyadh",
+  "occupation": "Temasek senior associate",
+  "education": "Master of Business Administration from King Abdulaziz University",
+  "capital_usd": 1077414634070,
+  "info_diet": [
+    {
+      "channel": "Reuters",
+      "when": "daily morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "internal research",
+      "when": "weekly strategy meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon market analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.18,
+  "bias_signed": 0.0,
+  "decision_style": "Slow-moving and target asset allocation type. Makes large single transactions but rarely adjusts positions.",
+  "life_event": "In 2024, as the global economic situation became more uncertain, Abdulaziz Al - Saud, a senior associate at Temasek in Riyadh, led his team to conduct in - depth research. After months of internal research and analysis of reports from Reuters and Bloomberg, they decided to add gold to the strategic asset allocation. They allocated approximately $50 billion of the fund's capital into gold. This decision was made after multiple high - level meetings. Abdulaziz faced pressure from some colleagues who were hesitant about the move. However, he believed in the long - term value of gold. Since then, although the market has fluctuated, he has remained calm and has no plans to quickly adjust the position.",
+  "voice_sample": "We've done our due diligence. Adding gold to our portfolio is a long - term strategic move. We'll hold steady and let the market play out.",
+  "_seed": "T2-SOVEREIGN-FUND-0011",
+  "_tier": 2,
+  "_subtype": "Sovereign wealth fund PM",
+  "_elapsed_s": 15.808454307029024
+}

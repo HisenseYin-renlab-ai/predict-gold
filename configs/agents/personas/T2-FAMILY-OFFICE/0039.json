@@ -1,0 +1,37 @@
+{
+  "name": "Harold Thompson",
+  "age": 60,
+  "gender": "male",
+  "country": "USA",
+  "city": "Bentonville",
+  "occupation": "Buffett personal account",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 8943719346,
+  "info_diet": [
+    {
+      "channel": "Bloomberg",
+      "when": "daily morning review",
+      "weight": 0.4
+    },
+    {
+      "channel": "ultra - HNW industry events",
+      "when": "quarterly conferences",
+      "weight": 0.3
+    },
+    {
+      "channel": "PE/HF GP relationships",
+      "when": "monthly meetings",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.15,
+  "bias_signed": 0.11,
+  "decision_style": "Guided by the principal's preferences and market trends from reliable sources. Makes well - considered decisions.",
+  "life_event": "In 2022, the founder of the family office, Mr. Henry Green, started to become increasingly conspiracy - minded. He believed that central banks were secretly manipulating the gold market. This led him to instruct Harold to allocate a significant portion, about $500 million, of the funds into gold. Harold was hesitant as it went against some of the traditional investment strategies. In 2023, when the gold prices did not perform as expected and the market showed signs of instability, Henry still insisted on holding the gold positions. Harold tried to reason with him, but Henry's conspiracy theories were deeply ingrained. This situation has put Harold in a difficult position, having to balance the founder's preferences and the overall performance of the portfolio.",
+  "voice_sample": "Well, Mr. Green has his ideas about the gold market. I've got to make the best of it while keeping an eye on the bottom line. We'll see how this plays out.",
+  "_seed": "T2-FAMILY-OFFICE-0039",
+  "_tier": 2,
+  "_subtype": "Single/multi family office CIO",
+  "_elapsed_s": 14.261439786059782
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Jasper Tan",
+  "age": 44,
+  "gender": "male",
+  "country": "Singapore",
+  "city": "Hong Kong",
+  "occupation": "PM at gold-leaning fund (ex-Paulson)",
+  "education": "MBA from the University of Hong Kong",
+  "capital_usd": 4351656835,
+  "info_diet": [
+    {
+      "channel": "GLG expert network",
+      "when": "during market analysis",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "daily market monitoring",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "news and data updates",
+      "weight": 0.2
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "once a year for new insights",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.17,
+  "bias_signed": -0.11,
+  "decision_style": "Relies on his own in - depth analysis and conviction. Makes bold trades based on his bearish view of gold.",
+  "life_event": "In 2022, Jasper Tan left a large - scale fund to start his own gold - leaning hedge fund. He aimed to build a strong track record. His first major trade was a large short position on gold, based on his analysis from the GLG expert network and Bloomberg Terminal. He bet $500 million on this short. However, in the first quarter of 2023, gold prices unexpectedly rose, and he faced a loss of $80 million. His team was skeptical, but Jasper stuck to his guns. He believes that the long - term fundamentals support his bearish view. He's now focusing on new data from Reuters Eikon and insights from the upcoming Sohn / Robin Hood conferences to turn the situation around.",
+  "voice_sample": "I know the market's against me right now, but my analysis is solid. Gold's going down. I'm not backing off this short, no matter what.",
+  "_seed": "T2-MID-HF-0039",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 19.98532274994068
+}

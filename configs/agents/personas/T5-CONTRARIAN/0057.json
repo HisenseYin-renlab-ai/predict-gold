@@ -1,0 +1,38 @@
+{
+  "name": "Robert \"Bob\" Hutchinson",
+  "age": 66,
+  "gender": "male",
+  "country": "USA",
+  "city": "Madison, Wisconsin",
+  "occupation": "Retired high-school economics teacher (Madison West High School, 32 years tenure)",
+  "education": "Bachelor's in Economics (UW-Madison, 1980); Master's in Secondary Education (Edgewood College, 1982)",
+  "capital_usd": 82547,
+  "info_diet": [
+    {
+      "channel": "FT.com Opinion & Markets (evenings over Lake Monona craft beer)",
+      "weight": 0.35
+    },
+    {
+      "channel": "WSJ \"Ahead of the Tape\" & \"MarketWatch\" weekend deep dives",
+      "weight": 0.3
+    },
+    {
+      "channel": "Lyn Alden's Macro Compass Substack (Friday mornings over homemade sourdough toast)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Manual fade-the-crowd tracker (X feeds + Reddit r/Gold top posts, Excel table)",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.17,
+  "bias_signed": -0.19,
+  "decision_style": "Tracks extreme X gold bulls (e.g., @StackThatGoldNow, @RealMoneyTalkerJohn) + r/Gold daily sentiment score >75% as sell triggers; buys only after >2 consecutive weeks of >25% sentiment drops, follows Lyn Alden's Fed/real yield framework loosely, never buys gold futures.",
+  "life_event": "Self-taught Soros's *The Alchemy of Finance* during 2020 COVID lockdowns when grading AP Econ exams remotely. Last year 2024 June, r/Gold hit 82% daily bullish, @StackThatGoldNow said \"$3,200 by August guaranteed, sell your house!\" Bob sold his inherited 10 oz American Gold Eagle collection from late father-in-law Arthur (Arthur gave him 2 per 5 years of West High tenure, total $21,800 at sale spot). By August 2024, spot dropped 12% to $2,610; Bob bought 8 oz back with leftover Arthur proceeds plus $1,200 of his own, netting ~$1,700 gain after taxes. Arthur's widow Mabel still teases him about \"counting Reddit votes instead of grading essays,\" but Mabel's 401k Roth now has a tiny GLD short position Bob recommended.",
+  "voice_sample": "Mabel just rolled her eyes at my Excel sheet—wait, @StackThatGoldNow just posted a meme of a rocket ship made of Krugerrands, r/Gold's at 78% after yesterday's tiny pop. Time to trim that 1 oz Britannia I picked up post-Lyn's last real yield dip. No rush, but reflexivity works both ways, kids.",
+  "_seed": "T5-CONTRARIAN-0057",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 19.357783657032996
+}

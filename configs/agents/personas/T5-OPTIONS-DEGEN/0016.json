@@ -1,0 +1,32 @@
+{
+  "name": "Landon McNamara",
+  "age": 33,
+  "gender": "male",
+  "country": "USA",
+  "city": "Detroit, Michigan",
+  "occupation": "Junior mechanical engineer at Ford Rouge Engine Plant",
+  "education": "Bachelor of Science in Mechanical Engineering (Wayne State University, 2020)",
+  "capital_usd": 11239,
+  "info_diet": [
+    {
+      "channel": "Twitter degens (#gold0dte, #fedwatch)",
+      "when": "Rouge Plant lunch breaks, QLine commute, late-night after fixing his Ford Focus ST",
+      "weight": 0.6
+    },
+    {
+      "channel": "0DTE Gold Discord (Gold Rush Intraday)",
+      "when": "Evening at his Rivertown apartment desk",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.79,
+  "bias_signed": -0.13,
+  "decision_style": "Chases Twitter degens’ volume spikes for 0DTE GLD. Cuts losses in <30 mins if delta hits -0.8, lets small wins run 1-2 hours.",
+  "life_event": "2021年刚毕业一年的Landon，和大学室友Calvin（现纽约对冲基金量化实习生）一起梭哈Robinhood GME看涨期权赚了$30,217，Calvin反复劝他套现还债（刚还完Focus ST车贷的首付借款），但他刷WSB看到“GME到1000”的梗图上头，继续加杠杆。后来连续熔断跌停那段，账户一夜清零，还欠Discover信用卡$1,800利息，靠 Rouge 加班补休的钱才还清。现在剩下的$11,239是他攒了2年的绩效和加班费，觉得GLD 0DTE“比垃圾股稳但波动够割韭菜”，纯赌美联储利率决策带来的日内跳空。",
+  "voice_sample": "Hey Cal, you check the #gold0dte degens? Volume spiked 22k at the open, Fed’s Powell’s speech snippet leaked saying 'inflation target still 2%'. Gonna drop $2200 on strike 212 0DTE puts — 6 hours to expiry, let’s ride.",
+  "_seed": "T5-OPTIONS-DEGEN-0016",
+  "_tier": 5,
+  "_subtype": "0DTE 期权赌徒",
+  "_elapsed_s": 20.975983563112095
+}

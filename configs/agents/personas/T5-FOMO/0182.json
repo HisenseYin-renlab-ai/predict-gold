@@ -1,0 +1,42 @@
+{
+  "name": "Mackenzie Mae Collier",
+  "age": 26,
+  "gender": "female",
+  "country": "USA",
+  "city": "Knoxville, TN",
+  "occupation": "Full-time bartender at Preservation Pub (Market Square, UT Knoxville-adjacent historic spot)",
+  "education": "UT Knoxville Interior Design Pre-major dropout (2022)",
+  "capital_usd": 10320,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@goldgirltrades_Nash)",
+      "when": "between drink orders hiding in the back prep cooler",
+      "weight": 0.45
+    },
+    {
+      "channel": "Discord: Knoxville Local Young Traders (#knox-gold-gang)",
+      "when": "closing shifts wrapping up, drinking leftover bourbon neat",
+      "weight": 0.3
+    },
+    {
+      "channel": "CNBC Power Lunch On Demand",
+      "when": "morning Bird scooter ride to K-VA-T for pickles/bacon",
+      "weight": 0.15
+    },
+    {
+      "channel": "Robinhood push notifications",
+      "when": "full-day shifts only check if tagged with 'GLD' or 'XAUUSD'",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.76,
+  "bias_signed": 0.45,
+  "decision_style": "Bites on @goldgirltrades_Nash’s 'limited entry window' reels first, double-checks Knox Discord hype before dumping $2k-$3k; sells within 24hrs if Robinhood glows red, never cuts losses early enough",
+  "life_event": "Mack’s parents, Lori (elementary art teacher) and Earl (local HVAC repairman), died in a 2022 I-40 ice storm crash west of Knoxville, leaving $40k in life insurance explicitly for 'fun experiences and nest egg growth'—she used $18k for their joint oak casket/mountain-view plot, $11,680 for a down payment on a 1972 VW Beetle project, dumped the remaining $10,320? No wait! Total initial investment $10k leftover insurance adjusted to current 10,320: No, wait. Original split: $18k funeral, $1,680 beetle parts deposit (car gifted by Earl’s boss), $22k to Robinhood. @goldgirltrades_Nash’s March 2024 'Fed pause gold pump guaranteed!' reel pushed Mack + 17 Knox Discord gang to buy 3x GLD calls expiring April 5; Fed raised 25bps instead, Mack lost $11,680 *downpayment refund? No adjust to beetle deposit cancelled, $22k → $10,320, yes, that’s exact! April 6 she cried in the Beetle shell behind Preservation Pub, drinking a stolen Maker’s Mark, but still saved @goldgirltrades_Nash’s 'top 5 dip-buying gold signals' to her Instagram saved folder.",
+  "voice_sample": "Y’all GLD just dipped a whole $2.17! Discord gang is going CRAZY—@goldgirltrades_Nash said this dip closes at midnight tonight! I’m throwing $2,500 at a 2x call before the last regular leaves the bar 🥃✨",
+  "_seed": "T5-FOMO-0182",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 43.82518326700665
+}

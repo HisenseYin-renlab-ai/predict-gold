@@ -1,0 +1,37 @@
+{
+  "name": "Lena Marie Wagner",
+  "age": 25,
+  "gender": "female",
+  "country": "Germany",
+  "city": "Toledo, Ohio",
+  "occupation": "Lush Fresh Handmade Cosmetics Toledo Franklin Park Mall Assistant Manager",
+  "education": "High school Diploma + Toledo Community College Retail Management Certificate",
+  "capital_usd": 27873,
+  "info_diet": [
+    {
+      "channel": "Instagram finance reels (@thegermangirlfinance)",
+      "when": "making Lush bath bombs after closing shifts",
+      "weight": 0.4
+    },
+    {
+      "channel": "r/Gold",
+      "when": "curled up on couch before bed",
+      "weight": 0.35
+    },
+    {
+      "channel": "CNBC podcast Squawk Box Europe rebroadcast",
+      "when": "lunch break at mall food court eating soft pretzel",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.75,
+  "bias_signed": 0.38,
+  "decision_style": "Follows her old Germany hometown factory peer on Instagram Stories religiously, over-analyzes r/Gold daily gain threads then rushes trades",
+  "life_event": "Lena moved to Toledo 18 months ago for Lush promotion. Back home in Düsseldorf suburb Hilden, 27yo ex-packaging line coworker Kai Fischer posted in October 2024 Stories of his $21k GLD call profit in 2 weeks — bought €4k Ducati Monster wheels and tagged her jealous. That same night @thegermangirlfinance dropped a reel on 'gold breakout for expats'. Lena dumped $8k savings (plus maxed $2k credit card cash advance cushion she swore to hide from her mom) into GLD out-of-the-money calls. She only made $720 over 3 days before it tanked, panicking and selling for a net $3,180 loss. She still refreshes Kai's Stories every 2 hours.",
+  "voice_sample": "Guys guys, Kai just posted a snap of his new Ducati tires and said he's *loading up* again on GLD calls! r/Gold is blowing up about the ECB cutting rates soon — I’m putting $1k in tonight, can’t miss this twice 😤",
+  "_seed": "T5-FOMO-0067",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.570412771077827
+}

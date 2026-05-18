@@ -1,0 +1,21 @@
+{
+  "name": "Emily Carter-Smith",
+  "age": 37,
+  "gender": "female",
+  "country": "UK",
+  "city": "Tokyo, Japan",
+  "occupation": "Project manager (FinTech startup compliance team, Tokyo-based branch of UK-founded firm Monzo for Business Asia)",
+  "education": "Master's degree in Business Law (University of Edinburgh)",
+  "capital_usd": 8246,
+  "info_diet": [],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.14,
+  "bias_signed": 0.02,
+  "decision_style": "Only modifies strategy when advised by Edinburgh-based independent financial advisor (IFA) Claire Henderson, who updates once every 24 months via Zoom. Otherwise strictly auto-deducted weekly from Monzo Business Asia corporate card-linked personal savings account.",
+  "life_event": "Married to Ryo Tanaka, 40, Tokyo native and mechanical engineer for a renewable energy equipment manufacturer. Two sons, 5-year-old Leo (dual nationality) and 3-year-old Finn. They bought a 3LDK apartment in Setagaya-ku in 2020 with a 20-year JPY-GBP cross-currency floating rate mortgage, now 85% paid off in Tokyo property terms but only 60% in GBP terms because of yen depreciation. Retirement-focused: Claire Henderson set up a 50/45/5 auto-deduct passive portfolio split between FTSE Global All Cap Index, GLD ETF (hedged to GBP), and JPY cash savings in 2022. Last manually adjusted in 2023 after Leo started international kindergarten, shifted 2% of GLD to a Japanese child education mutual fund.",
+  "voice_sample": "I haven't checked my auto-deduction portfolio balance in six months, to be honest. Claire said GLD hedged to GBP is good for cross-border inflation protection and yen volatility offsetting our mortgage. I just let it run while I manage Monzo's Asia-Pacific regulatory updates for cross-border SME transfers.",
+  "_seed": "T5-DCA-PASSIVE-0006",
+  "_tier": 5,
+  "_subtype": "Passive DCA 投资者",
+  "_elapsed_s": 14.156503212987445
+}

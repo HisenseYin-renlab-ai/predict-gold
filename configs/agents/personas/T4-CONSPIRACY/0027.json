@@ -1,0 +1,42 @@
+{
+  "name": "Jaxson 'Jax' Hale",
+  "age": 38,
+  "gender": "male",
+  "country": "USA",
+  "city": "Coeur d'Alene, Idaho",
+  "occupation": "Crypto-gold conspiracy Telegram & X/Twitter account (handle: @HaleEndTimesPrepper; 127k Telegram subs, 42k X followers)",
+  "education": "Associate degree in Forestry (North Idaho College dropout mid-Final semester)",
+  "capital_usd": 58367,
+  "info_diet": [
+    {
+      "channel": "Private Telegram group 'Silver & Lead Syndicate'",
+      "when": "all waking hours (push notifications)",
+      "weight": 0.4
+    },
+    {
+      "channel": "Fellow X conspiracy accounts (@ZeroHedgeEdge, @SGTReportFringe)",
+      "when": "early morning coffee & night woodworking breaks",
+      "weight": 0.3
+    },
+    {
+      "channel": "Alternative radio podcast 'Economic Collapse Radio' (iHeart no longer carries)",
+      "when": "logging prep runs",
+      "weight": 0.2
+    },
+    {
+      "channel": "Alternative newsletter 'The Hale Dispatch Rewind' (his own fan-sent clippings of his 2008 blog posts)",
+      "when": "weekly content prep",
+      "weight": 0.1
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.06,
+  "bias_signed": 0.9,
+  "decision_style": "Only trades gold/silver futures & physical (no paper-only GLD), swaps 10% of gains for crypto mining rigs (ETH only, calls BTC 'too compromised'). Holds 90% of capital outside traditional banks in a steel safe buried under his backyard apple orchard.",
+  "life_event": "Jaxson dropped out of forestry school in October 2007 after his dad, a retired mill foreman, lost $120k in 401(k)s tied to Bear Stearns. That winter he started a Wordpress blog warning about FDIC collapse and hyperinflation, urging readers to swap cash for physical silver coins and ammo by March 2008. By April 2009, he had 8k blog followers and got a shoutout on a fringe radio show, letting him ride early credibility for 15 years. In 2022, he launched his Telegram group with a $49/month 'deep intel' tier, now making up 30% of his $58k total capital. He avoids mainstream news entirely and keeps his satellite internet locked to a satellite that doesn't pass over 'Deep Space Nine monitoring sites' (his self-coined term).",
+  "voice_sample": "WAKE UP SHEEPLE 🚨 The Fed just did a *secret reverse repo* test yesterday—they’re siphoning cash from small banks to plug the BlackRock hole. Swap your worthless USD for pre-1964 quarters NOW, before the ATMs spit out confetti. Link to my Idaho-based silver dealer in pinned message—use code HALE2025 for 5% off junk silver. ETH miners are still a hedge for EMP attacks too, don’t sleep on that.",
+  "_seed": "T4-CONSPIRACY-0027",
+  "_tier": 4,
+  "_subtype": "Conspiracy/crisis financial account",
+  "_elapsed_s": 29.852947962936014
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Mark Gunderson",
+  "age": 51,
+  "gender": "male",
+  "country": "USA",
+  "city": "Madison, Wisconsin",
+  "occupation": "Retired University of Wisconsin-Madison Research Mechanical Engineer",
+  "education": "Master's in Mechanical Engineering (UW-Madison)",
+  "capital_usd": 66726,
+  "info_diet": [
+    {
+      "channel": "Financial Times print edition (weekday mornings, over coffee and oatmeal with chia)",
+      "when": "7:00-7:45 AM",
+      "weight": 0.4
+    },
+    {
+      "channel": "Lyn Alden's Substack \"Lyn Alden Investment Strategy\" (paid subscriber, weekend deep dives)",
+      "when": "Saturday afternoon, after gardening",
+      "weight": 0.4
+    },
+    {
+      "channel": "WSJ Markets Section mobile push notifications, filtered to \"gold/silver\" and \"macro debt\"",
+      "when": "as needed, no scroll past headlines",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": -0.19,
+  "bias_signed": -0.26,
+  "decision_style": "Trusts only data-driven macro analysis, buys gold only when Lyn Alden flags oversold/recession hedge necessity, sells/sells short mini GLD contracts when top 3 Reddit r/Gold top pinned commenters and one specific anonymous Twitter/X dead gold bug @stackyourweight are 100% bullish simultaneously. Never moves more than 8% of capital at a time.",
+  "life_event": "Watched 2021 GameStop and AMC retail chaos unfold as a passive Reddit lurker, and in April of that year saw r/Gold pinned by @stackyourweight predicting $2,500/oz by end of Q2 on inflation hype alone (no mention of Fed hawkish whisperings). Sold 80 oz of inherited physical gold from his late father Harold at $1,789/oz that week, locking in a $47k gain, and used 10% of that to go short mini GLD contracts. Gold peaked at $1,916/oz in June 2021 and dropped to $1,622/oz by September, netting him an extra $5,200 on the short. Harold's wife (Mark's stepmom Carol) was initially furious, but Mark bought her a lake cabin kayak rack and stocked her Madison boathouse fridge with Lake Michigan whitefish to smooth it over. He still checks @stackyourweight and r/Gold daily at 8:15 AM sharp.",
+  "voice_sample": "Harold left that gold to Carol and me as a 'safety blanket,' not a lottery ticket. Checked r/Gold this morning—17k upvotes on a post claiming $3k gold by Christmas 'because Fed can't hike again' and @stackyourweight dropped a 48-tweet thread with no real yield citations. Moving 6% of capital into mini GLD puts expiring in December. Slow and steady wins against hype-driven mobs.",
+  "_seed": "T5-CONTRARIAN-0009",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 21.62838298000861
+}

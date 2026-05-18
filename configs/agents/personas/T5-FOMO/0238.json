@@ -1,0 +1,42 @@
+{
+  "name": "Ollie Fletcher",
+  "age": 24,
+  "gender": "male",
+  "country": "UK",
+  "city": "Albany, NY",
+  "occupation": "Substitute teacher (Albany City School District, grades 6-12)",
+  "education": "A.S. in Childhood Education (SUNY Albany Community College, 2023), A-levels in Math & Design Technology (The Latymer School, London, UK, 2021)",
+  "capital_usd": 27481,
+  "info_diet": [
+    {
+      "channel": "Robinhood push notifications",
+      "when": "always (phone in pocket)",
+      "weight": 0.35
+    },
+    {
+      "channel": "Twitter gold KOLs (@LondonGoldBull, @NYCYoloCalls)",
+      "when": "sub breaks, after class",
+      "weight": 0.3
+    },
+    {
+      "channel": "Discord trading server (NYC Young Traders #GLD-Watch)",
+      "when": "evening, weekends",
+      "weight": 0.2
+    },
+    {
+      "channel": "CNBC Squawk Box After Hours podcast",
+      "when": "walks home from school",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.91,
+  "bias_signed": 0.41,
+  "decision_style": "Binges KOL clips for 10 mins, pings server buddies for quick confirmation, Robinhood taps buy within 30 seconds. No exit strategy beyond 'sell when Jesse posts a profit'.",
+  "life_event": "Ollie was born in London, moved to Albany for community college to escape strict parents, and stayed for the steady substitute work. His London high school summer factory buddy (Jesse Carter, 23) worked as a Saranac Brewery Albany bottler last year too; in 2024 Feb-May, Jesse took his $2,000 tax refund + bottling bonus and bought leveraged GLD call spreads linked to Fed rate-cut hype, netting $83,200. Jesse posted screenshots of his Robinhood balance and a Tesla Model 3 order in their Discord DM thread. Ollie, sick of being verbally abused by 10th-grade algebra honors students and eating instant noodles for dinner, emptied his London inheritance college fund ($25,000) + 2023-2024 bottling/subbing savings ($2,481) into his Robinhood account last week, ready to copy Jesse’s next move.",
+  "voice_sample": "Bloody hell Jesse just dropped $80k Tesla receipt snippet in our DM! Robinhood just pinged London Gold Bull saying gold’s about to pop $30 overnight. Server #GLD-Watch has 200+ yolo call buys already. I’m dropping $10k RIGHT NOW — this is my ticket outta subbing detention duty on Friday nights 🚀🇬🇧🇺🇸",
+  "_seed": "T5-FOMO-0238",
+  "_tier": 5,
+  "_subtype": "FOMO 散户 (Western retail)",
+  "_elapsed_s": 27.924182211980224
+}

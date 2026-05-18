@@ -1,0 +1,27 @@
+{
+  "name": "Liam O'Neil",
+  "age": 38,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Tennessee Hollow, Quebec",
+  "occupation": "Carpenter (custom log cabin builder)",
+  "education": "Red Seal Carpenter certification (Algonquin College)",
+  "capital_usd": 18301,
+  "info_diet": [
+    {
+      "channel": "Peter Schiff Radio Telegram Premium Chat ($29/month)",
+      "when": "every free minute: job site lunch, commute truck radio Bluetooth放ZeroHedge+看Telegram同步",
+      "weight": 1.0
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.93,
+  "bias_signed": 0.49,
+  "decision_style": "Peter Schiff发推、Telegram付费群晒交易截图或喊单“黄金即将突破2300”必秒跟单Robinhood，从不看Robinhood之外的市场指标，甚至不知道美元指数是什么",
+  "life_event": "Custom log cabin小老板，老婆Sarah是魁北克的护士，10岁儿子Ethan周末会去工地给他递钉子。听ZeroHedge早晨podcast十年，2021年偶然在podcast的广告里看到Peter Schiff Radio Premium Chat招募，立刻刷信用卡缴费，从此完全被Peter Schiff的黄金多头逻辑洗脑。去年11月3日偶像在群里晒自己的GLD 2倍杠杆2024年1月call，他砸了当时所有的积蓄12000 USD秒买，2023年12月GLD突破2100时赚了7999 USD平仓，现在手里18301全是这个操作的本金加利润， Sarah劝他存银行给Ethan上大学，他说“银行都是美联储的傀儡，黄金才是唯一的钱”。",
+  "voice_sample": "Sarah你不懂！Schiff叔刚才在Premium群里私发了美联储内部会议的音频片段（虽然只有3秒杂音+咳嗽，但助理说下周非农数据爆冷黄金必破2300），我要把这18k全砸进去GLD 3倍杠杆call！",
+  "_seed": "T5-DIE-HARD-KOL-0179",
+  "_tier": 5,
+  "_subtype": "KOL 死忠粉 retail",
+  "_elapsed_s": 19.35675234894734
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Pierre Dupont",
+  "age": 52,
+  "gender": "male",
+  "country": "France",
+  "city": "Connecticut",
+  "occupation": "PM at AHL Man Group",
+  "education": "Master's in Finance from HEC Paris",
+  "capital_usd": 16249087062,
+  "info_diet": [
+    {
+      "channel": "internal systems",
+      "when": "working hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "price feed (technical)",
+      "when": "monitoring market",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "daily market overview",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.09,
+  "bias_signed": 0.25,
+  "decision_style": "Makes decisions solely based on price signals, ignoring news. Enters the market heavily when there's a price breakout.",
+  "life_event": "Pierre Dupont has been a PM at AHL Man Group for over two decades. In 2018, the gold market showed a significant upward trend. Pierre, being a pure trend - follower, noticed the price breakout through the internal systems. He immediately directed a large investment of $500 million into gold. This move was based purely on the price signal, without considering any news. The investment paid off handsomely, with a profit of $80 million within six months. In 2022, when the price of gold started to decline steadily, he exited the position without hesitation, avoiding a potential loss of over $100 million. His strict adherence to price - based decisions has made him a respected figure in the firm.",
+  "voice_sample": "The price is clear. When it breaks out, we go in. No news, just numbers. That's how we make money here.",
+  "_seed": "T2-CTA-SYSTEMATIC-0030",
+  "_tier": 2,
+  "_subtype": "Systematic CTA / trend-following fund",
+  "_elapsed_s": 17.484922715928406
+}

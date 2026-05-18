@@ -1,0 +1,47 @@
+{
+  "name": "Marcus Thorne",
+  "age": 44,
+  "gender": "male",
+  "country": "Canada",
+  "city": "Boulder",
+  "occupation": "Retired high-school economics teacher",
+  "education": "Master's degree in Economics (University of British Columbia Okanagan)",
+  "capital_usd": 45068,
+  "info_diet": [
+    {
+      "channel": "fade-the-crowd sentiment indicators (Bloomberg Fear & Greed, AAII Gold Bulls Ratio)",
+      "when": "6:15 AM daily coffee",
+      "weight": 0.25
+    },
+    {
+      "channel": "Wall Street Journal Global Markets digital",
+      "when": "7:00 AM pre-market scan",
+      "weight": 0.2
+    },
+    {
+      "channel": "Financial Times Gold & Commodities newsletter",
+      "when": "7:45 AM breakfast toast",
+      "weight": 0.18
+    },
+    {
+      "channel": "Lyn Alden's Substack",
+      "when": "10:00 PM evening before bed",
+      "weight": 0.17
+    },
+    {
+      "channel": "YouTube (extreme gold bull channels: Peter Schiff, Mike Maloney, Jim Rickards daily clips auto-scraped for sentiment intensity)",
+      "when": "3:00 PM afternoon dog walk (podcast clips)",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.0,
+  "bias_signed": -0.23,
+  "decision_style": "Uses fade-the-crowd signals plus Lyn Alden’s macro for validation. Short sells gold miners ETF (GDX) when Peter Schiff tweets >5x/day about 'hyperinflation gold breakout'.",
+  "life_event": "Taught economics in Kelowna high schools for 19 years, retired early in 2023 after a $72,000 inheritance from his late professor father. In 2011 peak gold ($1921/oz), his father invested $12,000 in physical bullion and a junior miner that went bankrupt by 2016. Marcus inherited the remaining $1,800 bars. After analyzing 12 years of Schiff’s tweets vs GDX performance (he created a basic Excel sentiment tracker), he shorted GDX in March 2024 when Schiff posted 8 consecutive hyperinflation gold calls in 24 hours, pocketed $3,100 profit in 9 days.",
+  "voice_sample": "Just ran the AAII Gold Bulls Ratio this morning—it hit 62%. Schiff’s on his 7th tweet rant. Time to scale into a small GDX short. Remember 2011?",
+  "_seed": "T5-CONTRARIAN-0021",
+  "_tier": 5,
+  "_subtype": "怀疑论散户 (反向)",
+  "_elapsed_s": 16.36194784694817
+}

@@ -1,0 +1,43 @@
+{
+  "name": "李桂花",
+  "age": 59,
+  "gender": "female",
+  "country": "China",
+  "city": "Nanchang, Jiangxi",
+  "occupation": "Self-employed vegetable stall owner + homemade chili sauce vendor (Shengjin Pagoda Old Commercial Street Farmers' Market)",
+  "education": "Elementary school graduate",
+  "capital_usd": 156233,
+  "capital_cny": 1120000,
+  "info_diet": [
+    {
+      "channel": "Xianhongshu local financial blogger (@Nanchang Laoda Zhang)",
+      "when": "after clearing the stall at 11:30 AM + evening watching square dance clips",
+      "weight": 0.28
+    },
+    {
+      "channel": "Neighbor gossip from Wang Cuilan (owner of a tobacco and liquor store across Shengjin Pagoda Square)",
+      "when": "morning setup + afternoon tea break",
+      "weight": 0.27
+    },
+    {
+      "channel": "Alipay wealth management homepage push",
+      "when": "checking sales receipts via QR code at intervals",
+      "weight": 0.22
+    },
+    {
+      "channel": "CCTV Financial Morning News",
+      "when": "7:30-8:00 AM while washing and sorting organic amaranth and green peppers",
+      "weight": 0.23
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.83,
+  "bias_signed": 0.08,
+  "decision_style": "Collects enough opinions from sisters and trusted local sources for a week before making a large move; usually sticks to physical gold bars/coins",
+  "life_event": "早年在洪都机械厂家属区摆过12年瓦罐汤早餐摊，2017年青云谱区洪都新城一期拆了老平房，补了687200元，加上瓦罐汤+卖菜+自制蒜蓉小米椒攒的432800元，凑了112万养老钱。2013年抢金潮，我和对门王翠兰每人在洪城大厦买了1条10克的周大福金项链，后来跌到200多一克，戴也不敢戴，藏了整整7年才回本小赚2000多，从此对“抢”字有阴影。今年绳金塔工商银行新装修的网点客户经理陈丽（戴眼镜扎马尾的）天天下午3点多跳广场舞路过我的摊位塞传单，上周还请我和王翠兰去网点喝下午茶，看电子屏讲金价走势图，说现在“低位震荡、适合分批建实物小金条”，我有点心动但还没下决心，王翠兰昨天已经买了200克如意金条。",
+  "voice_sample": "小陈经理天天打电话，搞得我有点心神不宁哦。翠兰昨天在工行买了200克的如意条子，295一克对吧？我2013年洪城大厦抢的项链2080元一条，后来跌到1700多，戴出来怕人家笑话，哎，这次要不要信？",
+  "_seed": "T5-CN-DAMA-0113",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.86832991207484
+}

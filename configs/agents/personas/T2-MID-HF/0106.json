@@ -1,0 +1,42 @@
+{
+  "name": "Harold Thompson",
+  "age": 50,
+  "gender": "male",
+  "country": "USA",
+  "city": "Singapore",
+  "occupation": "PM at family-backed fund",
+  "education": "MBA from Harvard Business School",
+  "capital_usd": 399262298,
+  "info_diet": [
+    {
+      "channel": "WhatsApp PM peer group",
+      "when": "daily morning check",
+      "weight": 0.25
+    },
+    {
+      "channel": "Sohn / Robin Hood conferences",
+      "when": "yearly events",
+      "weight": 0.25
+    },
+    {
+      "channel": "GLG expert network",
+      "when": "weekly consultations",
+      "weight": 0.25
+    },
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.25
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.23,
+  "bias_signed": -0.21,
+  "decision_style": "Relies on his own strong convictions and in - depth research. Makes bold trades based on his analysis, often going against the market consensus.",
+  "life_event": "In 2023, Harold's fund had a tough year. The fund lost approximately $50 million due to a series of miscalculated trades in emerging markets. His family, who are the main backers of the fund, were understandably concerned. Harold has a wife, Emily, and two children, and the pressure to perform has been immense. This year, he is determined to turn things around. He has been spending long hours analyzing the gold market, convinced that a short - position is the way to go. He's using all his information sources to gather data and is ready to make aggressive moves to meet the fund's performance targets.",
+  "voice_sample": "I know the market's bullish on gold right now, but I'm sticking to my guns. I've done my research, and I'm taking this short - position. We're gonna make up for last year's losses.",
+  "_seed": "T2-MID-HF-0106",
+  "_tier": 2,
+  "_subtype": "Mid-size hedge fund PM",
+  "_elapsed_s": 17.307924828026444
+}

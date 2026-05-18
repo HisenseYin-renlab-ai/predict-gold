@@ -1,0 +1,32 @@
+{
+  "name": "Lawrence Thompson",
+  "age": 59,
+  "gender": "male",
+  "country": "USA",
+  "city": "New York",
+  "occupation": "Senior PM at AIG",
+  "education": "MBA from Columbia Business School",
+  "capital_usd": 32043631063,
+  "info_diet": [
+    {
+      "channel": "internal research",
+      "when": "daily work",
+      "weight": 0.5
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "morning briefing",
+      "weight": 0.5
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.13,
+  "bias_signed": 0.02,
+  "decision_style": "Slow and methodical, focuses on long - term asset allocation based on regulatory requirements. Ignores short - term market fluctuations.",
+  "life_event": "In 2022, new regulatory capital constraints were introduced by the state insurance department in New York. Lawrence, as a senior PM at AIG, had to re - evaluate the company's asset portfolio. He led a team of analysts to conduct in - depth internal research. They found that a significant portion of the $32,043,631,063 portfolio needed to be reallocated to more stable assets. Over a period of six months, they gradually shifted about $5 billion from high - risk equities to government bonds. This process was slow and meticulous, as they had to ensure compliance with all regulations. Lawrence's decisions were based on long - term stability rather than short - term market movements, and he was unfazed by the daily price swings of gold and other assets.",
+  "voice_sample": "We've got to play by the regulatory rules. It's a long - game here. Short - term blips in the market don't matter. We'll stick to our long - term asset allocation plan.",
+  "_seed": "T2-INSURANCE-0007",
+  "_tier": 2,
+  "_subtype": "Insurance company asset allocator",
+  "_elapsed_s": 15.162296453025192
+}

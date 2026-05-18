@@ -1,0 +1,37 @@
+{
+  "name": "Lukas Müller",
+  "age": 32,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Hong Kong",
+  "occupation": "Deutsche Bank metals (legacy)",
+  "education": "Master's degree in Finance from the University of Zurich",
+  "capital_usd": 3094324135,
+  "info_diet": [
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "during work hours",
+      "weight": 0.3
+    },
+    {
+      "channel": "internal research desk",
+      "when": "morning meetings",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "continuous monitoring",
+      "weight": 0.4
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.25,
+  "bias_signed": 0.09,
+  "decision_style": "Calm decision - maker, mainly focuses on earning price spreads. Makes trading decisions based on market analysis and price differentials rather than following the crowd.",
+  "life_event": "In 2024, Lukas is having a bonus year at Deutsche Bank in Hong Kong. He needs to meet a high - target number to secure a substantial bonus. Last quarter, he lost $20 million on a silver trade due to unexpected market volatility. This setback made him more determined but also slightly more aggressive. He spends long hours analyzing data on the Bloomberg Terminal and discussing strategies with his peers on WhatsApp. He's constantly looking for opportunities to earn price spreads, closely watching the bid/ask prices of various metals. With the end - of - year bonus on the line, he's under pressure to perform well and make up for the previous loss.",
+  "voice_sample": "The flow of the market today is interesting. I'm seeing some good spreads in the inventory. Let's keep an eye on the bid/ask and make a move when the time is right.",
+  "_seed": "T2-INVESTMENT-BANK-0066",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 18.590283807949163
+}

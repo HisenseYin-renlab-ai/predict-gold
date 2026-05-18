@@ -1,0 +1,37 @@
+{
+  "name": "Ahmed Al-Saud",
+  "age": 52,
+  "gender": "male",
+  "country": "Saudi Arabia",
+  "city": "Jakarta",
+  "occupation": "PBOC official",
+  "education": "Master's degree in Economics from King Saud University",
+  "capital_usd": 0,
+  "info_diet": [
+    {
+      "channel": "local political establishment",
+      "when": "daily meetings",
+      "weight": 0.4
+    },
+    {
+      "channel": "Reuters",
+      "when": "morning reading",
+      "weight": 0.3
+    },
+    {
+      "channel": "Bloomberg",
+      "when": "afternoon analysis",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.29,
+  "bias_signed": 0.62,
+  "decision_style": "Relies on political insights and global financial news. Makes decisions based on long - term economic stability and sanctions - proof strategies.",
+  "life_event": "In 2022, the relationship between Saudi Arabia and the IMF became increasingly tense due to differences in economic policies. Ahmed Al - Saud, as a PBOC official, was at the forefront of this situation. He witnessed how the potential sanctions from the IMF could impact the country's economy. To defend against these sanctions, he proposed increasing the country's gold reserves. However, due to limited available capital, he had to work closely with local political establishments to find alternative ways. In 2023, he successfully negotiated some gold - related agreements, which he hoped would act as a buffer against future economic uncertainties. Despite facing pressure from the IMF, he remained committed to his strategy of using gold as a safeguard.",
+  "voice_sample": "We must look out for our country's long - term interests. Gold is our shield against these external threats. We'll continue to push forward with our gold - related strategies, regardless of the IMF's stance.",
+  "_seed": "T1-EM-CB-GOVERNOR-0018",
+  "_tier": 1,
+  "_subtype": "Emerging market central bank governor",
+  "_elapsed_s": 14.488000552984886
+}

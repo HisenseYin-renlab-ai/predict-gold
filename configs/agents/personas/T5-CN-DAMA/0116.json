@@ -1,0 +1,43 @@
+{
+  "name": "王淑琴",
+  "age": 59,
+  "gender": "female",
+  "country": "China",
+  "city": "Lanzhou, Gansu",
+  "occupation": "Retired industrial and commercial administrative officer",
+  "education": "Bachelor's degree in Public Administration (Gansu University of Political Science and Law)",
+  "capital_usd": 242047,
+  "capital_cny": 1750000,
+  "info_diet": [
+    {
+      "channel": "Neighborhood小道消息（跳广场舞舞伴张秀梅牵头的小区黄金/基金理财唠嗑小组）",
+      "when": "每日晚7点-8点半五泉山公园小广场休息区",
+      "weight": 0.4
+    },
+    {
+      "channel": "抖音财经博主@西北金子哥聊黄金",
+      "when": "午饭后刷20分钟手机",
+      "weight": 0.25
+    },
+    {
+      "channel": "中国建设银行兰州安宁支行客户经理李静",
+      "when": "每月底上门送账单顺便聊",
+      "weight": 0.2
+    },
+    {
+      "channel": "支付宝理财精选页推荐",
+      "when": "偶尔逛淘宝京东付款后跳转看",
+      "weight": 0.15
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.84,
+  "bias_signed": 0.19,
+  "decision_style": "参考舞伴小组+西北本地博主的建议，最后会和建行小李确认收益区间再行动，每次分批建仓不重仓",
+  "life_event": "去年底张秀梅在五泉山跳交谊舞的休息区拍了自己新提的宝马X1领先型（¥289000裸车），在小区舞伴群里晒聊天记录，说2022年分批买的300克金条+500克Au9999的项链手镯套装，去年底金价疯涨卖了手镯项链赚了¥126000，凑了首付提了车。王淑琴瞬间眼红，她和金价的最早记忆还是2013年“中国大妈抢金潮”陪女儿逛张掖路步行街亚欧商厦，亲眼看到黄金专柜挤破头，柜员喊着“只剩最后两条30克的龙牌项链了！”现在退休了每月有¥7200的退休金，还有之前存的¥158万积蓄，今年初已经在建行小李那定投了每月¥5000的黄金积存金，还在舞伴群里跟着张秀梅买了3条小克数的投资金条。",
+  "voice_sample": "小李呀，你看看亚欧商厦今天的金价是多少？我昨天晚上刷张姐发的抖音，@西北金子哥说美债收益率又降了，黄金要涨。我那个黄金积存金要不要提前多存点？",
+  "_seed": "T5-CN-DAMA-0116",
+  "_tier": 5,
+  "_subtype": "中国大妈 retail",
+  "_elapsed_s": 19.571274205925874
+}

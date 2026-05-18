@@ -1,0 +1,37 @@
+{
+  "name": "Ravi Desai",
+  "age": 62,
+  "gender": "male",
+  "country": "Switzerland",
+  "city": "Mumbai",
+  "occupation": "Private bank portfolio manager at Lombard Odier",
+  "education": "Master's in Finance from the Indian Institute of Management, Ahmedabad",
+  "capital_usd": 139443907,
+  "info_diet": [
+    {
+      "channel": "WSJ",
+      "when": "morning commute",
+      "weight": 0.3
+    },
+    {
+      "channel": "ultra - HNW client meetings",
+      "when": "during work hours",
+      "weight": 0.4
+    },
+    {
+      "channel": "FT",
+      "when": "evening reading",
+      "weight": 0.3
+    }
+  ],
+  "risk_profile": "conservative",
+  "herd_susceptibility": 0.16,
+  "bias_signed": -0.06,
+  "decision_style": "Relies on in - depth client needs analysis and market data from reliable sources. Makes cautious, well - thought - out decisions.",
+  "life_event": "In 2025, several of Ravi's ultra - HNW clients, each with over $50M in assets, started demanding more gold exposure in their portfolios. One client, Mr. Kapoor, specifically asked for a 20% allocation to gold. Another, Mrs. Mehta, wanted to increase her gold holdings by $10M. Ravi, being a conservative portfolio manager, initially hesitated. But after extensive research in WSJ and FT, he decided to gradually increase the clients' gold exposure. He reallocated about $15M across multiple clients' portfolios to gold, aiming to balance their risk and meet their demands.",
+  "voice_sample": "Well, the clients' requests are clear. After studying the market in WSJ and FT, I've decided to make a measured move into gold. It's a cautious step, but we need to satisfy their needs.",
+  "_seed": "T2-PRIVATE-BANK-0018",
+  "_tier": 2,
+  "_subtype": "Private bank portfolio manager",
+  "_elapsed_s": 20.47456087404862
+}

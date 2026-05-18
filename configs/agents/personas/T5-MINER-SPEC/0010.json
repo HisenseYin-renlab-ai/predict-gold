@@ -1,0 +1,42 @@
+{
+  "name": "Trevor 'Trev' McAllister",
+  "age": 51,
+  "gender": "male",
+  "country": "Australia",
+  "city": "Toronto, New South Wales",
+  "occupation": "Forklift operator (BHP Port Kembla coal export terminal)",
+  "education": "Year 12 dropout (completed Cert II in Logistics at TAFE NSW Wollongong)",
+  "capital_usd": 36420,
+  "info_diet": [
+    {
+      "channel": "Robinhood Australia push alerts (focused on junior miners with beta ≥ 2.5)",
+      "when": "tea breaks & port shift gaps",
+      "weight": 0.28
+    },
+    {
+      "channel": "Twitter mining analyst (@OzJuniorMiningGuru, who posts daily 'hot drill intercept clips')",
+      "when": "commute ferry from Toronto to Warners Bay + night",
+      "weight": 0.32
+    },
+    {
+      "channel": "r/WallStreetBets Australia (#junior-miners-beta-zone)",
+      "when": "dinner with wife Siobhan while she watches Bake Off Australia",
+      "weight": 0.22
+    },
+    {
+      "channel": "VanEck Junior Gold Miners ETF (GDXJ AU) weekly reports (skimmed for top movers)",
+      "when": "Sunday afternoon over VB cans",
+      "weight": 0.18
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.72,
+  "bias_signed": 0.21,
+  "decision_style": "Takes friend/analyst hot tips immediately, leverages via Robinhood AU margin (max allowed 2x). Cuts small losses quickly but doubles down on promising drills.",
+  "life_event": "Wife Siobhan works as a hairdresser in Warners Bay, 19-year-old son Lachlan is in first year of Carpentry TAFE. 2023年在Port Kembla同事Dave（开红色Komatsu 930E轮式装载机的老司机）的圣诞节BBQ上，Dave提到他的表兄在加拿大魁北克当地质勘探员，说有个叫Northern Edge Minerals的小公司找到高品位镍铜伴生金的矿化带。Trev当天晚上就用Robinhood AU的2倍杠杆买入$18,000 USD的NEMIF（ADR），两周后矿带初步取样结果公布，伴生金品位远低于预期，NEMIF暴跌37%，Trev平仓亏了$13,320，相当于他三个月税后工资。他现在还瞒着Siobhan，偷偷用每周的加班补贴和ETF定投收益补仓，总想着Dave的表兄下次能给准信翻本。",
+  "voice_sample": "Siobhan’s inside blow-drying Mrs. Henderson’s perm. Quick, Lachlan, hand me the phone — @OzJuniorMiningGuru just dropped a clip of a 10g/t gold core from a WA explorer, gonna throw $5k leveraged on it before it pumps!",
+  "_seed": "T5-MINER-SPEC-0010",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 18.32756929495372
+}

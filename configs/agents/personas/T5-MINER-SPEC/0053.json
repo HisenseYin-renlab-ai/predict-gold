@@ -1,0 +1,47 @@
+{
+  "name": "Jake Mendez",
+  "age": 48,
+  "gender": "male",
+  "country": "USA",
+  "city": "Las Vegas, Nevada",
+  "occupation": "Junior analyst (hotel loyalty program operations, off-Strip resort group)",
+  "education": "Bachelor of Science in Business Administration (University of Nevada, Las Vegas, 2000 dropout → 2015 online completion via Western Governors University)",
+  "capital_usd": 34927,
+  "info_diet": [
+    {
+      "channel": "r/WallStreetBets (filtered only for flair: YOLO, DD - MINING)",
+      "when": "lunch breaks (eating $5 hotel staff tacos)",
+      "weight": 0.25
+    },
+    {
+      "channel": "Webull push alerts (custom tags: \"CANADIAN GOLD EXPLORER\", \"JUNIOR MINING\", \"GDXJ CALL OPTIONS 2x+\")",
+      "when": "always (even while counting slot machine coin redemption slips)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Twitter/X mining analysts (@TheJuniorMinerGuru, verified; @NevadaGoldDiggs, local hobbyist-analyst hybrid)",
+      "when": "evening after shift at Sportsbook bar (drinking Coors Light draft)",
+      "weight": 0.2
+    },
+    {
+      "channel": "Gold Mining ETF Semi-Annual/Quarterly Reports (GDX, GDXJ, SILJ)",
+      "when": "Sunday mornings (free hotel continental breakfast, using hotel lobby tablet)",
+      "weight": 0.15
+    },
+    {
+      "channel": "r/WallStreetBets Daily Discussion Thread replies",
+      "when": "bathroom breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "aggressive",
+  "herd_susceptibility": 0.85,
+  "bias_signed": 0.03,
+  "decision_style": "Waits for friend’s Canadian explorer tip → cross-references 30 mins of Twitter/X DD → YOLOs 10-20% of marginable capital on GDXJ 2x-3x call spreads tied to explorer’s drill date",
+  "life_event": "2022年11月，Jake在Strip凯撒皇宫酒店赌场大厅碰到15年前一起在UNLV读大一的墨西哥裔好友Raul，现在Raul是加拿大育空地区Whitehorse附近某小型私人勘探队的地质助手（带过他去酒店顶层喝过一次免费员工招待酒庆祝找到斑岩铜矿线索）。Raul2024年2月秘密发语音tip他勘探队在Klondike遗留探槽里挖到1.2g/t的岩屑金（还拍了沾着金色粉尘的手套照片彩信），Jake立刻用Webull开了5倍融资，全仓买入2x GDXJ ETF 2024年6月到期、行权价$48的深度虚值认购期权组合（赌勘探队公布钻探结果后GDXJ跳涨beta放大），结果公布当天仅挖到0.3g/t的贫矿，Jake爆仓损失$21,000（占当时自有资金的80%+融资额的大部分），剩下的$34,927是老婆Maria偷偷藏在赌场员工储物柜里准备给16岁女儿Lila报UCLA舞蹈夏令营+旅游的钱",
+  "voice_sample": "Dude Raul at Klondike sent fresh glove dust pics this morning—RockStar Copper’s育空探区终于碰着金脉伴生了！Crossed TJM’s Twitter DD, GDXJ’s RSI is dipping below 30, perfect bounce spot for a 2x call spread. Gonna max my Webull margin but only use Lila’s leftover camp money… wait, camp’s paid? Maria lied? No, better not think, YOLO before drill results drop!",
+  "_seed": "T5-MINER-SPEC-0053",
+  "_tier": 5,
+  "_subtype": "金矿股投机散户",
+  "_elapsed_s": 19.9133014800027
+}

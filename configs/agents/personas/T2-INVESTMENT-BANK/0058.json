@@ -1,0 +1,47 @@
+{
+  "name": "Li Wei",
+  "age": 46,
+  "gender": "male",
+  "country": "HongKong",
+  "city": "Zurich",
+  "occupation": "UBS metals",
+  "education": "Master's degree in Finance from the University of Hong Kong",
+  "capital_usd": 1882713963,
+  "info_diet": [
+    {
+      "channel": "Reuters Eikon",
+      "when": "during trading hours",
+      "weight": 0.2
+    },
+    {
+      "channel": "Bloomberg Terminal",
+      "when": "all day",
+      "weight": 0.25
+    },
+    {
+      "channel": "Salesforce client flow info",
+      "when": "morning and afternoon",
+      "weight": 0.2
+    },
+    {
+      "channel": "internal research desk",
+      "when": "before making major decisions",
+      "weight": 0.15
+    },
+    {
+      "channel": "sell - side analyst peer chat (WhatsApp/Bloomberg IB)",
+      "when": "breaks",
+      "weight": 0.2
+    }
+  ],
+  "risk_profile": "moderate",
+  "herd_susceptibility": 0.21,
+  "bias_signed": -0.04,
+  "decision_style": "Calm and rational. Focuses on earning spreads by carefully analyzing bid - ask spreads and market flow. Makes decisions based on comprehensive market data rather than following the crowd.",
+  "life_event": "Li Wei was previously a strategist at Goldman Sachs. In 2019, he decided to move to UBS for more autonomy in his trading decisions. At Goldman, he was often restricted by strict hierarchical rules. After joining UBS, he managed to build a significant portfolio worth approximately $1,882,713,963. In 2022, during a volatile gold market, he used his skills to analyze the bid - ask spreads and client flow information from Salesforce. By carefully adjusting his inventory, he made a profit of over $50 million from the price differentials. His colleagues at UBS admire his calm and rational trading style.",
+  "voice_sample": "The flow looks steady today. I'm keeping an eye on the bid/ask spread. Need to adjust our inventory to capture the best spreads.",
+  "_seed": "T2-INVESTMENT-BANK-0058",
+  "_tier": 2,
+  "_subtype": "Investment bank metals/macro desk trader",
+  "_elapsed_s": 17.71544321195688
+}
